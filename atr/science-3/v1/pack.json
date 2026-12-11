@@ -1,0 +1,2749 @@
+{
+"book": "Science 3",
+"version": "20261211",
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/cover.jpg",
+"courses": [
+{
+"title": "Science 3 · Lesson 01 Key Vocabulary: Living and Non Living Things",
+"book": "Science 3",
+"lesson": 1,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-01.mp3",
+"sentences": [
+{
+"s": 18.85,
+"e": 24.91,
+"en": "Living and non living things the best.",
+"zh": "生物与非生物。"
+},
+{
+"s": 27.17,
+"e": 31.05,
+"en": "Live to be alive.",
+"zh": "生存：活着、有生命。"
+},
+{
+"s": 32.65,
+"e": 39.25,
+"en": "Grow to become bigger or taller over a period of time.",
+"zh": "生长：在一段时间里变得更大或更高。"
+},
+{
+"s": 41.01,
+"e": 45.33,
+"en": "To become different.",
+"zh": "变化：变得不一样。"
+},
+{
+"s": 47.09,
+"e": 53.37,
+"en": "Reproduce to make more living things of the same kind.",
+"zh": "繁殖：产生更多同类生物。"
+},
+{
+"s": 55.21,
+"e": 59.77,
+"en": "To no longer be alive.",
+"zh": "死亡：不再有生命。"
+},
+{
+"s": 61.41,
+"e": 66.81,
+"en": "To go from one place to another.",
+"zh": "移动：从一个地方到另一个地方。"
+},
+{
+"s": 68.73,
+"e": 75.09,
+"en": "Breathe to take air into the body and send it out again.",
+"zh": "呼吸：把空气吸入身体再呼出来。"
+},
+{
+"s": 75.93,
+"e": 82.61,
+"en": "Oxygen a gas that living things need.",
+"zh": "氧气：生物需要的一种气体。"
+},
+{
+"s": 83.17,
+"e": 84.61,
+"en": "healthy",
+"zh": "健康的"
+},
+{
+"s": 85.69,
+"e": 87.37,
+"en": "Strong and well.",
+"zh": "强壮、身体好。"
+}
+],
+"audio_alt": "atr-sc-3-01.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_01.jpg"
+},
+{
+"title": "Science 3 · Lesson 01 Reading: Living and Non Living Things",
+"book": "Science 3",
+"lesson": 1,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-02.mp3",
+"sentences": [
+{
+"s": 1.25,
+"e": 6.59,
+"en": "Living and non living things in the world.",
+"zh": "世界上的生物与非生物。"
+},
+{
+"s": 6.29,
+"e": 10.13,
+"en": "There are living things and non living things.",
+"zh": "世界上有生物，也有非生物。"
+},
+{
+"s": 10.17,
+"e": 13.69,
+"en": "A living thing is something that is alive.",
+"zh": "生物就是有生命的东西。"
+},
+{
+"s": 14.09,
+"e": 16.85,
+"en": "A chick is a living thing.",
+"zh": "小鸡是生物。"
+},
+{
+"s": 17.09,
+"e": 19.73,
+"en": "A chick lives in a nest.",
+"zh": "小鸡住在巢里。"
+},
+{
+"s": 20.05,
+"e": 25.29,
+"en": "It needs space to live in a chick breathes air.",
+"zh": "它需要有生活的空间；小鸡会呼吸空气。"
+},
+{
+"s": 25.81,
+"e": 28.69,
+"en": "Air has oxygen in it.",
+"zh": "空气里含有氧气。"
+},
+{
+"s": 29.17,
+"e": 33.37,
+"en": "Almost all living things need oxygen to live.",
+"zh": "几乎所有生物都需要氧气才能生存。"
+},
+{
+"s": 34.05,
+"e": 37.25,
+"en": "A chick needs to eat and drink.",
+"zh": "小鸡需要吃东西、喝水。"
+},
+{
+"s": 37.93,
+"e": 41.41,
+"en": "Food and water help keep the chick healthy.",
+"zh": "食物和水让小鸡保持健康。"
+},
+{
+"s": 42.05,
+"e": 45.45,
+"en": "It grows and changes into a chicken.",
+"zh": "它会慢慢长大，变成一只鸡。"
+},
+{
+"s": 46.21,
+"e": 48.97,
+"en": "Living things can reproduce.",
+"zh": "生物能够繁殖。"
+},
+{
+"s": 49.29,
+"e": 51.85,
+"en": "A chicken can make an egg.",
+"zh": "母鸡能下蛋。"
+},
+{
+"s": 51.85,
+"e": 54.49,
+"en": "A chick comes from an egg.",
+"zh": "小鸡是从蛋里出来的。"
+},
+{
+"s": 55.09,
+"e": 58.09,
+"en": "One day the chicken will die.",
+"zh": "有一天，这只鸡会死去。"
+},
+{
+"s": 58.77,
+"e": 61.17,
+"en": "All living things die.",
+"zh": "所有生物都会死亡。"
+},
+{
+"s": 61.89,
+"e": 66.81,
+"en": "Some things do not die because they have never been alive.",
+"zh": "有些东西不会死，因为它们从来没有生命。"
+},
+{
+"s": 67.29,
+"e": 70.45,
+"en": "They are called non living things.",
+"zh": "它们被称为非生物。"
+},
+{
+"s": 70.89,
+"e": 73.97,
+"en": "Rocks are non living things.",
+"zh": "岩石就是非生物。"
+},
+{
+"s": 73.89,
+"e": 76.41,
+"en": "They do not breathe or grow.",
+"zh": "它们不呼吸，也不生长。"
+},
+{
+"s": 76.81,
+"e": 80.17,
+"en": "Rocks do not need to eat or drink.",
+"zh": "岩石不需要吃东西或喝水。"
+},
+{
+"s": 80.49,
+"e": 83.65,
+"en": "A rock does not move by itself.",
+"zh": "岩石自己不会移动。"
+},
+{
+"s": 84.25,
+"e": 87.57,
+"en": "Non living things cannot reproduce.",
+"zh": "非生物不能繁殖。"
+}
+],
+"audio_alt": "atr-sc-3-02.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_01.jpg"
+},
+{
+"title": "Science 3 · Lesson 02 Key Vocabulary: Plant Parts",
+"book": "Science 3",
+"lesson": 2,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-03.mp3",
+"sentences": [
+{
+"s": 8.21,
+"e": 10.01,
+"en": "plant parts",
+"zh": "植物的各个部分"
+},
+{
+"s": 16.61,
+"e": 22.17,
+"en": "Petal one of the thin colorful parts of a flower.",
+"zh": "花瓣：花朵上薄薄的彩色部分。"
+},
+{
+"s": 24.01,
+"e": 29.21,
+"en": "A sharp pointed part of a plant.",
+"zh": "刺：植物上又尖又利的部分。"
+},
+{
+"s": 30.93,
+"e": 36.73,
+"en": "Vine a plant that climbs up or over things.",
+"zh": "藤：会攀爬或爬过其他东西的植物。"
+},
+{
+"s": 38.37,
+"e": 45.61,
+"en": "Attract to cause someone or something to move towards another thing.",
+"zh": "吸引：让某人或某物朝另一个东西靠近。"
+},
+{
+"s": 47.37,
+"e": 51.81,
+"en": "To hold something in place.",
+"zh": "固定：把东西固定在原处。"
+},
+{
+"s": 53.93,
+"e": 60.09,
+"en": "Spread to cover a larger and larger area over time.",
+"zh": "蔓延：随着时间占据越来越大的面积。"
+},
+{
+"s": 61.77,
+"e": 67.33,
+"en": "Dandelion a wild plant with yellow flowers.",
+"zh": "蒲公英：开黄花的一种野生植物。"
+},
+{
+"s": 69.01,
+"e": 75.49,
+"en": "Cactus a plant covered in thorns that grows in deserts.",
+"zh": "仙人掌：长满刺、生长在沙漠里的植物。"
+},
+{
+"s": 77.17,
+"e": 83.29,
+"en": "Tendril the part of a plant that can grab onto things.",
+"zh": "卷须：植物上能抓住东西的部分。"
+}
+],
+"audio_alt": "atr-sc-3-03.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_02.jpg"
+},
+{
+"title": "Science 3 · Lesson 02 Reading: Plant Parts",
+"book": "Science 3",
+"lesson": 2,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-04.mp3",
+"sentences": [
+{
+"s": 1.25,
+"e": 3.01,
+"en": "plant parts",
+"zh": "植物的各个部分"
+},
+{
+"s": 3.77,
+"e": 7.17,
+"en": "Petals are the thin parts of a flower.",
+"zh": "花瓣是花朵上薄薄的片。"
+},
+{
+"s": 7.21,
+"e": 10.09,
+"en": "They can be large or small.",
+"zh": "它们可以很大，也可以很小。"
+},
+{
+"s": 10.29,
+"e": 15.49,
+"en": "Petals are colorful and smell nice they attract insects.",
+"zh": "花瓣色彩鲜艳、气味好闻，能吸引昆虫。"
+},
+{
+"s": 15.93,
+"e": 19.93,
+"en": "Dandelion flowers have many yellow petals.",
+"zh": "蒲公英的花有很多黄色的花瓣。"
+},
+{
+"s": 20.05,
+"e": 23.05,
+"en": "Bees like to visit dandelions.",
+"zh": "蜜蜂喜欢来采蒲公英。"
+},
+{
+"s": 23.37,
+"e": 27.05,
+"en": "Some plants have thorns on their stems.",
+"zh": "有些植物的茎上长着刺。"
+},
+{
+"s": 27.53,
+"e": 30.69,
+"en": "These thorns are sharp and can hurt.",
+"zh": "这些刺很尖，会扎伤人。"
+},
+{
+"s": 30.85,
+"e": 33.37,
+"en": "You should keep away from them.",
+"zh": "你应该离它们远一点。"
+},
+{
+"s": 33.77,
+"e": 37.85,
+"en": "A cactus is a plant that has many thorns.",
+"zh": "仙人掌是长着很多刺的植物。"
+},
+{
+"s": 37.93,
+"e": 43.57,
+"en": "Cactus plants live in areas where there is little water like a desert.",
+"zh": "仙人掌生长在缺水的地方，比如沙漠。"
+},
+{
+"s": 44.17,
+"e": 46.93,
+"en": "They store water in their stems.",
+"zh": "它们把水存在茎里。"
+},
+{
+"s": 47.05,
+"e": 49.97,
+"en": "Animals want to drink this water.",
+"zh": "动物想要喝掉这些水。"
+},
+{
+"s": 50.33,
+"e": 54.25,
+"en": "Thorns can protect the cactus from animals.",
+"zh": "刺能保护仙人掌不被动物吃掉。"
+},
+{
+"s": 54.93,
+"e": 62.09,
+"en": "Vines are plants that climb or grow along the ground vines have tendrils.",
+"zh": "藤是攀爬生长或贴地生长的植物，藤上长着卷须。"
+},
+{
+"s": 62.01,
+"e": 63.71,
+"en": "They are like fingers.",
+"zh": "它们像手指一样。"
+},
+{
+"s": 63.41,
+"e": 65.97,
+"en": "They grab onto things.",
+"zh": "它们能抓住东西。"
+},
+{
+"s": 65.97,
+"e": 70.33,
+"en": "The tendrils support the vine and hold it in place.",
+"zh": "卷须支撑着藤，把它固定在原处。"
+},
+{
+"s": 70.77,
+"e": 73.77,
+"en": "Vines can spread a long way.",
+"zh": "藤能蔓延很远。"
+},
+{
+"s": 74.01,
+"e": 77.65,
+"en": "Beans and watermelons grow on vines.",
+"zh": "豆子和西瓜都长在藤上。"
+}
+],
+"audio_alt": "atr-sc-3-04.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_02.jpg"
+},
+{
+"title": "Science 3 · Lesson 03 Key Vocabulary: Growth and Change",
+"book": "Science 3",
+"lesson": 3,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-05.mp3",
+"sentences": [
+{
+"s": 4.73,
+"e": 9.09,
+"en": "Lesson three growth and change.",
+"zh": "第三课 生长与变化。"
+},
+{
+"s": 15.37,
+"e": 19.85,
+"en": "Germinate to start growing.",
+"zh": "发芽：开始生长。"
+},
+{
+"s": 21.53,
+"e": 25.89,
+"en": "To become fully grown.",
+"zh": "成熟：长到完全长成。"
+},
+{
+"s": 27.77,
+"e": 34.57,
+"en": "Parent the father or mother of an animal a plant or a person.",
+"zh": "亲本：动物、植物或人的父亲或母亲。"
+},
+{
+"s": 36.61,
+"e": 41.57,
+"en": "A fully grown animal or plant.",
+"zh": "成年：完全长成的动物或植物。"
+},
+{
+"s": 43.53,
+"e": 47.81,
+"en": "thebabiesofananima",
+"zh": "幼崽：动物刚生下的孩子。"
+},
+{
+"s": 50.01,
+"e": 54.53,
+"en": "One part of a process.",
+"zh": "阶段：过程中的一个部分。"
+},
+{
+"s": 56.41,
+"e": 63.29,
+"en": "Female belonging to the sex that can produce a baby or an egg.",
+"zh": "雌性：能生育宝宝或产卵的性别。"
+},
+{
+"s": 65.09,
+"e": 72.49,
+"en": "Give birth for a female animal to produce a baby from her body.",
+"zh": "生产：雌性动物从身体里生出幼崽。"
+},
+{
+"s": 74.37,
+"e": 82.81,
+"en": "Tadpole a small creature with a long tail which develops into a frog or toad.",
+"zh": "蝌蚪：长着长尾巴的小生物，会发育成青蛙或蟾蜍。"
+},
+{
+"s": 84.49,
+"e": 89.73,
+"en": "Disappear to become impossible to see.",
+"zh": "消失：变得看不见。"
+}
+],
+"audio_alt": "atr-sc-3-05.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_03.jpg"
+},
+{
+"title": "Science 3 · Lesson 03 Reading: Growth and Change",
+"book": "Science 3",
+"lesson": 3,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-06.mp3",
+"sentences": [
+{
+"s": 1.05,
+"e": 3.17,
+"en": "Growth and change.",
+"zh": "生长与变化。"
+},
+{
+"s": 4.21,
+"e": 9.33,
+"en": "Plants usually reproduce through seeds and grow in stages.",
+"zh": "植物通常通过种子繁殖，并且分阶段生长。"
+},
+{
+"s": 9.69,
+"e": 13.33,
+"en": "First, a seed germinates and begins to grow.",
+"zh": "首先，种子发芽并开始生长。"
+},
+{
+"s": 13.81,
+"e": 16.25,
+"en": "Roots come out of the seed.",
+"zh": "根从种子里长出来。"
+},
+{
+"s": 16.49,
+"e": 20.33,
+"en": "Then, the stem grows up out of the ground.",
+"zh": "然后，茎从地面向上长出。"
+},
+{
+"s": 20.81,
+"e": 24.25,
+"en": "Next, the stem grows leaves.",
+"zh": "接着，茎上长出叶子。"
+},
+{
+"s": 24.29,
+"e": 30.39,
+"en": "It now looks like its parents as the plant grows and grows.",
+"zh": "随着植物不断长大，它现在看起来和它的亲本一样了。"
+},
+{
+"s": 30.09,
+"e": 38.69,
+"en": "It matures and becomes an adult plant by contrast animals reproduce in several ways.",
+"zh": "它成熟后成为成年植株；相比之下，动物的繁殖方式有好几种。"
+},
+{
+"s": 39.01,
+"e": 42.77,
+"en": "Female mammals give birth to their young.",
+"zh": "雌性哺乳动物直接生下幼崽。"
+},
+{
+"s": 43.13,
+"e": 45.85,
+"en": "The young look like their parents.",
+"zh": "幼崽长得像它们的父母。"
+},
+{
+"s": 46.29,
+"e": 48.61,
+"en": "The young grow and grow.",
+"zh": "幼崽不断长大。"
+},
+{
+"s": 49.05,
+"e": 51.97,
+"en": "They mature and become an adult.",
+"zh": "它们成熟后就成为成年个体。"
+},
+{
+"s": 52.57,
+"e": 62.17,
+"en": "Humans cats and dogs are mammals frogs are amphibians their young are called tadpoles.",
+"zh": "人、猫和狗是哺乳动物；青蛙是两栖动物，它们的幼体叫蝌蚪。"
+},
+{
+"s": 62.65,
+"e": 64.69,
+"en": "They come out of an egg.",
+"zh": "它们是从蛋里出来的。"
+},
+{
+"s": 65.05,
+"e": 68.89,
+"en": "They have a tail but do not have legs.",
+"zh": "它们有尾巴，但没有腿。"
+},
+{
+"s": 69.25,
+"e": 74.29,
+"en": "They look different from their parents as they mature.",
+"zh": "随着它们长大，样子和父母不同。"
+},
+{
+"s": 74.17,
+"e": 81.61,
+"en": "They grow legs and the tail disappears as an adult they look like their parents.",
+"zh": "它们长出腿、尾巴消失，成年后就和父母长得一样了。"
+}
+],
+"audio_alt": "atr-sc-3-06.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_03.jpg"
+},
+{
+"title": "Science 3 · Lesson 04 Key Vocabulary: Animals with and without Backbones",
+"book": "Science 3",
+"lesson": 4,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-07.mp3",
+"sentences": [
+{
+"s": 7.81,
+"e": 11.49,
+"en": "Animals with and without backbones.",
+"zh": "有脊椎和无脊椎的动物。"
+},
+{
+"s": 16.37,
+"e": 21.49,
+"en": "The line of bones down your back.",
+"zh": "脊柱：沿着背部排列的一串骨头。"
+},
+{
+"s": 23.33,
+"e": 28.57,
+"en": "Covering a layer of something over something else.",
+"zh": "覆盖物：盖在别的东西上面的一层东西。"
+},
+{
+"s": 30.53,
+"e": 35.97,
+"en": "Shell the hard outer covering of some animals.",
+"zh": "壳：有些动物身体外面坚硬的覆盖层。"
+},
+{
+"s": 37.57,
+"e": 41.57,
+"en": "To make small jump.",
+"zh": "蹦：小幅度地跳。"
+},
+{
+"s": 43.45,
+"e": 46.75,
+"en": "Glide to fly by.",
+"zh": "滑翔：不扇翅地飞过。"
+},
+{
+"s": 46.45,
+"e": 48.05,
+"en": "Floating on air.",
+"zh": "在空中飘浮。"
+},
+{
+"s": 49.69,
+"e": 55.81,
+"en": "Protect to keep something or someone safe from damage.",
+"zh": "保护：让某物或某人免受伤害。"
+},
+{
+"s": 57.61,
+"e": 65.69,
+"en": "Flying squirrel an animal with a long tail that lives in trees and can glide.",
+"zh": "飞鼠：长着长尾巴、生活在树上、会滑翔的动物。"
+},
+{
+"s": 67.49,
+"e": 74.57,
+"en": "Grasshopper an insect with long back legs that can jump very high.",
+"zh": "蚱蜢：后腿很长、能跳得很高的昆虫。"
+}
+],
+"audio_alt": "atr-sc-3-07.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_04.jpg"
+},
+{
+"title": "Science 3 · Lesson 04 Reading: Animals with and without Backbones",
+"book": "Science 3",
+"lesson": 4,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-08.mp3",
+"sentences": [
+{
+"s": 1.09,
+"e": 4.65,
+"en": "Animals with and without backbones.",
+"zh": "有脊椎和无脊椎的动物。"
+},
+{
+"s": 5.37,
+"e": 8.29,
+"en": "Bones give an animal its shape.",
+"zh": "骨头给动物以形状。"
+},
+{
+"s": 8.41,
+"e": 10.81,
+"en": "They help an animal move.",
+"zh": "骨头帮助动物活动。"
+},
+{
+"s": 10.97,
+"e": 13.85,
+"en": "Bones help to protect an animal.",
+"zh": "骨头还能保护动物。"
+},
+{
+"s": 14.25,
+"e": 22.41,
+"en": "Some animals have backbones and some do not mammals reptiles amphibians.",
+"zh": "有些动物有脊椎，有些没有，比如哺乳动物、爬行动物、两栖动物。"
+},
+{
+"s": 22.17,
+"e": 25.45,
+"en": "Birds and fish have backbones.",
+"zh": "鸟和鱼都有脊椎。"
+},
+{
+"s": 25.81,
+"e": 28.93,
+"en": "Birds have wings and they can fly.",
+"zh": "鸟有翅膀，会飞。"
+},
+{
+"s": 29.17,
+"e": 34.81,
+"en": "A flying squirrel does not have wings but it can glide like birds.",
+"zh": "飞鼠没有翅膀，但它能像鸟一样滑翔。"
+},
+{
+"s": 35.13,
+"e": 40.57,
+"en": "Some animals have hard coverings or shells not backbones.",
+"zh": "有些动物没有脊椎，而是有坚硬的覆盖物或壳。"
+},
+{
+"s": 41.01,
+"e": 43.93,
+"en": "Insects do not have backbones.",
+"zh": "昆虫没有脊椎。"
+},
+{
+"s": 43.85,
+"e": 46.25,
+"en": "They have hard coverings.",
+"zh": "它们有坚硬的外壳。"
+},
+{
+"s": 46.25,
+"e": 50.45,
+"en": "The coverings help insects move and protect them.",
+"zh": "外壳帮助昆虫活动，也保护它们。"
+},
+{
+"s": 50.73,
+"e": 53.21,
+"en": "Insects have six legs.",
+"zh": "昆虫有六条腿。"
+},
+{
+"s": 53.33,
+"e": 55.97,
+"en": "They can climb very well.",
+"zh": "它们很会爬。"
+},
+{
+"s": 55.97,
+"e": 58.41,
+"en": "Many insects can hop.",
+"zh": "许多昆虫会蹦跳。"
+},
+{
+"s": 58.61,
+"e": 62.57,
+"en": "A grasshopper can hop a very long way.",
+"zh": "蚱蜢能蹦得很远。"
+},
+{
+"s": 62.65,
+"e": 65.41,
+"en": "A grasshopper has wings.",
+"zh": "蚱蜢有翅膀。"
+},
+{
+"s": 65.33,
+"e": 67.37,
+"en": "It can also fly.",
+"zh": "它也会飞。"
+},
+{
+"s": 67.97,
+"e": 70.97,
+"en": "A crab does not have a backbone.",
+"zh": "螃蟹没有脊椎。"
+},
+{
+"s": 70.77,
+"e": 72.45,
+"en": "It has a shell.",
+"zh": "它有一个壳。"
+},
+{
+"s": 72.61,
+"e": 74.93,
+"en": "The shell protects it.",
+"zh": "壳保护着它。"
+},
+{
+"s": 74.93,
+"e": 77.61,
+"en": "A crab can swim like fish.",
+"zh": "螃蟹能像鱼一样游泳。"
+},
+{
+"s": 77.93,
+"e": 80.85,
+"en": "Turtles are unusual animals.",
+"zh": "乌龟是特别的动物。"
+},
+{
+"s": 80.73,
+"e": 83.89,
+"en": "They have backbones and shells.",
+"zh": "它们既有脊椎，又有壳。"
+}
+],
+"audio_alt": "atr-sc-3-08.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_04.jpg"
+},
+{
+"title": "Science 3 · Lesson 05 Key Vocabulary: Plant Adaptations",
+"book": "Science 3",
+"lesson": 5,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-09.mp3",
+"sentences": [
+{
+"s": 7.37,
+"e": 9.53,
+"en": "plant adaptations",
+"zh": "植物的适应"
+},
+{
+"s": 15.81,
+"e": 19.49,
+"en": "Having a lot of hair.",
+"zh": "长着很多毛。"
+},
+{
+"s": 21.37,
+"e": 26.65,
+"en": "Having no high or curved parts.",
+"zh": "没有高处或弯曲的部分。"
+},
+{
+"s": 28.57,
+"e": 33.85,
+"en": "Lose to not have something any longer.",
+"zh": "失去：不再拥有某样东西。"
+},
+{
+"s": 35.53,
+"e": 44.17,
+"en": "Freeze to become hard and solid because the temperature goes below 0 degrees celsius.",
+"zh": "结冰：温度降到零摄氏度以下而变硬变实。"
+},
+{
+"s": 45.89,
+"e": 51.57,
+"en": "Conserve to keep and protect from loss or waste.",
+"zh": "保存：留住并防止流失或浪费。"
+},
+{
+"s": 53.37,
+"e": 57.65,
+"en": "Environment the natural world.",
+"zh": "环境：自然界。"
+},
+{
+"s": 59.61,
+"e": 65.01,
+"en": "Close next two not far from.",
+"zh": "靠近的：离得不远。"
+},
+{
+"s": 66.97,
+"e": 73.53,
+"en": "Needle a thin sharp object usually used in sewing.",
+"zh": "针：通常用来缝纫的细而尖的东西。"
+}
+],
+"audio_alt": "atr-sc-3-09.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_05.jpg"
+},
+{
+"title": "Science 3 · Lesson 05 Reading: Plant Adaptations",
+"book": "Science 3",
+"lesson": 5,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-10.mp3",
+"sentences": [
+{
+"s": 1.25,
+"e": 3.53,
+"en": "plant adaptations",
+"zh": "植物的适应"
+},
+{
+"s": 4.41,
+"e": 8.41,
+"en": "Plants have adapted to live in their habitats.",
+"zh": "植物已经适应了各自生活的栖息地。"
+},
+{
+"s": 8.69,
+"e": 12.29,
+"en": "Tundras are cold and windy habitats.",
+"zh": "苔原是寒冷又多风的栖息地。"
+},
+{
+"s": 12.85,
+"e": 15.69,
+"en": "Most tundra plants are hairy.",
+"zh": "苔原上的大多数植物都长着毛。"
+},
+{
+"s": 16.21,
+"e": 20.61,
+"en": "This adaptation helps keep the plants warm.",
+"zh": "这种适应特征帮助植物保暖。"
+},
+{
+"s": 21.29,
+"e": 28.45,
+"en": "The plants grow close to each other and to the ground and that protects them from the wind.",
+"zh": "这些植物彼此挨得很近，又贴着地面生长，这样能保护它们不被风吹倒。"
+},
+{
+"s": 29.09,
+"e": 33.69,
+"en": "A prairie is a flat habitat with a lot of grass.",
+"zh": "北美大草原是长满草的平坦栖息地。"
+},
+{
+"s": 34.05,
+"e": 36.93,
+"en": "It is hot and dry in summer.",
+"zh": "那里夏天又热又干。"
+},
+{
+"s": 37.61,
+"e": 40.73,
+"en": "Prairie plants have narrow leaves.",
+"zh": "草原植物长着细长的叶子。"
+},
+{
+"s": 40.85,
+"e": 51.57,
+"en": "This helps the plants keep water leaves lose water but wide leaves lose water faster than narrow leaves.",
+"zh": "这能帮植物保住水分；叶子都会失水，但宽叶比窄叶失水快得多。"
+},
+{
+"s": 52.13,
+"e": 61.77,
+"en": "Woodland trees have adapted to the environment in winter water can freeze and plants cannot use it.",
+"zh": "林地里的树木适应了环境：冬天水会结冰，植物就用不上水了。"
+},
+{
+"s": 62.45,
+"e": 65.89,
+"en": "Maple trees have wide flat leaves.",
+"zh": "枫树长着宽而平的叶子。"
+},
+{
+"s": 66.09,
+"e": 68.85,
+"en": "The leaves drop off in fall.",
+"zh": "叶子在秋天掉落。"
+},
+{
+"s": 69.41,
+"e": 72.89,
+"en": "This helps the maple to conserve water.",
+"zh": "这样能帮助枫树保存水分。"
+},
+{
+"s": 73.33,
+"e": 77.29,
+"en": "Pine trees have narrow needle shaped leaves.",
+"zh": "松树的叶子是细长的针形。"
+},
+{
+"s": 77.37,
+"e": 81.49,
+"en": "They do not drop off and they lose little water.",
+"zh": "它们不会掉落，而且失水很少。"
+}
+],
+"audio_alt": "atr-sc-3-10.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_05.jpg"
+},
+{
+"title": "Science 3 · Lesson 06 Key Vocabulary: Soil",
+"book": "Science 3",
+"lesson": 6,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-11.mp3",
+"sentences": [
+{
+"s": 5.81,
+"e": 7.49,
+"en": "lesson six",
+"zh": "第六课"
+},
+{
+"s": 8.33,
+"e": 9.43,
+"en": "soil",
+"zh": "土壤"
+},
+{
+"s": 16.41,
+"e": 22.97,
+"en": "Humus the part of soil made of dead plants or animals.",
+"zh": "腐殖质：土壤中由动植物遗体形成的部分。"
+},
+{
+"s": 24.85,
+"e": 30.05,
+"en": "A very small piece of a hard thing.",
+"zh": "颗粒：坚硬之物上很小的一块。"
+},
+{
+"s": 31.81,
+"e": 36.21,
+"en": "tomakeaholeinthegrouno",
+"zh": "挖：在地上开一个洞。"
+},
+{
+"s": 38.01,
+"e": 44.21,
+"en": "Collect to come or bring together from other places.",
+"zh": "聚集：从别处聚到一起。"
+},
+{
+"s": 45.89,
+"e": 52.33,
+"en": "Decompose for dead plants or animals to break down.",
+"zh": "分解：死亡的动植物逐渐腐烂破碎。"
+},
+{
+"s": 54.05,
+"e": 59.49,
+"en": "Weather to change under the action of the weather.",
+"zh": "风化：在风吹日晒的作用下发生变化。"
+},
+{
+"s": 61.29,
+"e": 66.49,
+"en": "Mixture a combination of different things.",
+"zh": "混合物：不同东西混在一起。"
+},
+{
+"s": 68.13,
+"e": 73.45,
+"en": "Pile a number of things on top of each other.",
+"zh": "堆：许多东西一层层叠在一起。"
+}
+],
+"audio_alt": "atr-sc-3-11.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_06.jpg"
+},
+{
+"title": "Science 3 · Lesson 06 Reading: Soil",
+"book": "Science 3",
+"lesson": 6,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-12.mp3",
+"sentences": [
+{
+"s": 1.13,
+"e": 2.29,
+"en": "soil",
+"zh": "土壤"
+},
+{
+"s": 3.01,
+"e": 6.23,
+"en": "Soil is a mixture of weathered rock.",
+"zh": "土壤是风化岩石的混合物。"
+},
+{
+"s": 5.93,
+"e": 12.07,
+"en": "Minerals humus air and water when rocks are weathered.",
+"zh": "岩石风化后，形成矿物、腐殖质、空气和水的混合。"
+},
+{
+"s": 11.77,
+"e": 15.01,
+"en": "They break down into smaller pieces.",
+"zh": "它们会碎裂成更小的块。"
+},
+{
+"s": 15.17,
+"e": 17.89,
+"en": "Sand is a grain of rock.",
+"zh": "沙子是岩石的颗粒。"
+},
+{
+"s": 18.49,
+"e": 21.97,
+"en": "Grains can be carried by water or wind.",
+"zh": "颗粒可以被水或风带走。"
+},
+{
+"s": 22.49,
+"e": 33.81,
+"en": "Grains collect in a pile and when mixed with humus they become soil when plants or animals die they decompose into humus.",
+"zh": "颗粒堆积成堆，和腐殖质混合后就成为土壤；动植物死亡后会分解成腐殖质。"
+},
+{
+"s": 34.09,
+"e": 38.65,
+"en": "Humus is rich in nutrients that plants use to grow.",
+"zh": "腐殖质富含植物生长所需的养分。"
+},
+{
+"s": 39.01,
+"e": 42.09,
+"en": "There are three main layers of soil.",
+"zh": "土壤主要有三层。"
+},
+{
+"s": 42.45,
+"e": 46.09,
+"en": "The top layer has mostly humus in it.",
+"zh": "最上层大部分是腐殖质。"
+},
+{
+"s": 46.29,
+"e": 50.65,
+"en": "Most plant roots are in the top layer of soil.",
+"zh": "大多数植物的根都长在土壤表层。"
+},
+{
+"s": 51.09,
+"e": 57.53,
+"en": "The middle layer has less humus and more small rocks and minerals in it.",
+"zh": "中间层腐殖质较少，小石块和矿物较多。"
+},
+{
+"s": 57.65,
+"e": 60.57,
+"en": "The bottom layer is mostly rock.",
+"zh": "最下层主要是岩石。"
+},
+{
+"s": 60.69,
+"e": 67.77,
+"en": "Some animals live in soil when they dig into the soil they move humus down.",
+"zh": "有些动物住在土壤里，它们在土里打洞时会把腐殖质往下带。"
+},
+{
+"s": 67.85,
+"e": 71.53,
+"en": "This makes the soil richer in nutrients.",
+"zh": "这让土壤的养分更丰富。"
+}
+],
+"audio_alt": "atr-sc-3-12.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_06.jpg"
+},
+{
+"title": "Science 3 · Lesson 07 Key Vocabulary: Fossils",
+"book": "Science 3",
+"lesson": 7,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-13.mp3",
+"sentences": [
+{
+"s": 4.85,
+"e": 6.81,
+"en": "lesson seven",
+"zh": "第七课"
+},
+{
+"s": 7.33,
+"e": 8.97,
+"en": "fossils",
+"zh": "化石"
+},
+{
+"s": 15.41,
+"e": 22.77,
+"en": "Die out to become less in number and finally stop existing.",
+"zh": "灭绝：数量越来越少，最后完全消失。"
+},
+{
+"s": 24.73,
+"e": 29.61,
+"en": "Berry to put something under the ground.",
+"zh": "埋藏：把东西放到地下。"
+},
+{
+"s": 31.21,
+"e": 37.21,
+"en": "Rot to become softer and slowly break down.",
+"zh": "腐烂：变软并慢慢分解。"
+},
+{
+"s": 38.97,
+"e": 46.17,
+"en": "Remains the parts of something left after the rest has disappeared.",
+"zh": "遗骸：其余部分消失后剩下的部分。"
+},
+{
+"s": 48.05,
+"e": 55.37,
+"en": "Print a mark left on a surface made by an object pressed onto it.",
+"zh": "印痕：物体压在表面上留下的痕迹。"
+},
+{
+"s": 57.05,
+"e": 63.77,
+"en": "Fossil the hard print of an animal or plant found in rock.",
+"zh": "化石：在岩石中发现的动植物坚硬印迹。"
+},
+{
+"s": 65.37,
+"e": 71.97,
+"en": "Dinosaur a type of reptile that lived millions of years ago.",
+"zh": "恐龙：几百万年前生活的一类爬行动物。"
+},
+{
+"s": 73.73,
+"e": 77.97,
+"en": "Dry out to become dry.",
+"zh": "变干：变得干燥。"
+}
+],
+"audio_alt": "atr-sc-3-13.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_07.jpg"
+},
+{
+"title": "Science 3 · Lesson 07 Reading: Fossils",
+"book": "Science 3",
+"lesson": 7,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-14.mp3",
+"sentences": [
+{
+"s": 1.13,
+"e": 2.69,
+"en": "fossils",
+"zh": "化石"
+},
+{
+"s": 3.41,
+"e": 10.09,
+"en": "Fossils are the remains of animals or plants that lived a very long time ago.",
+"zh": "化石是很久以前生活过的动物或植物留下的遗骸。"
+},
+{
+"s": 10.61,
+"e": 18.87,
+"en": "All the dinosaurs died out but we can learn about them with their fossils sometimes.",
+"zh": "所有恐龙都灭绝了，但有时我们能通过它们的化石了解它们。"
+},
+{
+"s": 18.57,
+"e": 23.61,
+"en": "A fossil is made when an animal dies in mud or sand.",
+"zh": "动物死在泥里或沙里时，就可能形成化石。"
+},
+{
+"s": 24.09,
+"e": 28.41,
+"en": "The animal is then buried by the mud or sand.",
+"zh": "之后，动物被泥沙掩埋。"
+},
+{
+"s": 28.85,
+"e": 32.65,
+"en": "The soft parts of the animal rot away.",
+"zh": "动物柔软的部分会腐烂消失。"
+},
+{
+"s": 33.13,
+"e": 35.97,
+"en": "The hard parts like bones.",
+"zh": "坚硬的部分，比如骨头。"
+},
+{
+"s": 35.85,
+"e": 38.45,
+"en": "Teeth or shells remain.",
+"zh": "牙齿或壳则留存下来。"
+},
+{
+"s": 39.21,
+"e": 41.89,
+"en": "Over a very long time.",
+"zh": "经过非常漫长的时间。"
+},
+{
+"s": 41.65,
+"e": 44.53,
+"en": "The hard parts turn into rock.",
+"zh": "坚硬的部分变成了岩石。"
+},
+{
+"s": 44.77,
+"e": 49.37,
+"en": "The bones teeth or shells turn into rock.",
+"zh": "骨头、牙齿或壳都变成了岩石。"
+},
+{
+"s": 49.77,
+"e": 52.21,
+"en": "They are now fossils.",
+"zh": "它们现在就是化石了。"
+},
+{
+"s": 52.57,
+"e": 57.37,
+"en": "Another type of fossil is made by making a print in mud.",
+"zh": "另一种化石是泥土中留下的印痕形成的。"
+},
+{
+"s": 58.05,
+"e": 61.45,
+"en": "Plants or animals can make prints in mud.",
+"zh": "植物或动物能在泥土上留下印痕。"
+},
+{
+"s": 61.77,
+"e": 67.09,
+"en": "The mud dries out it becomes hard and the print remains.",
+"zh": "泥土变干变硬，印痕就保留了下来。"
+},
+{
+"s": 67.69,
+"e": 69.93,
+"en": "Over a very long time.",
+"zh": "经过非常漫长的时间。"
+},
+{
+"s": 69.65,
+"e": 71.97,
+"en": "The mud turns into rock.",
+"zh": "泥土变成了岩石。"
+},
+{
+"s": 72.21,
+"e": 74.85,
+"en": "The rock is now a fossil.",
+"zh": "这块岩石现在就是化石。"
+}
+],
+"audio_alt": "atr-sc-3-14.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_07.jpg"
+},
+{
+"title": "Science 3 · Lesson 08 Key Vocabulary: Different Types of Natural Resources",
+"book": "Science 3",
+"lesson": 8,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-15.mp3",
+"sentences": [
+{
+"s": 7.93,
+"e": 11.13,
+"en": "Different types of natural resources.",
+"zh": "不同类型的自然资源。"
+},
+{
+"s": 16.57,
+"e": 30.53,
+"en": "Coal a black substance dug up from the ground that can burn or rock or soil which you can get metal out of.",
+"zh": "煤：从地里挖出的黑色物质，可以燃烧；矿石：能从中提炼金属的岩石或土壤。"
+},
+{
+"s": 32.13,
+"e": 38.25,
+"en": "Reduce to make something smaller in amount or size.",
+"zh": "减少：让数量或体积变小。"
+},
+{
+"s": 40.09,
+"e": 46.37,
+"en": "Use up to use all of something so that there is none left.",
+"zh": "用尽：把某样东西全部用完，一点不剩。"
+},
+{
+"s": 48.05,
+"e": 55.65,
+"en": "Replace to provide a new one instead of something broken stolen or lost.",
+"zh": "替换：用新的代替损坏、被盗或丢失的东西。"
+},
+{
+"s": 57.49,
+"e": 62.53,
+"en": "Supply an amount of something that you have.",
+"zh": "供应量：你拥有的某种东西的数量。"
+}
+],
+"audio_alt": "atr-sc-3-15.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_08.jpg"
+},
+{
+"title": "Science 3 · Lesson 08 Reading: Different Types of Natural Resources",
+"book": "Science 3",
+"lesson": 8,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-16.mp3",
+"sentences": [
+{
+"s": 1.09,
+"e": 4.13,
+"en": "Different types of natural resources.",
+"zh": "不同类型的自然资源。"
+},
+{
+"s": 5.13,
+"e": 7.89,
+"en": "Earth has many natural resources.",
+"zh": "地球上有许多自然资源。"
+},
+{
+"s": 7.85,
+"e": 10.37,
+"en": "We use them in many ways.",
+"zh": "我们以各种方式使用它们。"
+},
+{
+"s": 10.57,
+"e": 13.29,
+"en": "A tree is a natural resource.",
+"zh": "树木就是一种自然资源。"
+},
+{
+"s": 13.41,
+"e": 16.77,
+"en": "We use wood to make goods like furniture.",
+"zh": "我们用木材制作家具之类的物品。"
+},
+{
+"s": 17.01,
+"e": 19.41,
+"en": "A tree can be replaced.",
+"zh": "树木是可以再生的。"
+},
+{
+"s": 19.57,
+"e": 21.91,
+"en": "If we cut down the tree.",
+"zh": "如果我们砍掉这棵树。"
+},
+{
+"s": 21.61,
+"e": 26.29,
+"en": "Another one can grow but it takes many years.",
+"zh": "还能再长出一棵，但要花很多年。"
+},
+{
+"s": 26.61,
+"e": 29.29,
+"en": "Coal is a natural resource.",
+"zh": "煤是一种自然资源。"
+},
+{
+"s": 29.41,
+"e": 32.33,
+"en": "We use coal to make electricity.",
+"zh": "我们用煤来发电。"
+},
+{
+"s": 32.85,
+"e": 38.53,
+"en": "An ore is another natural resource ores contain metal.",
+"zh": "矿石是另一种自然资源，矿石中含有金属。"
+},
+{
+"s": 38.61,
+"e": 42.01,
+"en": "We use metal for making many goods.",
+"zh": "我们用金属制造许多物品。"
+},
+{
+"s": 41.97,
+"e": 46.13,
+"en": "Some natural resources like coal and ore.",
+"zh": "有些自然资源，比如煤和矿石。"
+},
+{
+"s": 46.21,
+"e": 51.45,
+"en": "Take millions of years to be made their supply is limited.",
+"zh": "要几百万年才能形成，所以储量很有限。"
+},
+{
+"s": 51.49,
+"e": 55.65,
+"en": "Once used they cannot be replaced quickly.",
+"zh": "一旦用完，就无法很快补充。"
+},
+{
+"s": 55.89,
+"e": 60.53,
+"en": "We are using these resources very quickly these days.",
+"zh": "如今我们消耗这些资源的速度非常快。"
+},
+{
+"s": 60.69,
+"e": 65.15,
+"en": "We need to reduce the amount of natural resources.",
+"zh": "我们需要减少自然资源的用量。"
+},
+{
+"s": 64.85,
+"e": 68.81,
+"en": "We use they need to be conserved.",
+"zh": "我们所用的这些资源需要被节约保护。"
+},
+{
+"s": 68.93,
+"e": 77.81,
+"en": "If all the coal and ore are used up electricity and goods will have to be made in other ways.",
+"zh": "如果煤和矿石都用光了，电和物品就只能用别的办法来生产。"
+}
+],
+"audio_alt": "atr-sc-3-16.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_08.jpg"
+},
+{
+"title": "Science 3 · Lesson 09 Key Vocabulary: Parts of Weather",
+"book": "Science 3",
+"lesson": 9,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-17.mp3",
+"sentences": [
+{
+"s": 4.69,
+"e": 8.85,
+"en": "Lesson nine parts of weather.",
+"zh": "第九课 天气的组成。"
+},
+{
+"s": 15.45,
+"e": 21.29,
+"en": "Hail small hard balls of ice that fall as rain.",
+"zh": "冰雹：像雨一样落下的小硬冰球。"
+},
+{
+"s": 23.21,
+"e": 30.01,
+"en": "Precipitation water that falls from the clouds to the ground.",
+"zh": "降水：从云中落到地面的水。"
+},
+{
+"s": 31.85,
+"e": 38.61,
+"en": "Rain gauge an instrument for measuring how much rain falls.",
+"zh": "雨量器：测量降雨量的仪器。"
+},
+{
+"s": 40.53,
+"e": 45.97,
+"en": "Thermometer a device used to measure temperature.",
+"zh": "温度计：用来测量温度的装置。"
+},
+{
+"s": 47.93,
+"e": 56.81,
+"en": "Weather vane a metal object that blows around to show which way the wind is coming from.",
+"zh": "风向标：会随风转动、用来指示风向的金属装置。"
+},
+{
+"s": 58.81,
+"e": 63.79,
+"en": "Meteorologist a scientist who studies.",
+"zh": "气象学家：研究天气的科学家。"
+},
+{
+"s": 63.49,
+"e": 65.33,
+"en": "weather conditions",
+"zh": "天气状况"
+}
+],
+"audio_alt": "atr-sc-3-17.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_09.jpg"
+},
+{
+"title": "Science 3 · Lesson 09 Reading: Parts of Weather",
+"book": "Science 3",
+"lesson": 9,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-18.mp3",
+"sentences": [
+{
+"s": 1.09,
+"e": 2.89,
+"en": "Parts of weather.",
+"zh": "天气的组成。"
+},
+{
+"s": 3.73,
+"e": 8.69,
+"en": "A meteorologist is a scientist who studies the weather.",
+"zh": "气象学家是研究天气的科学家。"
+},
+{
+"s": 9.37,
+"e": 13.65,
+"en": "Meteorologists get information about the weather.",
+"zh": "气象学家收集天气信息。"
+},
+{
+"s": 14.29,
+"e": 22.61,
+"en": "They can predict what the weather will be like later on precipitation is part of the weather.",
+"zh": "他们能预测之后的天气；降水是天气的一部分。"
+},
+{
+"s": 23.13,
+"e": 27.13,
+"en": "It can fall as rain hail or snow.",
+"zh": "降水可以是雨、冰雹或雪。"
+},
+{
+"s": 27.81,
+"e": 33.77,
+"en": "A rain gauge is used to measure the amount of rain that falls in one spot.",
+"zh": "雨量器用来测量某个地点的降雨量。"
+},
+{
+"s": 34.29,
+"e": 38.61,
+"en": "The temperature is an important part of the weather.",
+"zh": "气温是天气的重要组成部分。"
+},
+{
+"s": 39.05,
+"e": 44.73,
+"en": "A thermometer measures temperature when it is warm.",
+"zh": "温度计可以测量温度；天气暖和时。"
+},
+{
+"s": 44.61,
+"e": 50.13,
+"en": "Precipitation will fall as rain when it is cold.",
+"zh": "天气寒冷时，降水会以雨的形式落下。"
+},
+{
+"s": 50.21,
+"e": 53.93,
+"en": "Precipitation might fall as hail or snow.",
+"zh": "降水也可能以冰雹或雪的形式落下。"
+},
+{
+"s": 54.81,
+"e": 58.29,
+"en": "Wind is another important part of the weather.",
+"zh": "风是天气的另一个重要组成部分。"
+},
+{
+"s": 59.01,
+"e": 63.09,
+"en": "Air moves from warm areas to cool areas.",
+"zh": "空气从温暖的地区流向凉爽的地区。"
+},
+{
+"s": 63.41,
+"e": 65.65,
+"en": "Wind is moving air.",
+"zh": "风就是流动的空气。"
+},
+{
+"s": 66.49,
+"e": 71.45,
+"en": "Wind can carry moisture into or away from an area.",
+"zh": "风能把水汽带进或带离一个地区。"
+},
+{
+"s": 72.21,
+"e": 76.93,
+"en": "Wind can also change the temperature of the air in an area.",
+"zh": "风还能改变一个地区空气的温度。"
+},
+{
+"s": 77.57,
+"e": 82.41,
+"en": "A weather vane shows which direction the wind is blowing.",
+"zh": "风向标显示风的来向。"
+}
+],
+"audio_alt": "atr-sc-3-18.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_09.jpg"
+},
+{
+"title": "Science 3 · Lesson 10 Key Vocabulary: Day Night and Seasons",
+"book": "Science 3",
+"lesson": 10,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-19.mp3",
+"sentences": [
+{
+"s": 7.93,
+"e": 11.09,
+"en": "Day night and seasons.",
+"zh": "昼、夜与四季。"
+},
+{
+"s": 16.49,
+"e": 21.61,
+"en": "Axis a line around which something turns.",
+"zh": "轴：物体绕其转动的一条线。"
+},
+{
+"s": 23.45,
+"e": 28.69,
+"en": "Tilt to cause something to be in a sloping position.",
+"zh": "倾斜：使某物处在斜的位置。"
+},
+{
+"s": 29.69,
+"e": 34.41,
+"en": "Orbit to move around something in a continuous.",
+"zh": "公转：沿连续弯曲的轨道绕某物运行。"
+},
+{
+"s": 34.21,
+"e": 35.77,
+"en": "curving path",
+"zh": "弯曲的路径"
+},
+{
+"s": 37.49,
+"e": 42.41,
+"en": "To turn with a circular movement.",
+"zh": "旋转：做圆周运动。"
+},
+{
+"s": 44.17,
+"e": 50.25,
+"en": "Sunrise the time in the morning when you first see the sun.",
+"zh": "日出：早晨第一次看到太阳的时刻。"
+},
+{
+"s": 52.33,
+"e": 58.37,
+"en": "Sunset the time in the evening when you last see the sun.",
+"zh": "日落：傍晚最后看到太阳的时刻。"
+}
+],
+"audio_alt": "atr-sc-3-19.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_10.jpg"
+},
+{
+"title": "Science 3 · Lesson 10 Reading: Day Night and Seasons",
+"book": "Science 3",
+"lesson": 10,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-20.mp3",
+"sentences": [
+{
+"s": 1.21,
+"e": 9.73,
+"en": "Day night and seasons earth's axis is an imaginary line that goes through it.",
+"zh": "昼、夜与四季；地球的自转轴是一条穿过地球的假想线。"
+},
+{
+"s": 10.05,
+"e": 15.45,
+"en": "Earth rotates around its axis once in 24 hours.",
+"zh": "地球每 24 小时绕轴自转一周。"
+},
+{
+"s": 15.57,
+"e": 19.21,
+"en": "Half of earth always faces the sun.",
+"zh": "地球总有一半朝向太阳。"
+},
+{
+"s": 19.37,
+"e": 23.41,
+"en": "There it is the day there is light.",
+"zh": "那一半是白天，有光。"
+},
+{
+"s": 23.49,
+"e": 27.49,
+"en": "The other half of earth does not face the sun.",
+"zh": "地球的另一半背对太阳。"
+},
+{
+"s": 27.33,
+"e": 31.25,
+"en": "There it is the night there is darkness.",
+"zh": "那一半是夜晚，一片黑暗。"
+},
+{
+"s": 31.77,
+"e": 36.29,
+"en": "Sunrise is when the sun first appears in the sky.",
+"zh": "日出是太阳第一次出现在天空的时候。"
+},
+{
+"s": 36.13,
+"e": 38.57,
+"en": "It is the start of day.",
+"zh": "那是一天的开始。"
+},
+{
+"s": 39.29,
+"e": 43.21,
+"en": "Sunset is when the sun disappears from the sky.",
+"zh": "日落是太阳从天空消失的时候。"
+},
+{
+"s": 43.17,
+"e": 45.57,
+"en": "It is the start of night.",
+"zh": "那是夜晚的开始。"
+},
+{
+"s": 46.09,
+"e": 49.53,
+"en": "The rotating earth causes night and day.",
+"zh": "地球的自转造成了昼夜。"
+},
+{
+"s": 49.61,
+"e": 52.77,
+"en": "The earth's axis is tilted.",
+"zh": "地球的自转轴是倾斜的。"
+},
+{
+"s": 52.93,
+"e": 55.97,
+"en": "Part of earth tilts toward the sun.",
+"zh": "地球的一部分向太阳倾斜。"
+},
+{
+"s": 56.13,
+"e": 61.01,
+"en": "It gets more sunlight and it is warmer than the other part.",
+"zh": "这部分得到的阳光更多，也比另一部分更暖。"
+},
+{
+"s": 61.65,
+"e": 64.69,
+"en": "Earth orbits the sun in one year.",
+"zh": "地球绕太阳公转一周需要一年。"
+},
+{
+"s": 65.05,
+"e": 70.13,
+"en": "The part of earth that tilts toward the sun slowly changes.",
+"zh": "地球向太阳倾斜的那部分会慢慢改变。"
+},
+{
+"s": 70.17,
+"e": 73.01,
+"en": "This is why the seasons change.",
+"zh": "这就是季节变化的原因。"
+}
+],
+"audio_alt": "atr-sc-3-20.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_10.jpg"
+},
+{
+"title": "Science 3 · Lesson 11 Key Vocabulary: Describing Matter",
+"book": "Science 3",
+"lesson": 11,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-21.mp3",
+"sentences": [
+{
+"s": 7.45,
+"e": 9.33,
+"en": "describing matter",
+"zh": "描述物质"
+},
+{
+"s": 15.49,
+"e": 20.85,
+"en": "Mass the amount of matter in something.",
+"zh": "质量：某物中物质的多少。"
+},
+{
+"s": 22.61,
+"e": 27.01,
+"en": "How long something is.",
+"zh": "长度：某物有多长。"
+},
+{
+"s": 28.73,
+"e": 41.17,
+"en": "Height the measurement of something from its bottom to its top with how wide something is.",
+"zh": "高度：从底部到顶部的量；宽度：某物有多宽。"
+},
+{
+"s": 43.09,
+"e": 49.25,
+"en": "Volume the amount of space that something takes up.",
+"zh": "体积：某物占据的空间大小。"
+},
+{
+"s": 50.81,
+"e": 55.77,
+"en": "A quality that something has.",
+"zh": "性质：某物具有的特征。"
+},
+{
+"s": 57.69,
+"e": 63.69,
+"en": "Balance a device used for measuring the mass of something.",
+"zh": "天平：用来测量某物质量的装置。"
+},
+{
+"s": 65.77,
+"e": 71.85,
+"en": "Mold to turn a soft substance into a shape.",
+"zh": "塑形：把柔软的物质做成一定形状。"
+}
+],
+"audio_alt": "atr-sc-3-21.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_11.jpg"
+},
+{
+"title": "Science 3 · Lesson 11 Reading: Describing Matter",
+"book": "Science 3",
+"lesson": 11,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-22.mp3",
+"sentences": [
+{
+"s": 1.13,
+"e": 3.09,
+"en": "describing matter",
+"zh": "描述物质"
+},
+{
+"s": 4.09,
+"e": 6.69,
+"en": "Everything is made from matter.",
+"zh": "万物都由物质构成。"
+},
+{
+"s": 7.09,
+"e": 11.53,
+"en": "Matter can be a solid liquid or gas.",
+"zh": "物质可以是固体、液体或气体。"
+},
+{
+"s": 11.89,
+"e": 16.57,
+"en": "We can describe what something is like by its properties.",
+"zh": "我们可以用它性质来描述一个东西是什么样的。"
+},
+{
+"s": 17.13,
+"e": 20.25,
+"en": "How something feels is a property.",
+"zh": "摸起来的感觉也是一种性质。"
+},
+{
+"s": 20.97,
+"e": 27.13,
+"en": "Matter can be soft hard smooth rough etc.",
+"zh": "物质可以是软的、硬的、光滑的、粗糙的等等。"
+},
+{
+"s": 27.65,
+"e": 29.85,
+"en": "Clay is a solid.",
+"zh": "黏土是一种固体。"
+},
+{
+"s": 30.05,
+"e": 37.81,
+"en": "You can mold wet clay it is soft when clay dries out it becomes hard.",
+"zh": "湿黏土很软，可以塑形；黏土干了以后就变硬了。"
+},
+{
+"s": 38.45,
+"e": 40.77,
+"en": "Mass is another property.",
+"zh": "质量是另一种性质。"
+},
+{
+"s": 41.37,
+"e": 44.89,
+"en": "It is how much matter is in something.",
+"zh": "它表示某物中有多少物质。"
+},
+{
+"s": 45.45,
+"e": 50.61,
+"en": "You can use a balance to measure the mass of a solid or liquid.",
+"zh": "你可以用天平测量固体或液体的质量。"
+},
+{
+"s": 51.09,
+"e": 55.77,
+"en": "We can measure the length height and width of a solid.",
+"zh": "我们可以测量固体的长度、高度和宽度。"
+},
+{
+"s": 56.37,
+"e": 59.29,
+"en": "We use a ruler to do this.",
+"zh": "我们用尺子来做这件事。"
+},
+{
+"s": 59.69,
+"e": 63.77,
+"en": "Volume is how much space something takes up.",
+"zh": "体积是某物占据的空间大小。"
+},
+{
+"s": 64.25,
+"e": 73.05,
+"en": "We use a measuring cup to measure the volume of a liquid shape color smell and taste.",
+"zh": "我们用量杯测量液体的体积；形状、颜色、气味和味道。"
+},
+{
+"s": 72.81,
+"e": 78.25,
+"en": "Are just some of the other properties we can use to describe matter.",
+"zh": "只是我们用来描述物质的另外一些性质。"
+}
+],
+"audio_alt": "atr-sc-3-22.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_11.jpg"
+},
+{
+"title": "Science 3 · Lesson 12 Key Vocabulary: Changing Matter",
+"book": "Science 3",
+"lesson": 12,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-23.mp3",
+"sentences": [
+{
+"s": 8.29,
+"e": 9.93,
+"en": "changing matter",
+"zh": "物质的变化"
+},
+{
+"s": 16.49,
+"e": 21.77,
+"en": "To mix liquids or solids together.",
+"zh": "混合：把液体或固体混在一起。"
+},
+{
+"s": 23.41,
+"e": 31.61,
+"en": "Dissolve to mix a solid into a liquid with the result that the solid disappears.",
+"zh": "溶解：把固体混入液体，结果固体看不见了。"
+},
+{
+"s": 33.21,
+"e": 39.93,
+"en": "Physical change a change in matter where no new matter is made.",
+"zh": "物理变化：没有产生新物质的变化。"
+},
+{
+"s": 41.81,
+"e": 48.17,
+"en": "Evaporate for a liquid to go from being a liquid to a gas.",
+"zh": "蒸发：液体变成气体。"
+},
+{
+"s": 50.09,
+"e": 56.37,
+"en": "Rust for a metal to change into new red or brown matter.",
+"zh": "生锈：金属变成新的红褐色物质。"
+},
+{
+"s": 58.05,
+"e": 64.53,
+"en": "Chemical change a change in matter where new matter is made.",
+"zh": "化学变化：产生了新物质的变化。"
+}
+],
+"audio_alt": "atr-sc-3-23.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_12.jpg"
+},
+{
+"title": "Science 3 · Lesson 12 Reading: Changing Matter",
+"book": "Science 3",
+"lesson": 12,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-24.mp3",
+"sentences": [
+{
+"s": 1.25,
+"e": 5.73,
+"en": "Changing matter matter can change.",
+"zh": "物质的变化；物质会发生变化。"
+},
+{
+"s": 5.53,
+"e": 13.37,
+"en": "If you cut paper into pieces it looks different but each piece of paper is still paper.",
+"zh": "把纸剪成碎片，样子变了，但每一片仍然是纸。"
+},
+{
+"s": 13.37,
+"e": 18.23,
+"en": "This is a physical change a physical change.",
+"zh": "这是一种物理变化。"
+},
+{
+"s": 17.93,
+"e": 24.17,
+"en": "Means the matter has changed from what it looked like but it is still the same matter.",
+"zh": "意思是物质的样子变了，但它还是同一种物质。"
+},
+{
+"s": 24.37,
+"e": 29.29,
+"en": "If you stir salt into water the salt will dissolve.",
+"zh": "把盐搅进水里，盐会溶解。"
+},
+{
+"s": 29.21,
+"e": 31.93,
+"en": "You cannot see it anymore.",
+"zh": "你就再也看不见它了。"
+},
+{
+"s": 32.09,
+"e": 39.19,
+"en": "Salt dissolving in water is a physical change when all the water evaporates.",
+"zh": "盐溶于水是物理变化；当水全部蒸发后。"
+},
+{
+"s": 38.89,
+"e": 42.05,
+"en": "The salt will be all that is left.",
+"zh": "剩下的就只有盐了。"
+},
+{
+"s": 42.21,
+"e": 46.09,
+"en": "You can separate salt from water this way.",
+"zh": "用这个办法可以把盐从水里分离出来。"
+},
+{
+"s": 46.65,
+"e": 48.57,
+"en": "If you burn paper.",
+"zh": "如果你烧掉一张纸。"
+},
+{
+"s": 48.45,
+"e": 50.85,
+"en": "Smoke and ash are made.",
+"zh": "就会产生烟和灰。"
+},
+{
+"s": 51.13,
+"e": 53.85,
+"en": "Smoke and ash are not paper.",
+"zh": "烟和灰不是纸。"
+},
+{
+"s": 53.61,
+"e": 56.09,
+"en": "This is a chemical change.",
+"zh": "这是一种化学变化。"
+},
+{
+"s": 56.37,
+"e": 60.93,
+"en": "A chemical change means new matter is made.",
+"zh": "化学变化意味着产生了新物质。"
+},
+{
+"s": 60.97,
+"e": 63.77,
+"en": "The metal iron can rust.",
+"zh": "金属铁会生锈。"
+},
+{
+"s": 64.05,
+"e": 66.89,
+"en": "Rusting is a chemical change.",
+"zh": "生锈是一种化学变化。"
+},
+{
+"s": 67.01,
+"e": 71.97,
+"en": "Parts of iron change into new matter which is not iron.",
+"zh": "铁的一部分变成了新物质，那已经不是铁了。"
+}
+],
+"audio_alt": "atr-sc-3-24.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_12.jpg"
+},
+{
+"title": "Science 3 · Lesson 13 Key Vocabulary: Exploring Magnets",
+"book": "Science 3",
+"lesson": 13,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-25.mp3",
+"sentences": [
+{
+"s": 7.53,
+"e": 9.73,
+"en": "exploring magnets",
+"zh": "认识磁铁"
+},
+{
+"s": 15.45,
+"e": 22.65,
+"en": "Attract for one object to cause another object to move towards it.",
+"zh": "吸引：一个物体使另一个物体朝它靠近。"
+},
+{
+"s": 24.25,
+"e": 31.65,
+"en": "Repel for one object to cause another object to move away from it.",
+"zh": "排斥：一个物体使另一个物体远离它。"
+},
+{
+"s": 33.29,
+"e": 34.49,
+"en": "opposite",
+"zh": "相反的"
+},
+{
+"s": 35.45,
+"e": 37.45,
+"en": "completely different",
+"zh": "完全不同的"
+},
+{
+"s": 39.17,
+"e": 46.25,
+"en": "Magnetic acting like a magnet affected by a magnet.",
+"zh": "有磁性的：像磁铁一样，会受磁铁影响。"
+},
+{
+"s": 48.17,
+"e": 56.73,
+"en": "Non magnetic not acting like a magnet not affected by a magnet.",
+"zh": "无磁性的：不像磁铁，也不受磁铁影响。"
+},
+{
+"s": 58.65,
+"e": 66.77,
+"en": "Magnetic field the area around a magnet where the magnet's power is felt.",
+"zh": "磁场：磁铁周围能感受到磁力的区域。"
+}
+],
+"audio_alt": "atr-sc-3-25.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_13.jpg"
+},
+{
+"title": "Science 3 · Lesson 13 Reading: Exploring Magnets",
+"book": "Science 3",
+"lesson": 13,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-26.mp3",
+"sentences": [
+{
+"s": 1.13,
+"e": 3.53,
+"en": "exploring magnets",
+"zh": "认识磁铁"
+},
+{
+"s": 4.33,
+"e": 9.97,
+"en": "A magnet is an object that has a strong magnetic field.",
+"zh": "磁铁是带有强磁场的物体。"
+},
+{
+"s": 10.29,
+"e": 14.45,
+"en": "Most magnets are made from nickel or iron.",
+"zh": "大多数磁铁由镍或铁制成。"
+},
+{
+"s": 15.01,
+"e": 18.69,
+"en": "A magnet has two opposite poles.",
+"zh": "磁铁有两个相对的磁极。"
+},
+{
+"s": 19.05,
+"e": 23.05,
+"en": "They are called the north and the south poles.",
+"zh": "它们叫北极和南极。"
+},
+{
+"s": 23.45,
+"e": 27.85,
+"en": "The magnetic field is the strongest at the poles.",
+"zh": "磁场在两极最强。"
+},
+{
+"s": 28.13,
+"e": 32.41,
+"en": "Magnets can attract or repel other magnets.",
+"zh": "磁铁能吸引或排斥其他磁铁。"
+},
+{
+"s": 33.05,
+"e": 37.77,
+"en": "If you put two magnets together what will happen.",
+"zh": "把两块磁铁放在一起会发生什么？"
+},
+{
+"s": 38.37,
+"e": 41.73,
+"en": "If you put the same poles together.",
+"zh": "如果把相同的磁极凑在一起。"
+},
+{
+"s": 41.57,
+"e": 43.41,
+"en": "They repel each other.",
+"zh": "它们会互相排斥。"
+},
+{
+"s": 44.05,
+"e": 47.21,
+"en": "If you put the opposite poles together.",
+"zh": "如果把相反的磁极凑在一起。"
+},
+{
+"s": 46.97,
+"e": 49.01,
+"en": "They attract each other.",
+"zh": "它们会互相吸引。"
+},
+{
+"s": 49.77,
+"e": 53.53,
+"en": "Magnets can attract magnetic objects.",
+"zh": "磁铁能吸引有磁性的物体。"
+},
+{
+"s": 53.85,
+"e": 56.65,
+"en": "A paper clip is magnetic.",
+"zh": "回形针是有磁性的。"
+},
+{
+"s": 57.17,
+"e": 60.91,
+"en": "If you point a magnet at a paper clip.",
+"zh": "如果你把磁铁对准回形针。"
+},
+{
+"s": 60.61,
+"e": 62.97,
+"en": "The magnet attracts it.",
+"zh": "磁铁就会把它吸过来。"
+},
+{
+"s": 63.29,
+"e": 68.01,
+"en": "Magnets do not attract non magnetic objects.",
+"zh": "磁铁不吸引无磁性的物体。"
+},
+{
+"s": 68.57,
+"e": 73.03,
+"en": "Paper is non magnetic a magnetic.",
+"zh": "纸是无磁性的；磁场。"
+},
+{
+"s": 72.73,
+"e": 77.21,
+"en": "Field can go through objects but it will be weakened.",
+"zh": "磁场能穿过物体，但会被削弱。"
+},
+{
+"s": 77.61,
+"e": 82.45,
+"en": "A magnet can still attract a paper clip through paper.",
+"zh": "隔着纸，磁铁仍然能吸住回形针。"
+}
+],
+"audio_alt": "atr-sc-3-26.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_13.jpg"
+},
+{
+"title": "Science 3 · Lesson 14 Key Vocabulary: Position and Motion",
+"book": "Science 3",
+"lesson": 14,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-27.mp3",
+"sentences": [
+{
+"s": 8.13,
+"e": 10.57,
+"en": "Position and motion.",
+"zh": "位置与运动。"
+},
+{
+"s": 16.41,
+"e": 21.37,
+"en": "The place where something is.",
+"zh": "位置：某物所在的地方。"
+},
+{
+"s": 22.97,
+"e": 28.17,
+"en": "Backward towards the direction that is behind you.",
+"zh": "向后：朝你身后的方向。"
+},
+{
+"s": 29.89,
+"e": 35.53,
+"en": "Forward towards the direction that is in front of you.",
+"zh": "向前：朝你面前的方向。"
+},
+{
+"s": 37.25,
+"e": 41.37,
+"en": "To make a large jump.",
+"zh": "跳跃：大幅地跳。"
+},
+{
+"s": 43.37,
+"e": 48.61,
+"en": "To move by turning over and over.",
+"zh": "滚动：不断翻转着移动。"
+},
+{
+"s": 50.13,
+"e": 54.37,
+"en": "The process of moving.",
+"zh": "运动：移动的过程。"
+}
+],
+"audio_alt": "atr-sc-3-27.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_14.jpg"
+},
+{
+"title": "Science 3 · Lesson 14 Reading: Position and Motion",
+"book": "Science 3",
+"lesson": 14,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-28.mp3",
+"sentences": [
+{
+"s": 1.05,
+"e": 3.45,
+"en": "Position and motion.",
+"zh": "位置与运动。"
+},
+{
+"s": 4.13,
+"e": 11.41,
+"en": "Position is the place where an object is we can describe an object's position.",
+"zh": "位置是物体所在的地方，我们可以描述物体的位置。"
+},
+{
+"s": 11.61,
+"e": 16.01,
+"en": "For example, we can say the ball is on the table.",
+"zh": "例如，我们可以说球在桌子上。"
+},
+{
+"s": 16.29,
+"e": 19.47,
+"en": "If the ball's position is changing.",
+"zh": "如果球的位置在改变。"
+},
+{
+"s": 19.17,
+"e": 21.61,
+"en": "Then, the ball is in motion.",
+"zh": "那么球就在运动中。"
+},
+{
+"s": 21.65,
+"e": 23.61,
+"en": "The ball is moving.",
+"zh": "球在移动。"
+},
+{
+"s": 23.81,
+"e": 26.65,
+"en": "Objects can move in different ways.",
+"zh": "物体可以用不同的方式运动。"
+},
+{
+"s": 27.41,
+"e": 31.17,
+"en": "Some objects can move fast and others slow.",
+"zh": "有些物体动得快，有些动得慢。"
+},
+{
+"s": 31.61,
+"e": 34.57,
+"en": "An object can move in a straight line.",
+"zh": "物体可以沿直线运动。"
+},
+{
+"s": 34.69,
+"e": 37.97,
+"en": "A ball can roll in a straight line.",
+"zh": "球可以沿直线滚动。"
+},
+{
+"s": 38.21,
+"e": 40.45,
+"en": "A child on a swing.",
+"zh": "一个孩子荡秋千。"
+},
+{
+"s": 40.33,
+"e": 44.65,
+"en": "Moves forward and backward and also up and down.",
+"zh": "向前、向后，也向上、向下移动。"
+},
+{
+"s": 44.93,
+"e": 48.21,
+"en": "The swing moves in a curved line.",
+"zh": "秋千沿曲线运动。"
+},
+{
+"s": 48.61,
+"e": 51.57,
+"en": "If you throw a ball to a friend.",
+"zh": "如果你把球扔给朋友。"
+},
+{
+"s": 51.29,
+"e": 54.45,
+"en": "The ball will follow a curved line.",
+"zh": "球会走一条曲线。"
+},
+{
+"s": 54.93,
+"e": 57.43,
+"en": "If you leap off a table.",
+"zh": "如果你从桌子上跳下来。"
+},
+{
+"s": 57.13,
+"e": 66.57,
+"en": "Your motion will be up and away from the table and then down to the ground when you leap you follow a curved line.",
+"zh": "你的运动会先向上离开桌面，再向下落到地面；跳跃时你走的是一条曲线。"
+}
+],
+"audio_alt": "atr-sc-3-28.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_14.jpg"
+},
+{
+"title": "Science 3 · Lesson 15 Key Vocabulary: Sound Waves",
+"book": "Science 3",
+"lesson": 15,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-29.mp3",
+"sentences": [
+{
+"s": 7.97,
+"e": 9.49,
+"en": "sound waves",
+"zh": "声波"
+},
+{
+"s": 15.69,
+"e": 21.37,
+"en": "Sound wave the energy that you hear as sound.",
+"zh": "声波：你听到的声音所携带的能量。"
+},
+{
+"s": 23.21,
+"e": 31.09,
+"en": "Echo a sound that is heard again after it has reflected off the surface.",
+"zh": "回声：声音被表面反射后再次听到的声音。"
+},
+{
+"s": 33.05,
+"e": 37.83,
+"en": "For an object to move quickly.",
+"zh": "快速地移动。"
+},
+{
+"s": 37.53,
+"e": 39.69,
+"en": "Backward and forward.",
+"zh": "来回地。"
+},
+{
+"s": 41.53,
+"e": 46.89,
+"en": "To hit something quickly and.",
+"zh": "快速地敲击某物。"
+},
+{
+"s": 48.81,
+"e": 55.05,
+"en": "Brain the thing inside your head that controls your body.",
+"zh": "大脑：头脑里控制身体的器官。"
+},
+{
+"s": 56.69,
+"e": 63.33,
+"en": "Eardrum the thing in your ear that vibrates and lets you hear.",
+"zh": "鼓膜：耳朵里会振动、让你听见声音的结构。"
+},
+{
+"s": 65.13,
+"e": 71.33,
+"en": "Clap to hitch your hands together and make a sound.",
+"zh": "拍手：双手合击发出声音。"
+}
+],
+"audio_alt": "atr-sc-3-29.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/voc_15.jpg"
+},
+{
+"title": "Science 3 · Lesson 15 Reading: Sound Waves",
+"book": "Science 3",
+"lesson": 15,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/audio/atr-sc-3-30.mp3",
+"sentences": [
+{
+"s": 1.37,
+"e": 6.01,
+"en": "Sound waves sound is energy.",
+"zh": "声波；声音是一种能量。"
+},
+{
+"s": 6.33,
+"e": 10.25,
+"en": "It is created by vibrating objects.",
+"zh": "它由振动的物体产生。"
+},
+{
+"s": 10.45,
+"e": 14.45,
+"en": "A vibrating object creates sound waves.",
+"zh": "振动的物体会产生声波。"
+},
+{
+"s": 14.89,
+"e": 20.49,
+"en": "Sound waves can travel through solids liquids and gases.",
+"zh": "声波能通过固体、液体和气体传播。"
+},
+{
+"s": 21.29,
+"e": 25.49,
+"en": "Sound waves enter our ear and then our eardrum.",
+"zh": "声波进入我们的耳朵，然后到达鼓膜。"
+},
+{
+"s": 25.97,
+"e": 29.37,
+"en": "Our brain then hears the sound.",
+"zh": "接着大脑就听到了声音。"
+},
+{
+"s": 29.89,
+"e": 37.25,
+"en": "If you tap an object it does not vibrate much and so a soft sound is mained.",
+"zh": "轻敲一个物体，它振动得少，所以发出的声音很小。"
+},
+{
+"s": 37.77,
+"e": 44.97,
+"en": "If you hit an object it vibrates a lot and so a loud sound is mained.",
+"zh": "重击一个物体，它振动得厉害，所以发出的声音很大。"
+},
+{
+"s": 46.05,
+"e": 55.41,
+"en": "It is easier to hear a loud sound than a soft sound when you speak shout or whisper.",
+"zh": "大声比小声更容易听见；说话、喊叫或耳语时都是这样。"
+},
+{
+"s": 55.53,
+"e": 58.01,
+"en": "Sound waves come out of your mouth.",
+"zh": "声波从你的嘴里发出。"
+},
+{
+"s": 58.81,
+"e": 63.49,
+"en": "These sound waves travel to others and they can hear you.",
+"zh": "这些声波传到别人那里，他们就能听见你。"
+},
+{
+"s": 64.17,
+"e": 67.49,
+"en": "This is how we communicate with others.",
+"zh": "我们就是这样和别人交流的。"
+},
+{
+"s": 68.33,
+"e": 71.61,
+"en": "Sound waves can bounce off objects.",
+"zh": "声波会被物体反射。"
+},
+{
+"s": 71.97,
+"e": 76.61,
+"en": "If you clap your hands in a room you might hear an echo.",
+"zh": "在房间里拍手，你可能会听到回声。"
+},
+{
+"s": 77.29,
+"e": 81.89,
+"en": "The sound waves bounce off the wall back to you.",
+"zh": "声波碰到墙后反弹回来传到你耳中。"
+}
+],
+"audio_alt": "atr-sc-3-30.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@5/atr/science-3/v1/img/read_15.jpg"
+}
+]
+}
