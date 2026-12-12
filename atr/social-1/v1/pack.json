@@ -8,12 +8,12 @@
 "book": "Social studies 1",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-01.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-01.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-01.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-01.mp3",
 "sentences": [
 {
 "s": 20.08,
-"e": 21.82,
+"e": 22.12,
 "en": "Family and home.",
 "zh": "家庭与家人。"
 },
@@ -113,16 +113,15 @@
 "en": "To tidy blankets or covers.",
 "zh": "整理毯子或被子。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_01.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 01 Reading: Family and home",
 "book": "Social studies 1",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-02.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-02.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-02.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-02.mp3",
 "sentences": [
 {
 "s": 1.15,
@@ -143,7 +142,7 @@
 "zh": "家人之间相互帮助。"
 },
 {
-"s": 12.32,
+"s": 12.05,
 "e": 16.24,
 "en": "Some family members look alike and some look different.",
 "zh": "有些家庭成员长得很像，有些则长得不一样。"
@@ -156,24 +155,24 @@
 },
 {
 "s": 20.28,
-"e": 23.16,
+"e": 22.87,
 "en": "A family shares daily life together.",
 "zh": "一个家庭共同度过日常生活。"
 },
 {
-"s": 23.27,
-"e": 27.32,
+"s": 22.93,
+"e": 27.12,
 "en": "In a family parents and children all have a role.",
 "zh": "在家庭中，父母和孩子都有自己的角色。"
 },
 {
-"s": 27.39,
-"e": 30.52,
+"s": 27.18,
+"e": 30.28,
 "en": "The role of parents is to take care of children.",
 "zh": "父母的职责是照顾孩子。"
 },
 {
-"s": 30.59,
+"s": 30.34,
 "e": 33.92,
 "en": "The role of children is to listen to their parents.",
 "zh": "孩子的作用是听从父母的教导。"
@@ -184,20 +183,19 @@
 "en": "Children must also remember to brush their teeth after every meal and make the bed after they get up every day.",
 "zh": "孩子们还必须记得每餐后刷牙，每天起床后整理床铺。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_01.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 02 Key Vocabulary: Time for school",
 "book": "Social studies 1",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-03.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-03.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-03.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-03.mp3",
 "sentences": [
 {
-"s": 6.36,
-"e": 7.82,
+"s": 6.06,
+"e": 8.07,
 "en": "Time for school.",
 "zh": "该上学了。"
 },
@@ -285,16 +283,15 @@
 "en": "To obey.",
 "zh": "服从。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_02.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 02 Reading: Time for school",
 "book": "Social studies 1",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-04.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-04.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-04.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-04.mp3",
 "sentences": [
 {
 "s": 1.17,
@@ -304,12 +301,12 @@
 },
 {
 "s": 3.54,
-"e": 7.44,
+"e": 7.02,
 "en": "At school there are some important rules to remember.",
 "zh": "在学校里，有一些重要的规则需要记住。"
 },
 {
-"s": 7.52,
+"s": 7.08,
 "e": 12.8,
 "en": "In the classroom during class we must be quiet and listen to the teacher.",
 "zh": "上课时，我们必须在教室里保持安静，听老师讲课。"
@@ -350,16 +347,15 @@
 "en": "The principal of the school teachers and students should all follow the rules to make a happier and safer school.",
 "zh": "校长、教师和学生都应遵守校规，以营造一个更快乐、更安全的校园。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_02.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 03 Key Vocabulary: Community",
 "book": "Social studies 1",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-05.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-05.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-05.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-05.mp3",
 "sentences": [
 {
 "s": 6.64,
@@ -451,16 +447,15 @@
 "en": "The words or icons showing the meanings of symbols on a map.",
 "zh": "显示地图上符号含义的文字或图标。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_03.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 03 Reading: Community",
 "book": "Social studies 1",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-06.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-06.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-06.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-06.mp3",
 "sentences": [
 {
 "s": 1.18,
@@ -470,24 +465,24 @@
 },
 {
 "s": 3.28,
-"e": 8.4,
+"e": 8.05,
 "en": "A community is a place where people live work and play.",
 "zh": "社区是人们生活、工作和娱乐的地方。"
 },
 {
-"s": 8.5,
-"e": 11.53,
+"s": 8.11,
+"e": 11.34,
 "en": "A community has many helpers.",
 "zh": "一个社区有许多帮助者。"
 },
 {
-"s": 11.59,
-"e": 14.68,
+"s": 11.4,
+"e": 14.45,
 "en": "Some helpers keep us safe and healthy.",
 "zh": "有些帮手能保护我们的安全和健康。"
 },
 {
-"s": 14.76,
+"s": 14.51,
 "e": 17.56,
 "en": "Some helpers keep the community clean.",
 "zh": "一些帮手负责保持社区的清洁。"
@@ -523,25 +518,24 @@
 "zh": "要使用地图，您应该从地图图例中找到符号的含义。"
 },
 {
-"s": 48.28,
+"s": 48.03,
 "e": 54.12,
 "en": "Understanding the symbols will put you in the right direction to find your destination.",
 "zh": "了解这些符号将使您走上找到目的地的正确方向。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_03.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 04 Key Vocabulary: People need laws",
 "book": "Social studies 1",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-07.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-07.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-07.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-07.mp3",
 "sentences": [
 {
-"s": 6.36,
-"e": 8.18,
+"s": 6.06,
+"e": 8.48,
 "en": "People need laws.",
 "zh": "人们需要法律。"
 },
@@ -653,16 +647,15 @@
 "en": "A trouble or difficulty.",
 "zh": "麻烦或困难。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_04.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 04 Reading: People need laws",
 "book": "Social studies 1",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-08.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-08.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-08.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-08.mp3",
 "sentences": [
 {
 "s": 1.16,
@@ -672,12 +665,12 @@
 },
 {
 "s": 3.79,
-"e": 13.55,
+"e": 13.08,
 "en": "Citizens are people who live and work in a community a community can be small like a neighborhood and large like a city or country.",
 "zh": "公民是指在一个社区生活和工作的人。社区可以像街区那样小，也可以像城市或国家那样大。"
 },
 {
-"s": 13.61,
+"s": 13.14,
 "e": 19.24,
 "en": "So when someone lives in a neighborhood he or she is called a neighborhood citizen.",
 "zh": "所以，住在某个街区的人被称为街区公民。"
@@ -702,12 +695,12 @@
 },
 {
 "s": 35.42,
-"e": 38.24,
+"e": 37.98,
 "en": "Signs and parks say no dumping.",
 "zh": "标志牌和公园都禁止乱扔垃圾。"
 },
 {
-"s": 38.34,
+"s": 38.04,
 "e": 44.72,
 "en": "Traffic signs tell walkers when to cross the road and tell drivers when to stop.",
 "zh": "交通标志告诉行人何时过马路，告诉驾驶员何时停车。"
@@ -724,20 +717,19 @@
 "en": "If they don't and break laws they make problems for a community.",
 "zh": "如果他们不遵守法律，就会给社区带来麻烦。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_04.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 05 Key Vocabulary: What can citizens do",
 "book": "Social studies 1",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-09.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-09.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-09.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-09.mp3",
 "sentences": [
 {
 "s": 6.6,
-"e": 8.9,
+"e": 9.03,
 "en": "What can citizens do.",
 "zh": "公民可以做什么。"
 },
@@ -837,16 +829,15 @@
 "en": "A thought about something.",
 "zh": "对某事的想法。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_05.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 05 Reading: What can citizens do",
 "book": "Social studies 1",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-10.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-10.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-10.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-10.mp3",
 "sentences": [
 {
 "s": 1.14,
@@ -868,54 +859,53 @@
 },
 {
 "s": 13.29,
-"e": 17.78,
+"e": 17.43,
 "en": "Choosing the leaders of our community is also a right.",
 "zh": "选举社区领导人也是一项权利。"
 },
 {
-"s": 17.84,
+"s": 17.49,
 "e": 26.36,
 "en": "We can do our part in making laws by choosing our leaders so this can be one of our responsibilities too.",
 "zh": "我们可以通过选举领导人来为制定法律尽一份力，因此这也是我们的责任之一。"
 },
 {
 "s": 26.95,
-"e": 34.24,
+"e": 33.78,
 "en": "Another important responsibility we have is to follow laws and show respect for others.",
 "zh": "我们另一项重要的责任是遵守法律、尊重他人。"
 },
 {
-"s": 34.35,
+"s": 33.84,
 "e": 37.04,
 "en": "These are the key duties of citizens.",
 "zh": "这些是公民的主要义务。"
 },
 {
 "s": 37.17,
-"e": 43.44,
+"e": 43.06,
 "en": "So remember we can enjoy our rights but we must do our duties at the same time.",
 "zh": "因此，请记住，我们可以享有自己的权利，但同时我们也必须履行自己的义务。"
 },
 {
-"s": 43.5,
+"s": 43.12,
 "e": 51.88,
 "en": "In this way we can be good citizens to make our community a better safer and happier place to live.",
 "zh": "这样，我们就能成为好公民，让我们的社区成为一个更美好、更安全、更幸福的居住之地。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_05.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 06 Key Vocabulary: Choosing community leaders",
 "book": "Social studies 1",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-11.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-11.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-11.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-11.mp3",
 "sentences": [
 {
-"s": 6.4,
-"e": 8.54,
+"s": 6.1,
+"e": 8.84,
 "en": "Choosing community leaders.",
 "zh": "选出社区的领导者。"
 },
@@ -1027,16 +1017,15 @@
 "en": "A choice you make after thinking carefully.",
 "zh": "经过深思熟虑后做出的选择。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_06.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 06 Reading: Choosing community leaders",
 "book": "Social studies 1",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-12.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-12.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-12.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-12.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -1051,7 +1040,7 @@
 "zh": "在美国的各个社区，每个成年人都可以选出自己的领导者。"
 },
 {
-"s": 10.36,
+"s": 10.06,
 "e": 14.36,
 "en": "This means only people 18 years or older can vote.",
 "zh": "这意味着只有 18 岁及以上的人才能投票。"
@@ -1094,30 +1083,29 @@
 },
 {
 "s": 43.1,
-"e": 46.96,
+"e": 46.54,
 "en": "The leader makes important decisions about the community.",
 "zh": "领导者就社区事务做出重要决策。"
 },
 {
-"s": 47.03,
+"s": 46.6,
 "e": 52.04,
 "en": "So every citizen who is an adult should not miss this chance to vote.",
 "zh": "因此，每位成年公民都不应错过这次投票机会。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_06.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 07 Key Vocabulary: Things change with time",
 "book": "Social studies 1",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-13.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-13.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-13.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-13.mp3",
 "sentences": [
 {
-"s": 7.04,
-"e": 9.22,
+"s": 6.74,
+"e": 9.37,
 "en": "Things change with time.",
 "zh": "事物随时间而变。"
 },
@@ -1193,16 +1181,15 @@
 "en": "Something that is made up and not true.",
 "zh": "虚构的、不真实的东西。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_07.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 07 Reading: Things change with time",
 "book": "Social studies 1",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-14.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-14.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-14.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-14.mp3",
 "sentences": [
 {
 "s": 1.17,
@@ -1248,12 +1235,12 @@
 },
 {
 "s": 25.37,
-"e": 28.18,
+"e": 27.86,
 "en": "In the present you are getting bigger.",
 "zh": "现在你在长大。"
 },
 {
-"s": 28.24,
+"s": 27.92,
 "e": 31.48,
 "en": "The city you live in also changes.",
 "zh": "您居住的城市也在发生变化。"
@@ -1272,36 +1259,35 @@
 },
 {
 "s": 42.12,
-"e": 47.12,
+"e": 46.85,
 "en": "If we want to see changes in history we can use a timeline.",
 "zh": "如果我们想看到历史的变化，可以使用时间轴。"
 },
 {
-"s": 47.22,
-"e": 51.66,
+"s": 46.91,
+"e": 51.37,
 "en": "A timeline can help us to understand when things happened.",
 "zh": "时间轴可以帮助我们了解事情发生的时间。"
 },
 {
-"s": 51.72,
+"s": 51.43,
 "e": 58.32,
 "en": "Our history is full of facts telling us what when and where things happened.",
 "zh": "我们的历史充满了事实，告诉我们事情发生的时间和地点。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_07.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 08 Key Vocabulary: Changes in family life",
 "book": "Social studies 1",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-15.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-15.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-15.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-15.mp3",
 "sentences": [
 {
-"s": 6.24,
-"e": 8.42,
+"s": 6.09,
+"e": 8.7,
 "en": "Changes in family life.",
 "zh": "家庭生活的变化。"
 },
@@ -1413,16 +1399,15 @@
 "en": "A kind of plant with grains that flour is made from.",
 "zh": "一种植物，其籽粒可制成面粉。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_08.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 08 Reading: Changes in family life",
 "book": "Social studies 1",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-16.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-16.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-16.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-16.mp3",
 "sentences": [
 {
 "s": 1.11,
@@ -1432,12 +1417,12 @@
 },
 {
 "s": 4.13,
-"e": 7.24,
+"e": 6.85,
 "en": "Life in the past was harder for people.",
 "zh": "过去人们的生活更加艰苦。"
 },
 {
-"s": 7.35,
+"s": 6.91,
 "e": 12.68,
 "en": "The way people live now has changed but some things are also similar.",
 "zh": "人们现在的生活方式已经发生了变化，但有些事情也还是类似的。"
@@ -1450,12 +1435,12 @@
 },
 {
 "s": 18.05,
-"e": 21.0,
+"e": 20.54,
 "en": "Corn and wheat are kinds of crops.",
 "zh": "玉米和小麦是两种作物。"
 },
 {
-"s": 21.1,
+"s": 20.6,
 "e": 24.44,
 "en": "At harvest time these crops are gathered.",
 "zh": "在收获季节，这些作物会被采收。"
@@ -1474,48 +1459,47 @@
 },
 {
 "s": 35.53,
-"e": 41.19,
+"e": 40.88,
 "en": "Shelter has also changed in the past people lived in small houses.",
 "zh": "住所也发生了变化，过去人们住在小房子里。"
 },
 {
-"s": 41.25,
-"e": 44.2,
+"s": 40.94,
+"e": 43.93,
 "en": "Now people also live in apartments.",
 "zh": "现在人们也住在公寓里。"
 },
 {
-"s": 44.26,
-"e": 46.48,
+"s": 43.99,
+"e": 46.31,
 "en": "Our clothing has changed.",
 "zh": "我们的服装发生了变化。"
 },
 {
-"s": 46.68,
+"s": 46.37,
 "e": 49.2,
 "en": "Women in the past wore dresses only.",
 "zh": "过去，女性只穿连衣裙。"
 },
 {
-"s": 49.6,
+"s": 49.45,
 "e": 54.28,
 "en": "Women today wear many different kinds of colorful and interesting clothes.",
 "zh": "如今，女性穿着各式各样色彩缤纷、别具特色的服装。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_08.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 09 Key Vocabulary: Changes in communication",
 "book": "Social studies 1",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-17.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-17.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-17.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-17.mp3",
 "sentences": [
 {
 "s": 6.6,
-"e": 8.9,
+"e": 9.03,
 "en": "Changes in communication.",
 "zh": "沟通方式的变化。"
 },
@@ -1615,16 +1599,15 @@
 "en": "A writing tablet.",
 "zh": "一块书写板。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_09.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 09 Reading: Changes in communication",
 "book": "Social studies 1",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-18.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-18.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-18.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-18.mp3",
 "sentences": [
 {
 "s": 1.11,
@@ -1634,12 +1617,12 @@
 },
 {
 "s": 4.55,
-"e": 7.48,
+"e": 7.14,
 "en": "People use tools to communicate.",
 "zh": "人们使用工具进行沟通。"
 },
 {
-"s": 7.6,
+"s": 7.2,
 "e": 11.28,
 "en": "New inventions make communication easier.",
 "zh": "新发明让沟通变得更加容易。"
@@ -1705,12 +1688,12 @@
 "book": "Social studies 1",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-19.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-19.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-19.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-19.mp3",
 "sentences": [
 {
-"s": 6.4,
-"e": 8.26,
+"s": 6.1,
+"e": 8.56,
 "en": "Needs and wants.",
 "zh": "需求和想要的东西。"
 },
@@ -1810,16 +1793,15 @@
 "en": "A coin that is worth 1 cent.",
 "zh": "价值1分的硬币。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_10.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 10 Reading: Needs and wants",
 "book": "Social studies 1",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-20.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-20.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-20.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-20.mp3",
 "sentences": [
 {
 "s": 1.12,
@@ -1829,30 +1811,30 @@
 },
 {
 "s": 3.7,
-"e": 6.09,
+"e": 5.74,
 "en": "People have needs and wants.",
 "zh": "人们有需求和欲望。"
 },
 {
-"s": 6.15,
+"s": 5.8,
 "e": 9.08,
 "en": "Needs are things we must have to live.",
 "zh": "需求是我们必须拥有的东西，才能生存。"
 },
 {
 "s": 9.35,
-"e": 12.2,
+"e": 11.84,
 "en": "Food shelter and clothes are needs.",
 "zh": "食物、住所和衣物是必需品。"
 },
 {
-"s": 12.29,
-"e": 15.29,
+"s": 11.9,
+"e": 14.87,
 "en": "Wants are things we would like to have.",
 "zh": "想要的东西是我们希望拥有的东西。"
 },
 {
-"s": 15.35,
+"s": 14.93,
 "e": 18.04,
 "en": "Dolls and candy are wants.",
 "zh": "娃娃和糖果是想要的东西。"
@@ -1883,12 +1865,12 @@
 },
 {
 "s": 30.77,
-"e": 33.51,
+"e": 33.03,
 "en": "A coin is money made of metal.",
 "zh": "硬币是用金属制成的钱。"
 },
 {
-"s": 33.57,
+"s": 33.09,
 "e": 35.8,
 "en": "There are many types of coin.",
 "zh": "硬币的种类有很多。"
@@ -1901,12 +1883,12 @@
 },
 {
 "s": 40.73,
-"e": 44.11,
+"e": 43.82,
 "en": "Sometimes there is not much of something.",
 "zh": "有时候，某样东西并不多。"
 },
 {
-"s": 44.17,
+"s": 43.88,
 "e": 46.44,
 "en": "This is called a scarcity.",
 "zh": "这就是所谓的稀缺性。"
@@ -1923,19 +1905,18 @@
 "en": "That's why we have to choose between things.",
 "zh": "这就是为什么我们必须在事物之间做出选择。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_10.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 11 Key Vocabulary: Goods and services",
 "book": "Social studies 1",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-21.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-21.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-21.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-21.mp3",
 "sentences": [
 {
-"s": 6.84,
+"s": 6.69,
 "e": 8.62,
 "en": "Goods and services.",
 "zh": "商品与服务。"
@@ -2048,16 +2029,15 @@
 "en": "To see how things are different or similar.",
 "zh": "了解事物有何不同或相似之处。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_11.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 11 Reading: Goods and services",
 "book": "Social studies 1",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-22.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-22.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-22.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-22.mp3",
 "sentences": [
 {
 "s": 1.16,
@@ -2085,12 +2065,12 @@
 },
 {
 "s": 20.75,
-"e": 27.13,
+"e": 26.85,
 "en": "People make or grow goods and sell them in stores they sell services too.",
 "zh": "人们制造或种植商品，并在商店中销售这些商品，他们也销售服务。"
 },
 {
-"s": 27.19,
+"s": 26.91,
 "e": 30.52,
 "en": "They sometimes come to you with their services.",
 "zh": "他们有时会向您推销他们的服务。"
@@ -2125,20 +2105,19 @@
 "en": "Children at times trade their lunch or small chores with each other.",
 "zh": "孩子们有时会互相交换午餐或小家务。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_11.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 12 Key Vocabulary: Spending and saving",
 "book": "Social studies 1",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-23.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-23.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-23.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-23.mp3",
 "sentences": [
 {
-"s": 6.68,
-"e": 8.26,
+"s": 6.38,
+"e": 8.56,
 "en": "Spending and saving.",
 "zh": "花钱与存钱。"
 },
@@ -2238,31 +2217,30 @@
 "en": "A pig shaped money box that children save coins.",
 "zh": "孩子们存硬币的小猪形存钱盒。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_12.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 12 Reading: Spending and saving",
 "book": "Social studies 1",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-24.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-24.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-24.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-24.mp3",
 "sentences": [
 {
-"s": 1.56,
+"s": 1.41,
 "e": 3.28,
 "en": "Spending and saving.",
 "zh": "花钱与存钱。"
 },
 {
-"s": 4.24,
+"s": 4.11,
 "e": 17.24,
 "en": "Spending and saving money is fun to learn about if you want to buy food and other items you must spend money but before you go to a grocery store you should make a shopping list.",
 "zh": "学习如何花钱和存钱很有趣。如果你想购买食品和其他物品，就必须花钱，但在去杂货店之前，你应该先列一份购物清单。"
 },
 {
-"s": 17.92,
+"s": 17.63,
 "e": 21.04,
 "en": "Write all the items you need or want to buy.",
 "zh": "写下您需要或想要购买的所有物品。"
@@ -2280,7 +2258,7 @@
 "zh": "您应该对要购买的商品做出选择，因为您并不总是拥有足够的钱。"
 },
 {
-"s": 30.88,
+"s": 30.64,
 "e": 34.36,
 "en": "You should choose goods after you look at their cost.",
 "zh": "您应该在查看商品价格后再选择商品。"
@@ -2293,36 +2271,35 @@
 },
 {
 "s": 38.7,
-"e": 41.6,
+"e": 41.22,
 "en": "Your parents save their money in a bank.",
 "zh": "您的父母将钱存入银行。"
 },
 {
-"s": 41.7,
-"e": 44.72,
+"s": 41.28,
+"e": 44.32,
 "en": "You can save your money in a piggy bank.",
 "zh": "你可以把钱存进小猪存钱罐。"
 },
 {
-"s": 44.78,
+"s": 44.38,
 "e": 47.52,
 "en": "You can save money to use later.",
 "zh": "您可以存钱以备后用。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_12.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 13 Key Vocabulary: Here on earth",
 "book": "Social studies 1",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-25.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-25.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-25.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-25.mp3",
 "sentences": [
 {
-"s": 6.8,
-"e": 8.26,
+"s": 6.65,
+"e": 8.56,
 "en": "Here on earth.",
 "zh": "我们在地球上。"
 },
@@ -2398,16 +2375,15 @@
 "en": "A symbol that shows directions on maps.",
 "zh": "显示地图方向的符号。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_13.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 13 Reading: Here on earth",
 "book": "Social studies 1",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-26.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-26.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-26.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-26.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -2428,7 +2404,7 @@
 "zh": "非常大的陆地区域被称为大陆。"
 },
 {
-"s": 14.92,
+"s": 14.65,
 "e": 19.44,
 "en": "North america is a continent where most people speak english.",
 "zh": "北美洲是一个大多数人讲英语的大洲。"
@@ -2453,18 +2429,18 @@
 },
 {
 "s": 31.71,
-"e": 39.15,
+"e": 38.67,
 "en": "A compass rose and a map are things we can use to discover places on the earth.",
 "zh": "罗盘玫瑰和地图能帮我们发现地球上的各个地方。"
 },
 {
-"s": 39.21,
-"e": 42.32,
+"s": 38.73,
+"e": 42.08,
 "en": "We can use a globe to plan our trip.",
 "zh": "我们可以用地球仪来规划我们的旅程。"
 },
 {
-"s": 42.43,
+"s": 42.14,
 "e": 47.8,
 "en": "Then we should use a compass rose and a map to find our direction.",
 "zh": "然后我们应该用罗盘玫瑰和地图来确定方向。"
@@ -2475,20 +2451,19 @@
 "en": "Take a look at a globe and plan a trip to a fun new continent.",
 "zh": "看看地球仪，计划一次去有趣新大洲的旅行吧。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_13.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 14 Key Vocabulary: Weather and seasons",
 "book": "Social studies 1",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-27.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-27.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-27.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-27.mp3",
 "sentences": [
 {
-"s": 6.6,
-"e": 8.58,
+"s": 6.3,
+"e": 8.88,
 "en": "Weather and seasons.",
 "zh": "天气和季节。"
 },
@@ -2588,16 +2563,15 @@
 "en": "Many drops of water together in the air.",
 "zh": "许多水滴聚集在空气中。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_14.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 14 Reading: Weather and seasons",
 "book": "Social studies 1",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-28.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-28.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-28.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-28.mp3",
 "sentences": [
 {
 "s": 1.16,
@@ -2607,12 +2581,12 @@
 },
 {
 "s": 4.05,
-"e": 6.82,
+"e": 6.42,
 "en": "We have four seasons every year.",
 "zh": "我们每年有四季。"
 },
 {
-"s": 6.88,
+"s": 6.48,
 "e": 9.44,
 "en": "Every season has different weather.",
 "zh": "每个季节的天气都不一样。"
@@ -2637,12 +2611,12 @@
 },
 {
 "s": 22.62,
-"e": 25.49,
+"e": 25.09,
 "en": "In spring the weather is warmer.",
 "zh": "春天天气比较暖和。"
 },
 {
-"s": 25.55,
+"s": 25.15,
 "e": 28.92,
 "en": "Animals come out of their homes and flowers bloom.",
 "zh": "动物们从家中出来，花朵也竞相绽放。"
@@ -2677,20 +2651,19 @@
 "en": "In fall people and animals prepare for the cold winter.",
 "zh": "到了秋天，人们和动物都会为寒冷的冬天做好准备。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/read_14.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 15 Key Vocabulary: Land and water",
 "book": "Social studies 1",
 "lesson": 15,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-29.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-29.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-29.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-29.mp3",
 "sentences": [
 {
-"s": 7.04,
-"e": 8.86,
+"s": 6.74,
+"e": 9.01,
 "en": "Land and water.",
 "zh": "陆地与水。"
 },
@@ -2790,16 +2763,15 @@
 "en": "A piece of land with water all around it.",
 "zh": "一块四周环水的土地。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/img/voc_15.jpg"
+]
 },
 {
 "title": "Social studies 1 · Lesson 15 Reading: Land and water",
 "book": "Social studies 1",
 "lesson": 15,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-30.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-30.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@21/atr/social-1/v1/audio/atr-so-1-30.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@15/atr/social-1/v1/audio/atr-so-1-30.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -2827,12 +2799,12 @@
 },
 {
 "s": 15.34,
-"e": 19.44,
+"e": 18.98,
 "en": "There are low valleys between mountains and hills.",
 "zh": "山峦之间有低谷。"
 },
 {
-"s": 19.54,
+"s": 19.04,
 "e": 22.24,
 "en": "Rivers flow toward the ocean.",
 "zh": "河流奔向大海。"
@@ -2851,12 +2823,12 @@
 },
 {
 "s": 32.21,
-"e": 35.36,
+"e": 35.12,
 "en": "We cannot grow food in a dry desert.",
 "zh": "我们无法在干旱的沙漠中种植粮食。"
 },
 {
-"s": 35.48,
+"s": 35.18,
 "e": 44.2,
 "en": "A lake another area of water has land all around it so it doesn't flow to the ocean like a river.",
 "zh": "湖泊是另一类水域，四周环绕着陆地，因此不像河流那样流入海洋。"
