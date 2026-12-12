@@ -1,18 +1,18 @@
 {
 "book": "Science 4",
 "version": "20261211",
-"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/cover.jpg",
+"cover": "",
 "courses": [
 {
 "title": "Science 4 · Lesson 01 Key Vocabulary: Grouping Plants",
 "book": "Science 4",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-01.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-01.mp3",
 "sentences": [
 {
-"s": 19.17,
-"e": 21.13,
+"s": 19.02,
+"e": 21.43,
 "en": "Grouping plants.",
 "zh": "植物的分类。"
 },
@@ -89,7 +89,7 @@
 "zh": "里面装有什么东西。"
 },
 {
-"s": 79.17,
+"s": 79.03,
 "e": 80.27,
 "en": "maple",
 "zh": "枫树"
@@ -101,15 +101,14 @@
 "zh": "叶子大、秋天会变红或变黄的树。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-01.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_01.jpg"
+"audio_alt": "atr-sc-4-01.mp3"
 },
 {
 "title": "Science 4 · Lesson 01 Reading: Grouping Plants",
 "book": "Science 4",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-02.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-02.mp3",
 "sentences": [
 {
 "s": 1.25,
@@ -221,12 +220,12 @@
 },
 {
 "s": 69.61,
-"e": 73.53,
+"e": 73.11,
 "en": "Mosses and ferns are unusual plants.",
 "zh": "苔藓和蕨类是不寻常的植物。"
 },
 {
-"s": 73.61,
+"s": 73.17,
 "e": 77.17,
 "en": "They do not have flowers or seeds.",
 "zh": "它们既没有花也没有种子。"
@@ -250,19 +249,18 @@
 "zh": "蕨类通常生长在温暖、阴凉而潮湿的地方。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-02.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_01.jpg"
+"audio_alt": "atr-sc-4-02.mp3"
 },
 {
 "title": "Science 4 · Lesson 02 Key Vocabulary: How Seeds Are Scattered",
 "book": "Science 4",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-03.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-03.mp3",
 "sentences": [
 {
-"s": 7.89,
-"e": 10.37,
+"s": 7.59,
+"e": 10.67,
 "en": "How seeds are scattered.",
 "zh": "种子是怎样传播的。"
 },
@@ -363,15 +361,14 @@
 "zh": "覆盖在某些动物身上的毛。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-03.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_02.jpg"
+"audio_alt": "atr-sc-4-03.mp3"
 },
 {
 "title": "Science 4 · Lesson 02 Reading: How Seeds Are Scattered",
 "book": "Science 4",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-04.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-04.mp3",
 "sentences": [
 {
 "s": 1.01,
@@ -380,13 +377,13 @@
 "zh": "种子是怎样传播的。"
 },
 {
-"s": 4.17,
+"s": 4.04,
 "e": 11.81,
 "en": "Plants grow from seeds, it is difficult for a seed to grow in the same space as its parent.",
 "zh": "植物由种子长成，种子很难在母株所在的地方生长。"
 },
 {
-"s": 12.25,
+"s": 12.1,
 "e": 17.81,
 "en": "If seeds are scattered, they are more likely to grow into new plants.",
 "zh": "如果种子被散播开，它们更有可能长成新植物。"
@@ -446,7 +443,7 @@
 "zh": "有些种子长着刺果。"
 },
 {
-"s": 55.05,
+"s": 54.94,
 "e": 58.41,
 "en": "These seeds can stick to an animal's fur.",
 "zh": "这些种子能粘在动物的皮毛上。"
@@ -470,24 +467,23 @@
 "zh": "风和动物帮助传播种子，这样植物就有更多生长空间。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-04.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_02.jpg"
+"audio_alt": "atr-sc-4-04.mp3"
 },
 {
 "title": "Science 4 · Lesson 03 Key Vocabulary: Animal Adaptations",
 "book": "Science 4",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-05.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-05.mp3",
 "sentences": [
 {
-"s": 7.41,
-"e": 9.89,
+"s": 7.26,
+"e": 10.19,
 "en": "Animal adaptations.",
 "zh": "动物的适应。"
 },
 {
-"s": 15.73,
+"s": 15.58,
 "e": 16.83,
 "en": "anteater",
 "zh": "食蚁兽"
@@ -517,7 +513,7 @@
 "zh": "地下的"
 },
 {
-"s": 34.17,
+"s": 34.04,
 "e": 36.01,
 "en": "Below the ground.",
 "zh": "在地面以下。"
@@ -535,7 +531,7 @@
 "zh": "把液体喷到空中。"
 },
 {
-"s": 44.93,
+"s": 44.8,
 "e": 46.13,
 "en": "adapt",
 "zh": "适应"
@@ -559,7 +555,7 @@
 "zh": "动物身上使其难以被看见的颜色或形状。"
 },
 {
-"s": 64.61,
+"s": 64.46,
 "e": 65.73,
 "en": "skunk",
 "zh": "臭鼬"
@@ -571,15 +567,14 @@
 "zh": "一种黑白相间、能放出臭味的动物。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-05.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_03.jpg"
+"audio_alt": "atr-sc-4-05.mp3"
 },
 {
 "title": "Science 4 · Lesson 03 Reading: Animal Adaptations",
 "book": "Science 4",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-06.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-06.mp3",
 "sentences": [
 {
 "s": 1.17,
@@ -594,13 +589,13 @@
 "zh": "经过漫长的岁月，动物的身体适应了它们的栖息地。"
 },
 {
-"s": 10.89,
+"s": 10.8,
 "e": 14.77,
 "en": "These changes are called adaptations.",
 "zh": "这些变化叫做适应。"
 },
 {
-"s": 15.37,
+"s": 15.22,
 "e": 18.93,
 "en": "Adaptations can help an animal get food.",
 "zh": "适应能帮助动物获得食物。"
@@ -660,7 +655,7 @@
 "zh": "臭鼬能喷出一种液体，味道非常难闻。"
 },
 {
-"s": 58.81,
+"s": 58.66,
 "e": 63.97,
 "en": "Skunks depend on this liquid to keep them safe from other animals.",
 "zh": "臭鼬依靠这种液体来免受其他动物的侵害。"
@@ -696,19 +691,18 @@
 "zh": "伪装帮助动物免受其他动物的侵害。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-06.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_03.jpg"
+"audio_alt": "atr-sc-4-06.mp3"
 },
 {
 "title": "Science 4 · Lesson 04 Key Vocabulary: Food Chain",
 "book": "Science 4",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-07.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-07.mp3",
 "sentences": [
 {
-"s": 7.97,
-"e": 9.53,
+"s": 7.67,
+"e": 9.68,
 "en": "Food chain.",
 "zh": "食物链。"
 },
@@ -768,18 +762,18 @@
 },
 {
 "s": 48.89,
-"e": 54.11,
+"e": 53.6,
 "en": "To look for or chase an animal so as to eat it.",
 "zh": "寻找或追逐动物以便吃掉它。"
 },
 {
-"s": 54.11,
-"e": 55.22,
+"s": 53.66,
+"e": 54.71,
 "en": "food chain",
 "zh": "食物链"
 },
 {
-"s": 55.22,
+"s": 54.77,
 "e": 62.77,
 "en": "A line of living things that depend on other living things for food.",
 "zh": "一串互相依靠对方为食的生物。"
@@ -797,7 +791,7 @@
 "zh": "会变成蝴蝶的小动物。"
 },
 {
-"s": 72.33,
+"s": 72.18,
 "e": 73.43,
 "en": "shark",
 "zh": "鲨鱼"
@@ -809,15 +803,14 @@
 "zh": "一种有许多牙齿的大鱼。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-07.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_04.jpg"
+"audio_alt": "atr-sc-4-07.mp3"
 },
 {
 "title": "Science 4 · Lesson 04 Reading: Food Chain",
 "book": "Science 4",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-08.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-08.mp3",
 "sentences": [
 {
 "s": 1.05,
@@ -827,12 +820,12 @@
 },
 {
 "s": 3.25,
-"e": 7.81,
+"e": 7.36,
 "en": "Producers are living things that make their own food.",
 "zh": "生产者是自己制造食物的生物。"
 },
 {
-"s": 7.81,
+"s": 7.42,
 "e": 14.61,
 "en": "Plants are producers, they make their own food using sunlight and nutrients.",
 "zh": "植物是生产者，它们利用阳光和养分自己制造食物。"
@@ -863,36 +856,36 @@
 },
 {
 "s": 30.21,
-"e": 33.61,
+"e": 33.21,
 "en": "A food chain shows what eats what.",
 "zh": "食物链展示什么吃什么东西。"
 },
 {
-"s": 33.65,
-"e": 36.33,
+"s": 33.27,
+"e": 35.91,
 "en": "A caterpillar eats a leaf.",
 "zh": "毛毛虫吃叶子。"
 },
 {
-"s": 36.33,
-"e": 38.97,
+"s": 35.97,
+"e": 38.68,
 "en": "A bird eats the caterpillar.",
 "zh": "鸟吃毛毛虫。"
 },
 {
-"s": 39.01,
+"s": 38.74,
 "e": 41.29,
 "en": "A cat eats the bird.",
 "zh": "猫吃鸟。"
 },
 {
 "s": 41.45,
-"e": 44.13,
+"e": 43.92,
 "en": "This is just one food chain.",
 "zh": "这只是一条食物链。"
 },
 {
-"s": 44.25,
+"s": 43.98,
 "e": 47.01,
 "en": "There are food chains everywhere.",
 "zh": "到处都有食物链。"
@@ -917,48 +910,47 @@
 },
 {
 "s": 60.73,
-"e": 64.45,
+"e": 64.21,
 "en": "Fish eat krill and sharks eat fish.",
 "zh": "鱼吃磷虾，鲨鱼吃鱼。"
 },
 {
-"s": 64.53,
+"s": 64.27,
 "e": 67.57,
 "en": "This is one ocean food chain.",
 "zh": "这是一条海洋食物链。"
 },
 {
 "s": 67.89,
-"e": 72.17,
+"e": 71.91,
 "en": "The largest animal in the world is the blue whale.",
 "zh": "世界上最大的动物是蓝鲸。"
 },
 {
-"s": 72.17,
-"e": 73.93,
+"s": 71.97,
+"e": 73.65,
 "en": "It is a predator.",
 "zh": "它是捕食者。"
 },
 {
-"s": 73.97,
+"s": 73.71,
 "e": 76.21,
 "en": "Blue whales eat krill.",
 "zh": "蓝鲸吃磷虾。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-08.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_04.jpg"
+"audio_alt": "atr-sc-4-08.mp3"
 },
 {
 "title": "Science 4 · Lesson 05 Key Vocabulary: Habitats",
 "book": "Science 4",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-09.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-09.mp3",
 "sentences": [
 {
-"s": 7.33,
-"e": 9.01,
+"s": 7.24,
+"e": 9.31,
 "en": "Habitats.",
 "zh": "栖息地。"
 },
@@ -1047,15 +1039,14 @@
 "zh": "覆盖在动物身上的毛。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-09.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_05.jpg"
+"audio_alt": "atr-sc-4-09.mp3"
 },
 {
 "title": "Science 4 · Lesson 05 Reading: Habitats",
 "book": "Science 4",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-10.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-10.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -1077,12 +1068,12 @@
 },
 {
 "s": 11.57,
-"e": 15.73,
+"e": 15.47,
 "en": "Plants living in the tundra do not grow very tall.",
 "zh": "生长在苔原的植物长不高。"
 },
 {
-"s": 15.81,
+"s": 15.53,
 "e": 18.25,
 "en": "And they grow close together.",
 "zh": "它们长得很密。"
@@ -1095,12 +1086,12 @@
 },
 {
 "s": 26.13,
-"e": 32.17,
+"e": 31.78,
 "en": "A woodland is a habitat that gets a lot of rain and has many trees.",
 "zh": "林地是雨量充沛、树木很多的栖息地。"
 },
 {
-"s": 32.21,
+"s": 31.84,
 "e": 34.41,
 "en": "The soil is moist.",
 "zh": "土壤是潮湿的。"
@@ -1160,17 +1151,17 @@
 "zh": "淡水植物和动物生活在湖泊里。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-10.mp3"
+"audio_alt": "atr-sc-4-10.mp3"
 },
 {
 "title": "Science 4 · Lesson 06 Key Vocabulary: Earth's Structure",
 "book": "Science 4",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-11.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-11.mp3",
 "sentences": [
 {
-"s": 8.17,
+"s": 7.87,
 "e": 9.73,
 "en": "Earth's structure.",
 "zh": "地球的结构。"
@@ -1188,7 +1179,7 @@
 "zh": "地球表面七大陆块之一。"
 },
 {
-"s": 24.77,
+"s": 24.62,
 "e": 25.87,
 "en": "layer",
 "zh": "层"
@@ -1200,7 +1191,7 @@
 "zh": "覆盖在表面的一层物质的厚度。"
 },
 {
-"s": 31.77,
+"s": 31.62,
 "e": 32.87,
 "en": "crust",
 "zh": "地壳"
@@ -1248,7 +1239,7 @@
 "zh": "从固体变成液体。"
 },
 {
-"s": 60.73,
+"s": 60.58,
 "e": 61.83,
 "en": "depth",
 "zh": "深度"
@@ -1260,7 +1251,7 @@
 "zh": "从顶部到底部的距离。"
 },
 {
-"s": 68.85,
+"s": 68.72,
 "e": 69.95,
 "en": "above",
 "zh": "在……上方"
@@ -1284,24 +1275,23 @@
 "zh": "正好在……下面，或比……更低。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-11.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_06.jpg"
+"audio_alt": "atr-sc-4-11.mp3"
 },
 {
 "title": "Science 4 · Lesson 06 Reading: Earth's Structure",
 "book": "Science 4",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-12.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-12.mp3",
 "sentences": [
 {
-"s": 1.29,
+"s": 1.2,
 "e": 2.77,
 "en": "Earth's structure.",
 "zh": "地球的结构。"
 },
 {
-"s": 3.77,
+"s": 3.67,
 "e": 7.41,
 "en": "Earth is like a very big solid ball.",
 "zh": "地球像一个非常大的实心球。"
@@ -1320,18 +1310,18 @@
 },
 {
 "s": 21.25,
-"e": 28.45,
+"e": 28.05,
 "en": "The crust is about 5 to 70 kilometers in depth and is solid rock.",
 "zh": "地壳大约 5 到 70 公里深，是坚硬的岩石。"
 },
 {
-"s": 28.53,
-"e": 33.13,
+"s": 28.11,
+"e": 32.82,
 "en": "People live on masses of land called continents.",
 "zh": "人们住在叫做大陆的大块土地上。"
 },
 {
-"s": 33.21,
+"s": 32.88,
 "e": 35.81,
 "en": "There are seven continents.",
 "zh": "一共有七个大陆。"
@@ -1343,25 +1333,25 @@
 "zh": "它们是地壳的一部分。"
 },
 {
-"s": 39.17,
-"e": 43.61,
+"s": 39.02,
+"e": 43.21,
 "en": "Below the crust is the mantle, which is made of rock.",
 "zh": "地壳下面是地幔，由岩石构成。"
 },
 {
-"s": 43.61,
+"s": 43.27,
 "e": 47.61,
 "en": "It is about 3,000 kilometers in depth.",
 "zh": "它大约有 3,000 公里深。"
 },
 {
 "s": 47.81,
-"e": 53.29,
+"e": 52.84,
 "en": "The mantle is so hot that some of the rock is liquid.",
 "zh": "地幔非常热，有些岩石是液态的。"
 },
 {
-"s": 53.37,
+"s": 52.9,
 "e": 58.17,
 "en": "The crust is above the mantle and floats on it.",
 "zh": "地壳在地幔上方，浮在地幔上。"
@@ -1397,19 +1387,18 @@
 "zh": "它由金属构成，其中一部分已经熔化。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-12.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_06.jpg"
+"audio_alt": "atr-sc-4-12.mp3"
 },
 {
 "title": "Science 4 · Lesson 07 Key Vocabulary: Changes On Earth",
 "book": "Science 4",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-13.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-13.mp3",
 "sentences": [
 {
-"s": 7.37,
-"e": 9.45,
+"s": 7.24,
+"e": 9.6,
 "en": "Changes on Earth.",
 "zh": "地球的变化。"
 },
@@ -1450,7 +1439,7 @@
 "zh": "一大块在陆地上缓慢移动的冰。"
 },
 {
-"s": 42.13,
+"s": 42.04,
 "e": 43.41,
 "en": "earthquake",
 "zh": "地震"
@@ -1498,7 +1487,7 @@
 "zh": "大量岩石从山上或斜坡上滑落。"
 },
 {
-"s": 75.93,
+"s": 75.78,
 "e": 77.05,
 "en": "erupt",
 "zh": "喷发"
@@ -1522,15 +1511,14 @@
 "zh": "从火山喷出的炽热液态岩石。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-13.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_07.jpg"
+"audio_alt": "atr-sc-4-13.mp3"
 },
 {
 "title": "Science 4 · Lesson 07 Reading: Changes On Earth",
 "book": "Science 4",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-14.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-14.mp3",
 "sentences": [
 {
 "s": 1.09,
@@ -1659,19 +1647,18 @@
 "zh": "夏威夷群岛是由火山形成的。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-14.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_07.jpg"
+"audio_alt": "atr-sc-4-14.mp3"
 },
 {
 "title": "Science 4 · Lesson 08 Key Vocabulary: Rocks and Minerals",
 "book": "Science 4",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-15.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-15.mp3",
 "sentences": [
 {
-"s": 7.97,
-"e": 10.17,
+"s": 7.67,
+"e": 10.47,
 "en": "Rocks and minerals.",
 "zh": "岩石和矿物。"
 },
@@ -1784,15 +1771,14 @@
 "zh": "用石头或金属等坚固材料做成的物件。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-15.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_08.jpg"
+"audio_alt": "atr-sc-4-15.mp3"
 },
 {
 "title": "Science 4 · Lesson 08 Reading: Rocks and Minerals",
 "book": "Science 4",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-16.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-16.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -1808,18 +1794,18 @@
 },
 {
 "s": 7.25,
-"e": 10.73,
+"e": 10.34,
 "en": "Rocks can be many shapes and sizes.",
 "zh": "岩石有各种形状和大小。"
 },
 {
-"s": 10.85,
-"e": 13.49,
+"s": 10.4,
+"e": 13.1,
 "en": "Boulders are large rocks.",
 "zh": "巨石是大块的岩石。"
 },
 {
-"s": 13.49,
+"s": 13.16,
 "e": 16.57,
 "en": "Boulders can be larger than a house.",
 "zh": "巨石可以比房子还大。"
@@ -1868,18 +1854,18 @@
 },
 {
 "s": 41.01,
-"e": 44.13,
+"e": 43.74,
 "en": "Rocks are made up of minerals.",
 "zh": "岩石由矿物构成。"
 },
 {
-"s": 44.17,
-"e": 47.53,
+"s": 43.8,
+"e": 47.17,
 "en": "Minerals are non living solids.",
 "zh": "矿物是无生命的固体。"
 },
 {
-"s": 47.61,
+"s": 47.23,
 "e": 52.49,
 "en": "There are many types of minerals and they have many uses.",
 "zh": "矿物有很多种类，也有很多用途。"
@@ -1921,7 +1907,7 @@
 "zh": "石墨用来做铅笔。"
 },
 {
-"s": 78.33,
+"s": 78.18,
 "e": 82.85,
 "en": "Graphite in a pencil is the black part we use to write.",
 "zh": "铅笔里的石墨就是我们用来写字的黑色部分。"
@@ -1933,15 +1919,14 @@
 "zh": "石墨是一种软矿物。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-16.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_08.jpg"
+"audio_alt": "atr-sc-4-16.mp3"
 },
 {
 "title": "Science 4 · Lesson 09 Key Vocabulary: Changes in Weather",
 "book": "Science 4",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-17.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-17.mp3",
 "sentences": [
 {
 "s": 7.25,
@@ -1969,18 +1954,18 @@
 },
 {
 "s": 25.25,
-"e": 30.6,
+"e": 30.09,
 "en": "A storm with lots of lightning and thunder.",
 "zh": "伴有大量闪电和雷声的风暴。"
 },
 {
-"s": 30.6,
-"e": 31.47,
+"s": 30.15,
+"e": 31.73,
 "en": "tornado",
 "zh": "龙卷风"
 },
 {
-"s": 31.47,
+"s": 31.79,
 "e": 37.93,
 "en": "A storm where spinning wind comes down from a cloud.",
 "zh": "旋转的风从云中落下的风暴。"
@@ -1998,7 +1983,7 @@
 "zh": "风力极快、雨量很大的巨大风暴。"
 },
 {
-"s": 49.61,
+"s": 49.51,
 "e": 50.71,
 "en": "flood",
 "zh": "洪水"
@@ -2034,15 +2019,14 @@
 "zh": "把某物毁坏到无法再使用。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-17.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_09.jpg"
+"audio_alt": "atr-sc-4-17.mp3"
 },
 {
 "title": "Science 4 · Lesson 09 Reading: Changes in Weather",
 "book": "Science 4",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-18.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-18.mp3",
 "sentences": [
 {
 "s": 1.01,
@@ -2063,13 +2047,13 @@
 "zh": "夏天通常很热。"
 },
 {
-"s": 12.33,
+"s": 12.22,
 "e": 16.29,
 "en": "After summer comes fall and it is colder.",
 "zh": "夏天之后是秋天，天变冷了。"
 },
 {
-"s": 17.09,
+"s": 16.98,
 "e": 19.33,
 "en": "After fall comes winter.",
 "zh": "秋天之后是冬天。"
@@ -2111,19 +2095,19 @@
 "zh": "雷暴有许多乌云和闪电。"
 },
 {
-"s": 46.17,
-"e": 48.69,
+"s": 46.04,
+"e": 48.44,
 "en": "Lightning is like electricity.",
 "zh": "闪电就像电。"
 },
 {
-"s": 48.69,
+"s": 48.5,
 "e": 51.65,
 "en": "It can kill and destroy things.",
 "zh": "它能致人死亡，还能摧毁东西。"
 },
 {
-"s": 52.37,
+"s": 52.22,
 "e": 55.65,
 "en": "Lightning makes a sound called thunder.",
 "zh": "闪电发出一种声音，叫做雷。"
@@ -2177,24 +2161,23 @@
 "zh": "可能会发生洪水。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-18.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_09.jpg"
+"audio_alt": "atr-sc-4-18.mp3"
 },
 {
 "title": "Science 4 · Lesson 10 Key Vocabulary: The Moon, Planets, and Stars",
 "book": "Science 4",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-19.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-19.mp3",
 "sentences": [
 {
-"s": 7.93,
+"s": 7.63,
 "e": 11.25,
 "en": "The Moon, Planets, and Stars.",
 "zh": "月球、行星和恒星。"
 },
 {
-"s": 16.73,
+"s": 16.61,
 "e": 17.83,
 "en": "shine",
 "zh": "发光"
@@ -2254,7 +2237,7 @@
 "zh": "组成图案并已被命名的星群。"
 },
 {
-"s": 55.61,
+"s": 55.49,
 "e": 57.05,
 "en": "solar system",
 "zh": "太阳系"
@@ -2266,15 +2249,14 @@
 "zh": "太阳和围绕它运转的所有行星。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-19.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_10.jpg"
+"audio_alt": "atr-sc-4-19.mp3"
 },
 {
 "title": "Science 4 · Lesson 10 Reading: The Moon, Planets, and Stars",
 "book": "Science 4",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-20.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-20.mp3",
 "sentences": [
 {
 "s": 1.09,
@@ -2319,7 +2301,7 @@
 "zh": "当月球绕地球运行时，它的形状似乎在变化。"
 },
 {
-"s": 37.53,
+"s": 37.43,
 "e": 41.41,
 "en": "These shapes are called the phases of the moon.",
 "zh": "这些形状叫做月相。"
@@ -2373,7 +2355,7 @@
 "zh": "恒星就是太阳，它们非常非常遥远。"
 },
 {
-"s": 78.89,
+"s": 78.74,
 "e": 82.05,
 "en": "Some stars have planets orbiting them.",
 "zh": "有些恒星有行星围绕它们运转。"
@@ -2385,18 +2367,17 @@
 "zh": "恒星在天空中能组成图案，叫做星座。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-20.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_10.jpg"
+"audio_alt": "atr-sc-4-20.mp3"
 },
 {
 "title": "Science 4 · Lesson 11 Key Vocabulary: Exploring Electricity",
 "book": "Science 4",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-21.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-21.mp3",
 "sentences": [
 {
-"s": 7.49,
+"s": 7.24,
 "e": 9.85,
 "en": "Exploring electricity.",
 "zh": "探索电。"
@@ -2426,7 +2407,7 @@
 "zh": "把电器连接到电源上。"
 },
 {
-"s": 31.81,
+"s": 31.67,
 "e": 33.01,
 "en": "switch",
 "zh": "开关"
@@ -2450,7 +2431,7 @@
 "zh": "家里电流出来的地方。"
 },
 {
-"s": 48.17,
+"s": 48.02,
 "e": 49.27,
 "en": "turbine",
 "zh": "涡轮机"
@@ -2486,15 +2467,14 @@
 "zh": "能发电的机器。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-21.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_11.jpg"
+"audio_alt": "atr-sc-4-21.mp3"
 },
 {
 "title": "Science 4 · Lesson 11 Reading: Exploring Electricity",
 "book": "Science 4",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-22.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-22.mp3",
 "sentences": [
 {
 "s": 1.09,
@@ -2551,7 +2531,7 @@
 "zh": "现在我们就能用这些电了。"
 },
 {
-"s": 45.17,
+"s": 45.02,
 "e": 49.01,
 "en": "Electrical devices need electricity to work.",
 "zh": "电器需要电才能工作。"
@@ -2599,18 +2579,17 @@
 "zh": "电池就被充上电了。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-22.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_11.jpg"
+"audio_alt": "atr-sc-4-22.mp3"
 },
 {
 "title": "Science 4 · Lesson 12 Key Vocabulary: Forces",
 "book": "Science 4",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-23.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-23.mp3",
 "sentences": [
 {
-"s": 8.37,
+"s": 8.07,
 "e": 9.65,
 "en": "Forces.",
 "zh": "力。"
@@ -2688,15 +2667,14 @@
 "zh": "物体的最上层。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-23.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_12.jpg"
+"audio_alt": "atr-sc-4-23.mp3"
 },
 {
 "title": "Science 4 · Lesson 12 Reading: Forces",
 "book": "Science 4",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-24.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-24.mp3",
 "sentences": [
 {
 "s": 1.29,
@@ -2742,12 +2720,12 @@
 },
 {
 "s": 36.49,
-"e": 40.01,
+"e": 39.59,
 "en": "Gravity is pulling the ball down.",
 "zh": "重力正把球往下拉。"
 },
 {
-"s": 40.01,
+"s": 39.65,
 "e": 46.33,
 "en": "The amount of force that pulls something down toward Earth is called its weight.",
 "zh": "把物体拉向地球的力的大小叫做它的重量。"
@@ -2771,24 +2749,23 @@
 "zh": "摩擦力是物体在另一个物体上移动时使它减速的力。"
 },
 {
-"s": 63.61,
+"s": 63.47,
 "e": 68.13,
 "en": "Smooth surfaces cause less friction than rough ones.",
 "zh": "光滑的表面比粗糙的表面产生的摩擦力小。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-24.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_12.jpg"
+"audio_alt": "atr-sc-4-24.mp3"
 },
 {
 "title": "Science 4 · Lesson 13 Key Vocabulary: Work",
 "book": "Science 4",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-25.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-25.mp3",
 "sentences": [
 {
-"s": 7.49,
+"s": 7.24,
 "e": 8.77,
 "en": "Work.",
 "zh": "功。"
@@ -2818,37 +2795,37 @@
 "zh": "把某物从低处移到高处。"
 },
 {
-"s": 32.57,
+"s": 32.48,
 "e": 33.67,
 "en": "wheel",
 "zh": "轮子"
 },
 {
 "s": 34.33,
-"e": 41.79,
+"e": 41.85,
 "en": "A round object on a vehicle which lets it move on the ground.",
 "zh": "车上的圆形物体，使车能在地面上移动。"
 },
 {
-"s": 41.79,
-"e": 42.41,
+"s": 41.91,
+"e": 42.54,
 "en": "wagon",
 "zh": "四轮马车"
 },
 {
-"s": 42.41,
+"s": 42.6,
 "e": 48.89,
 "en": "A vehicle with four wheels, usually pulled by horses.",
 "zh": "通常用马拉的四轮车。"
 },
 {
-"s": 50.89,
+"s": 50.74,
 "e": 51.99,
 "en": "lever",
 "zh": "杠杆"
 },
 {
-"s": 53.05,
+"s": 52.9,
 "e": 57.05,
 "en": "A long object used to move an object upward.",
 "zh": "用来把物体撬起来的细长物体。"
@@ -2866,15 +2843,14 @@
 "zh": "连接低处和高处的斜面。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-25.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_13.jpg"
+"audio_alt": "atr-sc-4-25.mp3"
 },
 {
 "title": "Science 4 · Lesson 13 Reading: Work",
 "book": "Science 4",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-26.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-26.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -2979,19 +2955,18 @@
 "zh": "它让我们更容易把朋友送到空中。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-26.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_13.jpg"
+"audio_alt": "atr-sc-4-26.mp3"
 },
 {
 "title": "Science 4 · Lesson 14 Key Vocabulary: Sources of Heat",
 "book": "Science 4",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-27.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-27.mp3",
 "sentences": [
 {
-"s": 2.17,
-"e": 10.21,
+"s": 1.87,
+"e": 10.51,
 "en": "Sources of heat.",
 "zh": "热的来源。"
 },
@@ -3068,15 +3043,14 @@
 "zh": "放进饮料里降温的小冰块。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-27.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_14.jpg"
+"audio_alt": "atr-sc-4-27.mp3"
 },
 {
 "title": "Science 4 · Lesson 14 Reading: Sources of Heat",
 "book": "Science 4",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-28.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-28.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -3092,12 +3066,12 @@
 },
 {
 "s": 8.77,
-"e": 13.05,
+"e": 12.64,
 "en": "Heat moves from warmer areas to cooler areas.",
 "zh": "热从较暖的地方传到较冷的地方。"
 },
 {
-"s": 13.13,
+"s": 12.7,
 "e": 18.61,
 "en": "If you rub your hands together, they get warm because of friction.",
 "zh": "如果你搓手，手会因为摩擦而变暖。"
@@ -3109,13 +3083,13 @@
 "zh": "摩擦是热的来源。"
 },
 {
-"s": 22.53,
-"e": 25.29,
+"s": 22.39,
+"e": 24.86,
 "en": "Light from the sun is energy.",
 "zh": "太阳的光是能量。"
 },
 {
-"s": 25.33,
+"s": 24.92,
 "e": 28.81,
 "en": "It heats things and makes them warm.",
 "zh": "它把东西加热，让它们变暖。"
@@ -3146,30 +3120,30 @@
 },
 {
 "s": 45.93,
-"e": 48.12,
+"e": 48.02,
 "en": "Heat can change matter.",
 "zh": "热能改变物质。"
 },
 {
-"s": 48.12,
+"s": 48.08,
 "e": 55.45,
 "en": "If you heat an ice cube it will melt, it goes from being a solid to a liquid.",
 "zh": "如果你加热冰块，它会熔化，从固体变成液体。"
 },
 {
 "s": 55.69,
-"e": 57.93,
+"e": 57.68,
 "en": "Heat can cook food.",
 "zh": "热能煮熟食物。"
 },
 {
-"s": 58.01,
+"s": 57.74,
 "e": 62.17,
 "en": "We cook food in a metal pot on a stove.",
 "zh": "我们把食物放在炉子上的金属锅里煮。"
 },
 {
-"s": 62.73,
+"s": 62.59,
 "e": 65.57,
 "en": "Metals are good conductors of heat.",
 "zh": "金属是良好的导热体。"
@@ -3181,7 +3155,7 @@
 "zh": "热很容易从炉子传到食物。"
 },
 {
-"s": 70.49,
+"s": 70.4,
 "e": 74.13,
 "en": "Plastic is not a good conductor of heat.",
 "zh": "塑料不是良好的导热体。"
@@ -3193,24 +3167,23 @@
 "zh": "所以大多数锅都有塑料把手。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-28.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_14.jpg"
+"audio_alt": "atr-sc-4-28.mp3"
 },
 {
 "title": "Science 4 · Lesson 15 Key Vocabulary: Light and Colors",
 "book": "Science 4",
 "lesson": 15,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-29.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-29.mp3",
 "sentences": [
 {
-"s": 7.89,
-"e": 9.81,
+"s": 7.74,
+"e": 10.11,
 "en": "Light and colors.",
 "zh": "光和颜色。"
 },
 {
-"s": 15.69,
+"s": 15.54,
 "e": 16.85,
 "en": "split",
 "zh": "分开"
@@ -3282,24 +3255,23 @@
 "zh": "天空中出现的一道弯曲的多色光带。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-29.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/voc_15.jpg"
+"audio_alt": "atr-sc-4-29.mp3"
 },
 {
 "title": "Science 4 · Lesson 15 Reading: Light and Colors",
 "book": "Science 4",
 "lesson": 15,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-30.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@20/atr/science-4/v1/audio/atr-sc-4-30.mp3",
 "sentences": [
 {
-"s": 1.33,
+"s": 1.18,
 "e": 3.37,
 "en": "Light and colors.",
 "zh": "光和颜色。"
 },
 {
-"s": 4.29,
+"s": 4.14,
 "e": 6.05,
 "en": "Light is energy.",
 "zh": "光是能量。"
@@ -3324,12 +3296,12 @@
 },
 {
 "s": 18.73,
-"e": 22.01,
+"e": 21.76,
 "en": "Sunlight passes through a prism.",
 "zh": "太阳光穿过棱镜。"
 },
 {
-"s": 22.01,
+"s": 21.82,
 "e": 25.81,
 "en": "You can see that it really has many colors.",
 "zh": "你能看到它确实有很多颜色。"
@@ -3359,7 +3331,7 @@
 "zh": "水滴起棱镜的作用，就形成了彩虹。"
 },
 {
-"s": 48.25,
+"s": 48.11,
 "e": 51.25,
 "en": "Light passes through air easily.",
 "zh": "光很容易穿过空气。"
@@ -3377,7 +3349,7 @@
 "zh": "我们只能看见光反射出来的物体。"
 },
 {
-"s": 59.89,
+"s": 59.76,
 "e": 64.09,
 "en": "Light reflects off an object and enters our eyes.",
 "zh": "光从物体上反射进入我们的眼睛。"
@@ -3413,8 +3385,7 @@
 "zh": "其他颜色被挡住了。"
 }
 ],
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/audio/atr-sc-4-30.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@12/atr/science-4/v1/img/read_15.jpg"
+"audio_alt": "atr-sc-4-30.mp3"
 }
 ]
 }
