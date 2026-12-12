@@ -1,0 +1,4425 @@
+{
+"book": "Reading for Vocabulary A",
+"version": 1,
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/cover.jpg",
+"courses": [
+{
+"title": "Reading for Vocabulary A · Lesson 01 Key Vocabulary: We Eat Flowers!",
+"book": "Reading for Vocabulary A",
+"lesson": 1,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-01.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-01.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_01.jpg",
+"sentences": [
+{
+"s": 20.95,
+"e": 23.98,
+"en": "vegetable",
+"zh": "蔬菜"
+},
+{
+"s": 24.9,
+"e": 27.57,
+"en": "Vegetables are good for your health.",
+"zh": "蔬菜对你的健康有益。"
+},
+{
+"s": 29.67,
+"e": 32.6,
+"en": "flower",
+"zh": "花；花朵"
+},
+{
+"s": 33.6,
+"e": 35.87,
+"en": "Flowers are very beautiful.",
+"zh": "花非常美丽。"
+},
+{
+"s": 37.93,
+"e": 40.53,
+"en": "leaf",
+"zh": "叶子"
+},
+{
+"s": 41.55,
+"e": 44.41,
+"en": "Tree leaves change color in the fall.",
+"zh": "树叶在秋天会变色。"
+},
+{
+"s": 46.5,
+"e": 48.96,
+"en": "root",
+"zh": "根"
+},
+{
+"s": 49.87,
+"e": 52.18,
+"en": "The plant has short roots.",
+"zh": "这棵植物的根很短。"
+},
+{
+"s": 54.18,
+"e": 56.97,
+"en": "stem",
+"zh": "茎"
+},
+{
+"s": 57.93,
+"e": 60.3,
+"en": "Tall plants have long stems.",
+"zh": "高大的植物有长长的茎。"
+},
+{
+"s": 62.28,
+"e": 64.92,
+"en": "seed",
+"zh": "种子"
+},
+{
+"s": 65.86,
+"e": 68.65,
+"en": "These seeds will grow into flowers.",
+"zh": "这些种子会长成花。"
+},
+{
+"s": 70.63,
+"e": 73.14,
+"en": "carrot",
+"zh": "胡萝卜"
+},
+{
+"s": 74.01,
+"e": 75.87,
+"en": "Rabbits like carrots.",
+"zh": "兔子喜欢胡萝卜。"
+},
+{
+"s": 77.84,
+"e": 79.96,
+"en": "eat",
+"zh": "吃"
+},
+{
+"s": 80.85,
+"e": 83.11,
+"en": "The boy is eating a hamburger.",
+"zh": "男孩正在吃汉堡包。"
+},
+{
+"s": 85.25,
+"e": 88.35,
+"en": "potato",
+"zh": "土豆"
+},
+{
+"s": 89.33,
+"e": 91.86,
+"en": "I cooked potatoes with my mother.",
+"zh": "我和妈妈一起煮了土豆。"
+},
+{
+"s": 93.95,
+"e": 96.68,
+"en": "lettuce",
+"zh": "生菜"
+},
+{
+"s": 97.64,
+"e": 100.56,
+"en": "My father grows lettuce in the garden.",
+"zh": "我爸爸在菜园里种生菜。"
+},
+{
+"s": 102.65,
+"e": 105.16,
+"en": "pea",
+"zh": "豌豆"
+},
+{
+"s": 106.16,
+"e": 109.0,
+"en": "All the peas in a pod look the same.",
+"zh": "豆荚里的豌豆看起来都一样。"
+},
+{
+"s": 111.03,
+"e": 113.9,
+"en": "smell",
+"zh": "闻；有气味"
+},
+{
+"s": 114.85,
+"e": 117.01,
+"en": "This flower smells nice.",
+"zh": "这朵花闻起来很香。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 01 Reading: We Eat Flowers!",
+"book": "Reading for Vocabulary A",
+"lesson": 1,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-02.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-02.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_01.jpg",
+"sentences": [
+{
+"s": 7.44,
+"e": 13.83,
+"en": "We Eat Flowers!",
+"zh": "我们吃花！"
+},
+{
+"s": 15.88,
+"e": 17.67,
+"en": "Do you like to eat plants?",
+"zh": "你喜欢吃植物吗？"
+},
+{
+"s": 18.23,
+"e": 20.92,
+"en": "The plant parts we eat are vegetables.",
+"zh": "我们吃的植物部分叫蔬菜。"
+},
+{
+"s": 21.54,
+"e": 23.72,
+"en": "Plants have many different parts.",
+"zh": "植物有许多不同的部分。"
+},
+{
+"s": 23.99,
+"e": 26.59,
+"en": "We use all these parts for food.",
+"zh": "我们把所有这些部分当食物吃。"
+},
+{
+"s": 27.42,
+"e": 29.2,
+"en": "Do you like to eat carrots?",
+"zh": "你喜欢吃胡萝卜吗？"
+},
+{
+"s": 29.63,
+"e": 31.05,
+"en": "Carrots are vegetables.",
+"zh": "胡萝卜是蔬菜。"
+},
+{
+"s": 31.46,
+"e": 33.32,
+"en": "They come from carrot plants.",
+"zh": "它们来自胡萝卜植株。"
+},
+{
+"s": 34.04,
+"e": 36.48,
+"en": "The part we eat is the root.",
+"zh": "我们吃的部分是根。"
+},
+{
+"s": 36.86,
+"e": 38.83,
+"en": "Roots grow down in the dirt.",
+"zh": "根向下长在泥土里。"
+},
+{
+"s": 39.64,
+"e": 42.04,
+"en": "Many people like to eat potatoes.",
+"zh": "许多人喜欢吃土豆。"
+},
+{
+"s": 42.38,
+"e": 44.9,
+"en": "They are a very tasty vegetable.",
+"zh": "它们是非常好吃的蔬菜。"
+},
+{
+"s": 45.52,
+"e": 47.83,
+"en": "Potatoes are stems that we eat.",
+"zh": "土豆是我们吃的茎。"
+},
+{
+"s": 48.49,
+"e": 50.59,
+"en": "Stems help hold a plant up.",
+"zh": "茎帮助植物立起来。"
+},
+{
+"s": 51.46,
+"e": 53.78,
+"en": "We eat the leaves of some plants.",
+"zh": "我们吃某些植物的叶子。"
+},
+{
+"s": 54.43,
+"e": 56.33,
+"en": "Leaves are flat and green.",
+"zh": "叶子是扁平的，而且是绿色的。"
+},
+{
+"s": 57.05,
+"e": 58.77,
+"en": "Do you like to eat lettuce?",
+"zh": "你喜欢吃生菜吗？"
+},
+{
+"s": 59.37,
+"e": 62.09,
+"en": "Lettuce is the leaf of a lettuce plant.",
+"zh": "生菜是生菜植株的叶子。"
+},
+{
+"s": 62.86,
+"e": 64.63,
+"en": "Peas are vegetables too.",
+"zh": "豌豆也是蔬菜。"
+},
+{
+"s": 65.05,
+"e": 67.49,
+"en": "They are the seeds of the pea plant.",
+"zh": "它们是豌豆植株的种子。"
+},
+{
+"s": 68.21,
+"e": 71.04,
+"en": "We do not eat all of the pea plant.",
+"zh": "我们并不吃豌豆植株的全部。"
+},
+{
+"s": 71.4,
+"e": 72.84,
+"en": "We eat the seeds.",
+"zh": "我们吃的是种子。"
+},
+{
+"s": 73.29,
+"e": 75.37,
+"en": "Seeds grow into plants.",
+"zh": "种子会长成植物。"
+},
+{
+"s": 76.13,
+"e": 78.11,
+"en": "Do you like to look at flowers?",
+"zh": "你喜欢看花吗？"
+},
+{
+"s": 78.54,
+"e": 80.46,
+"en": "All flowers make seeds.",
+"zh": "所有的花都会结籽。"
+},
+{
+"s": 80.92,
+"e": 83.63,
+"en": "Flowers are pretty and smell nice.",
+"zh": "花很漂亮，闻起来也香。"
+},
+{
+"s": 84.08,
+"e": 86.31,
+"en": "Some flowers taste good too.",
+"zh": "有些花味道也不错。"
+},
+{
+"s": 86.98,
+"e": 89.81,
+"en": "The top parts of broccoli are flowers.",
+"zh": "西兰花上面的部分是花。"
+},
+{
+"s": 90.34,
+"e": 92.74,
+"en": "That means we eat flowers.",
+"zh": "这就是说，我们在吃花。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 02 Key Vocabulary: Not Just for Food",
+"book": "Reading for Vocabulary A",
+"lesson": 2,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-03.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-03.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_02.jpg",
+"sentences": [
+{
+"s": 10.51,
+"e": 13.38,
+"en": "toothpaste",
+"zh": "牙膏"
+},
+{
+"s": 14.32,
+"e": 16.94,
+"en": "Some toothpastes taste good.",
+"zh": "有些牙膏味道不错。"
+},
+{
+"s": 18.93,
+"e": 21.33,
+"en": "lemon",
+"zh": "柠檬"
+},
+{
+"s": 22.26,
+"e": 25.18,
+"en": "Lemons are used to make drinks and jams.",
+"zh": "柠檬用来做饮料和果酱。"
+},
+{
+"s": 27.23,
+"e": 30.0,
+"en": "perfume",
+"zh": "香水"
+},
+{
+"s": 30.96,
+"e": 33.29,
+"en": "She puts on perfume to smell good.",
+"zh": "她喷香水让自己闻起来香。"
+},
+{
+"s": 35.37,
+"e": 37.75,
+"en": "oil",
+"zh": "油"
+},
+{
+"s": 38.75,
+"e": 40.79,
+"en": "Let's cook the fish in oil.",
+"zh": "我们用油煎鱼吧。"
+},
+{
+"s": 42.77,
+"e": 45.24,
+"en": "rope",
+"zh": "绳子"
+},
+{
+"s": 46.15,
+"e": 48.48,
+"en": "We climbed a rope in gym class.",
+"zh": "体育课上我们爬了绳子。"
+},
+{
+"s": 50.43,
+"e": 52.67,
+"en": "soap",
+"zh": "肥皂"
+},
+{
+"s": 53.74,
+"e": 55.66,
+"en": "Wash your hands with soap.",
+"zh": "用肥皂洗手。"
+},
+{
+"s": 57.67,
+"e": 60.18,
+"en": "food",
+"zh": "食物"
+},
+{
+"s": 61.14,
+"e": 63.89,
+"en": "You will get fat if you eat too much food.",
+"zh": "吃太多食物会发胖。"
+},
+{
+"s": 65.9,
+"e": 68.16,
+"en": "mint",
+"zh": "薄荷"
+},
+{
+"s": 69.34,
+"e": 71.56,
+"en": "I like the smell of mint leaves.",
+"zh": "我喜欢薄荷叶的气味。"
+},
+{
+"s": 73.53,
+"e": 76.57,
+"en": "lemonade",
+"zh": "柠檬水"
+},
+{
+"s": 77.67,
+"e": 80.0,
+"en": "I like to drink lemonade in summer.",
+"zh": "夏天我喜欢喝柠檬水。"
+},
+{
+"s": 82.06,
+"e": 84.61,
+"en": "corn",
+"zh": "玉米"
+},
+{
+"s": 85.58,
+"e": 88.39,
+"en": "My grandfather gave corn to the chickens.",
+"zh": "我爷爷把玉米喂给鸡吃。"
+},
+{
+"s": 90.45,
+"e": 93.28,
+"en": "jump rope",
+"zh": "跳绳"
+},
+{
+"s": 94.17,
+"e": 96.4,
+"en": "My sister likes to play jump rope.",
+"zh": "我妹妹喜欢跳绳。"
+},
+{
+"s": 98.39,
+"e": 101.54,
+"en": "tug of war",
+"zh": "拔河"
+},
+{
+"s": 102.52,
+"e": 104.71,
+"en": "The children are playing tug of war.",
+"zh": "孩子们在玩拔河。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 02 Reading: Not Just for Food",
+"book": "Reading for Vocabulary A",
+"lesson": 2,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-04.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-04.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_02.jpg",
+"sentences": [
+{
+"s": 7.52,
+"e": 13.83,
+"en": "Not Just for Food.",
+"zh": "不只是食物。"
+},
+{
+"s": 15.81,
+"e": 17.69,
+"en": "Plants are not just for food.",
+"zh": "植物不只是用来吃的。"
+},
+{
+"s": 18.0,
+"e": 20.11,
+"en": "We use plants to make things too.",
+"zh": "我们也用植物做东西。"
+},
+{
+"s": 20.66,
+"e": 22.29,
+"en": "Do you like the taste of mint?",
+"zh": "你喜欢薄荷的味道吗？"
+},
+{
+"s": 22.72,
+"e": 25.44,
+"en": "Some toothpastes taste like mint.",
+"zh": "有些牙膏尝起来像薄荷。"
+},
+{
+"s": 25.79,
+"e": 27.92,
+"en": "We use mint leaves for toothpaste.",
+"zh": "我们用薄荷叶做牙膏。"
+},
+{
+"s": 28.73,
+"e": 31.16,
+"en": "Lemons are not just for lemonade.",
+"zh": "柠檬不只是用来做柠檬水的。"
+},
+{
+"s": 31.47,
+"e": 33.05,
+"en": "We use them to make soap.",
+"zh": "我们用它们做肥皂。"
+},
+{
+"s": 33.59,
+"e": 35.7,
+"en": "Lemons make soap smell good.",
+"zh": "柠檬让肥皂闻起来香。"
+},
+{
+"s": 36.28,
+"e": 38.44,
+"en": "People like the smell of lemons.",
+"zh": "人们喜欢柠檬的气味。"
+},
+{
+"s": 39.19,
+"e": 41.38,
+"en": "We use seeds to grow new plants.",
+"zh": "我们用种子种出新的植物。"
+},
+{
+"s": 41.86,
+"e": 44.45,
+"en": "Seeds can be used to make oil too.",
+"zh": "种子也可以用来榨油。"
+},
+{
+"s": 45.02,
+"e": 46.97,
+"en": "Oil is used to cook food.",
+"zh": "油用来烹饪食物。"
+},
+{
+"s": 47.69,
+"e": 50.14,
+"en": "Corn oil is made from corn seeds.",
+"zh": "玉米油是用玉米种子做的。"
+},
+{
+"s": 50.94,
+"e": 52.92,
+"en": "Do you like to smell flowers?",
+"zh": "你喜欢闻花吗？"
+},
+{
+"s": 53.47,
+"e": 55.68,
+"en": "Some flowers smell very nice.",
+"zh": "有些花闻起来非常香。"
+},
+{
+"s": 56.39,
+"e": 58.68,
+"en": "We use flowers to make perfume.",
+"zh": "我们用花做香水。"
+},
+{
+"s": 59.33,
+"e": 61.66,
+"en": "Girls like to smell like flowers.",
+"zh": "女孩子喜欢身上有花的香味。"
+},
+{
+"s": 62.5,
+"e": 64.9,
+"en": "People use ropes for many things.",
+"zh": "人们用绳子做很多事。"
+},
+{
+"s": 65.54,
+"e": 67.37,
+"en": "They can be used for games.",
+"zh": "它们可以用来玩游戏。"
+},
+{
+"s": 67.88,
+"e": 69.39,
+"en": "Kids like to jump rope.",
+"zh": "孩子们喜欢跳绳。"
+},
+{
+"s": 69.91,
+"e": 72.18,
+"en": "You need a rope to play tug of war.",
+"zh": "拔河需要一根绳子。"
+},
+{
+"s": 72.68,
+"e": 74.99,
+"en": "We use plant stems to make ropes.",
+"zh": "我们用植物的茎做绳子。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 03 Key Vocabulary: Keeping Warm",
+"book": "Reading for Vocabulary A",
+"lesson": 3,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-05.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-05.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_03.jpg",
+"sentences": [
+{
+"s": 10.55,
+"e": 13.32,
+"en": "jacket",
+"zh": "夹克；短外套"
+},
+{
+"s": 14.27,
+"e": 16.47,
+"en": "Tom wears a gray jacket.",
+"zh": "汤姆穿着一件灰色夹克。"
+},
+{
+"s": 18.53,
+"e": 21.32,
+"en": "glove",
+"zh": "手套"
+},
+{
+"s": 22.37,
+"e": 24.72,
+"en": "I need a pair of new gloves.",
+"zh": "我需要一双新手套。"
+},
+{
+"s": 26.69,
+"e": 29.28,
+"en": "cuddle",
+"zh": "依偎；搂抱"
+},
+{
+"s": 30.23,
+"e": 32.91,
+"en": "The two monkeys cuddled with each other.",
+"zh": "两只猴子互相依偎着。"
+},
+{
+"s": 34.84,
+"e": 37.05,
+"en": "thick",
+"zh": "厚的"
+},
+{
+"s": 38.03,
+"e": 40.64,
+"en": "My father is reading a thick book.",
+"zh": "我爸爸在读一本厚书。"
+},
+{
+"s": 42.63,
+"e": 45.16,
+"en": "fur",
+"zh": "毛皮；软毛"
+},
+{
+"s": 46.1,
+"e": 48.73,
+"en": "The bear's fur is very soft.",
+"zh": "这只熊的毛非常柔软。"
+},
+{
+"s": 50.8,
+"e": 53.69,
+"en": "scarf",
+"zh": "围巾"
+},
+{
+"s": 54.71,
+"e": 56.71,
+"en": "She has a colorful scarf.",
+"zh": "她有一条彩色的围巾。"
+},
+{
+"s": 58.93,
+"e": 61.82,
+"en": "polar bear",
+"zh": "北极熊"
+},
+{
+"s": 62.86,
+"e": 65.09,
+"en": "Polar bears have white fur.",
+"zh": "北极熊有白色的毛。"
+},
+{
+"s": 67.2,
+"e": 69.74,
+"en": "cold",
+"zh": "寒冷的"
+},
+{
+"s": 70.74,
+"e": 72.51,
+"en": "It is cold in winter.",
+"zh": "冬天很冷。"
+},
+{
+"s": 74.53,
+"e": 77.2,
+"en": "warm",
+"zh": "温暖的"
+},
+{
+"s": 78.14,
+"e": 80.19,
+"en": "The living room is warm.",
+"zh": "客厅里很温暖。"
+},
+{
+"s": 82.17,
+"e": 84.49,
+"en": "hat",
+"zh": "帽子"
+},
+{
+"s": 85.42,
+"e": 87.55,
+"en": "Jane forgot to wear her hat.",
+"zh": "简忘了戴帽子。"
+},
+{
+"s": 89.68,
+"e": 92.22,
+"en": "fat",
+"zh": "脂肪"
+},
+{
+"s": 93.23,
+"e": 96.1,
+"en": "Tina has a lot of fat on her body.",
+"zh": "蒂娜身上有很多脂肪。"
+},
+{
+"s": 98.26,
+"e": 100.83,
+"en": "fish",
+"zh": "鱼"
+},
+{
+"s": 101.82,
+"e": 103.74,
+"en": "I caught a fish yesterday.",
+"zh": "我昨天抓到一条鱼。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 03 Reading: Keeping Warm",
+"book": "Reading for Vocabulary A",
+"lesson": 3,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-06.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-06.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_03.jpg",
+"sentences": [
+{
+"s": 7.4,
+"e": 13.83,
+"en": "Keeping Warm.",
+"zh": "保持温暖。"
+},
+{
+"s": 15.78,
+"e": 18.99,
+"en": "Polar bears live in a very cold place.",
+"zh": "北极熊生活在非常寒冷的地方。"
+},
+{
+"s": 19.39,
+"e": 21.74,
+"en": "There is a lot of ice and snow.",
+"zh": "那里有很多冰雪。"
+},
+{
+"s": 22.34,
+"e": 23.73,
+"en": "What keeps them warm?",
+"zh": "是什么让它们保暖呢？"
+},
+{
+"s": 24.32,
+"e": 25.88,
+"en": "They don't wear jackets.",
+"zh": "它们不穿夹克。"
+},
+{
+"s": 26.22,
+"e": 27.83,
+"en": "They don't wear gloves.",
+"zh": "它们不戴手套。"
+},
+{
+"s": 28.49,
+"e": 29.99,
+"en": "Fur keeps them warm.",
+"zh": "毛皮让它们保暖。"
+},
+{
+"s": 30.8,
+"e": 32.74,
+"en": "Polar bears have white fur.",
+"zh": "北极熊有白色的毛。"
+},
+{
+"s": 33.09,
+"e": 34.78,
+"en": "Their fur is very thick.",
+"zh": "它们的毛非常厚。"
+},
+{
+"s": 35.67,
+"e": 37.33,
+"en": "What else keeps them warm?",
+"zh": "还有什么让它们保暖？"
+},
+{
+"s": 38.02,
+"e": 39.29,
+"en": "Do they wear hats?",
+"zh": "它们戴帽子吗？"
+},
+{
+"s": 39.72,
+"e": 41.23,
+"en": "Do they wear scarves?",
+"zh": "它们戴围巾吗？"
+},
+{
+"s": 41.63,
+"e": 42.9,
+"en": "No they don't.",
+"zh": "不，它们不戴。"
+},
+{
+"s": 43.55,
+"e": 47.05,
+"en": "But they do have a lot of fat.",
+"zh": "但它们确实有很多脂肪。"
+},
+{
+"s": 47.11,
+"e": 48.29,
+"en": "Fat keeps them warm.",
+"zh": "脂肪让它们保暖。"
+},
+{
+"s": 48.96,
+"e": 51.77,
+"en": "Fur and fat keep polar bears warm.",
+"zh": "毛皮和脂肪让北极熊保暖。"
+},
+{
+"s": 52.52,
+"e": 55.08,
+"en": "Polar bears stay warm in the snow.",
+"zh": "北极熊在雪里很暖和。"
+},
+{
+"s": 55.7,
+"e": 57.78,
+"en": "They stay warm on the ice.",
+"zh": "它们在冰上也很暖和。"
+},
+{
+"s": 58.36,
+"e": 61.37,
+"en": "Polar bears stay warm in cold water too.",
+"zh": "北极熊在冷水里也能保暖。"
+},
+{
+"s": 62.11,
+"e": 63.9,
+"en": "They swim very well.",
+"zh": "它们游泳游得很好。"
+},
+{
+"s": 64.52,
+"e": 66.82,
+"en": "Polar bears like to eat fish.",
+"zh": "北极熊喜欢吃鱼。"
+},
+{
+"s": 67.34,
+"e": 69.88,
+"en": "They swim and find fish to eat.",
+"zh": "它们游水找鱼吃。"
+},
+{
+"s": 70.71,
+"e": 72.38,
+"en": "What else keeps them warm?",
+"zh": "还有什么让它们保暖？"
+},
+{
+"s": 73.06,
+"e": 74.81,
+"en": "Cuddling keeps them warm.",
+"zh": "互相依偎让它们保暖。"
+},
+{
+"s": 75.17,
+"e": 77.19,
+"en": "Polar bears like to cuddle.",
+"zh": "北极熊喜欢依偎在一起。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 04 Key Vocabulary: Animals Help People",
+"book": "Reading for Vocabulary A",
+"lesson": 4,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-07.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-07.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_04.jpg",
+"sentences": [
+{
+"s": 10.53,
+"e": 13.21,
+"en": "doorbell",
+"zh": "门铃"
+},
+{
+"s": 14.27,
+"e": 17.02,
+"en": "I rang the doorbell at Carol's house.",
+"zh": "我在卡罗尔家门口按了门铃。"
+},
+{
+"s": 19.03,
+"e": 22.07,
+"en": "telephone",
+"zh": "电话"
+},
+{
+"s": 23.27,
+"e": 25.74,
+"en": "I talked to Roy on the telephone.",
+"zh": "我在电话里和罗伊说话。"
+},
+{
+"s": 27.77,
+"e": 31.24,
+"en": "alarm clock",
+"zh": "闹钟"
+},
+{
+"s": 32.21,
+"e": 35.0,
+"en": "I set the alarm clock for 6 o'clock.",
+"zh": "我把闹钟定在六点。"
+},
+{
+"s": 37.19,
+"e": 40.06,
+"en": "lonely",
+"zh": "孤独的"
+},
+{
+"s": 41.16,
+"e": 44.23,
+"en": "I feel lonely because I have no friends.",
+"zh": "我没有朋友，所以感到孤独。"
+},
+{
+"s": 46.4,
+"e": 49.24,
+"en": "wild",
+"zh": "野外的；荒野"
+},
+{
+"s": 50.3,
+"e": 52.59,
+"en": "I saw no people in the wild.",
+"zh": "我在野外没看到人。"
+},
+{
+"s": 54.84,
+"e": 57.54,
+"en": "helpful",
+"zh": "有帮助的"
+},
+{
+"s": 58.47,
+"e": 61.51,
+"en": "The dog is very helpful to the blind person.",
+"zh": "这只狗对盲人很有帮助。"
+},
+{
+"s": 63.59,
+"e": 65.77,
+"en": "pet",
+"zh": "宠物"
+},
+{
+"s": 66.84,
+"e": 68.78,
+"en": "Do you have any pets?",
+"zh": "你有宠物吗？"
+},
+{
+"s": 70.86,
+"e": 73.19,
+"en": "fun",
+"zh": "乐趣"
+},
+{
+"s": 74.13,
+"e": 76.4,
+"en": "The boy is having a fun time.",
+"zh": "男孩玩得很开心。"
+},
+{
+"s": 78.46,
+"e": 81.21,
+"en": "blind",
+"zh": "失明的"
+},
+{
+"s": 82.18,
+"e": 84.19,
+"en": "He is blind in one eye.",
+"zh": "他一只眼睛失明了。"
+},
+{
+"s": 86.22,
+"e": 88.98,
+"en": "cross",
+"zh": "穿过；横过"
+},
+{
+"s": 89.98,
+"e": 92.12,
+"en": "Be careful when you cross the street.",
+"zh": "过马路时要小心。"
+},
+{
+"s": 94.36,
+"e": 96.87,
+"en": "listen",
+"zh": "听"
+},
+{
+"s": 97.9,
+"e": 100.11,
+"en": "I like to listen to music.",
+"zh": "我喜欢听音乐。"
+},
+{
+"s": 102.1,
+"e": 104.37,
+"en": "wait",
+"zh": "等待"
+},
+{
+"s": 105.46,
+"e": 107.74,
+"en": "The boys are waiting for the bus.",
+"zh": "男孩们在等公交车。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 04 Reading: Animals Help People",
+"book": "Reading for Vocabulary A",
+"lesson": 4,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-08.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-08.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_04.jpg",
+"sentences": [
+{
+"s": 7.48,
+"e": 13.83,
+"en": "Animals Help People.",
+"zh": "动物帮助人类。"
+},
+{
+"s": 15.79,
+"e": 18.32,
+"en": "Many animals live in the wild.",
+"zh": "许多动物生活在野外。"
+},
+{
+"s": 18.66,
+"e": 20.3,
+"en": "But some live with people.",
+"zh": "但有些和人一起生活。"
+},
+{
+"s": 21.01,
+"e": 22.94,
+"en": "These animals are pets.",
+"zh": "这些动物是宠物。"
+},
+{
+"s": 23.5,
+"e": 25.06,
+"en": "Having a pet is great.",
+"zh": "养宠物很棒。"
+},
+{
+"s": 25.58,
+"e": 26.98,
+"en": "They are fun to play with.",
+"zh": "和它们一起玩很有趣。"
+},
+{
+"s": 27.46,
+"e": 29.56,
+"en": "Pets help us not to be lonely.",
+"zh": "宠物让我们不觉得孤独。"
+},
+{
+"s": 30.25,
+"e": 32.47,
+"en": "Pets can be very important too.",
+"zh": "宠物也可以非常重要。"
+},
+{
+"s": 33.37,
+"e": 35.54,
+"en": "Some people need their pet to help them.",
+"zh": "有些人需要宠物来帮忙。"
+},
+{
+"s": 35.96,
+"e": 38.54,
+"en": "Many blind people have dogs for pets.",
+"zh": "许多盲人养狗当宠物。"
+},
+{
+"s": 39.14,
+"e": 40.65,
+"en": "Dogs help them walk.",
+"zh": "狗帮助他们走路。"
+},
+{
+"s": 41.59,
+"e": 43.87,
+"en": "They help blind people cross the street.",
+"zh": "它们帮助盲人过马路。"
+},
+{
+"s": 44.51,
+"e": 47.45,
+"en": "Without a dog a blind person might fall.",
+"zh": "没有狗，盲人可能会摔倒。"
+},
+{
+"s": 48.17,
+"e": 50.81,
+"en": "Dogs help blind people get home safely.",
+"zh": "狗帮助盲人安全回家。"
+},
+{
+"s": 51.42,
+"e": 54.92,
+"en": "Without a dog a blind person might get lost.",
+"zh": "没有狗，盲人可能会迷路。"
+},
+{
+"s": 55.81,
+"e": 57.88,
+"en": "Many deaf people have dogs too.",
+"zh": "许多聋人也养狗。"
+},
+{
+"s": 58.43,
+"e": 60.32,
+"en": "Dogs help them hear things.",
+"zh": "狗帮助他们听到声音。"
+},
+{
+"s": 60.91,
+"e": 62.57,
+"en": "They listen for the doorbell.",
+"zh": "它们留心听门铃声。"
+},
+{
+"s": 63.06,
+"e": 64.99,
+"en": "They wait for the telephone to ring.",
+"zh": "它们等着电话铃响。"
+},
+{
+"s": 65.51,
+"e": 67.36,
+"en": "They touch you if they hear something.",
+"zh": "听到动静，它们就会碰碰你。"
+},
+{
+"s": 68.09,
+"e": 70.19,
+"en": "Dogs can also be alarm clocks.",
+"zh": "狗也可以当闹钟。"
+},
+{
+"s": 70.73,
+"e": 72.87,
+"en": "Look at how helpful they can be.",
+"zh": "看看它们能帮上多大的忙。"
+},
+{
+"s": 73.52,
+"e": 75.05,
+"en": "Do you have a pet at home?",
+"zh": "你家里有宠物吗？"
+},
+{
+"s": 75.56,
+"e": 76.84,
+"en": "Is it helpful too?",
+"zh": "它也有帮助吗？"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 05 Key Vocabulary: Your Senses",
+"book": "Reading for Vocabulary A",
+"lesson": 5,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-09.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-09.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_05.jpg",
+"sentences": [
+{
+"s": 10.67,
+"e": 13.54,
+"en": "glasses",
+"zh": "眼镜"
+},
+{
+"s": 14.51,
+"e": 17.34,
+"en": "I wear glasses when I read books.",
+"zh": "我看书时戴眼镜。"
+},
+{
+"s": 19.39,
+"e": 21.93,
+"en": "sweet",
+"zh": "甜的"
+},
+{
+"s": 22.92,
+"e": 25.27,
+"en": "This ice cream is so sweet.",
+"zh": "这个冰淇淋太甜了。"
+},
+{
+"s": 27.24,
+"e": 29.83,
+"en": "feather",
+"zh": "羽毛"
+},
+{
+"s": 30.81,
+"e": 33.26,
+"en": "The birds have beautiful feathers.",
+"zh": "鸟儿有美丽的羽毛。"
+},
+{
+"s": 35.26,
+"e": 38.17,
+"en": "sour",
+"zh": "酸的"
+},
+{
+"s": 39.16,
+"e": 41.87,
+"en": "These grapes taste sweet and sour.",
+"zh": "这些葡萄又甜又酸。"
+},
+{
+"s": 43.98,
+"e": 46.47,
+"en": "safe",
+"zh": "安全的"
+},
+{
+"s": 47.44,
+"e": 49.67,
+"en": "It's safe to be with your parents.",
+"zh": "和爸爸妈妈在一起很安全。"
+},
+{
+"s": 51.71,
+"e": 54.29,
+"en": "rock",
+"zh": "岩石"
+},
+{
+"s": 55.24,
+"e": 57.53,
+"en": "He threw the rock into the water.",
+"zh": "他把石头扔进水里。"
+},
+{
+"s": 59.66,
+"e": 62.3,
+"en": "eye",
+"zh": "眼睛"
+},
+{
+"s": 63.32,
+"e": 65.09,
+"en": "My eyes are brown.",
+"zh": "我的眼睛是棕色的。"
+},
+{
+"s": 67.17,
+"e": 69.75,
+"en": "ear",
+"zh": "耳朵"
+},
+{
+"s": 70.73,
+"e": 72.49,
+"en": "He has big ears.",
+"zh": "他有一对大耳朵。"
+},
+{
+"s": 74.51,
+"e": 76.84,
+"en": "wet",
+"zh": "湿的"
+},
+{
+"s": 77.77,
+"e": 79.9,
+"en": "My dog is wet with rain.",
+"zh": "我的狗被雨淋湿了。"
+},
+{
+"s": 82.05,
+"e": 84.69,
+"en": "loud",
+"zh": "响亮的"
+},
+{
+"s": 85.69,
+"e": 87.67,
+"en": "Her voice is too loud.",
+"zh": "她的声音太响了。"
+},
+{
+"s": 89.76,
+"e": 92.37,
+"en": "taste",
+"zh": "尝；味道"
+},
+{
+"s": 93.31,
+"e": 95.25,
+"en": "This soup tastes sweet.",
+"zh": "这汤尝起来是甜的。"
+},
+{
+"s": 97.41,
+"e": 100.03,
+"en": "see",
+"zh": "看见"
+},
+{
+"s": 100.96,
+"e": 102.77,
+"en": "I can't see his face.",
+"zh": "我看不见他的脸。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 05 Reading: Your Senses",
+"book": "Reading for Vocabulary A",
+"lesson": 5,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-10.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-10.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_05.jpg",
+"sentences": [
+{
+"s": 7.6,
+"e": 13.83,
+"en": "Your Senses.",
+"zh": "你的感官。"
+},
+{
+"s": 15.86,
+"e": 18.59,
+"en": "We all have 5 different senses.",
+"zh": "我们都有五种不同的感觉。"
+},
+{
+"s": 18.85,
+"e": 23.77,
+"en": "They are seeing, hearing, smelling, feeling and taste.",
+"zh": "它们是视觉、听觉、嗅觉、触觉和味觉。"
+},
+{
+"s": 24.44,
+"e": 26.73,
+"en": "Our senses help keep us safe.",
+"zh": "感官帮助我们保持安全。"
+},
+{
+"s": 27.27,
+"e": 30.32,
+"en": "Different body parts are used for each sense.",
+"zh": "每种感觉用不同的身体部位。"
+},
+{
+"s": 31.11,
+"e": 32.75,
+"en": "We have two eyes.",
+"zh": "我们有两只眼睛。"
+},
+{
+"s": 33.01,
+"e": 35.19,
+"en": "We use our eyes to see.",
+"zh": "我们用眼睛看。"
+},
+{
+"s": 35.74,
+"e": 37.66,
+"en": "Some people can't see well.",
+"zh": "有些人看不清。"
+},
+{
+"s": 38.14,
+"e": 40.09,
+"en": "These people wear glasses.",
+"zh": "这些人戴眼镜。"
+},
+{
+"s": 40.85,
+"e": 42.49,
+"en": "We have two ears.",
+"zh": "我们有两只耳朵。"
+},
+{
+"s": 43.04,
+"e": 45.12,
+"en": "We use our ears to hear.",
+"zh": "我们用耳朵听。"
+},
+{
+"s": 45.82,
+"e": 47.79,
+"en": "Some things we hear are loud.",
+"zh": "我们听到的有些声音很响。"
+},
+{
+"s": 48.26,
+"e": 50.48,
+"en": "Some things we hear are quiet.",
+"zh": "我们听到的有些声音很轻。"
+},
+{
+"s": 51.25,
+"e": 52.53,
+"en": "We have a nose.",
+"zh": "我们有一个鼻子。"
+},
+{
+"s": 53.1,
+"e": 55.19,
+"en": "We use our nose to smell.",
+"zh": "我们用鼻子闻。"
+},
+{
+"s": 56.03,
+"e": 57.46,
+"en": "Flowers smell good.",
+"zh": "花香很好闻。"
+},
+{
+"s": 58.01,
+"e": 59.88,
+"en": "Wet dogs smell bad.",
+"zh": "湿的狗气味难闻。"
+},
+{
+"s": 60.69,
+"e": 61.74,
+"en": "We have a mouth.",
+"zh": "我们有一张嘴。"
+},
+{
+"s": 62.2,
+"e": 64.21,
+"en": "We use our mouth to taste.",
+"zh": "我们用嘴尝味道。"
+},
+{
+"s": 64.81,
+"e": 66.21,
+"en": "Candy tastes sweet.",
+"zh": "糖果尝起来是甜的。"
+},
+{
+"s": 66.88,
+"e": 68.66,
+"en": "Lemons taste sour.",
+"zh": "柠檬尝起来是酸的。"
+},
+{
+"s": 69.88,
+"e": 71.46,
+"en": "We have two hands.",
+"zh": "我们有两只手。"
+},
+{
+"s": 72.24,
+"e": 74.37,
+"en": "We use our hands to feel.",
+"zh": "我们用手触摸。"
+},
+{
+"s": 74.9,
+"e": 76.51,
+"en": "A rock feels hard.",
+"zh": "石头摸起来很硬。"
+},
+{
+"s": 77.07,
+"e": 78.97,
+"en": "A feather feels soft.",
+"zh": "羽毛摸起来很软。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 06 Key Vocabulary: All Grown Up",
+"book": "Reading for Vocabulary A",
+"lesson": 6,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-11.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-11.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_06.jpg",
+"sentences": [
+{
+"s": 12.36,
+"e": 13.04,
+"en": "toddler",
+"zh": "学步的幼儿"
+},
+{
+"s": 14.04,
+"e": 16.37,
+"en": "A toddler can walk without help.",
+"zh": "幼儿不用人扶就能走路。"
+},
+{
+"s": 18.32,
+"e": 20.78,
+"en": "baby",
+"zh": "婴儿"
+},
+{
+"s": 21.67,
+"e": 23.85,
+"en": "A baby can't walk or talk.",
+"zh": "婴儿不会走路也不会说话。"
+},
+{
+"s": 25.87,
+"e": 28.48,
+"en": "child",
+"zh": "孩子"
+},
+{
+"s": 29.46,
+"e": 31.86,
+"en": "I am the only child in my family.",
+"zh": "我是家里唯一的孩子。"
+},
+{
+"s": 33.8,
+"e": 36.14,
+"en": "teen",
+"zh": "青少年"
+},
+{
+"s": 37.11,
+"e": 39.23,
+"en": "The teens are friends with each other.",
+"zh": "这些青少年彼此是朋友。"
+},
+{
+"s": 41.14,
+"e": 43.69,
+"en": "adult",
+"zh": "成年人"
+},
+{
+"s": 44.59,
+"e": 46.75,
+"en": "My mom and dad are adults.",
+"zh": "我妈妈和爸爸是成年人。"
+},
+{
+"s": 48.67,
+"e": 51.14,
+"en": "grow",
+"zh": "生长"
+},
+{
+"s": 52.08,
+"e": 53.82,
+"en": "Everybody will grow old.",
+"zh": "每个人都会变老。"
+},
+{
+"s": 55.85,
+"e": 58.25,
+"en": "sleep",
+"zh": "睡觉"
+},
+{
+"s": 59.18,
+"e": 61.34,
+"en": "I sleep in the bed and dream.",
+"zh": "我睡在床上做梦。"
+},
+{
+"s": 63.27,
+"e": 65.86,
+"en": "born",
+"zh": "出生"
+},
+{
+"s": 66.81,
+"e": 69.22,
+"en": "My baby brother was born last month.",
+"zh": "我的小弟弟上个月出生了。"
+},
+{
+"s": 71.41,
+"e": 73.86,
+"en": "walk",
+"zh": "走路"
+},
+{
+"s": 74.78,
+"e": 76.62,
+"en": "I am walking on the ground.",
+"zh": "我正在地上走。"
+},
+{
+"s": 78.59,
+"e": 81.03,
+"en": "talk",
+"zh": "说话"
+},
+{
+"s": 82.02,
+"e": 83.81,
+"en": "They are talking in English.",
+"zh": "他们在用英语交谈。"
+},
+{
+"s": 85.77,
+"e": 88.32,
+"en": "draw",
+"zh": "画画"
+},
+{
+"s": 89.29,
+"e": 90.96,
+"en": "She is drawing a picture.",
+"zh": "她正在画画。"
+},
+{
+"s": 92.94,
+"e": 95.15,
+"en": "cute",
+"zh": "可爱的"
+},
+{
+"s": 96.11,
+"e": 97.95,
+"en": "My cat is very cute.",
+"zh": "我的猫非常可爱。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 06 Reading: All Grown Up",
+"book": "Reading for Vocabulary A",
+"lesson": 6,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-12.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-12.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_06.jpg",
+"sentences": [
+{
+"s": 7.52,
+"e": 13.83,
+"en": "All Grown Up.",
+"zh": "长大成人。"
+},
+{
+"s": 15.83,
+"e": 17.65,
+"en": "People grow and change.",
+"zh": "人会成长，也会变化。"
+},
+{
+"s": 17.93,
+"e": 20.12,
+"en": "We eat food we sleep.",
+"zh": "我们吃食物，我们睡觉。"
+},
+{
+"s": 20.38,
+"e": 21.5,
+"en": "We grow taller.",
+"zh": "我们长高了。"
+},
+{
+"s": 21.83,
+"e": 22.94,
+"en": "We get older.",
+"zh": "我们变老了。"
+},
+{
+"s": 23.79,
+"e": 25.7,
+"en": "First we are all babies.",
+"zh": "起初我们都是婴儿。"
+},
+{
+"s": 26.14,
+"e": 28.07,
+"en": "We are babies when we are born.",
+"zh": "我们出生时都是婴儿。"
+},
+{
+"s": 28.82,
+"e": 30.8,
+"en": "Babies can't walk or talk.",
+"zh": "婴儿不会走路也不会说话。"
+},
+{
+"s": 31.34,
+"e": 33.04,
+"en": "But they can eat and sleep.",
+"zh": "但他们能吃也能睡。"
+},
+{
+"s": 33.66,
+"e": 35.26,
+"en": "Babies are very cute.",
+"zh": "婴儿非常可爱。"
+},
+{
+"s": 36.04,
+"e": 37.89,
+"en": "Next we are toddlers.",
+"zh": "接着我们是幼儿。"
+},
+{
+"s": 38.52,
+"e": 40.57,
+"en": "Toddlers can walk and talk.",
+"zh": "幼儿会走路也会说话。"
+},
+{
+"s": 41.24,
+"e": 43.31,
+"en": "But toddlers don't go to school.",
+"zh": "但幼儿不上学。"
+},
+{
+"s": 44.01,
+"e": 45.53,
+"en": "They are still too young.",
+"zh": "他们还太小。"
+},
+{
+"s": 46.23,
+"e": 48.48,
+"en": "Toddlers play all day long.",
+"zh": "幼儿整天玩。"
+},
+{
+"s": 49.34,
+"e": 50.69,
+"en": "Then we are children.",
+"zh": "然后我们是孩子。"
+},
+{
+"s": 51.24,
+"e": 52.67,
+"en": "Children go to school.",
+"zh": "孩子去上学。"
+},
+{
+"s": 53.13,
+"e": 55.16,
+"en": "We learn many things as children.",
+"zh": "我们做孩子时学会很多东西。"
+},
+{
+"s": 55.59,
+"e": 57.33,
+"en": "We learn how to ride a bike.",
+"zh": "我们学骑自行车。"
+},
+{
+"s": 57.75,
+"e": 59.76,
+"en": "We learn how to draw and color.",
+"zh": "我们学画画和涂色。"
+},
+{
+"s": 60.55,
+"e": 62.38,
+"en": "Next we are teens.",
+"zh": "接着我们是青少年。"
+},
+{
+"s": 62.97,
+"e": 64.41,
+"en": "Teens can be tall.",
+"zh": "青少年个子会长得很高。"
+},
+{
+"s": 64.9,
+"e": 66.73,
+"en": "We are teens in high school.",
+"zh": "我们在高中时是青少年。"
+},
+{
+"s": 67.19,
+"e": 68.84,
+"en": "Then we become adults.",
+"zh": "然后我们成为成年人。"
+},
+{
+"s": 69.37,
+"e": 71.53,
+"en": "Your mom and dad are adults.",
+"zh": "你的妈妈和爸爸是成年人。"
+},
+{
+"s": 72.11,
+"e": 74.62,
+"en": "One day you will be an adult too.",
+"zh": "有一天你也会成为成年人。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 07 Key Vocabulary: How Old Is That Tree?",
+"book": "Reading for Vocabulary A",
+"lesson": 7,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-13.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-13.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_07.jpg",
+"sentences": [
+{
+"s": 10.6,
+"e": 12.99,
+"en": "wood",
+"zh": "木头"
+},
+{
+"s": 14.05,
+"e": 16.11,
+"en": "My desk is made of wood.",
+"zh": "我的书桌是木头做的。"
+},
+{
+"s": 18.12,
+"e": 20.66,
+"en": "trunk",
+"zh": "树干"
+},
+{
+"s": 21.62,
+"e": 23.96,
+"en": "The trunk of this tree is big.",
+"zh": "这棵树的树干很粗。"
+},
+{
+"s": 25.94,
+"e": 28.59,
+"en": "ring",
+"zh": "年轮；圈"
+},
+{
+"s": 29.57,
+"e": 32.06,
+"en": "Old trees have a lot of rings.",
+"zh": "老树有很多年轮。"
+},
+{
+"s": 34.09,
+"e": 36.94,
+"en": "huge",
+"zh": "巨大的"
+},
+{
+"s": 37.95,
+"e": 39.97,
+"en": "I saw a huge tree.",
+"zh": "我看到一棵巨大的树。"
+},
+{
+"s": 41.92,
+"e": 44.8,
+"en": "center",
+"zh": "中心"
+},
+{
+"s": 45.83,
+"e": 48.29,
+"en": "He was in the center of the room.",
+"zh": "他在房间的中央。"
+},
+{
+"s": 50.27,
+"e": 53.08,
+"en": "plenty",
+"zh": "大量；充足"
+},
+{
+"s": 54.01,
+"e": 56.87,
+"en": "I eat plenty of fruits and vegetables.",
+"zh": "我吃很多水果和蔬菜。"
+},
+{
+"s": 58.78,
+"e": 61.49,
+"en": "look at",
+"zh": "看"
+},
+{
+"s": 62.51,
+"e": 64.84,
+"en": "Look at the shoe under the bed.",
+"zh": "看床底下的那只鞋。"
+},
+{
+"s": 66.85,
+"e": 70.03,
+"en": "cut down",
+"zh": "砍倒"
+},
+{
+"s": 71.08,
+"e": 73.34,
+"en": "I cut down the huge tree.",
+"zh": "我砍倒了那棵大树。"
+},
+{
+"s": 75.34,
+"e": 78.16,
+"en": "circle",
+"zh": "圆圈"
+},
+{
+"s": 79.13,
+"e": 81.27,
+"en": "Draw a circle on the paper.",
+"zh": "在纸上画一个圆圈。"
+},
+{
+"s": 83.22,
+"e": 86.54,
+"en": "outside",
+"zh": "外面"
+},
+{
+"s": 87.62,
+"e": 90.47,
+"en": "We have a garden outside of the house.",
+"zh": "我们房子外面有个花园。"
+},
+{
+"s": 92.42,
+"e": 94.95,
+"en": "count",
+"zh": "数；计数"
+},
+{
+"s": 95.93,
+"e": 98.2,
+"en": "She counted all of the balls.",
+"zh": "她数了所有的球。"
+},
+{
+"s": 100.15,
+"e": 102.56,
+"en": "thin",
+"zh": "细的；薄的"
+},
+{
+"s": 103.59,
+"e": 106.05,
+"en": "The man on the left is thin.",
+"zh": "左边的那个人很瘦。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 07 Reading: How Old Is That Tree?",
+"book": "Reading for Vocabulary A",
+"lesson": 7,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-14.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-14.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_07.jpg",
+"sentences": [
+{
+"s": 7.56,
+"e": 13.83,
+"en": "How Old Is That Tree?",
+"zh": "那棵树多大了？"
+},
+{
+"s": 15.8,
+"e": 17.28,
+"en": "How old are you?",
+"zh": "你多大了？"
+},
+{
+"s": 17.8,
+"e": 20.45,
+"en": "It's easy to ask someone their age.",
+"zh": "问别人的年龄很容易。"
+},
+{
+"s": 20.82,
+"e": 22.74,
+"en": "But how do you ask a tree?",
+"zh": "可你怎么去问一棵树呢？"
+},
+{
+"s": 23.48,
+"e": 25.25,
+"en": "Trees don't talk like us.",
+"zh": "树不会像我们一样说话。"
+},
+{
+"s": 25.8,
+"e": 27.64,
+"en": "But that's not a problem.",
+"zh": "但那不是问题。"
+},
+{
+"s": 28.09,
+"e": 30.67,
+"en": "We can find out by looking at their trunk.",
+"zh": "我们可以看树干找出答案。"
+},
+{
+"s": 31.45,
+"e": 34.67,
+"en": "First find a tree that has been cut down.",
+"zh": "先找一棵被砍倒的树。"
+},
+{
+"s": 35.15,
+"e": 36.79,
+"en": "You will see some circles.",
+"zh": "你会看到一些圆圈。"
+},
+{
+"s": 37.39,
+"e": 39.77,
+"en": "The circle in the center is small.",
+"zh": "中间的圆圈很小。"
+},
+{
+"s": 40.3,
+"e": 43.68,
+"en": "They get bigger towards the outside of the tree.",
+"zh": "越往树的外面，圆圈越大。"
+},
+{
+"s": 44.37,
+"e": 46.42,
+"en": "These circles are called rings.",
+"zh": "这些圆圈叫作年轮。"
+},
+{
+"s": 47.2,
+"e": 50.29,
+"en": "Each ring is for one year of growing.",
+"zh": "每一圈代表一年的生长。"
+},
+{
+"s": 50.83,
+"e": 52.46,
+"en": "Count all of the rings.",
+"zh": "把所有的年轮数一数。"
+},
+{
+"s": 52.99,
+"e": 55.66,
+"en": "They tell us how old the tree is.",
+"zh": "它们会告诉我们这棵树有多老。"
+},
+{
+"s": 56.45,
+"e": 57.94,
+"en": "Some rings are wide.",
+"zh": "有些年轮很宽。"
+},
+{
+"s": 58.35,
+"e": 61.37,
+"en": "A wide ring is a good year for the tree.",
+"zh": "宽年轮对树来说是很好的一年。"
+},
+{
+"s": 61.94,
+"e": 65.96,
+"en": "It means the tree got plenty of rain and sun that year.",
+"zh": "这意味着那一年树得到了充足的雨水和阳光。"
+},
+{
+"s": 66.84,
+"e": 69.21,
+"en": "The wood in the trunk grew much bigger.",
+"zh": "树干里的木头长粗了很多。"
+},
+{
+"s": 69.88,
+"e": 71.31,
+"en": "Some rings are thin.",
+"zh": "有些年轮很窄。"
+},
+{
+"s": 71.92,
+"e": 75.57,
+"en": "The tree didn't get much rain or sun in those years.",
+"zh": "那些年树没有得到多少雨水和阳光。"
+},
+{
+"s": 76.42,
+"e": 79.6,
+"en": "Some trees are huge and have hundreds of rings.",
+"zh": "有些树很大，有几百圈年轮。"
+},
+{
+"s": 80.34,
+"e": 82.01,
+"en": "Guess how old they are.",
+"zh": "猜一猜它们有多老。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 08 Key Vocabulary: Save the Forests",
+"book": "Reading for Vocabulary A",
+"lesson": 8,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-15.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-15.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_08.jpg",
+"sentences": [
+{
+"s": 10.61,
+"e": 13.3,
+"en": "forest",
+"zh": "森林"
+},
+{
+"s": 14.28,
+"e": 17.15,
+"en": "A forest is a nice place for animals.",
+"zh": "森林是动物的好地方。"
+},
+{
+"s": 19.09,
+"e": 21.65,
+"en": "shelter",
+"zh": "庇护所；藏身处"
+},
+{
+"s": 22.62,
+"e": 25.61,
+"en": "Small animals find shelter in trees.",
+"zh": "小动物在树上找到藏身处。"
+},
+{
+"s": 27.56,
+"e": 30.05,
+"en": "climb",
+"zh": "爬"
+},
+{
+"s": 30.96,
+"e": 33.12,
+"en": "The boy climbs trees well.",
+"zh": "这个男孩很会爬树。"
+},
+{
+"s": 35.06,
+"e": 37.6,
+"en": "nest",
+"zh": "巢"
+},
+{
+"s": 38.55,
+"e": 41.15,
+"en": "The birds built their nest on the tree.",
+"zh": "鸟儿在树上筑了巢。"
+},
+{
+"s": 43.2,
+"e": 45.73,
+"en": "cave",
+"zh": "洞穴"
+},
+{
+"s": 46.72,
+"e": 49.07,
+"en": "The cave is the animal's home.",
+"zh": "洞穴是动物的家。"
+},
+{
+"s": 51.03,
+"e": 53.26,
+"en": "fruit",
+"zh": "水果"
+},
+{
+"s": 54.23,
+"e": 56.5,
+"en": "Bananas are tropical fruits.",
+"zh": "香蕉是热带水果。"
+},
+{
+"s": 58.47,
+"e": 60.95,
+"en": "bug",
+"zh": "虫子"
+},
+{
+"s": 61.91,
+"e": 63.84,
+"en": "This bug does not bite.",
+"zh": "这只虫子不咬人。"
+},
+{
+"s": 65.88,
+"e": 68.35,
+"en": "monkey",
+"zh": "猴子"
+},
+{
+"s": 69.38,
+"e": 71.49,
+"en": "Monkeys can climb trees.",
+"zh": "猴子会爬树。"
+},
+{
+"s": 73.49,
+"e": 76.04,
+"en": "house",
+"zh": "房子"
+},
+{
+"s": 77.03,
+"e": 78.97,
+"en": "He lives in a big house.",
+"zh": "他住在一所大房子里。"
+},
+{
+"s": 80.97,
+"e": 83.38,
+"en": "boat",
+"zh": "船"
+},
+{
+"s": 84.35,
+"e": 86.53,
+"en": "We cross the river by boat.",
+"zh": "我们坐船过河。"
+},
+{
+"s": 88.51,
+"e": 90.87,
+"en": "clean",
+"zh": "干净的；打扫"
+},
+{
+"s": 91.93,
+"e": 94.0,
+"en": "Always keep your room clean.",
+"zh": "要保持房间干净。"
+},
+{
+"s": 96.03,
+"e": 98.69,
+"en": "bird",
+"zh": "鸟"
+},
+{
+"s": 99.75,
+"e": 102.25,
+"en": "Some small birds eat bugs.",
+"zh": "有些小鸟吃虫子。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 08 Reading: Save the Forests",
+"book": "Reading for Vocabulary A",
+"lesson": 8,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-16.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-16.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_08.jpg",
+"sentences": [
+{
+"s": 7.56,
+"e": 13.83,
+"en": "Save the Forests.",
+"zh": "拯救森林。"
+},
+{
+"s": 15.81,
+"e": 17.7,
+"en": "A forest has many trees.",
+"zh": "森林里有很多树。"
+},
+{
+"s": 17.96,
+"e": 19.69,
+"en": "They all grow close together.",
+"zh": "它们都紧挨着生长在一起。"
+},
+{
+"s": 20.24,
+"e": 22.29,
+"en": "Many things live in a forest.",
+"zh": "森林里住着许多生物。"
+},
+{
+"s": 22.78,
+"e": 24.77,
+"en": "It is a good place for animals.",
+"zh": "这是动物的好地方。"
+},
+{
+"s": 25.3,
+"e": 27.12,
+"en": "There is plenty for them to eat.",
+"zh": "那里有充足的食物给它们吃。"
+},
+{
+"s": 27.82,
+"e": 29.3,
+"en": "Bugs eat the plants.",
+"zh": "虫子吃植物。"
+},
+{
+"s": 29.73,
+"e": 31.94,
+"en": "Monkeys eat fruit from the trees.",
+"zh": "猴子吃树上的果子。"
+},
+{
+"s": 32.62,
+"e": 35.53,
+"en": "Animals can find shelter in the forest too.",
+"zh": "动物也能在森林里找到栖身之处。"
+},
+{
+"s": 36.27,
+"e": 38.73,
+"en": "Birds build nests in the trees.",
+"zh": "鸟在树上筑巢。"
+},
+{
+"s": 39.41,
+"e": 41.79,
+"en": "Bears sleep inside the caves.",
+"zh": "熊睡在洞穴里。"
+},
+{
+"s": 42.93,
+"e": 45.04,
+"en": "But the forests are disappearing.",
+"zh": "但森林正在消失。"
+},
+{
+"s": 45.8,
+"e": 48.05,
+"en": "People cut down trees every day.",
+"zh": "人们每天都在砍树。"
+},
+{
+"s": 48.71,
+"e": 50.75,
+"en": "We use the trees to make things.",
+"zh": "我们用树木做东西。"
+},
+{
+"s": 51.46,
+"e": 53.58,
+"en": "Houses are made out of trees.",
+"zh": "房子是用树木做的。"
+},
+{
+"s": 54.18,
+"e": 56.81,
+"en": "We use trees to make boats too.",
+"zh": "我们也用树木做船。"
+},
+{
+"s": 57.44,
+"e": 59.55,
+"en": "Cutting down trees is a problem.",
+"zh": "砍树是个问题。"
+},
+{
+"s": 60.21,
+"e": 62.24,
+"en": "The animals have no place to live.",
+"zh": "动物们没有地方住了。"
+},
+{
+"s": 63.01,
+"e": 64.48,
+"en": "They need the forest.",
+"zh": "它们需要森林。"
+},
+{
+"s": 64.69,
+"e": 65.84,
+"en": "It's their home.",
+"zh": "那是它们的家。"
+},
+{
+"s": 67.03,
+"e": 68.98,
+"en": "Trees help us in many ways.",
+"zh": "树在很多方面帮助我们。"
+},
+{
+"s": 69.31,
+"e": 70.86,
+"en": "They keep our air clean.",
+"zh": "它们让我们的空气保持清洁。"
+},
+{
+"s": 71.31,
+"e": 73.23,
+"en": "Trees are fun to climb too.",
+"zh": "爬树也很有趣。"
+},
+{
+"s": 73.62,
+"e": 75.61,
+"en": "What would we do without trees?",
+"zh": "没有树我们会怎么样？"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 09 Key Vocabulary: The Seasons",
+"book": "Reading for Vocabulary A",
+"lesson": 9,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-17.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-17.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_09.jpg",
+"sentences": [
+{
+"s": 10.54,
+"e": 13.3,
+"en": "spring",
+"zh": "春天"
+},
+{
+"s": 14.32,
+"e": 16.94,
+"en": "Everything is new in the spring.",
+"zh": "春天万物都是新的。"
+},
+{
+"s": 18.93,
+"e": 21.76,
+"en": "summer",
+"zh": "夏天"
+},
+{
+"s": 22.76,
+"e": 25.36,
+"en": "It's fun to swim in the summer.",
+"zh": "夏天游泳很有趣。"
+},
+{
+"s": 27.37,
+"e": 29.92,
+"en": "fall",
+"zh": "秋天"
+},
+{
+"s": 30.93,
+"e": 33.9,
+"en": "The boy is walking through fall leaves.",
+"zh": "男孩走在秋天的落叶上。"
+},
+{
+"s": 35.9,
+"e": 38.57,
+"en": "winter",
+"zh": "冬天"
+},
+{
+"s": 39.56,
+"e": 42.39,
+"en": "You wear warm clothes in winter.",
+"zh": "冬天要穿暖和的衣服。"
+},
+{
+"s": 44.41,
+"e": 47.45,
+"en": "season",
+"zh": "季节"
+},
+{
+"s": 48.48,
+"e": 51.6,
+"en": "There are four different seasons in Korea.",
+"zh": "韩国有四个不同的季节。"
+},
+{
+"s": 53.58,
+"e": 56.08,
+"en": "fresh",
+"zh": "新鲜的"
+},
+{
+"s": 57.02,
+"e": 58.91,
+"en": "The vegetables are fresh.",
+"zh": "这些蔬菜很新鲜。"
+},
+{
+"s": 60.91,
+"e": 63.38,
+"en": "big",
+"zh": "大的"
+},
+{
+"s": 64.43,
+"e": 68.38,
+"en": "The small bird is looking at the big bird.",
+"zh": "小鸟在看大鸟。"
+},
+{
+"s": 70.39,
+"e": 72.86,
+"en": "hot",
+"zh": "热的"
+},
+{
+"s": 73.84,
+"e": 76.61,
+"en": "A fan cools you when it is hot.",
+"zh": "天热时电扇让你凉快。"
+},
+{
+"s": 78.62,
+"e": 81.22,
+"en": "fly",
+"zh": "飞；放（风筝）"
+},
+{
+"s": 82.23,
+"e": 84.77,
+"en": "The boy is flying a kite.",
+"zh": "男孩在放风筝。"
+},
+{
+"s": 86.8,
+"e": 89.54,
+"en": "rain",
+"zh": "下雨；雨"
+},
+{
+"s": 90.5,
+"e": 93.01,
+"en": "It is raining on the girl.",
+"zh": "雨落在女孩身上。"
+},
+{
+"s": 95.05,
+"e": 97.71,
+"en": "young",
+"zh": "年幼的"
+},
+{
+"s": 98.65,
+"e": 101.79,
+"en": "The young boy is next to his grandpa.",
+"zh": "小男孩在他爷爷旁边。"
+},
+{
+"s": 103.75,
+"e": 106.55,
+"en": "prepare",
+"zh": "准备"
+},
+{
+"s": 107.5,
+"e": 110.13,
+"en": "She will prepare a big meal.",
+"zh": "她要准备一顿大餐。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 09 Reading: The Seasons",
+"book": "Reading for Vocabulary A",
+"lesson": 9,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-18.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-18.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_09.jpg",
+"sentences": [
+{
+"s": 7.48,
+"e": 13.83,
+"en": "The Seasons.",
+"zh": "四季。"
+},
+{
+"s": 15.83,
+"e": 17.29,
+"en": "The weather changes.",
+"zh": "天气会变化。"
+},
+{
+"s": 17.65,
+"e": 19.32,
+"en": "Sometimes it is hot.",
+"zh": "有时很热。"
+},
+{
+"s": 19.74,
+"e": 21.74,
+"en": "Sometimes it is cold.",
+"zh": "有时很冷。"
+},
+{
+"s": 22.23,
+"e": 24.36,
+"en": "It rains and it snows.",
+"zh": "既下雨也下雪。"
+},
+{
+"s": 24.91,
+"e": 26.23,
+"en": "Do you know why?",
+"zh": "你知道为什么吗？"
+},
+{
+"s": 27.13,
+"e": 29.47,
+"en": "There are four different seasons.",
+"zh": "有四个不同的季节。"
+},
+{
+"s": 29.95,
+"e": 34.7,
+"en": "They are summer, fall, winter, and spring.",
+"zh": "它们是夏天、秋天、冬天和春天。"
+},
+{
+"s": 35.44,
+"e": 38.32,
+"en": "Summer is the warmest season.",
+"zh": "夏天是最暖和的季节。"
+},
+{
+"s": 38.78,
+"e": 40.86,
+"en": "People swim to stay cool.",
+"zh": "人们游泳来保持凉爽。"
+},
+{
+"s": 41.37,
+"e": 42.88,
+"en": "We go to the beach.",
+"zh": "我们去海边。"
+},
+{
+"s": 43.45,
+"e": 45.87,
+"en": "Many plants grow in the summer.",
+"zh": "夏天许多植物生长。"
+},
+{
+"s": 46.47,
+"e": 49.21,
+"en": "Young animals grow big and strong.",
+"zh": "幼小的动物长得又大又壮。"
+},
+{
+"s": 50.0,
+"e": 51.81,
+"en": "Fall comes after summer.",
+"zh": "秋天在夏天之后到来。"
+},
+{
+"s": 52.5,
+"e": 54.34,
+"en": "It is cooler than summer.",
+"zh": "秋天比夏天凉快。"
+},
+{
+"s": 55.07,
+"e": 58.04,
+"en": "Leaves turn red yellow and orange.",
+"zh": "树叶变成红色、黄色和橙色。"
+},
+{
+"s": 58.46,
+"e": 60.41,
+"en": "They fall off the trees.",
+"zh": "它们从树上落下来。"
+},
+{
+"s": 60.97,
+"e": 63.29,
+"en": "Some animals move their homes.",
+"zh": "有些动物会搬家。"
+},
+{
+"s": 63.79,
+"e": 66.22,
+"en": "Other animals grow thick fur.",
+"zh": "另一些动物长出厚厚的毛。"
+},
+{
+"s": 66.95,
+"e": 69.14,
+"en": "They prepare for the cold winter.",
+"zh": "它们为寒冷的冬天做准备。"
+},
+{
+"s": 70.01,
+"e": 71.6,
+"en": "It snows in winter.",
+"zh": "冬天下雪。"
+},
+{
+"s": 71.93,
+"e": 73.37,
+"en": "Some plants die.",
+"zh": "有些植物会枯死。"
+},
+{
+"s": 73.88,
+"e": 76.58,
+"en": "It is hard for animals to find food.",
+"zh": "动物很难找到食物。"
+},
+{
+"s": 77.17,
+"e": 80.14,
+"en": "Some animals sleep all winter.",
+"zh": "有些动物整个冬天都在睡觉。"
+},
+{
+"s": 80.83,
+"e": 84.81,
+"en": "Then spring! In spring new things grow.",
+"zh": "然后春天来了！春天万物生长。"
+},
+{
+"s": 85.33,
+"e": 87.41,
+"en": "The weather is warm and rainy.",
+"zh": "天气温暖又多雨。"
+},
+{
+"s": 87.93,
+"e": 90.28,
+"en": "Many baby animals are born.",
+"zh": "许多动物宝宝出生。"
+},
+{
+"s": 90.98,
+"e": 93.22,
+"en": "Birds fly back to their homes.",
+"zh": "鸟儿飞回它们的家。"
+},
+{
+"s": 93.86,
+"e": 95.72,
+"en": "Everything is fresh.",
+"zh": "一切都是新鲜的。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 10 Key Vocabulary: Bad Weather",
+"book": "Reading for Vocabulary A",
+"lesson": 10,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-19.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-19.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_10.jpg",
+"sentences": [
+{
+"s": 10.59,
+"e": 13.07,
+"en": "cause",
+"zh": "导致；引起"
+},
+{
+"s": 14.04,
+"e": 16.17,
+"en": "The woman might cause an accident.",
+"zh": "这位女士可能会造成事故。"
+},
+{
+"s": 18.27,
+"e": 20.71,
+"en": "windy",
+"zh": "有风的"
+},
+{
+"s": 21.76,
+"e": 24.09,
+"en": "The windy weather is blowing the girl.",
+"zh": "大风把女孩吹得站不稳。"
+},
+{
+"s": 26.14,
+"e": 28.93,
+"en": "storm",
+"zh": "暴风雨"
+},
+{
+"s": 29.96,
+"e": 31.92,
+"en": "The storm blew their hats off.",
+"zh": "暴风雨把他们的帽子吹掉了。"
+},
+{
+"s": 34.02,
+"e": 36.65,
+"en": "lightning",
+"zh": "闪电"
+},
+{
+"s": 37.59,
+"e": 39.55,
+"en": "There is lightning in the sky.",
+"zh": "天空中有闪电。"
+},
+{
+"s": 41.48,
+"e": 44.43,
+"en": "destroy",
+"zh": "摧毁"
+},
+{
+"s": 45.38,
+"e": 47.86,
+"en": "Bad storms can destroy houses.",
+"zh": "强暴风雨能摧毁房屋。"
+},
+{
+"s": 49.85,
+"e": 52.35,
+"en": "flood",
+"zh": "洪水"
+},
+{
+"s": 53.36,
+"e": 55.61,
+"en": "The flood made them leave the house.",
+"zh": "洪水使他们离开了房子。"
+},
+{
+"s": 57.58,
+"e": 60.22,
+"en": "start",
+"zh": "开始；引发"
+},
+{
+"s": 61.24,
+"e": 63.12,
+"en": "The race will start now.",
+"zh": "比赛现在开始。"
+},
+{
+"s": 65.2,
+"e": 67.8,
+"en": "topple",
+"zh": "使倒下"
+},
+{
+"s": 68.8,
+"e": 71.0,
+"en": "My brother toppled the blocks.",
+"zh": "我弟弟推倒了积木。"
+},
+{
+"s": 72.93,
+"e": 76.28,
+"en": "weather report",
+"zh": "天气预报"
+},
+{
+"s": 77.27,
+"e": 79.64,
+"en": "The man is giving the weather report.",
+"zh": "那个男人正在播天气预报。"
+},
+{
+"s": 81.6,
+"e": 84.55,
+"en": "umbrella",
+"zh": "雨伞"
+},
+{
+"s": 85.48,
+"e": 87.6,
+"en": "The umbrella has many colors.",
+"zh": "这把伞有很多颜色。"
+},
+{
+"s": 89.61,
+"e": 92.08,
+"en": "shade",
+"zh": "阴凉处"
+},
+{
+"s": 92.97,
+"e": 94.83,
+"en": "The geese are in the shade.",
+"zh": "鹅在阴凉处。"
+},
+{
+"s": 96.85,
+"e": 99.33,
+"en": "blow",
+"zh": "吹"
+},
+{
+"s": 100.29,
+"e": 102.8,
+"en": "The wind can blow the flower over.",
+"zh": "风能把花吹倒。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 10 Reading: Bad Weather",
+"book": "Reading for Vocabulary A",
+"lesson": 10,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-20.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-20.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_10.jpg",
+"sentences": [
+{
+"s": 7.52,
+"e": 13.83,
+"en": "Bad Weather.",
+"zh": "恶劣天气。"
+},
+{
+"s": 15.8,
+"e": 17.54,
+"en": "The weather can be scary.",
+"zh": "天气有时很吓人。"
+},
+{
+"s": 17.99,
+"e": 19.97,
+"en": "Floods can destroy homes.",
+"zh": "洪水能摧毁房屋。"
+},
+{
+"s": 20.46,
+"e": 22.54,
+"en": "Storms can topple trees.",
+"zh": "暴风雨能把树吹倒。"
+},
+{
+"s": 23.17,
+"e": 25.1,
+"en": "Lightning can start fires.",
+"zh": "闪电能引发火灾。"
+},
+{
+"s": 25.65,
+"e": 27.59,
+"en": "Snow can cause accidents.",
+"zh": "大雪会造成事故。"
+},
+{
+"s": 28.3,
+"e": 30.45,
+"en": "Bad weather can happen anywhere.",
+"zh": "恶劣天气可能发生在任何地方。"
+},
+{
+"s": 30.86,
+"e": 32.01,
+"en": "Are you scared?",
+"zh": "你害怕吗？"
+},
+{
+"s": 32.53,
+"e": 33.83,
+"en": "You don't need to be.",
+"zh": "你不必害怕。"
+},
+{
+"s": 34.39,
+"e": 35.93,
+"en": "It's easy to be safe.",
+"zh": "保持安全很容易。"
+},
+{
+"s": 36.65,
+"e": 38.22,
+"en": "Watch the weather report.",
+"zh": "关注天气预报。"
+},
+{
+"s": 38.65,
+"e": 40.8,
+"en": "Stay inside when there is lightning.",
+"zh": "有闪电时要待在室内。"
+},
+{
+"s": 41.34,
+"e": 43.56,
+"en": "Wear warm clothes when it is cold.",
+"zh": "天冷时要穿暖和的衣服。"
+},
+{
+"s": 44.06,
+"e": 46.36,
+"en": "Use an umbrella when it rains.",
+"zh": "下雨时要用伞。"
+},
+{
+"s": 47.11,
+"e": 49.0,
+"en": "Some storms are very windy.",
+"zh": "有些暴风雨风很大。"
+},
+{
+"s": 49.62,
+"e": 52.14,
+"en": "Hurricanes are giant windy storms.",
+"zh": "飓风是巨大的风暴。"
+},
+{
+"s": 52.99,
+"e": 55.81,
+"en": "The wind blows so hard it can pick things up.",
+"zh": "风大得能把东西卷起来。"
+},
+{
+"s": 56.31,
+"e": 58.16,
+"en": "Imagine a flying cow.",
+"zh": "想象一头飞起来的牛。"
+},
+{
+"s": 59.08,
+"e": 62.58,
+"en": "It sounds funny but hurricanes can be very scary.",
+"zh": "听起来好笑，但飓风可能非常可怕。"
+},
+{
+"s": 63.27,
+"e": 65.27,
+"en": "Hot weather can be bad too.",
+"zh": "炎热的天气也可能很糟。"
+},
+{
+"s": 65.6,
+"e": 67.77,
+"en": "People can get sick from too much heat.",
+"zh": "人会因为太热而生病。"
+},
+{
+"s": 68.35,
+"e": 70.25,
+"en": "Drink a lot of water in the summer.",
+"zh": "夏天要多喝水。"
+},
+{
+"s": 70.65,
+"e": 73.32,
+"en": "If you get too hot you should cool down.",
+"zh": "如果太热，就应该凉快一下。"
+},
+{
+"s": 73.62,
+"e": 74.82,
+"en": "Go in the shade.",
+"zh": "到阴凉处去。"
+},
+{
+"s": 75.13,
+"e": 79.2,
+"en": "Go swimming stay safe but don't forget to have fun.",
+"zh": "去游泳吧，注意安全，但别忘了玩得开心。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 11 Key Vocabulary: Dirt Is Good!",
+"book": "Reading for Vocabulary A",
+"lesson": 11,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-21.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-21.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_11.jpg",
+"sentences": [
+{
+"s": 10.55,
+"e": 13.65,
+"en": "turn into",
+"zh": "变成"
+},
+{
+"s": 14.59,
+"e": 17.5,
+"en": "Watch the bug turn into a butterfly.",
+"zh": "看这只虫子变成蝴蝶。"
+},
+{
+"s": 19.45,
+"e": 22.36,
+"en": "mineral",
+"zh": "矿物质"
+},
+{
+"s": 23.28,
+"e": 25.8,
+"en": "The water has important minerals in it.",
+"zh": "这水里含有重要的矿物质。"
+},
+{
+"s": 27.8,
+"e": 30.08,
+"en": "dead",
+"zh": "死的"
+},
+{
+"s": 31.05,
+"e": 32.34,
+"en": "The fish is dead.",
+"zh": "这条鱼死了。"
+},
+{
+"s": 34.31,
+"e": 36.76,
+"en": "rot",
+"zh": "腐烂"
+},
+{
+"s": 37.74,
+"e": 40.02,
+"en": "The dung will rot in the heat.",
+"zh": "粪便在高温下会腐烂。"
+},
+{
+"s": 41.99,
+"e": 44.5,
+"en": "top",
+"zh": "顶部"
+},
+{
+"s": 45.43,
+"e": 47.86,
+"en": "The top part of the mountain is snowy.",
+"zh": "山的顶部有积雪。"
+},
+{
+"s": 49.82,
+"e": 52.31,
+"en": "air",
+"zh": "空气"
+},
+{
+"s": 53.23,
+"e": 55.38,
+"en": "The pump puts air in balls.",
+"zh": "打气筒把空气打进球的里面。"
+},
+{
+"s": 57.28,
+"e": 59.65,
+"en": "hold",
+"zh": "握住；支撑"
+},
+{
+"s": 60.63,
+"e": 62.3,
+"en": "The hand is holding money.",
+"zh": "那只手拿着钱。"
+},
+{
+"s": 64.3,
+"e": 67.45,
+"en": "everywhere",
+"zh": "到处"
+},
+{
+"s": 68.41,
+"e": 70.82,
+"en": "Sand is everywhere in the desert.",
+"zh": "沙漠里到处是沙子。"
+},
+{
+"s": 72.81,
+"e": 75.5,
+"en": "below",
+"zh": "在……下面"
+},
+{
+"s": 76.46,
+"e": 79.43,
+"en": "He is sitting below the branches of the tree.",
+"zh": "他坐在树枝下面。"
+},
+{
+"s": 81.41,
+"e": 84.03,
+"en": "humus",
+"zh": "腐殖质"
+},
+{
+"s": 84.98,
+"e": 86.84,
+"en": "The worm lives in humus.",
+"zh": "蚯蚓生活在腐殖质里。"
+},
+{
+"s": 88.79,
+"e": 91.37,
+"en": "other",
+"zh": "其他的"
+},
+{
+"s": 92.26,
+"e": 97.08,
+"en": "The other apple is red.",
+"zh": "另一个苹果是红色的。"
+},
+{
+"s": 98.06,
+"e": 99.0,
+"en": "important",
+"zh": "重要的"
+},
+{
+"s": 99.99,
+"e": 102.73,
+"en": "The teddy bear is important to the girl.",
+"zh": "这只泰迪熊对女孩很重要。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 11 Reading: Dirt Is Good!",
+"book": "Reading for Vocabulary A",
+"lesson": 11,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-22.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-22.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_11.jpg",
+"sentences": [
+{
+"s": 7.8,
+"e": 13.83,
+"en": "Dirt Is Good!",
+"zh": "泥土真好！"
+},
+{
+"s": 15.84,
+"e": 17.45,
+"en": "Dirt is below us.",
+"zh": "泥土在我们下方。"
+},
+{
+"s": 17.67,
+"e": 20.1,
+"en": "It is everywhere under our feet.",
+"zh": "它就在我们脚底下的每一处。"
+},
+{
+"s": 20.52,
+"e": 22.8,
+"en": "Soil is the top layer of dirt.",
+"zh": "土壤是泥土的最上层。"
+},
+{
+"s": 23.21,
+"e": 25.51,
+"en": "Plants and trees grow in soil.",
+"zh": "植物和树木在土壤里生长。"
+},
+{
+"s": 26.1,
+"e": 27.9,
+"en": "It helps them grow strong.",
+"zh": "它帮助它们长得强壮。"
+},
+{
+"s": 28.47,
+"e": 31.45,
+"en": "Soil has minerals water and air.",
+"zh": "土壤里有矿物质、水和空气。"
+},
+{
+"s": 31.97,
+"e": 33.76,
+"en": "These are food for plants.",
+"zh": "这些是植物的食物。"
+},
+{
+"s": 34.5,
+"e": 36.54,
+"en": "Do you know where dead things go?",
+"zh": "你知道死去的东西去了哪里吗？"
+},
+{
+"s": 37.1,
+"e": 39.61,
+"en": "Dead plants and animals turn into soil.",
+"zh": "死去的动植物会变成土壤。"
+},
+{
+"s": 40.01,
+"e": 41.51,
+"en": "They rot and change.",
+"zh": "它们腐烂并发生变化。"
+},
+{
+"s": 42.05,
+"e": 44.66,
+"en": "Bugs and other animals help this happen.",
+"zh": "虫子和其他动物帮助这一过程发生。"
+},
+{
+"s": 45.23,
+"e": 47.03,
+"en": "They work to make humus.",
+"zh": "它们工作着制造腐殖质。"
+},
+{
+"s": 47.82,
+"e": 50.02,
+"en": "Many creatures live in soil.",
+"zh": "许多生物生活在土壤里。"
+},
+{
+"s": 50.57,
+"e": 52.6,
+"en": "Earthworms dig in the soil.",
+"zh": "蚯蚓在土里钻洞。"
+},
+{
+"s": 53.17,
+"e": 55.09,
+"en": "They make big pieces smaller.",
+"zh": "它们把大块的东西弄小。"
+},
+{
+"s": 55.73,
+"e": 58.43,
+"en": "This makes space for air and water.",
+"zh": "这样给空气和水留出空间。"
+},
+{
+"s": 59.18,
+"e": 61.19,
+"en": "It is important to save soil.",
+"zh": "保护土壤很重要。"
+},
+{
+"s": 61.53,
+"e": 63.82,
+"en": "Water and wind can take it away.",
+"zh": "水和风会把土壤带走。"
+},
+{
+"s": 64.26,
+"e": 66.71,
+"en": "Without soil plants can't grow.",
+"zh": "没有土壤，植物就不能生长。"
+},
+{
+"s": 67.26,
+"e": 69.12,
+"en": "Roots hold soil down.",
+"zh": "根把土壤固定住。"
+},
+{
+"s": 69.43,
+"e": 71.54,
+"en": "Trees and soil need each other.",
+"zh": "树木和土壤互相需要。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 12 Key Vocabulary: Soil Homes",
+"book": "Reading for Vocabulary A",
+"lesson": 12,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-23.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-23.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_12.jpg",
+"sentences": [
+{
+"s": 10.58,
+"e": 12.82,
+"en": "home",
+"zh": "家"
+},
+{
+"s": 13.79,
+"e": 15.96,
+"en": "The home is small but nice.",
+"zh": "这个家很小，但很温馨。"
+},
+{
+"s": 17.91,
+"e": 20.21,
+"en": "bake",
+"zh": "烘烤"
+},
+{
+"s": 21.29,
+"e": 23.22,
+"en": "The bread is finished baking.",
+"zh": "面包烤好了。"
+},
+{
+"s": 25.28,
+"e": 27.54,
+"en": "oven",
+"zh": "烤箱"
+},
+{
+"s": 28.51,
+"e": 30.75,
+"en": "The oven is big and silver.",
+"zh": "烤箱又大又是银色的。"
+},
+{
+"s": 32.77,
+"e": 35.39,
+"en": "sturdy",
+"zh": "结实的"
+},
+{
+"s": 36.29,
+"e": 38.32,
+"en": "The castle is very sturdy.",
+"zh": "这座城堡非常结实。"
+},
+{
+"s": 40.35,
+"e": 42.85,
+"en": "wall",
+"zh": "墙"
+},
+{
+"s": 43.89,
+"e": 46.04,
+"en": "There are two birds on the wall.",
+"zh": "墙上有两只鸟。"
+},
+{
+"s": 48.0,
+"e": 50.53,
+"en": "brick",
+"zh": "砖"
+},
+{
+"s": 51.47,
+"e": 53.73,
+"en": "We use bricks to build houses.",
+"zh": "我们用砖盖房子。"
+},
+{
+"s": 55.78,
+"e": 58.38,
+"en": "stack",
+"zh": "堆放"
+},
+{
+"s": 59.36,
+"e": 61.57,
+"en": "Don't stack the books so high.",
+"zh": "别把书堆得那么高。"
+},
+{
+"s": 63.53,
+"e": 66.01,
+"en": "row",
+"zh": "一排；一行"
+},
+{
+"s": 67.0,
+"e": 69.01,
+"en": "The seats are in rows.",
+"zh": "座位排成一排排。"
+},
+{
+"s": 71.04,
+"e": 73.71,
+"en": "square",
+"zh": "方形的；正方形"
+},
+{
+"s": 74.65,
+"e": 76.64,
+"en": "The watermelon is square.",
+"zh": "这个西瓜是方形的。"
+},
+{
+"s": 78.59,
+"e": 81.0,
+"en": "builder",
+"zh": "建筑工人"
+},
+{
+"s": 81.95,
+"e": 84.1,
+"en": "The builder is making a wall.",
+"zh": "建筑工人在砌墙。"
+},
+{
+"s": 86.04,
+"e": 88.71,
+"en": "stir",
+"zh": "搅拌"
+},
+{
+"s": 89.69,
+"e": 91.83,
+"en": "Watch the chef stir the pot.",
+"zh": "看厨师搅拌锅里的东西。"
+},
+{
+"s": 93.81,
+"e": 96.5,
+"en": "cement",
+"zh": "水泥"
+},
+{
+"s": 97.57,
+"e": 99.74,
+"en": "Cement holds bricks together.",
+"zh": "水泥把砖粘在一起。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 12 Reading: Soil Homes",
+"book": "Reading for Vocabulary A",
+"lesson": 12,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-24.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-24.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_12.jpg",
+"sentences": [
+{
+"s": 7.84,
+"e": 13.83,
+"en": "Soil Homes.",
+"zh": "土壤之家。"
+},
+{
+"s": 15.92,
+"e": 17.59,
+"en": "Is your home made of dirt?",
+"zh": "你的家是泥土做的吗？"
+},
+{
+"s": 18.1,
+"e": 19.26,
+"en": "Some homes are.",
+"zh": "有些家是的。"
+},
+{
+"s": 19.72,
+"e": 20.23,
+"en": "But they aren't dirty.",
+"zh": "但它们并不脏。"
+},
+{
+"s": 20.29,
+"e": 23.74,
+"en": "Soil can make sturdy homes.",
+"zh": "土壤能造出结实的房子。"
+},
+{
+"s": 24.31,
+"e": 26.6,
+"en": "Bricks are used to build these houses.",
+"zh": "砖被用来建造这些房子。"
+},
+{
+"s": 27.39,
+"e": 29.75,
+"en": "Bricks were used thousands of years ago.",
+"zh": "几千年前人们就用砖了。"
+},
+{
+"s": 30.03,
+"e": 31.63,
+"en": "They are still used today.",
+"zh": "今天它们仍在使用。"
+},
+{
+"s": 32.21,
+"e": 33.58,
+"en": "They are made from clay.",
+"zh": "它们是用黏土做的。"
+},
+{
+"s": 34.04,
+"e": 35.72,
+"en": "Clay is a kind of soil.",
+"zh": "黏土是一种土壤。"
+},
+{
+"s": 36.1,
+"e": 38.61,
+"en": "It can be brown red or yellow.",
+"zh": "它可以是棕色、红色或黄色。"
+},
+{
+"s": 39.45,
+"e": 40.92,
+"en": "How do you make bricks?",
+"zh": "砖是怎么做的？"
+},
+{
+"s": 41.47,
+"e": 43.88,
+"en": "The clay is stirred with sand and water.",
+"zh": "黏土和沙子、水一起搅拌。"
+},
+{
+"s": 44.37,
+"e": 46.7,
+"en": "Then it is baked in a big oven.",
+"zh": "然后在一个大烤箱里烘烤。"
+},
+{
+"s": 47.53,
+"e": 50.37,
+"en": "The bricks are hard and usually red.",
+"zh": "砖很硬，通常是红色的。"
+},
+{
+"s": 51.08,
+"e": 52.41,
+"en": "They are all the same.",
+"zh": "它们都是一样的。"
+},
+{
+"s": 52.83,
+"e": 54.89,
+"en": "They need to be flat and square.",
+"zh": "它们需要是扁平的、方正的。"
+},
+{
+"s": 55.52,
+"e": 57.28,
+"en": "Flat bricks stack better.",
+"zh": "扁平的砖更好堆放。"
+},
+{
+"s": 58.01,
+"e": 59.93,
+"en": "Builders stack them in rows.",
+"zh": "建筑工人把它们一排排堆起来。"
+},
+{
+"s": 60.41,
+"e": 62.28,
+"en": "Each row makes the wall higher.",
+"zh": "每一排都让墙更高。"
+},
+{
+"s": 62.86,
+"e": 64.98,
+"en": "Cement holds the bricks together.",
+"zh": "水泥把砖粘在一起。"
+},
+{
+"s": 65.6,
+"e": 68.88,
+"en": "These strong walls can last thousands of years.",
+"zh": "这些结实的墙能存留几千年。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 13 Key Vocabulary: Energy",
+"book": "Reading for Vocabulary A",
+"lesson": 13,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-25.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-25.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_13.jpg",
+"sentences": [
+{
+"s": 10.56,
+"e": 13.38,
+"en": "window",
+"zh": "窗户"
+},
+{
+"s": 14.35,
+"e": 16.17,
+"en": "The window is made of wood.",
+"zh": "这扇窗户是木头做的。"
+},
+{
+"s": 18.25,
+"e": 21.17,
+"en": "shadow",
+"zh": "影子"
+},
+{
+"s": 22.16,
+"e": 24.97,
+"en": "The boy and man make a shadow together.",
+"zh": "男孩和男人一起投下一个影子。"
+},
+{
+"s": 26.9,
+"e": 29.36,
+"en": "catch",
+"zh": "抓住；接住"
+},
+{
+"s": 30.32,
+"e": 32.12,
+"en": "The boy will catch a ball.",
+"zh": "男孩要接球。"
+},
+{
+"s": 34.14,
+"e": 36.84,
+"en": "stop",
+"zh": "阻止；停下"
+},
+{
+"s": 37.77,
+"e": 39.34,
+"en": "Stop where you are.",
+"zh": "就站在原地别动。"
+},
+{
+"s": 41.34,
+"e": 43.58,
+"en": "heat",
+"zh": "热；加热"
+},
+{
+"s": 44.78,
+"e": 46.89,
+"en": "The fire gives heat to the girls.",
+"zh": "火把热量传给女孩们。"
+},
+{
+"s": 48.86,
+"e": 50.89,
+"en": "cook",
+"zh": "烹饪"
+},
+{
+"s": 51.87,
+"e": 54.04,
+"en": "The chef can cook tasty food.",
+"zh": "厨师能做出美味的食物。"
+},
+{
+"s": 56.06,
+"e": 58.84,
+"en": "sound",
+"zh": "声音"
+},
+{
+"s": 59.85,
+"e": 61.75,
+"en": "The man can hear a sound.",
+"zh": "那个男人能听到声音。"
+},
+{
+"s": 63.78,
+"e": 66.26,
+"en": "give",
+"zh": "给"
+},
+{
+"s": 67.29,
+"e": 69.08,
+"en": "I will give you this basket.",
+"zh": "我把这个篮子给你。"
+},
+{
+"s": 71.12,
+"e": 73.31,
+"en": "work",
+"zh": "工作"
+},
+{
+"s": 74.32,
+"e": 76.84,
+"en": "The boy is doing work for his dad.",
+"zh": "男孩在帮爸爸干活。"
+},
+{
+"s": 78.83,
+"e": 81.58,
+"en": "stand",
+"zh": "站"
+},
+{
+"s": 82.53,
+"e": 85.02,
+"en": "The girl is standing with an apple.",
+"zh": "女孩拿着一个苹果站着。"
+},
+{
+"s": 87.01,
+"e": 89.62,
+"en": "sun",
+"zh": "太阳"
+},
+{
+"s": 90.62,
+"e": 92.73,
+"en": "The sun is very big and hot.",
+"zh": "太阳非常大，而且很热。"
+},
+{
+"s": 94.78,
+"e": 97.32,
+"en": "fast",
+"zh": "快的"
+},
+{
+"s": 98.31,
+"e": 100.46,
+"en": "The bus is going really fast.",
+"zh": "公交车开得真快。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 13 Reading: Energy",
+"book": "Reading for Vocabulary A",
+"lesson": 13,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-26.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-26.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_13.jpg",
+"sentences": [
+{
+"s": 7.72,
+"e": 13.83,
+"en": "Energy.",
+"zh": "能量。"
+},
+{
+"s": 15.84,
+"e": 17.66,
+"en": "Do you like to run and jump?",
+"zh": "你喜欢跑跑跳跳吗？"
+},
+{
+"s": 17.95,
+"e": 20.14,
+"en": "When you move you use energy.",
+"zh": "你一活动就在使用能量。"
+},
+{
+"s": 20.85,
+"e": 24.0,
+"en": "If you move faster you use more energy.",
+"zh": "动得越快，用的能量越多。"
+},
+{
+"s": 24.33,
+"e": 25.66,
+"en": "Energy does work.",
+"zh": "能量能做功。"
+},
+{
+"s": 26.52,
+"e": 28.55,
+"en": "There are different kinds of energy.",
+"zh": "有不同种类的能量。"
+},
+{
+"s": 29.09,
+"e": 31.16,
+"en": "Heat energy makes things warm.",
+"zh": "热能能让东西变暖。"
+},
+{
+"s": 31.71,
+"e": 33.54,
+"en": "Earth gets heat from the sun.",
+"zh": "地球从太阳获得热量。"
+},
+{
+"s": 33.97,
+"e": 35.67,
+"en": "The sun warms you too.",
+"zh": "太阳也让你变暖。"
+},
+{
+"s": 36.22,
+"e": 39.44,
+"en": "If you are cold then just stand in the sun.",
+"zh": "如果你觉得冷，就站在太阳下。"
+},
+{
+"s": 39.89,
+"e": 41.72,
+"en": "Heat comes from fire too.",
+"zh": "热量也来自火。"
+},
+{
+"s": 42.06,
+"e": 44.45,
+"en": "We use fire to warm our homes.",
+"zh": "我们用火让家里变暖。"
+},
+{
+"s": 44.98,
+"e": 47.39,
+"en": "We also use heat to cook our food.",
+"zh": "我们也用热来做饭。"
+},
+{
+"s": 48.21,
+"e": 50.05,
+"en": "Light energy lets us see.",
+"zh": "光能让我们看见东西。"
+},
+{
+"s": 50.46,
+"e": 51.82,
+"en": "The sun gives light.",
+"zh": "太阳发出光。"
+},
+{
+"s": 52.28,
+"e": 54.85,
+"en": "Light bulbs and candles give light too.",
+"zh": "灯泡和蜡烛也发光。"
+},
+{
+"s": 55.55,
+"e": 57.65,
+"en": "Some bugs even give off light.",
+"zh": "有些虫子甚至会发光。"
+},
+{
+"s": 58.06,
+"e": 60.15,
+"en": "Have you ever caught a lightning bug?",
+"zh": "你抓过萤火虫吗？"
+},
+{
+"s": 60.69,
+"e": 62.9,
+"en": "Light goes through windows.",
+"zh": "光能透过窗户。"
+},
+{
+"s": 63.29,
+"e": 65.0,
+"en": "Many things stop light.",
+"zh": "许多东西能挡住光。"
+},
+{
+"s": 65.39,
+"e": 67.21,
+"en": "These things make shadows.",
+"zh": "这些东西会形成影子。"
+},
+{
+"s": 67.91,
+"e": 69.89,
+"en": "Sound is energy you can hear.",
+"zh": "声音是你能听见的能量。"
+},
+{
+"s": 70.4,
+"e": 71.69,
+"en": "You can make sound.",
+"zh": "你能发出声音。"
+},
+{
+"s": 72.09,
+"e": 75.67,
+"en": "Try sing or talk or even shout.",
+"zh": "试着唱歌、说话，甚至喊叫。"
+},
+{
+"s": 76.31,
+"e": 78.82,
+"en": "A louder sound means more energy.",
+"zh": "声音越大，能量越多。"
+},
+{
+"s": 79.49,
+"e": 81.36,
+"en": "How much energy do you have?",
+"zh": "你有多少能量？"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 14 Key Vocabulary: Electricity",
+"book": "Reading for Vocabulary A",
+"lesson": 14,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-27.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-27.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_14.jpg",
+"sentences": [
+{
+"s": 10.67,
+"e": 13.16,
+"en": "turbine",
+"zh": "涡轮机"
+},
+{
+"s": 14.24,
+"e": 18.84,
+"en": "Wind is blowing the turbine.",
+"zh": "风在吹动涡轮机。"
+},
+{
+"s": 19.96,
+"e": 20.63,
+"en": "outlet",
+"zh": "插座"
+},
+{
+"s": 21.72,
+"e": 23.71,
+"en": "The outlet has two holes.",
+"zh": "插座有两个孔。"
+},
+{
+"s": 25.71,
+"e": 28.29,
+"en": "send",
+"zh": "传送；发送"
+},
+{
+"s": 29.31,
+"e": 31.33,
+"en": "They will send a box on the truck.",
+"zh": "他们会用卡车送一个箱子。"
+},
+{
+"s": 33.43,
+"e": 36.1,
+"en": "wire",
+"zh": "电线"
+},
+{
+"s": 36.97,
+"e": 39.53,
+"en": "One wire carries a lot of electricity.",
+"zh": "一根电线能输送很多电。"
+},
+{
+"s": 41.55,
+"e": 44.8,
+"en": "power plant",
+"zh": "发电厂"
+},
+{
+"s": 45.72,
+"e": 47.65,
+"en": "The power plant is making smoke.",
+"zh": "发电厂正在冒烟。"
+},
+{
+"s": 49.71,
+"e": 52.18,
+"en": "travel",
+"zh": "传播；旅行"
+},
+{
+"s": 53.12,
+"e": 55.37,
+"en": "Birds travel south in the winter.",
+"zh": "鸟儿冬天向南迁徙。"
+},
+{
+"s": 57.46,
+"e": 59.9,
+"en": "cord",
+"zh": "电线；软线"
+},
+{
+"s": 60.84,
+"e": 63.05,
+"en": "The computer has many cords.",
+"zh": "这台电脑有很多电线。"
+},
+{
+"s": 65.0,
+"e": 67.44,
+"en": "plug",
+"zh": "插头"
+},
+{
+"s": 68.43,
+"e": 70.2,
+"en": "Put the plug in the outlet.",
+"zh": "把插头插进插座。"
+},
+{
+"s": 72.27,
+"e": 74.83,
+"en": "deadly",
+"zh": "致命的"
+},
+{
+"s": 75.73,
+"e": 77.7,
+"en": "The green poison is deadly.",
+"zh": "绿色的毒药是致命的。"
+},
+{
+"s": 79.66,
+"e": 82.09,
+"en": "power",
+"zh": "电；力量"
+},
+{
+"s": 83.08,
+"e": 85.58,
+"en": "There is power between the hands.",
+"zh": "两只手之间有电。"
+},
+{
+"s": 87.62,
+"e": 91.17,
+"en": "solar panel",
+"zh": "太阳能板"
+},
+{
+"s": 92.19,
+"e": 94.42,
+"en": "The solar panel faces the sun.",
+"zh": "太阳能板朝向太阳。"
+},
+{
+"s": 96.39,
+"e": 99.08,
+"en": "computer",
+"zh": "电脑"
+},
+{
+"s": 100.06,
+"e": 102.09,
+"en": "The boy is using a computer.",
+"zh": "男孩在用电脑。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary A · Lesson 14 Reading: Electricity",
+"book": "Reading for Vocabulary A",
+"lesson": 14,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-28.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-28.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_14.jpg",
+"sentences": [
+{
+"s": 7.76,
+"e": 13.83,
+"en": "Electricity.",
+"zh": "电。"
+},
+{
+"s": 15.83,
+"e": 17.56,
+"en": "Electricity is energy.",
+"zh": "电是一种能量。"
+},
+{
+"s": 18.03,
+"e": 20.3,
+"en": "It is a very important kind of energy.",
+"zh": "它是一种非常重要的能量。"
+},
+{
+"s": 20.85,
+"e": 22.36,
+"en": "Do you know where it is?",
+"zh": "你知道它在哪里吗？"
+},
+{
+"s": 22.68,
+"e": 23.77,
+"en": "It is everywhere.",
+"zh": "它无处不在。"
+},
+{
+"s": 24.48,
+"e": 26.96,
+"en": "The lights over your head use electricity.",
+"zh": "你头顶上的灯用电。"
+},
+{
+"s": 27.43,
+"e": 30.4,
+"en": "CD players and computers use electricity.",
+"zh": "CD 播放机和电脑都用电。"
+},
+{
+"s": 30.92,
+"e": 34.08,
+"en": "Even cars and planes use electricity.",
+"zh": "连汽车和飞机也用电。"
+},
+{
+"s": 34.83,
+"e": 37.28,
+"en": "Electricity is made at power plants.",
+"zh": "电是在发电厂里产生的。"
+},
+{
+"s": 37.8,
+"e": 39.84,
+"en": "It can be made in many ways.",
+"zh": "它可以用很多方式产生。"
+},
+{
+"s": 40.41,
+"e": 42.63,
+"en": "Moving water can make electricity.",
+"zh": "流动的水能发电。"
+},
+{
+"s": 43.33,
+"e": 46.11,
+"en": "Wind can blow turbines to make electricity.",
+"zh": "风能吹动涡轮机发电。"
+},
+{
+"s": 46.8,
+"e": 48.87,
+"en": "Heat can be turned into electricity.",
+"zh": "热可以转化成电。"
+},
+{
+"s": 49.42,
+"e": 53.08,
+"en": "Solar panels can turn sunlight into electricity too.",
+"zh": "太阳能板也能把阳光转化成电。"
+},
+{
+"s": 53.75,
+"e": 56.36,
+"en": "Power plants send electricity to your home.",
+"zh": "发电厂把电送到你家。"
+},
+{
+"s": 56.88,
+"e": 59.19,
+"en": "The electricity travels through wires.",
+"zh": "电通过电线传输。"
+},
+{
+"s": 59.69,
+"e": 62.16,
+"en": "At home there are outlets in the walls.",
+"zh": "家里的墙上有插座。"
+},
+{
+"s": 62.65,
+"e": 64.61,
+"en": "This is where we get electricity.",
+"zh": "我们就是从这里取电。"
+},
+{
+"s": 65.1,
+"e": 66.96,
+"en": "Your computer needs electricity.",
+"zh": "你的电脑需要电。"
+},
+{
+"s": 67.46,
+"e": 69.68,
+"en": "It has a cord with a plug at the end.",
+"zh": "它有一根电线，末端有个插头。"
+},
+{
+"s": 70.24,
+"e": 72.13,
+"en": "Just plug it into the outlet.",
+"zh": "把它插进插座就行。"
+},
+{
+"s": 72.62,
+"e": 74.45,
+"en": "Now your computer has power.",
+"zh": "现在你的电脑有电了。"
+},
+{
+"s": 75.18,
+"e": 78.01,
+"en": "Electricity can hurt you so be careful.",
+"zh": "电能伤人，所以要小心。"
+},
+{
+"s": 78.57,
+"e": 80.43,
+"en": "Lightning is made of electricity.",
+"zh": "闪电是由电产生的。"
+},
+{
+"s": 80.85,
+"e": 82.03,
+"en": "It can be deadly.",
+"zh": "它可能是致命的。"
+},
+{
+"s": 82.48,
+"e": 84.67,
+"en": "Never swim when there is lightning.",
+"zh": "有闪电的时候千万别游泳。"
+}
+]
+}
+]
+}
