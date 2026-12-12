@@ -8,121 +8,120 @@
 "book": "Social studies 2",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-01.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-01.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-01.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-01.mp3",
 "sentences": [
 {
-"s": 20.04,
-"e": 22.14,
+"s": 20.02,
+"e": 22.16,
 "en": "The First Americans.",
 "zh": "最早的美国人。"
 },
 {
-"s": 27.68,
-"e": 28.48,
+"s": 27.38,
+"e": 28.5,
 "en": "culture",
 "zh": "文化"
 },
 {
-"s": 29.36,
-"e": 33.54,
+"s": 29.34,
+"e": 33.56,
 "en": "A way of life of a group organization or country.",
 "zh": "一个群体、组织或国家的生活方式。"
 },
 {
-"s": 35.64,
-"e": 37.22,
+"s": 35.44,
+"e": 37.24,
 "en": "native americans",
 "zh": "美洲原住民"
 },
 {
-"s": 38.2,
-"e": 42.78,
+"s": 38.05,
+"e": 42.8,
 "en": "The people who are living in north america before europeans.",
 "zh": "在欧洲人到来之前就生活在北美洲的人。"
 },
 {
-"s": 44.72,
-"e": 45.62,
+"s": 44.6,
+"e": 45.64,
 "en": "native",
 "zh": "本土的；本地的"
 },
 {
-"s": 46.64,
-"e": 50.42,
+"s": 46.47,
+"e": 50.44,
 "en": "Born and existing in a particular place or country.",
 "zh": "出生并原本就存在于某个地方或国家的。"
 },
 {
-"s": 52.52,
-"e": 53.34,
+"s": 52.45,
+"e": 53.36,
 "en": "hunt",
 "zh": "打猎"
 },
 {
-"s": 54.12,
-"e": 57.82,
+"s": 54.1,
+"e": 57.84,
 "en": "To chase and kill animals for their meat or skin.",
 "zh": "追捕并杀死动物以获取它们的肉或皮毛。"
 },
 {
-"s": 59.88,
-"e": 60.82,
+"s": 59.8,
+"e": 60.84,
 "en": "fish",
 "zh": "捕鱼"
 },
 {
-"s": 61.52,
-"e": 63.58,
+"s": 61.55,
+"e": 63.6,
 "en": "To try to catch fish.",
 "zh": "设法捕鱼。"
 },
 {
-"s": 65.52,
-"e": 66.5,
+"s": 65.26,
+"e": 66.52,
 "en": "craftwork",
 "zh": "手工艺品"
 },
 {
 "s": 67.32,
-"e": 70.02,
+"e": 70.04,
 "en": "Work made by special skills.",
 "zh": "用特殊技艺制作的物品。"
 },
 {
-"s": 71.92,
-"e": 72.72,
+"s": 71.74,
+"e": 72.74,
 "en": "settle",
 "zh": "定居"
 },
 {
-"s": 73.72,
-"e": 76.42,
+"s": 73.7,
+"e": 76.44,
 "en": "To go and live in a place.",
 "zh": "到一个地方定居生活。"
 },
 {
-"s": 78.15,
-"e": 78.97,
+"s": 78.13,
+"e": 78.99,
 "en": "affect",
 "zh": "影响"
 },
 {
-"s": 80,
-"e": 83.34,
+"s": 79.98,
+"e": 83.36,
 "en": "To make a change in something or someone.",
 "zh": "使某事物或某人发生改变。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_01.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 01 Reading: The First Americans",
 "book": "Social studies 2",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-02.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-02.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-02.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-02.mp3",
 "sentences": [
 {
 "s": 1.19,
@@ -144,18 +143,18 @@
 },
 {
 "s": 12.59,
-"e": 15.74,
+"e": 15.64,
 "en": "They made many things using their hands.",
 "zh": "他们用双手制作了许多东西。"
 },
 {
-"s": 15.8,
-"e": 22.0,
+"s": 15.7,
+"e": 21.79,
 "en": "A bow arrow net and a canoe were used to hunt and to fish.",
 "zh": "他们用弓、箭、网和独木舟来打猎和捕鱼。"
 },
 {
-"s": 22.09,
+"s": 21.85,
 "e": 28.96,
 "en": "Craftworks like baskets and pottery were used to store crops such as corn.",
 "zh": "篮子和陶器这样的手工艺品被用来储存玉米等作物。"
@@ -174,151 +173,149 @@
 },
 {
 "s": 44.25,
-"e": 48.4,
+"e": 48.19,
 "en": "Native americans helped them settle in many ways.",
 "zh": "美洲原住民在许多方面帮助他们定居下来。"
 },
 {
-"s": 48.48,
+"s": 48.25,
 "e": 53.08,
 "en": "Europeans and the native americans affected each other.",
 "zh": "欧洲人和美洲原住民相互影响。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_01.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 02 Key Vocabulary: Celebration of Holidays",
 "book": "Social studies 2",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-03.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-03.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-03.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-03.mp3",
 "sentences": [
 {
-"s": 6.56,
-"e": 8.58,
+"s": 6.54,
+"e": 8.6,
 "en": "Celebration of Holidays.",
 "zh": "庆祝节日。"
 },
 {
-"s": 12.12,
-"e": 13.1,
+"s": 12.03,
+"e": 13.12,
 "en": "celebrate",
 "zh": "庆祝"
 },
 {
-"s": 14.04,
-"e": 17.62,
+"s": 14.0,
+"e": 17.64,
 "en": "To do something special for a day or an event.",
 "zh": "为某个日子或某个事件做一些特别的事情。"
 },
 {
-"s": 19.6,
-"e": 20.5,
+"s": 19.47,
+"e": 20.52,
 "en": "custom",
 "zh": "习俗"
 },
 {
-"s": 21.44,
-"e": 25.22,
+"s": 21.35,
+"e": 25.24,
 "en": "The usual way of doing something in a group or country.",
 "zh": "一个群体或国家中做某事的通常方式。"
 },
 {
-"s": 27.28,
-"e": 28.18,
+"s": 27.16,
+"e": 28.2,
 "en": "calendar",
 "zh": "日历"
 },
 {
-"s": 29,
-"e": 33.94,
+"s": 28.96,
+"e": 33.96,
 "en": "A set of pages that shows days weeks and months of a year.",
 "zh": "一套显示一年中天、周和月的页面。"
 },
 {
-"s": 35.92,
-"e": 37.46,
+"s": 35.81,
+"e": 37.48,
 "en": "national holiday",
 "zh": "全国性节日"
 },
 {
-"s": 38.32,
-"e": 41.7,
+"s": 38.26,
+"e": 41.72,
 "en": "A day to honor an important person or event.",
 "zh": "为纪念重要人物或事件而设的日子。"
 },
 {
-"s": 43.68,
-"e": 44.5,
+"s": 43.6,
+"e": 44.52,
 "en": "hero",
 "zh": "英雄"
 },
 {
-"s": 45.48,
-"e": 50.1,
+"s": 45.47,
+"e": 50.12,
 "en": "A man or woman who is very brave and tries to help others.",
 "zh": "非常勇敢并努力帮助他人的男人或女人。"
 },
 {
-"s": 52.08,
-"e": 53.06,
+"s": 51.92,
+"e": 53.08,
 "en": "folktale",
 "zh": "民间故事"
 },
 {
-"s": 53.96,
-"e": 57.5,
+"s": 53.9,
+"e": 57.52,
 "en": "An old traditional story of a group of people.",
 "zh": "一个群体流传下来的古老传统故事。"
 },
 {
-"s": 59.64,
-"e": 60.5,
+"s": 59.43,
+"e": 60.52,
 "en": "religion",
 "zh": "宗教"
 },
 {
-"s": 61.68,
-"e": 64.06,
+"s": 61.4,
+"e": 64.08,
 "en": "Faith in the existence of a god.",
 "zh": "对神存在的信仰。"
 },
 {
-"s": 66.08,
-"e": 66.98,
+"s": 65.98,
+"e": 67.0,
 "en": "belief",
 "zh": "信念；信仰"
 },
 {
-"s": 67.92,
-"e": 71.66,
+"s": 67.85,
+"e": 71.68,
 "en": "A strong feeling of trust in someone or something.",
 "zh": "对某人或某事物的强烈信任感。"
 },
 {
-"s": 73.72,
-"e": 74.52,
+"s": 73.45,
+"e": 74.54,
 "en": "honor",
 "zh": "尊敬；致敬"
 },
 {
-"s": 75.2,
-"e": 78.22,
+"s": 75.21,
+"e": 78.24,
 "en": "To show respect for someone or something.",
 "zh": "对某人或某事物表示尊敬。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_02.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 02 Reading: Celebration of Holidays",
 "book": "Social studies 2",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-04.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-04.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-04.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-04.mp3",
 "sentences": [
 {
 "s": 1.12,
@@ -340,12 +337,12 @@
 },
 {
 "s": 16.12,
-"e": 20.8,
+"e": 20.58,
 "en": "Americans also have a national holiday called thanksgiving day.",
 "zh": "美国人还有一个全国性节日叫感恩节。"
 },
 {
-"s": 20.87,
+"s": 20.64,
 "e": 25.96,
 "en": "They celebrate the longtime custom to give thanks for the year's harvest.",
 "zh": "他们沿袭长期流传的习俗，为一年丰收表达感谢。"
@@ -357,7 +354,7 @@
 "zh": "也有一些特殊的日子用来纪念社会中人们的辛勤劳动。"
 },
 {
-"s": 32.6,
+"s": 32.45,
 "e": 38.72,
 "en": "Veterans day and memorial day honor military heroes in the history of the united states.",
 "zh": "退伍军人节和阵亡将士纪念日纪念美国历史上的军事英雄。"
@@ -386,129 +383,127 @@
 "en": "In the united states there are many special dates on the calendar to celebrate being american.",
 "zh": "在美国，日历上有许多特殊的日子来庆祝身为美国人。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_02.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 03 Key Vocabulary: People Find New Homes",
 "book": "Social studies 2",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-05.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-05.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-05.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-05.mp3",
 "sentences": [
 {
-"s": 6.6,
-"e": 9.06,
+"s": 6.58,
+"e": 9.08,
 "en": "People Find New Homes.",
 "zh": "人们寻找新家园。"
 },
 {
-"s": 13.92,
-"e": 14.82,
+"s": 13.87,
+"e": 14.84,
 "en": "country",
 "zh": "国家"
 },
 {
-"s": 15.68,
-"e": 20.3,
+"s": 15.7,
+"e": 20.32,
 "en": "A particular area with its own people and government.",
 "zh": "拥有自己的人民和政府的特定区域。"
 },
 {
-"s": 22.24,
-"e": 23.22,
+"s": 22.15,
+"e": 23.24,
 "en": "immigrant",
 "zh": "移民"
 },
 {
-"s": 24.16,
-"e": 27.74,
+"s": 24.05,
+"e": 27.76,
 "en": "Someone who comes to a country to live as a citizen.",
 "zh": "来到一个国家作为公民生活的人。"
 },
 {
-"s": 29.76,
-"e": 30.98,
+"s": 29.74,
+"e": 31.0,
 "en": "move",
 "zh": "搬迁；迁移"
 },
 {
-"s": 31.64,
-"e": 34.1,
+"s": 31.57,
+"e": 34.12,
 "en": "To change where a person lives.",
 "zh": "改变一个人居住的地方。"
 },
 {
-"s": 35.96,
-"e": 37.26,
+"s": 35.9,
+"e": 37.28,
 "en": "language",
 "zh": "语言"
 },
 {
-"s": 37.88,
-"e": 42.94,
+"s": 37.83,
+"e": 42.96,
 "en": "The means of human communication using either voice or letters.",
 "zh": "人类用声音或文字进行交流的方式。"
 },
 {
-"s": 44.96,
-"e": 45.86,
+"s": 44.78,
+"e": 45.88,
 "en": "different",
 "zh": "不同的"
 },
 {
-"s": 46.76,
-"e": 48.02,
+"s": 46.69,
+"e": 48.04,
 "en": "Not the same.",
 "zh": "不一样的。"
 },
 {
-"s": 50.08,
-"e": 51.18,
+"s": 49.93,
+"e": 51.2,
 "en": "get along",
 "zh": "融洽相处"
 },
 {
-"s": 52.16,
-"e": 55.18,
+"s": 52.11,
+"e": 55.2,
 "en": "To live with others without any trouble.",
 "zh": "与他人和睦相处、没有矛盾。"
 },
 {
-"s": 57.28,
-"e": 58.86,
+"s": 57.19,
+"e": 58.88,
 "en": "all over the world",
 "zh": "世界各地"
 },
 {
-"s": 59.8,
-"e": 62.82,
+"s": 59.75,
+"e": 62.84,
 "en": "Anywhere or everywhere in the world.",
 "zh": "世界上的任何地方。"
 },
 {
-"s": 64.84,
-"e": 66.22,
+"s": 64.73,
+"e": 66.24,
 "en": "recreation",
 "zh": "娱乐活动"
 },
 {
-"s": 67.16,
-"e": 70.54,
+"s": 67.09,
+"e": 70.56,
 "en": "A thing to do for fun during free time.",
 "zh": "空闲时间为了乐趣而做的事。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_03.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 03 Reading: People Find New Homes",
 "book": "Social studies 2",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-06.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-06.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-06.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-06.mp3",
 "sentences": [
 {
 "s": 1.16,
@@ -524,30 +519,30 @@
 },
 {
 "s": 10.39,
-"e": 17.15,
+"e": 16.93,
 "en": "From the 17th century many immigrants wanted to move from europe to the united states.",
 "zh": "从17世纪起，许多移民想从欧洲搬到美国。"
 },
 {
-"s": 17.21,
+"s": 16.99,
 "e": 21.08,
 "en": "To do this they had to cross the atlantic ocean.",
 "zh": "为了做到这一点，他们必须横渡大西洋。"
 },
 {
 "s": 21.34,
-"e": 27.08,
+"e": 27.01,
 "en": "The people who come to the united states nowadays come from all over the world.",
 "zh": "如今来到美国的人来自世界各地。"
 },
 {
-"s": 27.14,
-"e": 30.58,
+"s": 27.07,
+"e": 30.36,
 "en": "They come to the united states with their cultures.",
 "zh": "他们带着自己的文化来到美国。"
 },
 {
-"s": 30.64,
+"s": 30.42,
 "e": 38.6,
 "en": "These new immigrants often have a different language clothes food and recreation activities.",
 "zh": "这些新移民往往有不同的语言、服装、食物和娱乐活动。"
@@ -560,139 +555,137 @@
 },
 {
 "s": 44.37,
-"e": 47.05,
+"e": 46.91,
 "en": "People look and speak differently.",
 "zh": "人们的外貌和语言各不相同。"
 },
 {
-"s": 47.11,
+"s": 46.97,
 "e": 50.6,
 "en": "But all cultures and people are special.",
 "zh": "但所有文化和所有人都很特别。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_03.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 04 Key Vocabulary: The United States Government",
 "book": "Social studies 2",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-07.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-07.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-07.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-07.mp3",
 "sentences": [
 {
-"s": 6.32,
-"e": 8.5,
+"s": 6.3,
+"e": 8.52,
 "en": "The United States Government.",
 "zh": "美国政府。"
 },
 {
-"s": 12.12,
-"e": 13.06,
+"s": 12.03,
+"e": 13.08,
 "en": "government",
 "zh": "政府"
 },
 {
-"s": 13.92,
-"e": 17.14,
+"s": 13.89,
+"e": 17.16,
 "en": "The group of people that controls a community.",
 "zh": "管理一个社区的一群人。"
 },
 {
-"s": 18.96,
-"e": 20.3,
+"s": 18.85,
+"e": 20.32,
 "en": "government service",
 "zh": "政府服务"
 },
 {
-"s": 21.24,
-"e": 24.38,
+"s": 21.16,
+"e": 24.4,
 "en": "A thing that a government does for a community.",
 "zh": "政府为一个社区做的事情。"
 },
 {
-"s": 26.24,
-"e": 27.18,
+"s": 26.17,
+"e": 27.2,
 "en": "president",
 "zh": "总统"
 },
 {
-"s": 28.04,
-"e": 29.82,
+"s": 28.02,
+"e": 29.84,
 "en": "The leader of a country.",
 "zh": "一个国家的领导人。"
 },
 {
-"s": 31.88,
-"e": 32.7,
+"s": 31.73,
+"e": 32.72,
 "en": "capital",
 "zh": "首都"
 },
 {
-"s": 33.68,
-"e": 36.7,
+"s": 33.64,
+"e": 36.72,
 "en": "The city where the government of a country is.",
 "zh": "一个国家政府所在的城市。"
 },
 {
-"s": 38.84,
-"e": 39.64,
+"s": 38.51,
+"e": 39.66,
 "en": "safety",
 "zh": "安全"
 },
 {
-"s": 40.64,
-"e": 42.58,
+"s": 40.48,
+"e": 42.6,
 "en": "Not being in any danger.",
 "zh": "不处于任何危险之中。"
 },
 {
-"s": 44.56,
-"e": 45.66,
+"s": 44.46,
+"e": 45.68,
 "en": "important",
 "zh": "重要的"
 },
 {
-"s": 46.52,
-"e": 48.26,
+"s": 46.5,
+"e": 48.28,
 "en": "Having a big effect.",
 "zh": "有重大影响。"
 },
 {
-"s": 50.2,
-"e": 51.42,
+"s": 50.12,
+"e": 51.44,
 "en": "firefighter",
 "zh": "消防员"
 },
 {
-"s": 52.32,
-"e": 55.58,
+"s": 52.28,
+"e": 55.6,
 "en": "A person who professionally puts out fires.",
 "zh": "以灭火为职业的人。"
 },
 {
-"s": 57.48,
-"e": 58.74,
+"s": 57.36,
+"e": 58.76,
 "en": "park ranger",
 "zh": "公园管理员"
 },
 {
-"s": 59.52,
-"e": 63.66,
+"s": 59.5,
+"e": 63.68,
 "en": "A person who takes care of national parks or forests.",
 "zh": "照看国家公园或森林的人。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_04.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 04 Reading: The United States Government",
 "book": "Social studies 2",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-08.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-08.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-08.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-08.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -702,18 +695,18 @@
 },
 {
 "s": 4.19,
-"e": 8.72,
+"e": 8.5,
 "en": "There are governments for towns cities states and countries.",
 "zh": "城镇、城市、州和国家都有各自的政府。"
 },
 {
-"s": 8.78,
+"s": 8.56,
 "e": 11.56,
 "en": "The largest community is a country.",
 "zh": "最大的社区是国家。"
 },
 {
-"s": 12.04,
+"s": 11.95,
 "e": 14.48,
 "en": "The president is the leader of a country.",
 "zh": "总统是一个国家的领导人。"
@@ -744,163 +737,161 @@
 },
 {
 "s": 30.85,
-"e": 35.96,
+"e": 35.76,
 "en": "The government runs the country by offering government services to communities.",
 "zh": "政府通过向社区提供政府服务来管理国家。"
 },
 {
-"s": 36.07,
+"s": 35.82,
 "e": 44.8,
 "en": "Police officers firefighters and park rangers are important government services that help people and look after our safety.",
 "zh": "警察、消防员和公园管理员是重要的政府服务人员，他们帮助人们并守护我们的安全。"
 },
 {
 "s": 45.26,
-"e": 48.93,
+"e": 48.71,
 "en": "A police officer helps keep us safe in our community.",
 "zh": "警察帮助维护我们社区的安全。"
 },
 {
-"s": 48.99,
+"s": 48.77,
 "e": 56.0,
 "en": "A firefighter puts out fires and a park ranger looks after nature in our national parks.",
 "zh": "消防员负责灭火，公园管理员照看国家公园里的自然。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_04.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 05 Key Vocabulary: The Pledge of Allegiance",
 "book": "Social studies 2",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-09.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-09.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-09.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-09.mp3",
 "sentences": [
 {
-"s": 6.48,
-"e": 7.98,
+"s": 6.46,
+"e": 8.0,
 "en": "The Pledge of Allegiance.",
 "zh": "效忠誓词。"
 },
 {
-"s": 13.9,
-"e": 14.57,
+"s": 13.88,
+"e": 14.59,
 "en": "pledge",
 "zh": "誓言"
 },
 {
-"s": 15.64,
-"e": 17.18,
+"s": 15.67,
+"e": 17.2,
 "en": "The word of promise.",
 "zh": "表示“承诺”的词。"
 },
 {
-"s": 19.09,
-"e": 19.99,
+"s": 19.07,
+"e": 20.01,
 "en": "allegiance",
 "zh": "忠诚"
 },
 {
-"s": 21.12,
-"e": 24.26,
+"s": 21.06,
+"e": 24.28,
 "en": "Being faithful to someone or something.",
 "zh": "对某人或某事物忠诚。"
 },
 {
-"s": 26.16,
-"e": 27.06,
+"s": 26.08,
+"e": 27.08,
 "en": "flag",
 "zh": "旗帜；国旗"
 },
 {
-"s": 27.88,
-"e": 33.54,
+"s": 27.9,
+"e": 33.56,
 "en": "A piece of cloth that is the symbol of a group organization or country.",
 "zh": "代表一个群体、组织或国家的旗布。"
 },
 {
-"s": 35.8,
-"e": 37.02,
+"s": 35.49,
+"e": 37.04,
 "en": "stand for",
 "zh": "代表"
 },
 {
-"s": 37.6,
-"e": 39.34,
+"s": 37.63,
+"e": 39.36,
 "en": "To mean something.",
 "zh": "表示某个意思。"
 },
 {
-"s": 41.28,
-"e": 42.08,
+"s": 40.99,
+"e": 42.1,
 "en": "honor",
 "zh": "尊敬；致敬"
 },
 {
-"s": 43.04,
-"e": 46.9,
+"s": 42.87,
+"e": 46.92,
 "en": "To do something to show respect for someone or something.",
 "zh": "做某事以表示对某人或某事物的尊敬。"
 },
 {
-"s": 48.92,
-"e": 49.72,
+"s": 48.63,
+"e": 49.74,
 "en": "liberty",
 "zh": "自由"
 },
 {
-"s": 50.68,
-"e": 53.74,
+"s": 50.66,
+"e": 53.76,
 "en": "Having the right to be free from any control.",
 "zh": "拥有不受任何控制的权利。"
 },
 {
-"s": 55.88,
-"e": 56.9,
+"s": 55.72,
+"e": 56.92,
 "en": "justice",
 "zh": "公正"
 },
 {
-"s": 58.08,
-"e": 60.74,
+"s": 57.77,
+"e": 60.76,
 "en": "Treating people equally and fairly.",
 "zh": "平等公平地对待他人。"
 },
 {
-"s": 62.8,
-"e": 63.86,
+"s": 62.71,
+"e": 63.88,
 "en": "republic",
 "zh": "共和国"
 },
 {
-"s": 64.6,
-"e": 67.94,
+"s": 64.61,
+"e": 67.96,
 "en": "A country where leaders are chosen by vote.",
 "zh": "领导人由投票选出的国家。"
 },
 {
-"s": 70.08,
-"e": 70.88,
+"s": 69.78,
+"e": 70.9,
 "en": "indivisible",
 "zh": "不可分割的"
 },
 {
-"s": 71.92,
-"e": 73.66,
+"s": 71.94,
+"e": 73.68,
 "en": "Cannot be separated.",
 "zh": "不能被分开。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_05.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 05 Reading: The Pledge of Allegiance",
 "book": "Social studies 2",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-10.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-10.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-10.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-10.mp3",
 "sentences": [
 {
 "s": 1.11,
@@ -910,24 +901,24 @@
 },
 {
 "s": 3.69,
-"e": 8.59,
+"e": 8.37,
 "en": "There are many ways that people can show respect for someone or something.",
 "zh": "人们可以用许多方式对某人或某事物表示尊敬。"
 },
 {
-"s": 8.65,
-"e": 13.71,
+"s": 8.43,
+"e": 13.49,
 "en": "One way is for people to give allegiance to someone or something.",
 "zh": "一种方式是人们向某人或某事物宣誓效忠。"
 },
 {
-"s": 13.77,
-"e": 20.94,
+"s": 13.55,
+"e": 20.72,
 "en": "When people give allegiance they make a promise to honor and be faithful to someone or something.",
 "zh": "当人们宣誓效忠时，他们承诺尊敬并忠诚于某人或某事物。"
 },
 {
-"s": 21.0,
+"s": 20.78,
 "e": 27.72,
 "en": "The pledge of allegiance is a promise to honor the american flag and the united states of america.",
 "zh": "效忠誓词是承诺尊敬美国国旗和美利坚合众国。"
@@ -956,117 +947,115 @@
 "en": "They show thanks for living in a community with liberty and justice.",
 "zh": "他们为生活在拥有自由和公正的社区中而表达感谢。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_05.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 06 Key Vocabulary: The Symbols of the United States",
 "book": "Social studies 2",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-11.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-11.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-11.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-11.mp3",
 "sentences": [
 {
-"s": 6.36,
-"e": 8.82,
+"s": 6.34,
+"e": 8.84,
 "en": "The Symbols of the United States.",
 "zh": "美国的象征。"
 },
 {
-"s": 12.32,
-"e": 13.12,
+"s": 12.03,
+"e": 13.14,
 "en": "symbol",
 "zh": "象征；标志"
 },
 {
-"s": 13.92,
-"e": 16.5,
+"s": 13.86,
+"e": 16.52,
 "en": "Something that stands for something else.",
 "zh": "代表另一事物的事物。"
 },
 {
-"s": 18.68,
-"e": 19.48,
+"s": 18.36,
+"e": 19.5,
 "en": "stripe",
 "zh": "条纹"
 },
 {
-"s": 20.24,
-"e": 22.66,
+"s": 20.16,
+"e": 22.68,
 "en": "Objects long narrow line of colour.",
 "zh": "细长的色带。"
 },
 {
-"s": 24.72,
-"e": 25.62,
+"s": 24.54,
+"e": 25.64,
 "en": "bald",
 "zh": "秃头的"
 },
 {
-"s": 26.56,
-"e": 28.1,
+"s": 26.51,
+"e": 28.12,
 "en": "Having no hair.",
 "zh": "没有头发的。"
 },
 {
-"s": 30.28,
-"e": 31.1,
+"s": 29.97,
+"e": 31.12,
 "en": "statue",
 "zh": "雕像"
 },
 {
-"s": 32,
-"e": 36.98,
+"s": 31.98,
+"e": 37.0,
 "en": "A large figure of a human or animal that is made of stone or metal.",
 "zh": "用石头或金属制成的人或动物的大型塑像。"
 },
 {
-"s": 39,
-"e": 40.06,
+"s": 38.85,
+"e": 40.08,
 "en": "monument",
 "zh": "纪念碑"
 },
 {
-"s": 40.88,
-"e": 44.98,
+"s": 40.85,
+"e": 45.0,
 "en": "A large building built in memory of a person or event.",
 "zh": "为纪念某人或某事件而建的大型建筑。"
 },
 {
-"s": 47.04,
-"e": 48.14,
+"s": 46.88,
+"e": 48.16,
 "en": "landmark",
 "zh": "地标"
 },
 {
-"s": 48.96,
-"e": 52.02,
+"s": 48.95,
+"e": 52.04,
 "en": "A place that has a very important meaning.",
 "zh": "具有非常重要意义的地方。"
 },
 {
-"s": 53.75,
-"e": 54.53,
+"s": 53.73,
+"e": 54.55,
 "en": "capitol",
 "zh": "国会大厦"
 },
 {
-"s": 55.68,
-"e": 60.02,
+"s": 55.7,
+"e": 60.04,
 "en": "The building in washington dc where us lawmakers meet.",
 "zh": "华盛顿特区里美国立法者开会的建筑。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_06.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 06 Reading: The Symbols of the United States",
 "book": "Social studies 2",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-12.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-12.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-12.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-12.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -1076,24 +1065,24 @@
 },
 {
 "s": 4.85,
-"e": 8.62,
+"e": 8.4,
 "en": "The united states has many important symbols.",
 "zh": "美国有许多重要的象征。"
 },
 {
-"s": 8.68,
+"s": 8.46,
 "e": 14.08,
 "en": "The symbols of the united states represent the people and history of the country.",
 "zh": "美国的象征代表着这个国家的人民和历史。"
 },
 {
 "s": 14.32,
-"e": 17.68,
+"e": 17.47,
 "en": "Some symbols are animals or objects.",
 "zh": "有些象征是动物或物品。"
 },
 {
-"s": 17.76,
+"s": 17.53,
 "e": 21.76,
 "en": "The american flag is the symbol of the united states.",
 "zh": "美国国旗是美国的象征。"
@@ -1112,18 +1101,18 @@
 },
 {
 "s": 32.56,
-"e": 34.72,
+"e": 34.5,
 "en": "Some symbols are places.",
 "zh": "有些象征是地方。"
 },
 {
-"s": 34.78,
-"e": 37.47,
+"s": 34.56,
+"e": 37.25,
 "en": "These symbols are called landmarks.",
 "zh": "这些象征被称为地标。"
 },
 {
-"s": 37.53,
+"s": 37.31,
 "e": 43.28,
 "en": "The statue of liberty and washington monument are famous american landmarks.",
 "zh": "自由女神像和华盛顿纪念碑是著名的美国地标。"
@@ -1140,129 +1129,127 @@
 "en": "The capitol building in washington dc is a landmark building that shows that the united states is a republic.",
 "zh": "华盛顿特区的国会大厦是一座地标建筑，它表明美国是一个共和国。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_06.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 07 Key Vocabulary: Changes in Transportation",
 "book": "Social studies 2",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-13.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-13.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-13.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-13.mp3",
 "sentences": [
 {
-"s": 6.84,
-"e": 9.1,
+"s": 6.82,
+"e": 9.12,
 "en": "Changes in Transportation.",
 "zh": "交通的变迁。"
 },
 {
-"s": 14.2,
-"e": 15.26,
+"s": 13.83,
+"e": 15.28,
 "en": "transportation",
 "zh": "交通；运输"
 },
 {
-"s": 16.36,
-"e": 20.66,
+"s": 16.22,
+"e": 20.68,
 "en": "Ways to carry people or things from one place to another.",
 "zh": "把人或物品从一个地方运到另一个地方的方式。"
 },
 {
-"s": 22.88,
-"e": 23.9,
+"s": 22.64,
+"e": 23.92,
 "en": "technology",
 "zh": "技术"
 },
 {
-"s": 25.2,
-"e": 28.74,
+"s": 24.86,
+"e": 28.76,
 "en": "Scientific knowledge and tools that make our life better.",
 "zh": "让我们的生活更美好的科学知识和工具。"
 },
 {
-"s": 30.84,
-"e": 31.66,
+"s": 30.71,
+"e": 31.68,
 "en": "engine",
 "zh": "发动机"
 },
 {
-"s": 32.6,
-"e": 38.18,
+"s": 32.57,
+"e": 38.2,
 "en": "The part of a machine that produces energy needed for the machine to work.",
 "zh": "机器中产生机器运转所需能量的部件。"
 },
 {
-"s": 40.08,
-"e": 41.1,
+"s": 40.06,
+"e": 41.12,
 "en": "bicycle",
 "zh": "自行车"
 },
 {
-"s": 42.04,
-"e": 46.26,
+"s": 42.02,
+"e": 46.28,
 "en": "A vehicle that usually has two wheels pedals and handles.",
 "zh": "通常有两个轮子、脚踏板和车把的交通工具。"
 },
 {
-"s": 48.28,
-"e": 49.3,
+"s": 48.22,
+"e": 49.32,
 "en": "airplane",
 "zh": "飞机"
 },
 {
 "s": 50.16,
-"e": 54.22,
+"e": 54.24,
 "en": "A flying vehicle that has an engine and wings.",
 "zh": "有发动机和机翼的飞行器。"
 },
 {
-"s": 56.24,
-"e": 57.1,
+"s": 56.06,
+"e": 57.12,
 "en": "ride",
 "zh": "骑；乘坐"
 },
 {
-"s": 58.08,
-"e": 60.18,
+"s": 58.02,
+"e": 60.2,
 "en": "To sit on something and travel.",
 "zh": "坐在某物上出行。"
 },
 {
-"s": 62.52,
-"e": 63.32,
+"s": 62.26,
+"e": 63.34,
 "en": "wagon",
 "zh": "四轮马车"
 },
 {
-"s": 64.36,
-"e": 68.78,
+"s": 64.34,
+"e": 68.8,
 "en": "A vehicle that has four wheels and is pulled by horses.",
 "zh": "有四只轮子、由马拉动的车。"
 },
 {
-"s": 71,
-"e": 71.94,
+"s": 70.63,
+"e": 71.96,
 "en": "steamboat",
 "zh": "汽船"
 },
 {
-"s": 72.76,
-"e": 75.5,
+"s": 72.74,
+"e": 75.52,
 "en": "A boat that gets power from steam.",
 "zh": "靠蒸汽获得动力的船。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_07.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 07 Reading: Changes in Transportation",
 "book": "Social studies 2",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-14.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-14.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-14.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-14.mp3",
 "sentences": [
 {
 "s": 1.1,
@@ -1284,12 +1271,12 @@
 },
 {
 "s": 16.25,
-"e": 20.18,
+"e": 20.27,
 "en": "People in the past would also ride bicycles.",
 "zh": "过去的人们也会骑自行车。"
 },
 {
-"s": 20.24,
+"s": 20.33,
 "e": 23.68,
 "en": "The invention of the engine changed transportation.",
 "zh": "发动机的发明改变了交通。"
@@ -1324,117 +1311,115 @@
 "en": "It is good for moving short distances but cars and airplanes are better to travel long distances.",
 "zh": "它适合短距离出行，而汽车和飞机更适合长途旅行。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_07.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 08 Key Vocabulary: People Start Coming to America",
 "book": "Social studies 2",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-15.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-15.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-15.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-15.mp3",
 "sentences": [
 {
-"s": 6.24,
-"e": 8.7,
+"s": 6.22,
+"e": 8.72,
 "en": "People Start Coming to America.",
 "zh": "人们开始来到美洲。"
 },
 {
-"s": 12.24,
-"e": 13.04,
+"s": 12.05,
+"e": 13.06,
 "en": "sail",
 "zh": "航行"
 },
 {
-"s": 13.96,
-"e": 16.42,
+"s": 13.94,
+"e": 16.44,
 "en": "To go or move on water.",
 "zh": "在水上航行或移动。"
 },
 {
-"s": 18.28,
-"e": 19.18,
+"s": 18.11,
+"e": 19.2,
 "en": "land",
 "zh": "登陆"
 },
 {
-"s": 20.12,
-"e": 23.22,
+"s": 20.08,
+"e": 23.24,
 "en": "To arrive somewhere by airplane or boat.",
 "zh": "乘飞机或船到达某地。"
 },
 {
-"s": 25.16,
-"e": 25.78,
+"s": 25.14,
+"e": 25.8,
 "en": "settler",
 "zh": "定居者"
 },
 {
-"s": 27.04,
-"e": 31.18,
+"s": 26.97,
+"e": 31.2,
 "en": "A person who goes to live in a new area before others.",
 "zh": "先于他人到新地区生活的人。"
 },
 {
-"s": 33.2,
-"e": 34.02,
+"s": 33.05,
+"e": 34.04,
 "en": "pilgrim",
 "zh": "清教徒"
 },
 {
-"s": 34.92,
-"e": 41.38,
+"s": 34.87,
+"e": 41.4,
 "en": "A person in a group of english newcomers to america who were on the mayflower in 1620.",
 "zh": "1620年乘“五月花号”来到美洲的一群英国新移民中的一员。"
 },
 {
-"s": 43.44,
-"e": 44.34,
+"s": 43.37,
+"e": 44.36,
 "en": "freedom",
 "zh": "自由"
 },
 {
-"s": 45.2,
-"e": 47.78,
+"s": 45.18,
+"e": 47.8,
 "en": "The right to do whatever you want.",
 "zh": "想做任何事的权利。"
 },
 {
-"s": 49.96,
-"e": 50.76,
+"s": 49.66,
+"e": 50.78,
 "en": "route",
 "zh": "路线"
 },
 {
-"s": 51.48,
-"e": 55.18,
+"s": 51.43,
+"e": 55.2,
 "en": "A way that someone or something takes to go somewhere.",
 "zh": "某人或某物前往某地所走的路线。"
 },
 {
-"s": 57.4,
-"e": 58.54,
+"s": 57.14,
+"e": 58.56,
 "en": "search for",
 "zh": "寻找"
 },
 {
-"s": 59.24,
-"e": 61.42,
+"s": 59.16,
+"e": 61.44,
 "en": "To try to find something.",
 "zh": "设法找到某物。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_08.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 08 Reading: People Start Coming to America",
 "book": "Social studies 2",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-16.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-16.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-16.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-16.mp3",
 "sentences": [
 {
 "s": 1.14,
@@ -1450,12 +1435,12 @@
 },
 {
 "s": 9.77,
-"e": 14.99,
+"e": 14.77,
 "en": "One group of the first settlers to land in america was called the pilgrims.",
 "zh": "最早在美洲登陆的定居者中，有一群被称为清教徒。"
 },
 {
-"s": 15.05,
+"s": 14.83,
 "e": 16.76,
 "en": "They were from england.",
 "zh": "他们来自英国。"
@@ -1496,117 +1481,115 @@
 "en": "The pilgrims started a new life in their new home.",
 "zh": "清教徒在他们的新家园开始了新生活。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_08.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 09 Key Vocabulary: The Beginning of the United States",
 "book": "Social studies 2",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-17.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-17.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-17.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-17.mp3",
 "sentences": [
 {
-"s": 6.6,
-"e": 9.3,
+"s": 6.58,
+"e": 9.32,
 "en": "The Beginning of the United States.",
 "zh": "美国的开端。"
 },
 {
-"s": 13.96,
-"e": 14.59,
+"s": 13.94,
+"e": 14.61,
 "en": "rule",
 "zh": "统治"
 },
 {
-"s": 15.92,
-"e": 18.02,
+"s": 15.8,
+"e": 18.04,
 "en": "To have the power to control.",
 "zh": "拥有控制的力量。"
 },
 {
-"s": 20.2,
-"e": 21.02,
+"s": 19.98,
+"e": 21.04,
 "en": "colony",
 "zh": "殖民地"
 },
 {
-"s": 22.04,
-"e": 25.3,
+"s": 21.96,
+"e": 25.32,
 "en": "A place that is ruled by a more powerful country.",
 "zh": "被更强大的国家统治的地方。"
 },
 {
-"s": 27.48,
-"e": 28.54,
+"s": 27.21,
+"e": 28.56,
 "en": "independence",
 "zh": "独立"
 },
 {
-"s": 29.44,
-"e": 31.54,
+"s": 29.42,
+"e": 31.56,
 "en": "Freedom from others control.",
 "zh": "摆脱他人控制的自由。"
 },
 {
-"s": 33.72,
-"e": 34.94,
+"s": 33.54,
+"e": 34.96,
 "en": "declaration",
 "zh": "宣言"
 },
 {
-"s": 35.96,
-"e": 38.74,
+"s": 35.87,
+"e": 38.76,
 "en": "Something that is officially told to people.",
 "zh": "正式向人们宣告的事情。"
 },
 {
-"s": 40.84,
-"e": 41.74,
+"s": 40.74,
+"e": 41.76,
 "en": "war",
 "zh": "战争"
 },
 {
-"s": 42.68,
-"e": 45.94,
+"s": 42.62,
+"e": 45.96,
 "en": "A long period of fighting between two countries.",
 "zh": "两国之间长时间的战争。"
 },
 {
-"s": 48.08,
-"e": 48.94,
+"s": 47.92,
+"e": 48.96,
 "en": "soldier",
 "zh": "士兵"
 },
 {
-"s": 49.88,
-"e": 52.54,
+"s": 49.87,
+"e": 52.56,
 "en": "A person who belongs to an army.",
 "zh": "属于军队的人。"
 },
 {
-"s": 54.52,
-"e": 55.42,
+"s": 54.4,
+"e": 55.44,
 "en": "battle",
 "zh": "战役"
 },
 {
-"s": 56.36,
-"e": 58.38,
+"s": 56.34,
+"e": 58.4,
 "en": "A fight during a war.",
 "zh": "战争中的一次战斗。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_09.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 09 Reading: The Beginning of the United States",
 "book": "Social studies 2",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-18.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-18.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-18.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-18.mp3",
 "sentences": [
 {
 "s": 1.14,
@@ -1616,12 +1599,12 @@
 },
 {
 "s": 4.69,
-"e": 10.27,
+"e": 10.07,
 "en": "In the early 18th century americans were ruled by the king of england.",
 "zh": "18世纪初，美国人受英国国王统治。"
 },
 {
-"s": 10.33,
+"s": 10.13,
 "e": 13.84,
 "en": "This means that america was a colony of england.",
 "zh": "这意味着美国当时是英国的殖民地。"
@@ -1634,169 +1617,167 @@
 },
 {
 "s": 18.07,
-"e": 24.63,
+"e": 24.41,
 "en": "On july 4th 1776 the american people signed the declaration of independence.",
 "zh": "1776年7月4日，美国人民签署了《独立宣言》。"
 },
 {
-"s": 24.69,
+"s": 24.47,
 "e": 29.24,
 "en": "But england did not want the american colonies to be independent.",
 "zh": "但英国不希望美洲殖民地独立。"
 },
 {
 "s": 29.4,
-"e": 33.68,
+"e": 33.49,
 "en": "America had a war with england to fight for their independence.",
 "zh": "美国与英国打了一场战争，为独立而战。"
 },
 {
-"s": 33.8,
-"e": 36.0,
+"s": 33.55,
+"e": 35.78,
 "en": "Soldiers fought many battles.",
 "zh": "士兵们打了很多场战役。"
 },
 {
-"s": 36.06,
+"s": 35.84,
 "e": 41.0,
 "en": "George washington was a famous leader who helped america in the war.",
 "zh": "乔治·华盛顿是一位在战争中帮助过美国的著名领袖。"
 },
 {
 "s": 41.13,
-"e": 46.84,
+"e": 46.62,
 "en": "In the end the american colonies won the war and became the united states.",
 "zh": "最终，美洲殖民地赢得了战争，成为了美国。"
 },
 {
-"s": 46.9,
+"s": 46.68,
 "e": 55.0,
 "en": "Every year on july 4th people in america remember the war and the signing of the declaration of independence.",
 "zh": "每年7月4日，美国人民都会纪念这场战争和《独立宣言》的签署。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_09.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 10 Key Vocabulary: Jobs",
 "book": "Social studies 2",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-19.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-19.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-19.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-19.mp3",
 "sentences": [
 {
-"s": 6.4,
-"e": 7.42,
+"s": 6.38,
+"e": 7.44,
 "en": "Jobs.",
 "zh": "工作。"
 },
 {
-"s": 12.08,
-"e": 13.22,
+"s": 12.0,
+"e": 13.24,
 "en": "job",
 "zh": "工作；职业"
 },
 {
-"s": 13.96,
-"e": 16.54,
+"s": 13.89,
+"e": 16.56,
 "en": "Work that a person does for pay.",
 "zh": "一个人为获得报酬所做的工作。"
 },
 {
-"s": 18.6,
-"e": 19.46,
+"s": 18.47,
+"e": 19.48,
 "en": "worker",
 "zh": "工作者"
 },
 {
-"s": 20.32,
-"e": 22.5,
+"s": 20.33,
+"e": 22.52,
 "en": "A person who does a job.",
 "zh": "做工作的人。"
 },
 {
-"s": 24.44,
-"e": 25.26,
+"s": 24.42,
+"e": 25.28,
 "en": "earn",
 "zh": "挣得；赚取"
 },
 {
-"s": 26.28,
-"e": 28.94,
+"s": 26.26,
+"e": 28.96,
 "en": "To get money in return for work.",
 "zh": "通过工作换取钱。"
 },
 {
-"s": 30.92,
-"e": 31.82,
+"s": 30.76,
+"e": 31.84,
 "en": "business",
 "zh": "生意"
 },
 {
-"s": 32.76,
-"e": 36.38,
+"s": 32.77,
+"e": 36.4,
 "en": "The activity of making or selling goods or services.",
 "zh": "制造或销售商品或服务的活动。"
 },
 {
-"s": 38.52,
-"e": 39.58,
+"s": 38.33,
+"e": 39.6,
 "en": "volunteer",
 "zh": "志愿者"
 },
 {
-"s": 40.48,
-"e": 44.02,
+"s": 40.43,
+"e": 44.04,
 "en": "A person who does work for free to help others.",
 "zh": "免费工作以帮助他人的人。"
 },
 {
-"s": 46.04,
-"e": 46.84,
+"s": 45.87,
+"e": 46.86,
 "en": "run",
 "zh": "经营；管理"
 },
 {
-"s": 47.76,
-"e": 50.06,
+"s": 47.74,
+"e": 50.08,
 "en": "To manage or lead something.",
 "zh": "管理或领导某事。"
 },
 {
-"s": 52.04,
-"e": 52.98,
+"s": 51.91,
+"e": 53.0,
 "en": "office",
 "zh": "办公室"
 },
 {
 "s": 53.84,
-"e": 55.86,
+"e": 55.88,
 "en": "A room where people work.",
 "zh": "人们工作的房间。"
 },
 {
-"s": 57.88,
-"e": 58.86,
+"s": 57.69,
+"e": 58.88,
 "en": "outdoor",
 "zh": "户外的"
 },
 {
-"s": 59.88,
-"e": 62.34,
+"s": 59.82,
+"e": 62.36,
 "en": "Outside a house or building.",
 "zh": "在房屋或建筑物外面。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_10.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 10 Reading: Jobs",
 "book": "Social studies 2",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-20.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-20.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-20.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-20.mp3",
 "sentences": [
 {
 "s": 1.15,
@@ -1806,24 +1787,24 @@
 },
 {
 "s": 3.29,
-"e": 6.28,
+"e": 6.06,
 "en": "A person does a job to earn money.",
 "zh": "一个人做工作是为了挣钱。"
 },
 {
-"s": 6.35,
+"s": 6.12,
 "e": 10.32,
 "en": "A plumber teacher and farmer are all workers.",
 "zh": "水管工、教师和农民都是工作者。"
 },
 {
 "s": 10.57,
-"e": 14.48,
+"e": 14.26,
 "en": "Some people run their own businesses to earn money.",
 "zh": "有些人经营自己的生意来挣钱。"
 },
 {
-"s": 14.54,
+"s": 14.32,
 "e": 16.56,
 "en": "People buy food and clothes and pay the bills.",
 "zh": "他们是自己的老板。"
@@ -1836,12 +1817,12 @@
 },
 {
 "s": 20.72,
-"e": 24.48,
+"e": 24.28,
 "en": "Some people work in an office using a computer.",
 "zh": "有些人在办公室里用电脑工作。"
 },
 {
-"s": 24.58,
+"s": 24.34,
 "e": 26.6,
 "en": "Some work outdoors.",
 "zh": "有些人在户外工作。"
@@ -1860,139 +1841,137 @@
 },
 {
 "s": 37.6,
-"e": 40.8,
+"e": 40.58,
 "en": "Volunteers do not earn money from their work.",
 "zh": "志愿者不从工作中挣钱。"
 },
 {
-"s": 40.86,
+"s": 40.64,
 "e": 43.76,
 "en": "They help people who are sick or poor.",
 "zh": "他们帮助生病或贫穷的人。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_10.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 11 Key Vocabulary: From Factory to You",
 "book": "Social studies 2",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-21.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-21.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-21.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-21.mp3",
 "sentences": [
 {
-"s": 6.6,
-"e": 8.7,
+"s": 6.58,
+"e": 8.72,
 "en": "From Factory to You.",
 "zh": "从工厂到你手中。"
 },
 {
-"s": 14.2,
-"e": 15,
+"s": 13.89,
+"e": 15.02,
 "en": "order",
 "zh": "订购"
 },
 {
 "s": 15.76,
-"e": 18.78,
+"e": 18.8,
 "en": "To ask to make or supply goods.",
 "zh": "要求制造或供应商品。"
 },
 {
-"s": 20.76,
-"e": 21.78,
+"s": 20.62,
+"e": 21.8,
 "en": "package",
 "zh": "打包"
 },
 {
-"s": 22.6,
-"e": 24.66,
+"s": 22.59,
+"e": 24.68,
 "en": "To put things into boxes.",
 "zh": "把东西装进盒子里。"
 },
 {
-"s": 26.92,
-"e": 27.82,
+"s": 26.57,
+"e": 27.84,
 "en": "transport",
 "zh": "运输"
 },
 {
-"s": 28.6,
-"e": 31.5,
+"s": 28.63,
+"e": 31.52,
 "en": "To take a thing from one place to another.",
 "zh": "把东西从一个地方运到另一个地方。"
 },
 {
-"s": 33.43,
-"e": 34.29,
+"s": 33.41,
+"e": 34.31,
 "en": "factory",
 "zh": "工厂"
 },
 {
-"s": 35.4,
-"e": 39.02,
+"s": 35.38,
+"e": 39.04,
 "en": "A place where workers make goods using machines.",
 "zh": "工人用机器制造商品的地方。"
 },
 {
-"s": 41.2,
-"e": 42,
+"s": 40.93,
+"e": 42.02,
 "en": "market",
 "zh": "市场"
 },
 {
-"s": 42.72,
-"e": 45.7,
+"s": 42.7,
+"e": 45.72,
 "en": "A place where people buy and sell goods.",
 "zh": "人们买卖商品的地方。"
 },
 {
-"s": 47.68,
-"e": 48.58,
+"s": 47.49,
+"e": 48.67,
 "en": "manufacture",
 "zh": "制造"
 },
 {
-"s": 49.92,
-"e": 53.3,
+"s": 49.87,
+"e": 53.32,
 "en": "To make large amounts of goods in a factory.",
 "zh": "在工厂里大量制造商品。"
 },
 {
-"s": 55.44,
-"e": 56.38,
+"s": 55.29,
+"e": 56.4,
 "en": "step",
 "zh": "步骤"
 },
 {
-"s": 57.2,
-"e": 60.3,
+"s": 57.12,
+"e": 60.32,
 "en": "One of the actions that you must do in order.",
 "zh": "必须按顺序完成的动作之一。"
 },
 {
-"s": 62.44,
-"e": 63.38,
+"s": 62.27,
+"e": 63.4,
 "en": "container",
 "zh": "容器"
 },
 {
-"s": 64.36,
-"e": 69.9,
+"s": 64.34,
+"e": 69.92,
 "en": "Something such as bowl bottle box that can store things.",
 "zh": "碗、瓶子、盒子之类可以装东西的物件。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_11.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 11 Reading: From Factory to You",
 "book": "Social studies 2",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-22.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-22.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-22.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-22.mp3",
 "sentences": [
 {
 "s": 1.17,
@@ -2008,36 +1987,36 @@
 },
 {
 "s": 9.73,
-"e": 12.59,
+"e": 12.37,
 "en": "The soccer ball is made in different steps.",
 "zh": "足球是分不同的步骤制作的。"
 },
 {
-"s": 12.65,
+"s": 12.43,
 "e": 17.16,
 "en": "Using raw materials the ball is manufactured in the factory.",
 "zh": "用原材料在工厂里制造出球。"
 },
 {
 "s": 17.39,
-"e": 21.28,
+"e": 21.08,
 "en": "Workers at the factory must then package the ball.",
 "zh": "工厂里的工人接着必须把球包装好。"
 },
 {
-"s": 21.39,
+"s": 21.14,
 "e": 25.24,
 "en": "The ball is then put in a container to keep it safe.",
 "zh": "然后球被装进容器中以保护它。"
 },
 {
 "s": 25.51,
-"e": 29.91,
+"e": 29.69,
 "en": "Truck drivers transport the soccer ball to markets in trucks.",
 "zh": "卡车司机用卡车把足球运到市场。"
 },
 {
-"s": 29.97,
+"s": 29.75,
 "e": 32.84,
 "en": "Trucks carry goods all over the country.",
 "zh": "卡车把货物运往全国各地。"
@@ -2060,105 +2039,103 @@
 "en": "If we do not want to go to a market we can order goods using the internet or our phone.",
 "zh": "如果我们不想去市场，也可以用互联网或手机订购商品。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_11.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 12 Key Vocabulary: Visiting the Market",
 "book": "Social studies 2",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-23.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-23.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-23.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-23.mp3",
 "sentences": [
 {
-"s": 6.72,
-"e": 8.14,
+"s": 6.7,
+"e": 8.16,
 "en": "Visiting the Market.",
 "zh": "逛市场。"
 },
 {
-"s": 12.08,
-"e": 13.18,
+"s": 12.01,
+"e": 13.2,
 "en": "vegetable",
 "zh": "蔬菜"
 },
 {
-"s": 14.08,
-"e": 16.98,
+"s": 14.06,
+"e": 17.0,
 "en": "A plant that people can eat as food.",
 "zh": "人们可以当作食物吃的植物。"
 },
 {
-"s": 19,
-"e": 20.02,
+"s": 18.96,
+"e": 20.04,
 "en": "provide",
 "zh": "提供"
 },
 {
-"s": 20.92,
-"e": 22.86,
+"s": 20.89,
+"e": 22.88,
 "en": "To give someone something.",
 "zh": "给某人某物。"
 },
 {
-"s": 24.72,
-"e": 25.94,
+"s": 24.7,
+"e": 25.96,
 "en": "pick out",
 "zh": "挑选"
 },
 {
-"s": 26.56,
-"e": 29.18,
+"s": 26.54,
+"e": 29.2,
 "en": "To choose one from many things.",
 "zh": "从许多东西中挑选一个。"
 },
 {
-"s": 31.2,
-"e": 32,
+"s": 31.05,
+"e": 32.02,
 "en": "weigh",
 "zh": "称重"
 },
 {
-"s": 32.92,
-"e": 36.78,
+"s": 32.93,
+"e": 36.8,
 "en": "To put something on a scale to see how heavy it is.",
 "zh": "把东西放上秤看看有多重。"
 },
 {
-"s": 38.72,
-"e": 39.52,
+"s": 38.54,
+"e": 39.54,
 "en": "milk",
 "zh": "牛奶"
 },
 {
-"s": 40.36,
-"e": 44.62,
+"s": 40.32,
+"e": 44.64,
 "en": "A white drink that we can get from cows goats and sheep.",
 "zh": "从牛、山羊和绵羊身上获得的白色饮品。"
 },
 {
-"s": 46.72,
-"e": 47.52,
+"s": 46.49,
+"e": 47.54,
 "en": "buyer",
 "zh": "买家"
 },
 {
-"s": 48.48,
-"e": 50.38,
+"s": 48.38,
+"e": 50.4,
 "en": "Someone who buys something.",
 "zh": "买东西的人。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_12.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 12 Reading: Visiting the Market",
 "book": "Social studies 2",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-24.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-24.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-24.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-24.mp3",
 "sentences": [
 {
 "s": 1.16,
@@ -2168,42 +2145,42 @@
 },
 {
 "s": 3.84,
-"e": 6.87,
+"e": 6.65,
 "en": "The market provides buyers with goods.",
 "zh": "市场为买家提供商品。"
 },
 {
-"s": 6.93,
-"e": 9.68,
+"s": 6.71,
+"e": 9.47,
 "en": "You're at the market with your mom now.",
 "zh": "现在你和妈妈在市场里。"
 },
 {
-"s": 9.76,
-"e": 14.73,
+"s": 9.53,
+"e": 14.51,
 "en": "There are many different vegetables fruits and cereals you can find.",
 "zh": "你能找到许多不同的蔬菜、水果和谷物。"
 },
 {
-"s": 14.79,
+"s": 14.57,
 "e": 17.72,
 "en": "You can also find juice and milk.",
 "zh": "你还能找到果汁和牛奶。"
 },
 {
-"s": 18.08,
+"s": 17.93,
 "e": 21.8,
 "en": "These are healthy foods and we can eat them every day.",
 "zh": "这些是健康的食物，我们可以每天吃。"
 },
 {
 "s": 21.96,
-"e": 26.97,
+"e": 26.75,
 "en": "Your mom looks at her shopping list and picks out some fruit and vegetables.",
 "zh": "你妈妈看看购物清单，挑选了一些水果和蔬菜。"
 },
 {
-"s": 27.03,
+"s": 26.81,
 "e": 31.56,
 "en": "She chooses the best goods after thinking and comparing.",
 "zh": "她经过思考和比较后挑选最好的商品。"
@@ -2216,127 +2193,125 @@
 },
 {
 "s": 35.83,
-"e": 38.35,
+"e": 38.13,
 "en": "Your mom walks towards the counter.",
 "zh": "你妈妈走向柜台。"
 },
 {
-"s": 38.41,
+"s": 38.19,
 "e": 42.2,
 "en": "Now she will go home and cook after paying.",
 "zh": "现在她付完钱就要回家做饭了。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_12.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 13 Key Vocabulary: City, Town, and Suburb",
 "book": "Social studies 2",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-25.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-25.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-25.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-25.mp3",
 "sentences": [
 {
-"s": 6.88,
-"e": 9.22,
+"s": 6.86,
+"e": 9.24,
 "en": "City, Town, and Suburb.",
 "zh": "城市、城镇与郊区。"
 },
 {
-"s": 14.08,
-"e": 14.88,
+"s": 13.98,
+"e": 14.9,
 "en": "city",
 "zh": "城市"
 },
 {
-"s": 15.72,
-"e": 18.58,
+"s": 15.7,
+"e": 18.6,
 "en": "A place where many people live and work.",
 "zh": "许多人生活和工作的地方。"
 },
 {
-"s": 20.46,
-"e": 21.27,
+"s": 20.44,
+"e": 21.29,
 "en": "suburb",
 "zh": "郊区"
 },
 {
 "s": 22.32,
-"e": 24.86,
+"e": 24.88,
 "en": "A place that is close to a city.",
 "zh": "靠近城市的地方。"
 },
 {
-"s": 26.96,
-"e": 27.76,
+"s": 26.83,
+"e": 27.78,
 "en": "town",
 "zh": "城镇"
 },
 {
-"s": 28.72,
-"e": 32.42,
+"s": 28.62,
+"e": 32.44,
 "en": "A place that is like a city but smaller than it.",
 "zh": "像城市但比城市小的地方。"
 },
 {
-"s": 34.23,
-"e": 34.86,
+"s": 34.21,
+"e": 34.88,
 "en": "state",
 "zh": "州"
 },
 {
-"s": 35.92,
-"e": 40.98,
+"s": 35.9,
+"e": 41.0,
 "en": "A part of a country that includes villages towns and cities.",
 "zh": "一个国家中包含村庄、城镇和城市的一部分。"
 },
 {
-"s": 43,
-"e": 44.14,
+"s": 42.88,
+"e": 44.16,
 "en": "location",
 "zh": "位置"
 },
 {
-"s": 45.08,
-"e": 48.42,
+"s": 45.06,
+"e": 48.44,
 "en": "A place where something or someone is.",
 "zh": "某物或某人所在的地方。"
 },
 {
-"s": 50.36,
-"e": 51.22,
+"s": 50.18,
+"e": 51.24,
 "en": "border",
 "zh": "边界"
 },
 {
-"s": 52.24,
-"e": 55.42,
+"s": 52.14,
+"e": 55.44,
 "en": "A line that is between countries or states.",
 "zh": "国家或州之间的界线。"
 },
 {
-"s": 57.4,
-"e": 58.62,
+"s": 57.19,
+"e": 58.64,
 "en": "skyscraper",
 "zh": "摩天大楼"
 },
 {
-"s": 59.4,
-"e": 61.46,
+"s": 59.38,
+"e": 61.48,
 "en": "A very tall building.",
 "zh": "非常高的建筑。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_13.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 13 Reading: City, Town, and Suburb",
 "book": "Social studies 2",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-26.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-26.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-26.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-26.mp3",
 "sentences": [
 {
 "s": 1.16,
@@ -2346,12 +2321,12 @@
 },
 {
 "s": 4.35,
-"e": 8.26,
+"e": 8.04,
 "en": "The united states is made of many different states.",
 "zh": "美国由许多不同的州组成。"
 },
 {
-"s": 8.32,
+"s": 8.1,
 "e": 10.92,
 "en": "There are borders between each state.",
 "zh": "每个州之间都有边界。"
@@ -2376,30 +2351,30 @@
 },
 {
 "s": 27.13,
-"e": 32.0,
+"e": 31.8,
 "en": "A city town and suburb are communities where people live.",
 "zh": "城市、城镇和郊区都是人们生活的社区。"
 },
 {
-"s": 32.11,
-"e": 35.88,
+"s": 31.86,
+"e": 35.68,
 "en": "A city is a place where many people live and work.",
 "zh": "城市是许多人生活和工作的地方。"
 },
 {
-"s": 35.98,
+"s": 35.74,
 "e": 38.76,
 "en": "There are many skyscrapers in the city.",
 "zh": "城市里有许多摩天大楼。"
 },
 {
 "s": 39.02,
-"e": 42.95,
+"e": 42.73,
 "en": "A skyscraper is a tall building where people work.",
 "zh": "摩天大楼是人们工作的高楼。"
 },
 {
-"s": 43.01,
+"s": 42.79,
 "e": 45.52,
 "en": "A town is smaller than a city.",
 "zh": "城镇比城市小。"
@@ -2422,129 +2397,127 @@
 "en": "Many people live in the suburbs but travel to the nearby city.",
 "zh": "许多人住在郊区，但到附近的城市去。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_13.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 14 Key Vocabulary: Our Resources",
 "book": "Social studies 2",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-27.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-27.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-27.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-27.mp3",
 "sentences": [
 {
-"s": 6.76,
-"e": 8.42,
+"s": 6.74,
+"e": 8.44,
 "en": "Our Resources.",
 "zh": "我们的资源。"
 },
 {
-"s": 12.2,
-"e": 13.78,
+"s": 12.04,
+"e": 13.8,
 "en": "natural resource",
 "zh": "自然资源"
 },
 {
-"s": 15,
-"e": 18.06,
+"s": 14.75,
+"e": 18.08,
 "en": "Things that come from nature that people use.",
 "zh": "来自自然界、被人们使用的东西。"
 },
 {
-"s": 19.92,
-"e": 20.98,
+"s": 19.83,
+"e": 21.0,
 "en": "reduce",
 "zh": "减少"
 },
 {
-"s": 21.88,
-"e": 23.9,
+"s": 21.8,
+"e": 23.92,
 "en": "To use less of something.",
 "zh": "少用某物。"
 },
 {
-"s": 25.92,
-"e": 27.22,
+"s": 25.79,
+"e": 27.24,
 "en": "reuse",
 "zh": "再利用"
 },
 {
-"s": 28.2,
-"e": 30.26,
+"s": 28.09,
+"e": 30.28,
 "en": "To use something again.",
 "zh": "再次使用某物。"
 },
 {
-"s": 32.08,
-"e": 33.18,
+"s": 31.98,
+"e": 33.2,
 "en": "recycle",
 "zh": "回收"
 },
 {
-"s": 34.12,
-"e": 36.94,
+"s": 34.01,
+"e": 36.96,
 "en": "To make something new from something old.",
 "zh": "用旧东西做出新东西。"
 },
 {
-"s": 39.12,
-"e": 39.92,
+"s": 38.9,
+"e": 39.94,
 "en": "paper",
 "zh": "纸"
 },
 {
-"s": 40.68,
-"e": 44.86,
+"s": 40.67,
+"e": 44.88,
 "en": "A material that is used for making books and newspapers.",
 "zh": "用于制作书和报纸的材料。"
 },
 {
-"s": 46.96,
-"e": 47.76,
+"s": 46.61,
+"e": 47.78,
 "en": "metal",
 "zh": "金属"
 },
 {
-"s": 48.44,
-"e": 51.9,
+"s": 48.42,
+"e": 51.92,
 "en": "A hard and shiny material found in nature.",
 "zh": "自然界中坚硬且有光泽的材料。"
 },
 {
-"s": 54.04,
-"e": 54.84,
+"s": 53.83,
+"e": 54.86,
 "en": "glass",
 "zh": "玻璃"
 },
 {
-"s": 55.68,
-"e": 60.3,
+"s": 55.71,
+"e": 60.32,
 "en": "A material that is used for making windows bottles and cups.",
 "zh": "用于制作窗户、瓶子和杯子的材料。"
 },
 {
-"s": 62.32,
-"e": 63.46,
+"s": 62.29,
+"e": 63.48,
 "en": "plastic",
 "zh": "塑料"
 },
 {
-"s": 64.16,
-"e": 67.66,
+"s": 64.14,
+"e": 67.68,
 "en": "A light and strong material made by people.",
 "zh": "人们制造的轻而结实的材料。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_14.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 14 Reading: Our Resources",
 "book": "Social studies 2",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-28.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-28.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-28.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-28.mp3",
 "sentences": [
 {
 "s": 1.15,
@@ -2554,12 +2527,12 @@
 },
 {
 "s": 3.8,
-"e": 6.68,
+"e": 6.48,
 "en": "We use trees and water every day.",
 "zh": "我们每天都使用树木和水。"
 },
 {
-"s": 6.78,
+"s": 6.54,
 "e": 8.6,
 "en": "They come from nature.",
 "zh": "它们来自自然界。"
@@ -2636,141 +2609,139 @@
 "en": "We can also recycle the plastic to make new products.",
 "zh": "我们还可以回收塑料来制作新产品。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_14.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 15 Key Vocabulary: This Is Our World",
 "book": "Social studies 2",
 "lesson": 15,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-29.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-29.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-29.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-29.mp3",
 "sentences": [
 {
-"s": 6.76,
-"e": 8.66,
+"s": 6.74,
+"e": 8.68,
 "en": "This Is Our World.",
 "zh": "这就是我们的世界。"
 },
 {
-"s": 13.96,
-"e": 15.1,
+"s": 13.91,
+"e": 15.12,
 "en": "america",
 "zh": "美洲"
 },
 {
-"s": 16,
-"e": 23.46,
+"s": 15.98,
+"e": 23.48,
 "en": "The continent that has the us canada mexico brazil and other countries located in it.",
 "zh": "拥有美国、加拿大、墨西哥、巴西等国家的大洲。"
 },
 {
-"s": 25.2,
-"e": 26.1,
+"s": 25.16,
+"e": 26.12,
 "en": "europe",
 "zh": "欧洲"
 },
 {
-"s": 26.92,
-"e": 34.3,
+"s": 26.89,
+"e": 34.32,
 "en": "The continent that has great britain france germany italy and other countries located in it.",
 "zh": "拥有英国、法国、德国、意大利等国家的大洲。"
 },
 {
-"s": 36.16,
-"e": 37.02,
+"s": 36.07,
+"e": 37.04,
 "en": "africa",
 "zh": "非洲"
 },
 {
-"s": 37.92,
-"e": 43.62,
+"s": 37.9,
+"e": 43.64,
 "en": "The continent that has egypt south africa and other countries located in it.",
 "zh": "拥有埃及、南非等国家的大洲。"
 },
 {
-"s": 45.32,
-"e": 46.3,
+"s": 45.33,
+"e": 46.32,
 "en": "asia",
 "zh": "亚洲"
 },
 {
-"s": 47.12,
-"e": 53.3,
+"s": 47.1,
+"e": 53.32,
 "en": "The continent that has korea china india and other countries located in it.",
 "zh": "拥有韩国、中国、印度等国家的大洲。"
 },
 {
-"s": 55.04,
-"e": 56.22,
+"s": 54.98,
+"e": 56.24,
 "en": "australia",
 "zh": "澳大利亚"
 },
 {
-"s": 57.12,
-"e": 60.86,
+"s": 57.07,
+"e": 60.88,
 "en": "The continent in which the australian nation is located.",
 "zh": "澳大利亚这个国家所在的大洲。"
 },
 {
-"s": 62.92,
-"e": 63.98,
+"s": 62.79,
+"e": 64.0,
 "en": "antarctica",
 "zh": "南极洲"
 },
 {
-"s": 65,
-"e": 68.86,
+"s": 64.96,
+"e": 68.88,
 "en": "The continent that is the most southern part of the world.",
 "zh": "位于世界最南部的大洲。"
 },
 {
-"s": 70.96,
-"e": 72.14,
+"s": 70.73,
+"e": 72.16,
 "en": "atlantic ocean",
 "zh": "大西洋"
 },
 {
 "s": 73.12,
-"e": 76.74,
+"e": 76.76,
 "en": "The ocean between america and europe and africa.",
 "zh": "位于美洲、欧洲和非洲之间的大洋。"
 },
 {
-"s": 78.72,
-"e": 79.98,
+"s": 78.64,
+"e": 80.0,
 "en": "pacific ocean",
 "zh": "太平洋"
 },
 {
-"s": 81.04,
-"e": 83.82,
+"s": 81.01,
+"e": 83.84,
 "en": "The ocean between america and asia.",
 "zh": "位于美洲和亚洲之间的大洋。"
 },
 {
-"s": 85.92,
-"e": 87.1,
+"s": 85.8,
+"e": 87.12,
 "en": "indian ocean",
 "zh": "印度洋"
 },
 {
-"s": 88.16,
-"e": 91.34,
+"s": 88.13,
+"e": 91.36,
 "en": "The ocean between africa and australia.",
 "zh": "位于非洲和澳大利亚之间的大洋。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/voc_15.jpg"
+]
 },
 {
 "title": "Social studies 2 · Lesson 15 Reading: This Is Our World",
 "book": "Social studies 2",
 "lesson": 15,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-30.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-30.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@22/atr/social-2/v1/audio/atr-ss-2-30.mp3",
+"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/audio/atr-ss-2-30.mp3",
 "sentences": [
 {
 "s": 1.15,
@@ -2780,18 +2751,18 @@
 },
 {
 "s": 3.92,
-"e": 7.32,
+"e": 7.44,
 "en": "There are continents and oceans in the world.",
 "zh": "世界上有大洲和大洋。"
 },
 {
-"s": 7.38,
-"e": 9.5,
+"s": 7.5,
+"e": 9.28,
 "en": "America is a large continent.",
 "zh": "美洲是一个大洲。"
 },
 {
-"s": 9.56,
+"s": 9.34,
 "e": 13.88,
 "en": "The us and canada are located in north america.",
 "zh": "美国和加拿大位于北美洲。"
@@ -2804,12 +2775,12 @@
 },
 {
 "s": 17.35,
-"e": 20.84,
+"e": 20.63,
 "en": "Europe is a continent with many old countries.",
 "zh": "欧洲是一个有许多古老国家的大洲。"
 },
 {
-"s": 20.93,
+"s": 20.69,
 "e": 25.08,
 "en": "The uk france and germany are located in europe.",
 "zh": "英国、法国和德国位于欧洲。"
@@ -2840,12 +2811,12 @@
 },
 {
 "s": 45.14,
-"e": 47.75,
+"e": 47.56,
 "en": "Asia is also a large continent.",
 "zh": "亚洲也是一个大洲。"
 },
 {
-"s": 47.81,
+"s": 47.62,
 "e": 52.04,
 "en": "China korea and other countries are located in asia.",
 "zh": "中国、韩国等国家位于亚洲。"
@@ -2868,8 +2839,7 @@
 "en": "The arctic ocean is located at the most northern part of the world.",
 "zh": "北冰洋位于世界最北部。"
 }
-],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@16/atr/social-2/v1/img/read_15.jpg"
+]
 }
 ]
 }
