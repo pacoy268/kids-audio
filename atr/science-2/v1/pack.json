@@ -1,3157 +1,3157 @@
 {
-"book": "American Textbook Reading · Science 2",
-"version": "2026-12-11",
-"courses": [
-{
-"title": "Science 2 · Lesson 01 Key Vocabulary: What Animals Need to Grow",
-"book": "Science 2",
-"lesson": 1,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-01.mp3",
-"sentences": [
-{
-"s": 17.25,
-"e": 19.43,
-"en": "lesson one",
-"zh": "第一课"
-},
-{
-"s": 19.49,
-"e": 26.0,
-"en": "What animals need to grow.",
-"zh": "动物需要什么才能成长。"
-},
-{
-"s": 27.57,
-"e": 28.59,
-"en": "shelter",
-"zh": "住所；庇护所"
-},
-{
-"s": 29.64,
-"e": 33.81,
-"en": "A shelter is a place where an animal can be safe.",
-"zh": "庇护所是动物可以安全栖身的场所。"
-},
-{
-"s": 35.89,
-"e": 36.69,
-"en": "nest",
-"zh": "巢"
-},
-{
-"s": 37.68,
-"e": 40.49,
-"en": "A nest is a place where birds live.",
-"zh": "鸟巢是鸟类栖息的地方。"
-},
-{
-"s": 42.49,
-"e": 43.55,
-"en": "oxygen",
-"zh": "氧气"
-},
-{
-"s": 44.55,
-"e": 50.38,
-"en": "Oxygen is a gas that is necessary for people and animals to live.",
-"zh": "氧气是人类和动物生存所必需的气体。"
-},
-{
-"s": 50.61,
-"e": 52.65,
-"en": "Oxygen has no color.",
-"zh": "氧气没有颜色。"
-},
-{
-"s": 54.69,
-"e": 55.72,
-"en": "breathe",
-"zh": "呼吸"
-},
-{
-"s": 56.75,
-"e": 59.17,
-"en": "Breathe means to take in oxygen.",
-"zh": "呼吸意味着吸入氧气。"
-},
-{
-"s": 61.2,
-"e": 62.01,
-"en": "hatch",
-"zh": "孵化"
-},
-{
-"s": 63.04,
-"e": 65.74,
-"en": "Hatch means to come out of an egg.",
-"zh": "“Hatch”的意思是从蛋里孵化出来。"
-},
-{
-"s": 67.77,
-"e": 68.8,
-"en": "store",
-"zh": "储存"
-},
-{
-"s": 69.83,
-"e": 73.32,
-"en": "Store means to keep something for future use.",
-"zh": "储存是指将某物留作将来使用。"
-},
-{
-"s": 75.32,
-"e": 76.13,
-"en": "protect",
-"zh": "保护"
-},
-{
-"s": 77.29,
-"e": 80.55,
-"en": "Protect means to cover and make something safe.",
-"zh": "“保护”是指遮盖并使某物安全。"
-},
-{
-"s": 82.62,
-"e": 83.71,
-"en": "extinct",
-"zh": "灭绝的"
-},
-{
-"s": 84.63,
-"e": 89.69,
-"en": "If an animal is extinct it is no longer in existence.",
-"zh": "如果一种动物灭绝了，它就不再存在。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-01.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_01.jpg"
-},
-{
-"title": "Science 2 · Lesson 01 Reading: What Animals Need to Grow",
-"book": "Science 2",
-"lesson": 1,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-02.mp3",
-"sentences": [
-{
-"s": 1.16,
-"e": 3.37,
-"en": "What animals need to grow.",
-"zh": "动物需要什么才能成长。"
-},
-{
-"s": 4.6,
-"e": 7.21,
-"en": "Animals need many things to live.",
-"zh": "动物需要很多东西才能生存。"
-},
-{
-"s": 7.67,
-"e": 10.55,
-"en": "First, animals need oxygen to breathe.",
-"zh": "首先，动物需要氧气来呼吸。"
-},
-{
-"s": 11.38,
-"e": 14.9,
-"en": "Oxygen has no color and is made by plants.",
-"zh": "氧气是无色的，由植物产生。"
-},
-{
-"s": 15.33,
-"e": 18.91,
-"en": "Second, animals need food to get energy.",
-"zh": "其次，动物需要食物来获取能量。"
-},
-{
-"s": 19.38,
-"e": 21.66,
-"en": "Some animals eat plants.",
-"zh": "有些动物以植物为食。"
-},
-{
-"s": 22.2,
-"e": 24.97,
-"en": "Some animals eat other animals.",
-"zh": "有些动物会吃其他动物。"
-},
-{
-"s": 25.69,
-"e": 30.76,
-"en": "And also there are animals that eat both plants and animals.",
-"zh": "还有一些动物既吃植物也吃动物。"
-},
-{
-"s": 31.57,
-"e": 35.3,
-"en": "Third, animals need to drink water to stay alive.",
-"zh": "第三，动物需要喝水才能存活。"
-},
-{
-"s": 35.97,
-"e": 38.73,
-"en": "Last, animals need shelters.",
-"zh": "最后，动物需要栖身之所。"
-},
-{
-"s": 39.29,
-"e": 44.04,
-"en": "Shelters help to protect animals from danger and keep them safe.",
-"zh": "庇护所有助于保护动物免受危险，并确保它们的安全。"
-},
-{
-"s": 44.69,
-"e": 47.47,
-"en": "For example, birds live in nests.",
-"zh": "例如，鸟儿住在巢里。"
-},
-{
-"s": 47.89,
-"e": 52.66,
-"en": "They store their eggs in the nests and the eggs hatch in the nests.",
-"zh": "它们把蛋产在巢里，蛋也在巢里孵化。"
-},
-{
-"s": 53.37,
-"e": 61.37,
-"en": "If animals do not have oxygen, food, water and shelter, they could become extinct.",
-"zh": "如果动物没有氧气、食物、水和住所，它们可能会灭绝。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-02.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_01.jpg"
-},
-{
-"title": "Science 2 · Lesson 02 Key Vocabulary: Living Things versus Non Living Things",
-"book": "Science 2",
-"lesson": 2,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-03.mp3",
-"sentences": [
-{
-"s": 5.77,
-"e": 7.99,
-"en": "lesson 2",
-"zh": "第 2 课"
-},
-{
-"s": 8.05,
-"e": 14.42,
-"en": "Living things versus non living things.",
-"zh": "生物与非生物。"
-},
-{
-"s": 16.38,
-"e": 17.77,
-"en": "living things",
-"zh": "生物"
-},
-{
-"s": 18.85,
-"e": 23.13,
-"en": "Living things need water, air and food to live.",
-"zh": "生物需要水、空气和食物才能生存。"
-},
-{
-"s": 23.34,
-"e": 25.96,
-"en": "Animals and plants are living things.",
-"zh": "动物和植物都是有生命的。"
-},
-{
-"s": 28.11,
-"e": 29.75,
-"en": "Non living things.",
-"zh": "生灵都"
-},
-{
-"s": 30.85,
-"e": 34.79,
-"en": "Non living things do not need water, air and food.",
-"zh": "非生物不需要水、空气和食物。"
-},
-{
-"s": 35.12,
-"e": 38.16,
-"en": "Rocks and water are non living things.",
-"zh": "岩石和水是非生物。"
-},
-{
-"s": 40.23,
-"e": 41.33,
-"en": "environment",
-"zh": "环境"
-},
-{
-"s": 42.39,
-"e": 45.84,
-"en": "An environment is the place where a living thing lives.",
-"zh": "环境是生物生存的地方。"
-},
-{
-"s": 47.93,
-"e": 48.99,
-"en": "survive",
-"zh": "生存"
-},
-{
-"s": 50.03,
-"e": 52.61,
-"en": "Survive means to continue living.",
-"zh": "“生存”意味着继续生活。"
-},
-{
-"s": 52.9,
-"e": 57.0,
-"en": "A living thing needs water air and food to survive.",
-"zh": "生物需要水、空气和食物才能生存。"
-},
-{
-"s": 59.07,
-"e": 59.85,
-"en": "grow",
-"zh": "生长"
-},
-{
-"s": 60.92,
-"e": 62.89,
-"en": "Grow means to get bigger.",
-"zh": "“Grow”的意思是变大。"
-},
-{
-"s": 63.18,
-"e": 66.09,
-"en": "If you have food and water you will grow.",
-"zh": "只要有食物和水，你就能茁壮成长。"
-},
-{
-"s": 68.21,
-"e": 68.86,
-"en": "rock",
-"zh": "岩石"
-},
-{
-"s": 70.04,
-"e": 73.75,
-"en": "A rock is a small and hard non living thing.",
-"zh": "岩石是一种小而硬的非生物。"
-},
-{
-"s": 75.81,
-"e": 76.76,
-"en": "nature",
-"zh": "大自然"
-},
-{
-"s": 77.74,
-"e": 81.46,
-"en": "Nature is the world of living and non living things.",
-"zh": "大自然是生物和非生物的世界。"
-},
-{
-"s": 83.59,
-"e": 84.39,
-"en": "safe",
-"zh": "安全的"
-},
-{
-"s": 85.51,
-"e": 88.52,
-"en": "If something is safe there is no danger.",
-"zh": "如果某样东西是安全的，那就没有危险。"
-},
-{
-"s": 90.62,
-"e": 91.59,
-"en": "alive",
-"zh": "活着的"
-},
-{
-"s": 92.65,
-"e": 96.33,
-"en": "Being alive means living not dead.",
-"zh": "活着意味着活着，而不是死去。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-03.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_02.jpg"
-},
-{
-"title": "Science 2 · Lesson 02 Reading: Living Things versus Non Living Things",
-"book": "Science 2",
-"lesson": 2,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-04.mp3",
-"sentences": [
-{
-"s": 1.15,
-"e": 3.94,
-"en": "Living things versus non living things.",
-"zh": "生物与非生物。"
-},
-{
-"s": 5.24,
-"e": 8.8,
-"en": "Nature has many living and non living things in it.",
-"zh": "大自然中有许多生物和非生物。"
-},
-{
-"s": 9.49,
-"e": 12.62,
-"en": "Living things need food and water to survive.",
-"zh": "生物需要食物和水才能生存。"
-},
-{
-"s": 13.45,
-"e": 17.2,
-"en": "Food and water help living things to grow and change.",
-"zh": "食物和水有助于生物的生长和变化。"
-},
-{
-"s": 17.89,
-"e": 24.29,
-"en": "Mammals, reptiles, birds, insects, amphibians and fish are living things.",
-"zh": "哺乳动物、爬行动物、鸟类、昆虫、两栖动物和鱼都是生物。"
-},
-{
-"s": 25.04,
-"e": 27.03,
-"en": "People are living things too.",
-"zh": "人也是有生命的。"
-},
-{
-"s": 27.67,
-"e": 31.86,
-"en": "The place where a living thing lives is called its environment.",
-"zh": "生物生活的场所称为其环境。"
-},
-{
-"s": 32.73,
-"e": 35.79,
-"en": "A living thing must be safe in its environment.",
-"zh": "生物必须在其环境中安全无虞。"
-},
-{
-"s": 36.39,
-"e": 38.55,
-"en": "All living things are alive.",
-"zh": "所有生物都是有生命的。"
-},
-{
-"s": 39.26,
-"e": 41.59,
-"en": "Non living things are not alive.",
-"zh": "非生物没有生命。"
-},
-{
-"s": 42.32,
-"e": 47.13,
-"en": "Non living things do not need food or water and do not grow.",
-"zh": "非生物不需要食物或水，也不会生长。"
-},
-{
-"s": 47.56,
-"e": 50.97,
-"en": "Rocks and water are non living things.",
-"zh": "岩石和水是非生物。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-04.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_02.jpg"
-},
-{
-"title": "Science 2 · Lesson 03 Key Vocabulary: Adaptations for Survival",
-"book": "Science 2",
-"lesson": 3,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-05.mp3",
-"sentences": [
-{
-"s": 4.97,
-"e": 7.35,
-"en": "lesson 3",
-"zh": "第 3 课"
-},
-{
-"s": 7.41,
-"e": 13.73,
-"en": "Adaptations for survival.",
-"zh": "为生存而进行的适应。"
-},
-{
-"s": 15.33,
-"e": 16.57,
-"en": "adaptation",
-"zh": "适应"
-},
-{
-"s": 17.64,
-"e": 24.81,
-"en": "An adaptation is a body part or a behavior that helps a living thing meet its needs.",
-"zh": "适应性是指帮助生物满足其需求的身体部位或行为。"
-},
-{
-"s": 26.86,
-"e": 28.12,
-"en": "camouflage",
-"zh": "伪装"
-},
-{
-"s": 29.18,
-"e": 34.35,
-"en": "Camouflage is the color or shape that helps an animal hide.",
-"zh": "伪装是指帮助动物隐藏起来的颜色或形状。"
-},
-{
-"s": 36.4,
-"e": 37.56,
-"en": "carnivore",
-"zh": "食肉动物"
-},
-{
-"s": 38.61,
-"e": 42.38,
-"en": "A carnivore is an animal that only eats meat.",
-"zh": "食肉动物是一种只吃肉的动物。"
-},
-{
-"s": 42.76,
-"e": 45.89,
-"en": "A carnivore is at the top of the food chain.",
-"zh": "食肉动物位于食物链的顶端。"
-},
-{
-"s": 47.97,
-"e": 49.12,
-"en": "herbivore",
-"zh": "食草动物"
-},
-{
-"s": 50.21,
-"e": 54.34,
-"en": "An herbivore is an animal that only eats plants.",
-"zh": "食草动物是一种只吃植物的动物。"
-},
-{
-"s": 54.66,
-"e": 56.85,
-"en": "A rabbit is an herbivore.",
-"zh": "兔子是食草动物。"
-},
-{
-"s": 58.93,
-"e": 59.97,
-"en": "wild",
-"zh": "野生的"
-},
-{
-"s": 61.01,
-"e": 65.38,
-"en": "Being wild means living or growing in natural conditions.",
-"zh": "野生是指在自然环境中生活或生长。"
-},
-{
-"s": 67.47,
-"e": 68.5,
-"en": "spiny",
-"zh": "多刺的"
-},
-{
-"s": 69.53,
-"e": 72.99,
-"en": "Spiny means having sharp points like needles.",
-"zh": "“带刺的”是指有像针一样尖锐的尖端。"
-},
-{
-"s": 75.09,
-"e": 76.0,
-"en": "shape",
-"zh": "形状"
-},
-{
-"s": 76.97,
-"e": 80.17,
-"en": "Shape is the outer form of something.",
-"zh": "形状是事物的外部形态。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-05.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_03.jpg"
-},
-{
-"title": "Science 2 · Lesson 03 Reading: Adaptations for Survival",
-"book": "Science 2",
-"lesson": 3,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-06.mp3",
-"sentences": [
-{
-"s": 1.1,
-"e": 3.08,
-"en": "Adaptations for survival.",
-"zh": "为生存而进行的适应。"
-},
-{
-"s": 4.69,
-"e": 8.78,
-"en": "Plants and animals have adaptations that help them survive.",
-"zh": "植物和动物都有帮助自己生存的适应特征。"
-},
-{
-"s": 9.73,
-"e": 15.77,
-"en": "An adaptation is a body part or behavior that helps a living thing meet its need.",
-"zh": "适应性是指帮助生物满足其需求的身体部位或行为。"
-},
-{
-"s": 16.57,
-"e": 25.79,
-"en": "For example, some animals have spikes all around their body which are very spiny so that they protect themselves from enemies.",
-"zh": "例如，有些动物全身长满尖刺，非常扎手，靠这个保护自己不受敌人伤害。"
-},
-{
-"s": 26.4,
-"e": 29.16,
-"en": "Wild animals have adaptations.",
-"zh": "野生动物具有适应性。"
-},
-{
-"s": 29.69,
-"e": 33.71,
-"en": "Carnivores like tigers have sharp teeth for eating meat.",
-"zh": "老虎等食肉动物有锋利的牙齿，用于吃肉。"
-},
-{
-"s": 34.48,
-"e": 39.28,
-"en": "Unlike carnivores, herbivores have flat teeth for eating plants.",
-"zh": "和肉食动物不同，草食动物有平坦的牙齿用来吃植物。"
-},
-{
-"s": 40.09,
-"e": 42.87,
-"en": "Camouflage is another adaptation.",
-"zh": "伪装是另一种适应性。"
-},
-{
-"s": 43.99,
-"e": 50.35,
-"en": "Camouflage is the color or shape of an animal that makes it blend in with its environment.",
-"zh": "伪装是指动物的颜色或形状使其能够融入周围环境。"
-},
-{
-"s": 51.19,
-"e": 56.93,
-"en": "A chameleon can change the color of its body so that it cannot be seen easily.",
-"zh": "变色龙可以改变身体的颜色，让自己不容易被发现。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-06.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_03.jpg"
-},
-{
-"title": "Science 2 · Lesson 04 Key Vocabulary: The Human Life Cycle",
-"book": "Science 2",
-"lesson": 4,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-07.mp3",
-"sentences": [
-{
-"s": 5.81,
-"e": 7.87,
-"en": "lesson 4",
-"zh": "第 4 课"
-},
-{
-"s": 7.93,
-"e": 14.42,
-"en": "The human life cycle.",
-"zh": "人类生命周期。"
-},
-{
-"s": 16.34,
-"e": 17.19,
-"en": "infant",
-"zh": "婴儿"
-},
-{
-"s": 18.23,
-"e": 20.3,
-"en": "An infant is a baby.",
-"zh": "婴孩就是小宝宝。"
-},
-{
-"s": 20.61,
-"e": 23.59,
-"en": "An infant cannot walk or talk.",
-"zh": "婴儿不会走路或说话。"
-},
-{
-"s": 25.69,
-"e": 26.55,
-"en": "toddler",
-"zh": "学步幼儿"
-},
-{
-"s": 27.61,
-"e": 30.37,
-"en": "A toddler is a very young child.",
-"zh": "幼儿是指非常年幼的孩子。"
-},
-{
-"s": 30.5,
-"e": 33.16,
-"en": "A toddler learns to walk and talk.",
-"zh": "幼儿学会走路和说话。"
-},
-{
-"s": 35.3,
-"e": 36.21,
-"en": "child",
-"zh": "儿童"
-},
-{
-"s": 37.2,
-"e": 43.3,
-"en": "A child is a very young person who is no longer a baby but not yet a teen.",
-"zh": "儿童是指不再是婴儿但尚未成为青少年的年纪很小的人。"
-},
-{
-"s": 43.63,
-"e": 45.61,
-"en": "A child goes to school.",
-"zh": "一个孩子上学。"
-},
-{
-"s": 47.7,
-"e": 48.52,
-"en": "teen",
-"zh": "青少年"
-},
-{
-"s": 49.59,
-"e": 54.04,
-"en": "A teen is a person between the ages of 13 and 19.",
-"zh": "青少年是指年龄在13至19岁之间的人。"
-},
-{
-"s": 54.32,
-"e": 56.1,
-"en": "Teens are young adults.",
-"zh": "青少年是年轻的成年人。"
-},
-{
-"s": 58.14,
-"e": 58.96,
-"en": "adult",
-"zh": "成年人"
-},
-{
-"s": 60.0,
-"e": 62.66,
-"en": "An adult is a fully grown person.",
-"zh": "成年人是指发育完全的人。"
-},
-{
-"s": 64.75,
-"e": 65.45,
-"en": "sleep",
-"zh": "睡眠"
-},
-{
-"s": 66.57,
-"e": 71.14,
-"en": "Sleep means to rest your body and mind with your eyes closed.",
-"zh": "睡眠是指闭上眼睛让身心得到休息。"
-},
-{
-"s": 73.24,
-"e": 74.49,
-"en": "exercise",
-"zh": "锻炼"
-},
-{
-"s": 75.53,
-"e": 78.09,
-"en": "Exercise makes your body strong.",
-"zh": "锻炼使你的身体强壮。"
-},
-{
-"s": 80.12,
-"e": 80.96,
-"en": "learn",
-"zh": "学习"
-},
-{
-"s": 82.01,
-"e": 85.17,
-"en": "When you study, you learn things.",
-"zh": "当你学习时，你就能学到东西。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-07.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_04.jpg"
-},
-{
-"title": "Science 2 · Lesson 04 Reading: The Human Life Cycle",
-"book": "Science 2",
-"lesson": 4,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-08.mp3",
-"sentences": [
-{
-"s": 1.11,
-"e": 2.74,
-"en": "The human life cycle.",
-"zh": "人类生命周期。"
-},
-{
-"s": 3.89,
-"e": 6.65,
-"en": "The life cycle of people is amazing.",
-"zh": "人的生命周期令人惊叹。"
-},
-{
-"s": 7.15,
-"e": 10.24,
-"en": "A person starts very small as an infant.",
-"zh": "一个人刚开始时还是个婴儿，非常小。"
-},
-{
-"s": 10.75,
-"e": 13.21,
-"en": "An infant cannot walk or talk.",
-"zh": "婴儿不会走路或说话。"
-},
-{
-"s": 14.02,
-"e": 16.27,
-"en": "An infant grows into a toddler.",
-"zh": "婴儿成长为幼儿。"
-},
-{
-"s": 17.07,
-"e": 20.17,
-"en": "A toddler starts to learn to walk and talk.",
-"zh": "幼儿开始学走路和说话。"
-},
-{
-"s": 20.87,
-"e": 23.29,
-"en": "A toddler will grow into a child.",
-"zh": "幼儿会长成儿童。"
-},
-{
-"s": 23.91,
-"e": 26.01,
-"en": "A child can walk and talk.",
-"zh": "一个孩子会走路和说话。"
-},
-{
-"s": 26.82,
-"e": 29.83,
-"en": "Children begin to go to school and learn.",
-"zh": "孩子开始上学、开始学习。"
-},
-{
-"s": 30.7,
-"e": 35.21,
-"en": "When a person becomes 13 years old, we call them a teen.",
-"zh": "一个人到了13岁，我们就称他为青少年。"
-},
-{
-"s": 35.86,
-"e": 40.1,
-"en": "A teen is a person between 13 and 19 years old.",
-"zh": "青少年是指13到19岁之间的人。"
-},
-{
-"s": 40.83,
-"e": 45.89,
-"en": "When a person becomes over 19 years old, we call them an adult.",
-"zh": "一个人超过19岁，我们就称他为成年人。"
-},
-{
-"s": 46.66,
-"e": 49.03,
-"en": "An adult is a fully grown person.",
-"zh": "成年人是指发育完全的人。"
-},
-{
-"s": 49.58,
-"e": 52.22,
-"en": "During this cycle we should be healthy.",
-"zh": "在这个周期中，我们应该保持健康。"
-},
-{
-"s": 52.9,
-"e": 55.15,
-"en": "What is important for being healthy.",
-"zh": "保持健康的关键是什么。"
-},
-{
-"s": 55.9,
-"e": 62.84,
-"en": "Every person should eat healthy foods and get enough sleep and exercise to be strong and healthy.",
-"zh": "每个人都应该吃健康的食物、保证充足睡眠并坚持锻炼，才能强壮健康。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-08.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_04.jpg"
-},
-{
-"title": "Science 2 · Lesson 05 Key Vocabulary: Weather",
-"book": "Science 2",
-"lesson": 5,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-09.mp3",
-"sentences": [
-{
-"s": 4.93,
-"e": 13.74,
-"en": "lesson five",
-"zh": "第 5 课"
-},
-{
-"s": 15.33,
-"e": 16.27,
-"en": "weather",
-"zh": "天气"
-},
-{
-"s": 17.27,
-"e": 25.69,
-"en": "Weather is the conditions of the air outside relating to rain, snow, heat, cold, etc.",
-"zh": "天气是指室外空气中与雨、雪、热、冷等有关的状况。"
-},
-{
-"s": 27.73,
-"e": 28.56,
-"en": "sunny",
-"zh": "晴朗的"
-},
-{
-"s": 29.54,
-"e": 32.44,
-"en": "Sunny means with a lot of sunlight.",
-"zh": "“阳光明媚”的意思是阳光充足。"
-},
-{
-"s": 34.53,
-"e": 35.42,
-"en": "cloudy",
-"zh": "多云的"
-},
-{
-"s": 36.46,
-"e": 39.94,
-"en": "Cloudy means to be covered with a lot of clouds.",
-"zh": "“多云”是指被很多云遮住。"
-},
-{
-"s": 42.09,
-"e": 42.94,
-"en": "windy",
-"zh": "有风的"
-},
-{
-"s": 43.97,
-"e": 46.86,
-"en": "Windy means with a lot of wind.",
-"zh": "“Windy”的意思是大风。"
-},
-{
-"s": 48.92,
-"e": 49.81,
-"en": "rainy",
-"zh": "多雨的"
-},
-{
-"s": 50.79,
-"e": 53.34,
-"en": "Rainy means having a lot of rain.",
-"zh": "“多雨”是指降雨量大。"
-},
-{
-"s": 55.4,
-"e": 56.34,
-"en": "snowy",
-"zh": "下雪的"
-},
-{
-"s": 57.35,
-"e": 60.31,
-"en": "Snowy means to be covered with snow.",
-"zh": "“Snowy”意为“被雪覆盖”。"
-},
-{
-"s": 62.37,
-"e": 63.24,
-"en": "sleet",
-"zh": "雨夹雪"
-},
-{
-"s": 64.31,
-"e": 66.97,
-"en": "Sleet is a mix of rain and snow.",
-"zh": "雨夹雪是雨和雪的混合物。"
-},
-{
-"s": 69.02,
-"e": 70.13,
-"en": "observe",
-"zh": "观察"
-},
-{
-"s": 71.12,
-"e": 75.38,
-"en": "Observe means to see or watch something or somebody.",
-"zh": "“观察”是指看或注视某物或某人。"
-},
-{
-"s": 77.44,
-"e": 78.12,
-"en": "wet",
-"zh": "潮湿的"
-},
-{
-"s": 79.14,
-"e": 82.05,
-"en": "Wet means to be covered with water.",
-"zh": "“湿”是指被水覆盖。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-09.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_05.jpg"
-},
-{
-"title": "Science 2 · Lesson 05 Reading: Weather",
-"book": "Science 2",
-"lesson": 5,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-10.mp3",
-"sentences": [
-{
-"s": 1.1,
-"e": 1.86,
-"en": "weather",
-"zh": "天气"
-},
-{
-"s": 3.05,
-"e": 6.44,
-"en": "Weather is the conditions of the air outside.",
-"zh": "天气是指室外空气的状况。"
-},
-{
-"s": 6.87,
-"e": 9.12,
-"en": "There are many different kinds of weather.",
-"zh": "有 許多 不同 類型 的 混亂 。"
-},
-{
-"s": 9.42,
-"e": 12.8,
-"en": "It can be warm, cool, hot or cold.",
-"zh": "天气可以是温暖的、凉爽的、炎热的或寒冷的。"
-},
-{
-"s": 13.17,
-"e": 15.53,
-"en": "You can observe how weather changes.",
-"zh": "您可以观察天气是如何变化的。"
-},
-{
-"s": 16.45,
-"e": 19.3,
-"en": "Sometimes there is snowy weather.",
-"zh": "有时会下雪。"
-},
-{
-"s": 19.71,
-"e": 23.12,
-"en": "On snowy days, the weather is very cold.",
-"zh": "下雪天，天气非常冷。"
-},
-{
-"s": 23.79,
-"e": 25.67,
-"en": "Sometimes there is sleet.",
-"zh": "有时会下雨夹雪。"
-},
-{
-"s": 26.25,
-"e": 28.88,
-"en": "Sleet is a mix of snow and rain.",
-"zh": "雨夹雪是雪和雨的混合物。"
-},
-{
-"s": 29.54,
-"e": 32.31,
-"en": "On rainy days, the weather is wet.",
-"zh": "下雨天，天气很潮湿。"
-},
-{
-"s": 32.97,
-"e": 37.42,
-"en": "The rainy season occurs between June and July in some places.",
-"zh": "有些地方的雨季在六月到七月之间。"
-},
-{
-"s": 38.03,
-"e": 41.41,
-"en": "On windy days, you have to be careful of the wind.",
-"zh": "刮风的日子，你要小心风。"
-},
-{
-"s": 41.84,
-"e": 43.47,
-"en": "It might blow you away.",
-"zh": "风可能把你吹走。"
-},
-{
-"s": 44.1,
-"e": 48.2,
-"en": "When the weather is cloudy, it could mean rain is coming.",
-"zh": "天气多云时，可能意味着要下雨了。"
-},
-{
-"s": 48.64,
-"e": 53.06,
-"en": "Sometimes the weather is beautiful and there is a lot of sun.",
-"zh": "有时天气很好，阳光充足。"
-},
-{
-"s": 53.47,
-"e": 55.64,
-"en": "This is called sunny weather.",
-"zh": "这就是所谓的晴天。"
-},
-{
-"s": 55.94,
-"e": 59.29,
-"en": "It is good for people to play outside.",
-"zh": "人们在户外玩耍是有益的。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-10.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_05.jpg"
-},
-{
-"title": "Science 2 · Lesson 06 Key Vocabulary: Measuring the Weather",
-"book": "Science 2",
-"lesson": 6,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-11.mp3",
-"sentences": [
-{
-"s": 5.77,
-"e": 7.99,
-"en": "lesson 6",
-"zh": "第 6 课"
-},
-{
-"s": 8.05,
-"e": 14.42,
-"en": "Measuring the weather.",
-"zh": "测量天气。"
-},
-{
-"s": 16.34,
-"e": 17.25,
-"en": "measure",
-"zh": "测量"
-},
-{
-"s": 18.32,
-"e": 24.08,
-"en": "Measure means to find the size, speed, or amount of something using a tool.",
-"zh": "测量是指用工具求出某物的大小、速度或数量。"
-},
-{
-"s": 26.09,
-"e": 27.04,
-"en": "temperature",
-"zh": "温度"
-},
-{
-"s": 28.07,
-"e": 31.53,
-"en": "Temperature is how warm or cool something is.",
-"zh": "温度是指某样东西的冷热程度。"
-},
-{
-"s": 33.63,
-"e": 34.79,
-"en": "thermometer",
-"zh": "温度计"
-},
-{
-"s": 35.87,
-"e": 39.9,
-"en": "A thermometer is a tool used to measure the temperature.",
-"zh": "温度计是一种用于测量温度的工具。"
-},
-{
-"s": 42.04,
-"e": 43.26,
-"en": "rain gauge",
-"zh": "雨量计"
-},
-{
-"s": 44.39,
-"e": 48.98,
-"en": "A rain gauge is a tool used to measure how much rain has fallen.",
-"zh": "雨量计是一种用于测量降雨量的工具。"
-},
-{
-"s": 51.04,
-"e": 52.2,
-"en": "wind vane",
-"zh": "风向标"
-},
-{
-"s": 53.23,
-"e": 56.59,
-"en": "A wind vane is a tool used to measure the direction.",
-"zh": "风向标是用来测量风向的工具。"
-},
-{
-"s": 56.65,
-"e": 57.96,
-"en": "The wind is blowing.",
-"zh": "风儿在吹。"
-},
-{
-"s": 59.97,
-"e": 60.97,
-"en": "direction",
-"zh": "方向"
-},
-{
-"s": 62.01,
-"e": 64.51,
-"en": "A direction is the path of something.",
-"zh": "方向是某物的行进路线。"
-},
-{
-"s": 66.54,
-"e": 67.36,
-"en": "blow",
-"zh": "吹"
-},
-{
-"s": 68.39,
-"e": 71.61,
-"en": "Blow means to move air through space.",
-"zh": "“吹”是指使空气在空间中流动。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-11.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_06.jpg"
-},
-{
-"title": "Science 2 · Lesson 06 Reading: Measuring the Weather",
-"book": "Science 2",
-"lesson": 6,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-12.mp3",
-"sentences": [
-{
-"s": 1.11,
-"e": 2.55,
-"en": "Measuring the weather.",
-"zh": "测量天气。"
-},
-{
-"s": 3.73,
-"e": 6.25,
-"en": "People can use tools to measure weather.",
-"zh": "人们可以使用工具来测量天气。"
-},
-{
-"s": 6.85,
-"e": 9.28,
-"en": "Weather can be measured in many ways.",
-"zh": "天气可以通过多种方式来测量。"
-},
-{
-"s": 10.11,
-"e": 13.78,
-"en": "One way to measure is to find the temperature of the air.",
-"zh": "一种测量方法是测定空气的温度。"
-},
-{
-"s": 14.63,
-"e": 20.99,
-"en": "Temperature is the measure of how hot or cold something is.",
-"zh": "温度是衡量某物冷热程度的量。"
-},
-{
-"s": 21.05,
-"e": 23.12,
-"en": "People can use a thermometer to measure the temperature of the air.",
-"zh": "人们可以用温度计测量空气的温度。"
-},
-{
-"s": 24.0,
-"e": 27.22,
-"en": "People can also measure how much rain has fallen.",
-"zh": "人们还可以测量降雨量。"
-},
-{
-"s": 27.93,
-"e": 32.32,
-"en": "A rain gauge can be used to measure the amount of rain that has fallen.",
-"zh": "雨量计可用于测量降雨量。"
-},
-{
-"s": 33.15,
-"e": 36.01,
-"en": "We can measure the direction and speed of wind.",
-"zh": "我们可以测量风向和风速。"
-},
-{
-"s": 36.75,
-"e": 40.86,
-"en": "The direction the wind is blowing can be measured by a wind vane.",
-"zh": "风往哪个方向吹可以用风向标测出来。"
-},
-{
-"s": 41.4,
-"e": 47.73,
-"en": "A thermometer, rain gauge and wind vane are all tools used to measure weather.",
-"zh": "温度计、雨量器和风向标都是测量天气的工具。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-12.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_06.jpg"
-},
-{
-"title": "Science 2 · Lesson 07 Key Vocabulary: Cycle",
-"book": "Science 2",
-"lesson": 7,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-13.mp3",
-"sentences": [
-{
-"s": 7.45,
-"e": 13.74,
-"en": "Clouds and rain.",
-"zh": "云和雨。"
-},
-{
-"s": 15.34,
-"e": 16.33,
-"en": "cycle",
-"zh": "循环"
-},
-{
-"s": 17.32,
-"e": 21.69,
-"en": "A cycle is a series of events being repeated many times.",
-"zh": "循环是一系列重复多次的事件。"
-},
-{
-"s": 23.88,
-"e": 24.85,
-"en": "cloud",
-"zh": "云"
-},
-{
-"s": 25.76,
-"e": 30.03,
-"en": "A cloud is many drops of water that are together in the sky.",
-"zh": "云是天空中聚集在一起的许多小水滴。"
-},
-{
-"s": 32.03,
-"e": 33.07,
-"en": "evaporate",
-"zh": "蒸发"
-},
-{
-"s": 34.14,
-"e": 38.34,
-"en": "Evaporate means to change from water to water vapor.",
-"zh": "蒸发是指从水变成水蒸气。"
-},
-{
-"s": 40.33,
-"e": 41.42,
-"en": "condense",
-"zh": "凝结"
-},
-{
-"s": 42.44,
-"e": 46.58,
-"en": "Condense means to change from water vapor to water drops.",
-"zh": "凝结是指从水蒸气变成水滴。"
-},
-{
-"s": 48.6,
-"e": 49.92,
-"en": "water vapor",
-"zh": "水蒸气"
-},
-{
-"s": 50.96,
-"e": 56.27,
-"en": "Water vapor is the water that goes up into the air as a gas.",
-"zh": "水蒸气是上升到空气中的水，呈气体状态。"
-},
-{
-"s": 58.33,
-"e": 59.17,
-"en": "drop",
-"zh": "水滴"
-},
-{
-"s": 60.17,
-"e": 63.25,
-"en": "A drop is a small amount of water.",
-"zh": "一滴是一小滴水。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-13.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_07.jpg"
-},
-{
-"title": "Science 2 · Lesson 07 Reading: Cycle",
-"book": "Science 2",
-"lesson": 7,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-14.mp3",
-"sentences": [
-{
-"s": 1.1,
-"e": 2.59,
-"en": "Clouds and rain.",
-"zh": "云和雨。"
-},
-{
-"s": 3.84,
-"e": 6.29,
-"en": "Water moves from place to place.",
-"zh": "水从一个地方流向另一个地方。"
-},
-{
-"s": 6.71,
-"e": 10.54,
-"en": "Water moves from the earth to the air and back again.",
-"zh": "水从地球移动到空气中，然后再返回。"
-},
-{
-"s": 11.04,
-"e": 13.39,
-"en": "This is called the water cycle.",
-"zh": "这就是所谓的水循环。"
-},
-{
-"s": 13.96,
-"e": 16.13,
-"en": "The sun makes water warm.",
-"zh": "太阳使水变暖。"
-},
-{
-"s": 16.48,
-"e": 20.63,
-"en": "Then, the water evaporates or changes into water vapor.",
-"zh": "然后，水蒸发或变成水蒸气。"
-},
-{
-"s": 21.3,
-"e": 23.36,
-"en": "We cannot see water vapor.",
-"zh": "我们看不到水蒸气。"
-},
-{
-"s": 23.74,
-"e": 26.28,
-"en": "Water vapor goes up into the air.",
-"zh": "水蒸气升入空气中。"
-},
-{
-"s": 26.76,
-"e": 29.28,
-"en": "Water vapor cools in the sky.",
-"zh": "水蒸气在空中冷却。"
-},
-{
-"s": 29.8,
-"e": 35.29,
-"en": "Then, water vapor condenses or changes into tiny water drops.",
-"zh": "然后，水蒸气凝结或变成细小水滴。"
-},
-{
-"s": 35.88,
-"e": 38.44,
-"en": "Many drops of water form clouds.",
-"zh": "许多水滴聚集成云。"
-},
-{
-"s": 38.98,
-"e": 42.54,
-"en": "Water drops in the clouds get bigger and bigger.",
-"zh": "云中的水滴越变越大。"
-},
-{
-"s": 43.0,
-"e": 47.24,
-"en": "They then fall back to the earth as rain or snow.",
-"zh": "然后，它们以雨或雪的形式落回地面。"
-},
-{
-"s": 47.99,
-"e": 55.89,
-"en": "The rain or snow falls into rivers, lakes and oceans, and the water cycle continues.",
-"zh": "雨或雪落入河流、湖泊和海洋，水循环继续进行。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-14.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_07.jpg"
-},
-{
-"title": "Science 2 · Lesson 08 Key Vocabulary: Seasons",
-"book": "Science 2",
-"lesson": 8,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-15.mp3",
-"sentences": [
-{
-"s": 5.81,
-"e": 8.07,
-"en": "lesson eight",
-"zh": "第 8 课"
-},
-{
-"s": 8.13,
-"e": 14.42,
-"en": "seasons",
-"zh": "四季"
-},
-{
-"s": 16.34,
-"e": 17.25,
-"en": "season",
-"zh": "季节"
-},
-{
-"s": 18.25,
-"e": 22.36,
-"en": "A season is any of the four main periods of the year.",
-"zh": "季节是指一年中的四个主要时段之一。"
-},
-{
-"s": 24.36,
-"e": 25.28,
-"en": "spring",
-"zh": "春天"
-},
-{
-"s": 26.29,
-"e": 29.48,
-"en": "Spring is the season between winter and summer.",
-"zh": "春天是冬季和夏季之间的季节。"
-},
-{
-"s": 31.48,
-"e": 32.3,
-"en": "summer",
-"zh": "夏天"
-},
-{
-"s": 33.37,
-"e": 35.96,
-"en": "Summer is the warmest season of the year.",
-"zh": "夏季是一年中最炎热的季节。"
-},
-{
-"s": 36.02,
-"e": 37.76,
-"en": "It comes after spring.",
-"zh": "它在春天之后到来。"
-},
-{
-"s": 39.82,
-"e": 40.6,
-"en": "fall",
-"zh": "秋天"
-},
-{
-"s": 41.69,
-"e": 44.85,
-"en": "Fall is the season between summer and winter.",
-"zh": "秋季是夏季和冬季之间的季节。"
-},
-{
-"s": 46.92,
-"e": 47.73,
-"en": "winter",
-"zh": "冬天"
-},
-{
-"s": 48.74,
-"e": 51.32,
-"en": "Winter is the coldest season of the year.",
-"zh": "冬天是一年中最冷的季节。"
-},
-{
-"s": 51.38,
-"e": 53.07,
-"en": "It comes after fall.",
-"zh": "它在秋天之后到来。"
-},
-{
-"s": 55.13,
-"e": 56.13,
-"en": "daylight",
-"zh": "日光"
-},
-{
-"s": 57.1,
-"e": 61.09,
-"en": "Daylight is the light that comes from the sun during the day.",
-"zh": "日光是白天来自太阳的光。"
-},
-{
-"s": 63.13,
-"e": 64.01,
-"en": "similar",
-"zh": "相似的"
-},
-{
-"s": 65.1,
-"e": 67.39,
-"en": "Similar means almost alike.",
-"zh": "“类似”意味着几乎一样。"
-},
-{
-"s": 69.43,
-"e": 70.3,
-"en": "pattern",
-"zh": "规律"
-},
-{
-"s": 71.31,
-"e": 74.22,
-"en": "A pattern is something that happens in a cycle.",
-"zh": "规律是指在周期中发生的事情。"
-},
-{
-"s": 76.24,
-"e": 77.0,
-"en": "ripe",
-"zh": "成熟的"
-},
-{
-"s": 77.97,
-"e": 81.32,
-"en": "If something is ripe, it is ready to eat.",
-"zh": "如果某物成熟了，就可以吃了。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-15.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_08.jpg"
-},
-{
-"title": "Science 2 · Lesson 08 Reading: Seasons",
-"book": "Science 2",
-"lesson": 8,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-16.mp3",
-"sentences": [
-{
-"s": 1.12,
-"e": 2.05,
-"en": "seasons",
-"zh": "四季"
-},
-{
-"s": 3.21,
-"e": 5.47,
-"en": "A season is a time of year.",
-"zh": "季节是一年中的一个时段。"
-},
-{
-"s": 5.85,
-"e": 7.85,
-"en": "There are four different seasons.",
-"zh": "这里有四季之分。"
-},
-{
-"s": 8.37,
-"e": 10.61,
-"en": "Every season has different weather.",
-"zh": "每个季节的天气都不一样。"
-},
-{
-"s": 11.13,
-"e": 14.27,
-"en": "The pattern of the seasons is always the same.",
-"zh": "四季的规律始终如一。"
-},
-{
-"s": 14.33,
-"e": 18.57,
-"en": "Every year spring is a warm and colorful season.",
-"zh": "每年春天都是一个温暖多彩的季节。"
-},
-{
-"s": 19.06,
-"e": 21.89,
-"en": "There are many hours of daylight in spring.",
-"zh": "春天有许多白天的时间。"
-},
-{
-"s": 22.39,
-"e": 25.83,
-"en": "We can play outside and enjoy the plant blossoms.",
-"zh": "我们可以在户外玩耍，欣赏植物开花。"
-},
-{
-"s": 26.65,
-"e": 35.09,
-"en": "In summer, the weather is similar to spring but it becomes much hotter.",
-"zh": "夏天，天气和春天相似，但会热得多。"
-},
-{
-"s": 35.61,
-"e": 37.93,
-"en": "The weather becomes colder in fall.",
-"zh": "秋天天气变冷了。"
-},
-{
-"s": 38.35,
-"e": 41.13,
-"en": "There are less hours of daylight than in summer.",
-"zh": "白天的时间比夏天短。"
-},
-{
-"s": 41.79,
-"e": 44.94,
-"en": "Leaves change colors and drop from trees.",
-"zh": "树叶变色并从树上掉落。"
-},
-{
-"s": 45.61,
-"e": 48.59,
-"en": "Many fruits and vegetables are ripe in fall.",
-"zh": "许多水果和蔬菜在秋天成熟。"
-},
-{
-"s": 49.29,
-"e": 52.68,
-"en": "Winter is the coldest season in winter.",
-"zh": "冬天是一年中最冷的季节。"
-},
-{
-"s": 52.76,
-"e": 56.12,
-"en": "Snow falls and we have to wear our hats and gloves.",
-"zh": "下雪了，我们得戴上帽子和手套。"
-},
-{
-"s": 56.75,
-"e": 58.38,
-"en": "Every season is different.",
-"zh": "每个季节都不一样。"
-},
-{
-"s": 58.94,
-"e": 62.81,
-"en": "There are special things to do in every season.",
-"zh": "每个季节都有特别的活动。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-16.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_08.jpg"
-},
-{
-"title": "Science 2 · Lesson 09 Key Vocabulary: The Sky",
-"book": "Science 2",
-"lesson": 9,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-17.mp3",
-"sentences": [
-{
-"s": 4.97,
-"e": 7.07,
-"en": "lesson nine",
-"zh": "第 9 课"
-},
-{
-"s": 7.13,
-"e": 13.73,
-"en": "the sky",
-"zh": "天空"
-},
-{
-"s": 15.28,
-"e": 16.16,
-"en": "star",
-"zh": "恒星"
-},
-{
-"s": 17.21,
-"e": 21.88,
-"en": "A star is a bright object in the sky that makes its own light.",
-"zh": "恒星是天空中发光的物体，它能自己发光。"
-},
-{
-"s": 23.99,
-"e": 24.86,
-"en": "sun",
-"zh": "太阳"
-},
-{
-"s": 25.97,
-"e": 28.95,
-"en": "The sun is the star closest to the earth.",
-"zh": "太阳是距离地球最近的恒星。"
-},
-{
-"s": 29.11,
-"e": 31.86,
-"en": "The sun gives us light and warmth.",
-"zh": "太阳给我们带来光明和温暖。"
-},
-{
-"s": 34.03,
-"e": 34.96,
-"en": "moon",
-"zh": "月亮"
-},
-{
-"s": 36.04,
-"e": 40.44,
-"en": "The moon is the round object that moves around the earth.",
-"zh": "月亮是绕着地球运动的圆形物体。"
-},
-{
-"s": 42.6,
-"e": 43.41,
-"en": "planet",
-"zh": "行星"
-},
-{
-"s": 44.41,
-"e": 48.28,
-"en": "A planet is an object that moves around the sun.",
-"zh": "行星是围绕太阳运动的天体。"
-},
-{
-"s": 50.25,
-"e": 51.28,
-"en": "rotate",
-"zh": "旋转"
-},
-{
-"s": 52.29,
-"e": 54.62,
-"en": "Rotate means to spin.",
-"zh": "“Rotate”的意思是旋转。"
-},
-{
-"s": 54.87,
-"e": 58.38,
-"en": "Day and night happen when the earth rotates.",
-"zh": "地球自转时，就会有昼夜交替。"
-},
-{
-"s": 60.4,
-"e": 61.36,
-"en": "object",
-"zh": "物体"
-},
-{
-"s": 62.45,
-"e": 66.53,
-"en": "An object is a thing that we can see and touch.",
-"zh": "物体是我们能看见和触摸到的东西。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-17.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_09.jpg"
-},
-{
-"title": "Science 2 · Lesson 09 Reading: The Sky",
-"book": "Science 2",
-"lesson": 9,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-18.mp3",
-"sentences": [
-{
-"s": 1.1,
-"e": 1.97,
-"en": "the sky",
-"zh": "天空"
-},
-{
-"s": 3.14,
-"e": 7.48,
-"en": "Every day the sun looks like it is moving across the sky.",
-"zh": "每天，太阳看起来都在天空中移动。"
-},
-{
-"s": 7.95,
-"e": 11.13,
-"en": "But actually the sun is not moving.",
-"zh": "但实际上太阳并没有移动。"
-},
-{
-"s": 11.45,
-"e": 15.65,
-"en": "The sun looks like it is moving as the earth rotates.",
-"zh": "随着地球自转，太阳看起来像是在移动。"
-},
-{
-"s": 16.35,
-"e": 20.12,
-"en": "When the side we live on faces the sun, we have day.",
-"zh": "当我们居住的一面朝向太阳时，就是白天。"
-},
-{
-"s": 20.83,
-"e": 25.15,
-"en": "When the side we live on turns away from the sun, we have night.",
-"zh": "当我们居住的一面背对太阳时，就是夜晚。"
-},
-{
-"s": 25.87,
-"e": 28.73,
-"en": "In the day sky, we can see the sun.",
-"zh": "白天的天空中，我们能看到太阳。"
-},
-{
-"s": 29.3,
-"e": 30.94,
-"en": "The sun is a star.",
-"zh": "太阳是一颗恒星。"
-},
-{
-"s": 31.42,
-"e": 34.47,
-"en": "A star is an object that makes its own light.",
-"zh": "恒星是一种自己发光的物体。"
-},
-{
-"s": 35.09,
-"e": 38.28,
-"en": "The sun gives light and warmth to the earth.",
-"zh": "太阳给地球带来光明和温暖。"
-},
-{
-"s": 38.94,
-"e": 41.35,
-"en": "There's no sunlight in the night sky.",
-"zh": "夜空中没有阳光。"
-},
-{
-"s": 42.12,
-"e": 51.08,
-"en": "In the night sky, we can see planets, stars and the moon.",
-"zh": "夜空中，我们能看见行星、星星和月亮。"
-},
-{
-"s": 51.69,
-"e": 53.19,
-"en": "The earth is a planet.",
-"zh": "地球是一个行星"
-},
-{
-"s": 53.84,
-"e": 57.69,
-"en": "The moon is the object that moves around the earth.",
-"zh": "月亮是围绕地球运动的天体。"
-},
-{
-"s": 58.36,
-"e": 65.05,
-"en": "Planets, stars and the moon look small because they are far away from the earth.",
-"zh": "行星、星星和月亮看起来很小，是因为它们离地球很远。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-18.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_09.jpg"
-},
-{
-"title": "Science 2 · Lesson 10 Key Vocabulary: Heat",
-"book": "Science 2",
-"lesson": 10,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-19.mp3",
-"sentences": [
-{
-"s": 5.77,
-"e": 14.41,
-"en": "lesson 10",
-"zh": "第 10 课"
-},
-{
-"s": 16.38,
-"e": 17.05,
-"en": "heat",
-"zh": "热"
-},
-{
-"s": 18.08,
-"e": 21.28,
-"en": "Heat is a kind of energy that makes things hot.",
-"zh": "热是一种使物体变热的能量。"
-},
-{
-"s": 23.31,
-"e": 24.19,
-"en": "energy",
-"zh": "能量"
-},
-{
-"s": 25.21,
-"e": 29.6,
-"en": "Energy is power that makes things work or causes change.",
-"zh": "能量是使事物运转或引起变化的动力。"
-},
-{
-"s": 31.64,
-"e": 32.48,
-"en": "warm",
-"zh": "使温暖"
-},
-{
-"s": 33.58,
-"e": 36.04,
-"en": "Warm means to make something hot.",
-"zh": "“Warm”的意思是使某样东西变热。"
-},
-{
-"s": 38.08,
-"e": 38.85,
-"en": "rub",
-"zh": "摩擦"
-},
-{
-"s": 39.9,
-"e": 43.27,
-"en": "Rub means to move two things together quickly.",
-"zh": "“摩擦”是指让两样东西快速地相互接触。"
-},
-{
-"s": 45.29,
-"e": 46.27,
-"en": "stove",
-"zh": "炉子"
-},
-{
-"s": 47.28,
-"e": 52.59,
-"en": "A stove is a piece of kitchen equipment that cooks food using heat.",
-"zh": "炉子是厨房里用热量烹调食物的设备。"
-},
-{
-"s": 54.6,
-"e": 55.37,
-"en": "lamp",
-"zh": "灯"
-},
-{
-"s": 56.39,
-"e": 61.47,
-"en": "A lamp is a device that uses electricity to produce light.",
-"zh": "灯是利用电来发光的装置。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-19.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_10.jpg"
-},
-{
-"title": "Science 2 · Lesson 10 Reading: Heat",
-"book": "Science 2",
-"lesson": 10,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-20.mp3",
-"sentences": [
-{
-"s": 1.13,
-"e": 1.65,
-"en": "heat",
-"zh": "热"
-},
-{
-"s": 2.82,
-"e": 4.71,
-"en": "Heat is a kind of energy.",
-"zh": "热量是一种能量。"
-},
-{
-"s": 5.16,
-"e": 9.72,
-"en": "Heat, light, sound and electricity are forms of energy.",
-"zh": "热、光、声和电都是能量的形式。"
-},
-{
-"s": 10.43,
-"e": 17.17,
-"en": "Energy is something that makes things work or causes changes.",
-"zh": "能量是使物体运转或引起变化的东西。"
-},
-{
-"s": 17.84,
-"e": 21.42,
-"en": "The sun warms the earth's land, water and air.",
-"zh": "太阳温暖了地球的陆地、水和空气。"
-},
-{
-"s": 22.16,
-"e": 25.69,
-"en": "We get heat from burning things like wood or gas.",
-"zh": "我们通过燃烧木材或天然气等物质来获得热量。"
-},
-{
-"s": 26.35,
-"e": 29.16,
-"en": "Lamps produce light and also make heat.",
-"zh": "灯具会发光，也会发热。"
-},
-{
-"s": 29.74,
-"e": 32.66,
-"en": "Rubbing your hands together warms your hands.",
-"zh": "搓搓手可以暖和双手。"
-},
-{
-"s": 33.25,
-"e": 35.8,
-"en": "Heat is an important energy for us.",
-"zh": "热量对我们来说是一种重要的能量。"
-},
-{
-"s": 36.46,
-"e": 37.95,
-"en": "Heat makes ice melt.",
-"zh": "热量使冰融化。"
-},
-{
-"s": 38.56,
-"e": 41.59,
-"en": "Heat warms our body and our homes in winter.",
-"zh": "冬季，热量温暖着我们的身体和家。"
-},
-{
-"s": 42.18,
-"e": 43.99,
-"en": "We also use heat to cook.",
-"zh": "我们还用热能来烹饪。"
-},
-{
-"s": 44.5,
-"e": 47.09,
-"en": "We can cook food on a stove.",
-"zh": "我们可以在炉灶上烹饪食物。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-20.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_10.jpg"
-},
-{
-"title": "Science 2 · Lesson 11 Key Vocabulary: Light",
-"book": "Science 2",
-"lesson": 11,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-21.mp3",
-"sentences": [
-{
-"s": 4.93,
-"e": 13.73,
-"en": "lesson 11",
-"zh": "第 11 课"
-},
-{
-"s": 15.33,
-"e": 16.11,
-"en": "light",
-"zh": "光"
-},
-{
-"s": 17.16,
-"e": 21.21,
-"en": "Light is the energy that makes it possible to see things.",
-"zh": "光是一种让我们能够看见事物的能量。"
-},
-{
-"s": 23.24,
-"e": 24.06,
-"en": "dark",
-"zh": "黑暗的"
-},
-{
-"s": 25.07,
-"e": 28.74,
-"en": "Dark means with no or very little light.",
-"zh": "“黑暗”是指没有光线或光线非常微弱。"
-},
-{
-"s": 30.78,
-"e": 31.79,
-"en": "shadow",
-"zh": "影子"
-},
-{
-"s": 32.85,
-"e": 40.61,
-"en": "A shadow is the dark place made when an object blocks light.",
-"zh": "影子是物体挡住光时形成的暗处。"
-},
-{
-"s": 41.59,
-"e": 44.09,
-"en": "A street light is a lamp on the street.",
-"zh": "路灯是街道上的灯。"
-},
-{
-"s": 46.12,
-"e": 46.96,
-"en": "pass",
-"zh": "穿过"
-},
-{
-"s": 48.02,
-"e": 50.17,
-"en": "Pass means to go through.",
-"zh": "“Pass”的意思是“通过”。"
-},
-{
-"s": 52.18,
-"e": 53.38,
-"en": "sunglasses",
-"zh": "太阳镜"
-},
-{
-"s": 54.47,
-"e": 59.62,
-"en": "Sunglasses are dark glasses that protect your eyes from the sun.",
-"zh": "太阳镜是深色眼镜，可以保护您的眼睛免受阳光照射。"
-},
-{
-"s": 61.79,
-"e": 62.79,
-"en": "candle",
-"zh": "蜡烛"
-},
-{
-"s": 63.79,
-"e": 67.22,
-"en": "A candle is something that is burned for light.",
-"zh": "蜡烛是一种燃烧以提供照明的东西。"
-},
-{
-"s": 69.27,
-"e": 70.33,
-"en": "flashlight",
-"zh": "手电筒"
-},
-{
-"s": 71.39,
-"e": 75.61,
-"en": "A flashlight is a small lamp that uses batteries.",
-"zh": "手电筒是一种使用电池的小型灯具。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-21.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_11.jpg"
-},
-{
-"title": "Science 2 · Lesson 11 Reading: Light",
-"book": "Science 2",
-"lesson": 11,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-22.mp3",
-"sentences": [
-{
-"s": 1.16,
-"e": 1.78,
-"en": "light",
-"zh": "光"
-},
-{
-"s": 2.91,
-"e": 4.9,
-"en": "Light is a kind of energy.",
-"zh": "光是一种能量。"
-},
-{
-"s": 5.63,
-"e": 7.32,
-"en": "Light comes from the sun.",
-"zh": "光来自太阳。"
-},
-{
-"s": 7.76,
-"e": 10.23,
-"en": "Light also comes from flashlights.",
-"zh": "光线也来自手电筒。"
-},
-{
-"s": 10.29,
-"e": 12.31,
-"en": "Candles and street lights.",
-"zh": "蜡烛和路灯。"
-},
-{
-"s": 12.97,
-"e": 16.7,
-"en": "Light is important because it lets us see things.",
-"zh": "光线很重要，因为它让我们能看清事物。"
-},
-{
-"s": 17.28,
-"e": 19.79,
-"en": "Light can pass through clear objects.",
-"zh": "光线可以穿过透明物体。"
-},
-{
-"s": 20.81,
-"e": 28.8,
-"en": "Light passes through clear glass or clear plastic but light cannot pass through objects which are not clear.",
-"zh": "光线可以穿过透明的玻璃或透明的塑料，但光线无法穿过不透明的物体。"
-},
-{
-"s": 29.27,
-"e": 33.3,
-"en": "Sunglasses will block some light and protect your eyes.",
-"zh": "太阳镜会挡住部分光线，保护你的眼睛。"
-},
-{
-"s": 33.93,
-"e": 42.28,
-"en": "When you shine a flashlight on a toy, a dark shape of the toy will be formed.",
-"zh": "当你用手电筒照玩具时，会形成玩具的暗色轮廓。"
-},
-{
-"s": 43.12,
-"e": 46.53,
-"en": "A shadow is made when an object blocks light.",
-"zh": "当物体挡住光线时，就会形成阴影。"
-},
-{
-"s": 47.11,
-"e": 50.49,
-"en": "You can see many shadows on a sunny day.",
-"zh": "在晴朗的日子里，你可以看到很多影子。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-22.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_11.jpg"
-},
-{
-"title": "Science 2 · Lesson 12 Key Vocabulary: Sound",
-"book": "Science 2",
-"lesson": 12,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-23.mp3",
-"sentences": [
-{
-"s": 5.77,
-"e": 14.42,
-"en": "lesson 12",
-"zh": "第 12 课"
-},
-{
-"s": 16.36,
-"e": 17.19,
-"en": "sound",
-"zh": "声音"
-},
-{
-"s": 18.25,
-"e": 20.95,
-"en": "Sound is the energy that you can hear.",
-"zh": "声音是你能够听到的能量。"
-},
-{
-"s": 22.99,
-"e": 24.01,
-"en": "vibrate",
-"zh": "振动"
-},
-{
-"s": 25.03,
-"e": 28.44,
-"en": "Vibrate means to move back and forth quickly.",
-"zh": "振动是指快速地来回移动。"
-},
-{
-"s": 30.43,
-"e": 31.16,
-"en": "pitch",
-"zh": "音高"
-},
-{
-"s": 32.19,
-"e": 35.31,
-"en": "Pitch is how high or low a sound is.",
-"zh": "音高是指声音的高低。"
-},
-{
-"s": 37.36,
-"e": 38.15,
-"en": "yell",
-"zh": "大喊"
-},
-{
-"s": 39.2,
-"e": 40.92,
-"en": "Yell means to shout.",
-"zh": "“Yell”的意思是“喊叫”。"
-},
-{
-"s": 42.98,
-"e": 44.04,
-"en": "volume",
-"zh": "音量"
-},
-{
-"s": 45.07,
-"e": 48.51,
-"en": "Volume is how loud or soft a sound is.",
-"zh": "音量是指声音的大小。"
-},
-{
-"s": 50.58,
-"e": 51.57,
-"en": "whisper",
-"zh": "小声说"
-},
-{
-"s": 52.64,
-"e": 56.2,
-"en": "Whisper means to speak quietly or softly.",
-"zh": "“Whisper”的意思是轻声或低声说话。"
-},
-{
-"s": 58.24,
-"e": 59.09,
-"en": "drum",
-"zh": "鼓"
-},
-{
-"s": 60.13,
-"e": 64.94,
-"en": "A drum is a musical instrument that you hit with your hands or a stick.",
-"zh": "鼓是一种用手或鼓槌敲击的乐器。"
-},
-{
-"s": 67.0,
-"e": 67.85,
-"en": "bell",
-"zh": "铃"
-},
-{
-"s": 68.97,
-"e": 72.21,
-"en": "A bell is a device that makes a ringing sound.",
-"zh": "铃铛是一种发出叮当响声的装置。"
-},
-{
-"s": 74.29,
-"e": 75.03,
-"en": "high",
-"zh": "高的"
-},
-{
-"s": 76.13,
-"e": 78.41,
-"en": "Large in amount or degree.",
-"zh": "数量或程度很大。"
-},
-{
-"s": 80.47,
-"e": 81.3,
-"en": "low",
-"zh": "低的"
-},
-{
-"s": 82.39,
-"e": 85.29,
-"en": "Small in amount or degree.",
-"zh": "数量或程度较小。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-23.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_12.jpg"
-},
-{
-"title": "Science 2 · Lesson 12 Reading: Sound",
-"book": "Science 2",
-"lesson": 12,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-24.mp3",
-"sentences": [
-{
-"s": 1.17,
-"e": 1.96,
-"en": "sound",
-"zh": "声音"
-},
-{
-"s": 3.14,
-"e": 6.05,
-"en": "Sound is a kind of energy that you can hear.",
-"zh": "声音是一种你能听到的能量。"
-},
-{
-"s": 6.51,
-"e": 9.12,
-"en": "Sound is made when something vibrates.",
-"zh": "当物体振动时，就会产生声音。"
-},
-{
-"s": 9.68,
-"e": 12.86,
-"en": "Vibrate means to move back and forth quickly.",
-"zh": "振动是指快速地来回移动。"
-},
-{
-"s": 13.46,
-"e": 17.48,
-"en": "When you talk or sing, place your hand on the side of your neck.",
-"zh": "说话或唱歌时，把手放在脖子侧面。"
-},
-{
-"s": 17.99,
-"e": 20.51,
-"en": "Then, you will feel your neck vibrating.",
-"zh": "这样你会感觉到脖子在振动。"
-},
-{
-"s": 21.01,
-"e": 23.44,
-"en": "When you hit a drum, it vibrates.",
-"zh": "敲鼓时，鼓会振动。"
-},
-{
-"s": 24.0,
-"e": 26.67,
-"en": "Air around the drum vibrates too.",
-"zh": "鼓周围的空气也会振动。"
-},
-{
-"s": 27.2,
-"e": 34.0,
-"en": "When the air reaches your ears, you hear the sound.",
-"zh": "当空气传到你的耳朵，你就听到了声音。"
-},
-{
-"s": 34.56,
-"e": 38.71,
-"en": "The volume of a sound is how loud or soft a sound is.",
-"zh": "音量是指声音的响度或轻弱程度。"
-},
-{
-"s": 39.38,
-"e": 45.66,
-"en": "When you yell, you make a loud sound.",
-"zh": "你大喊时，就发出响亮的声音。"
-},
-{
-"s": 46.25,
-"e": 48.03,
-"en": "All sound has pitch.",
-"zh": "所有声音都有音高。"
-},
-{
-"s": 48.56,
-"e": 51.77,
-"en": "Pitch is how high or low a sound is.",
-"zh": "音高是指声音的高低。"
-},
-{
-"s": 52.46,
-"e": 55.39,
-"en": "A drum is an instrument with a low pitch.",
-"zh": "鼓是一种低音乐器。"
-},
-{
-"s": 55.89,
-"e": 59.33,
-"en": "A bell is an instrument with a high pitch.",
-"zh": "铃铛是一种音调较高的乐器。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-24.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_12.jpg"
-},
-{
-"title": "Science 2 · Lesson 13 Key Vocabulary: Electricity",
-"book": "Science 2",
-"lesson": 13,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-25.mp3",
-"sentences": [
-{
-"s": 4.89,
-"e": 13.74,
-"en": "lesson 13",
-"zh": "第 13 课"
-},
-{
-"s": 15.36,
-"e": 16.56,
-"en": "electricity",
-"zh": "电"
-},
-{
-"s": 17.65,
-"e": 23.53,
-"en": "Electricity is energy that gives computers and other machines power to work.",
-"zh": "电是让电脑和其他机器获得运转动力的能量。"
-},
-{
-"s": 25.75,
-"e": 26.8,
-"en": "power plant",
-"zh": "发电厂"
-},
-{
-"s": 27.84,
-"e": 34.09,
-"en": "A power plant is a building that produces electricity for many things or people.",
-"zh": "发电厂是为许多设备或人发电的建筑物。"
-},
-{
-"s": 36.21,
-"e": 37.1,
-"en": "fuel",
-"zh": "燃料"
-},
-{
-"s": 38.05,
-"e": 41.34,
-"en": "Fuel is something burned to make heat or power.",
-"zh": "燃料是燃烧以产生热量或动力的物质。"
-},
-{
-"s": 43.36,
-"e": 44.34,
-"en": "battery",
-"zh": "电池"
-},
-{
-"s": 45.41,
-"e": 49.05,
-"en": "A battery is an object that stores electricity.",
-"zh": "电池是一种储存电能的物体。"
-},
-{
-"s": 51.17,
-"e": 52.08,
-"en": "wire",
-"zh": "电线"
-},
-{
-"s": 53.19,
-"e": 60.63,
-"en": "A wire is a long thin cable that carries electricity.",
-"zh": "导线是一根又长又细的电缆，用于输送电力。"
-},
-{
-"s": 61.64,
-"e": 65.39,
-"en": "An outlet is a place on a wall for electricity.",
-"zh": "插座是墙上用于供电的地方。"
-},
-{
-"s": 67.46,
-"e": 68.27,
-"en": "cord",
-"zh": "电线"
-},
-{
-"s": 69.25,
-"e": 74.26,
-"en": "A cord is a cable used to connect machines to electricity.",
-"zh": "电线是用来把机器接到电源上的线缆。"
-},
-{
-"s": 76.33,
-"e": 77.44,
-"en": "dangerous",
-"zh": "危险的"
-},
-{
-"s": 78.47,
-"e": 81.89,
-"en": "Dangerous means harmful and unsafe.",
-"zh": "“危险”是指有害和不安全。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-25.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_13.jpg"
-},
-{
-"title": "Science 2 · Lesson 13 Reading: Electricity",
-"book": "Science 2",
-"lesson": 13,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-26.mp3",
-"sentences": [
-{
-"s": 1.14,
-"e": 2.22,
-"en": "electricity",
-"zh": "电"
-},
-{
-"s": 3.36,
-"e": 7.16,
-"en": "Many things we use every day need energy to work.",
-"zh": "我们每天使用的许多东西都需要能量才能运作。"
-},
-{
-"s": 7.68,
-"e": 10.39,
-"en": "Electricity is a kind of energy.",
-"zh": "电是一种能量。"
-},
-{
-"s": 11.03,
-"e": 14.26,
-"en": "Electricity gives many things power to work.",
-"zh": "电力为许多事物提供运作所需的能量。"
-},
-{
-"s": 15.02,
-"e": 18.87,
-"en": "Power plants make electricity by burning fuel.",
-"zh": "发电厂通过燃烧燃料来发电。"
-},
-{
-"s": 19.58,
-"e": 23.8,
-"en": "Electricity moves through wires into buildings and homes.",
-"zh": "电通过电线进入楼房和家庭。"
-},
-{
-"s": 24.43,
-"e": 29.5,
-"en": "Electricity moves from the outlets to the machines through the cords.",
-"zh": "电从插座经电线传到机器。"
-},
-{
-"s": 30.26,
-"e": 36.92,
-"en": "Electricity makes computers, lamps, refrigerators, TVs, and many machines work.",
-"zh": "电让电脑、灯、冰箱、电视和许多机器运转。"
-},
-{
-"s": 37.73,
-"e": 40.76,
-"en": "Electricity makes street lights shine.",
-"zh": "电力让路灯亮起来。"
-},
-{
-"s": 41.38,
-"e": 45.39,
-"en": "Sometimes machines get electricity from batteries.",
-"zh": "有时，机器从电池中获取电力。"
-},
-{
-"s": 46.19,
-"e": 50.34,
-"en": "Electricity can run through water so never use it near water.",
-"zh": "电可以穿过水，因此切勿在水边使用。"
-},
-{
-"s": 50.69,
-"e": 53.53,
-"en": "Electricity can be dangerous.",
-"zh": "用电可能存在危险。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-26.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_13.jpg"
-},
-{
-"title": "Science 2 · Lesson 14 Key Vocabulary: Motion",
-"book": "Science 2",
-"lesson": 14,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-27.mp3",
-"sentences": [
-{
-"s": 5.73,
-"e": 14.42,
-"en": "lesson 14",
-"zh": "第 14 课"
-},
-{
-"s": 16.36,
-"e": 17.42,
-"en": "motion",
-"zh": "运动"
-},
-{
-"s": 18.5,
-"e": 20.95,
-"en": "Motion is the act of moving.",
-"zh": "运动是指移动的行为。"
-},
-{
-"s": 23.06,
-"e": 23.98,
-"en": "speed",
-"zh": "速度"
-},
-{
-"s": 25.05,
-"e": 27.91,
-"en": "Speed is how fast something moves.",
-"zh": "速度是指物体移动的快慢。"
-},
-{
-"s": 29.97,
-"e": 30.78,
-"en": "force",
-"zh": "力"
-},
-{
-"s": 31.82,
-"e": 35.06,
-"en": "A power that produces a change in a movement.",
-"zh": "使运动发生变化的力量。"
-},
-{
-"s": 35.43,
-"e": 38.15,
-"en": "A push or a pull is a force.",
-"zh": "推或拉是一种力。"
-},
-{
-"s": 40.25,
-"e": 41.29,
-"en": "gravity",
-"zh": "重力"
-},
-{
-"s": 42.39,
-"e": 45.96,
-"en": "Gravity is a force that pulls things to the ground.",
-"zh": "重力是一种将物体拉向地面的力。"
-},
-{
-"s": 48.02,
-"e": 48.7,
-"en": "pull",
-"zh": "拉"
-},
-{
-"s": 49.7,
-"e": 53.07,
-"en": "Pull is a force that moves things closer to you.",
-"zh": "拉力是一种使物体向你靠近的力。"
-},
-{
-"s": 55.08,
-"e": 55.83,
-"en": "push",
-"zh": "推"
-},
-{
-"s": 56.84,
-"e": 60.52,
-"en": "Push is a force that moves things away from you.",
-"zh": "推力是一种使物体远离你的力。"
-},
-{
-"s": 62.61,
-"e": 63.48,
-"en": "straight",
-"zh": "直的"
-},
-{
-"s": 64.48,
-"e": 66.81,
-"en": "Straight means not bent.",
-"zh": "“直”就是不弯曲。"
-},
-{
-"s": 68.87,
-"e": 69.75,
-"en": "curved",
-"zh": "弯曲的"
-},
-{
-"s": 70.71,
-"e": 74.81,
-"en": "Curved means not straight and forming a curve.",
-"zh": "“弯曲”是指不笔直，形成曲线。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-27.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_14.jpg"
-},
-{
-"title": "Science 2 · Lesson 14 Reading: Motion",
-"book": "Science 2",
-"lesson": 14,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-28.mp3",
-"sentences": [
-{
-"s": 1.12,
-"e": 1.96,
-"en": "motion",
-"zh": "运动"
-},
-{
-"s": 3.18,
-"e": 7.45,
-"en": "If a car, person, animal, or other thing is in motion, it is moving.",
-"zh": "如果汽车、人、动物或其他东西在运动中，它就是在移动。"
-},
-{
-"s": 7.52,
-"e": 11.33,
-"en": "Things move at different speeds.",
-"zh": "物体以不同的速度移动。"
-},
-{
-"s": 11.86,
-"e": 13.33,
-"en": "A car moves fast.",
-"zh": "一辆汽车开得很快。"
-},
-{
-"s": 13.49,
-"e": 15.18,
-"en": "A person moves slowly.",
-"zh": "一个人行动缓慢。"
-},
-{
-"s": 15.89,
-"e": 17.87,
-"en": "Things move in different ways.",
-"zh": "事物以不同的方式发展。"
-},
-{
-"s": 18.91,
-"e": 23.75,
-"en": "If you take the bus to school, you move quickly from your home to school.",
-"zh": "如果你坐公交车上学，你就能很快从家到学校。"
-},
-{
-"s": 24.34,
-"e": 28.13,
-"en": "A train moves straight but a train track can be curved.",
-"zh": "火车直线行驶，但火车轨道可以是弯曲的。"
-},
-{
-"s": 29.06,
-"e": 31.67,
-"en": "Force makes things move or stop.",
-"zh": "力使物体运动或静止。"
-},
-{
-"s": 32.42,
-"e": 34.84,
-"en": "Force can change the speed of things.",
-"zh": "力可以改变物体的速度。"
-},
-{
-"s": 35.52,
-"e": 37.82,
-"en": "Pushes and pulls are forces.",
-"zh": "推和拉都是力。"
-},
-{
-"s": 38.36,
-"e": 41.55,
-"en": "When you push an object, it moves away from you.",
-"zh": "你推一个物体时，它会离你远去。"
-},
-{
-"s": 42.15,
-"e": 45.39,
-"en": "When you pull an object, it moves closer to you.",
-"zh": "你拉一个物体时，它会靠近你。"
-},
-{
-"s": 46.06,
-"e": 50.51,
-"en": "A force that always pulls things down to the ground is gravity.",
-"zh": "总是把物体拉向地面的力就是重力。"
-},
-{
-"s": 51.07,
-"e": 55.53,
-"en": "When we drop an object, it falls because of gravity.",
-"zh": "我们丢下物体时，它会因为重力而落下。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-28.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_14.jpg"
-},
-{
-"title": "Science 2 · Lesson 15 Key Vocabulary: Magnets",
-"book": "Science 2",
-"lesson": 15,
-"part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-29.mp3",
-"sentences": [
-{
-"s": 4.89,
-"e": 7.31,
-"en": "lesson 15",
-"zh": "第 15 课"
-},
-{
-"s": 7.37,
-"e": 13.75,
-"en": "magnets",
-"zh": "磁铁"
-},
-{
-"s": 15.33,
-"e": 16.24,
-"en": "magnet",
-"zh": "磁铁"
-},
-{
-"s": 17.27,
-"e": 21.93,
-"en": "A magnet is a piece of metal that attracts iron or steel.",
-"zh": "磁铁是一块能吸引铁或钢的金属。"
-},
-{
-"s": 24.06,
-"e": 24.86,
-"en": "pole",
-"zh": "磁极"
-},
-{
-"s": 25.94,
-"e": 29.71,
-"en": "A pole is one of the two ends of a magnet.",
-"zh": "磁极是磁铁两端中的一端。"
-},
-{
-"s": 31.78,
-"e": 32.64,
-"en": "attract",
-"zh": "吸引"
-},
-{
-"s": 33.7,
-"e": 36.06,
-"en": "Attract means to pull toward.",
-"zh": "吸引（Attract）是指拉向自己。"
-},
-{
-"s": 38.07,
-"e": 39.0,
-"en": "repel",
-"zh": "排斥"
-},
-{
-"s": 40.01,
-"e": 42.14,
-"en": "Repel means to push away.",
-"zh": "“排斥”的意思是推开。"
-},
-{
-"s": 44.28,
-"e": 45.14,
-"en": "iron",
-"zh": "铁"
-},
-{
-"s": 46.22,
-"e": 50.13,
-"en": "Iron is a metal that is used to make many things.",
-"zh": "铁是一种用于制造许多东西的金属。"
-},
-{
-"s": 52.29,
-"e": 53.29,
-"en": "steel",
-"zh": "钢"
-},
-{
-"s": 54.37,
-"e": 59.61,
-"en": "Steel is a kind of metal that is strong and has iron in it.",
-"zh": "钢是一种坚固且含有铁的金属。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-29.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_15.jpg"
-},
-{
-"title": "Science 2 · Lesson 15 Reading: Magnets",
-"book": "Science 2",
-"lesson": 15,
-"part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@30/atr/science-2/v1/audio/atr-sc-2-30.mp3",
-"sentences": [
-{
-"s": 1.13,
-"e": 2.04,
-"en": "magnets",
-"zh": "磁铁"
-},
-{
-"s": 3.1,
-"e": 6.01,
-"en": "Magnets attract things made of iron.",
-"zh": "磁铁会吸引铁制品。"
-},
-{
-"s": 6.42,
-"e": 13.37,
-"en": "Magnets attract things like paper clips and steel spoons.",
-"zh": "磁铁能吸引回形针、钢勺之类的东西。"
-},
-{
-"s": 13.96,
-"e": 17.23,
-"en": "Magnets attract metals that have iron in them.",
-"zh": "磁铁会吸引含有铁的金属。"
-},
-{
-"s": 18.04,
-"e": 26.09,
-"en": "Magnets do not attract things made of rubber, wood, plastic, etc.",
-"zh": "磁铁不吸引橡胶、木头、塑料等制成的东西。"
-},
-{
-"s": 26.63,
-"e": 31.8,
-"en": "The N shows the north pole and the S shows the south pole.",
-"zh": "N 表示北极，S 表示南极。"
-},
-{
-"s": 32.39,
-"e": 34.61,
-"en": "Try to put two magnets together.",
-"zh": "试着将两块磁铁放在一起。"
-},
-{
-"s": 35.01,
-"e": 38.12,
-"en": "If the poles are different they will attract each other.",
-"zh": "如果极性不同，它们就会相互吸引。"
-},
-{
-"s": 38.52,
-"e": 42.09,
-"en": "If the poles are the same they will repel each other.",
-"zh": "如果极性相同，它们就会相互排斥。"
-}
-],
-"audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-30.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_15.jpg"
-}
-],
-"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/cover.jpg"
+ "book": "American Textbook Reading · Science 2",
+ "version": "2026-12-11",
+ "courses": [
+  {
+   "title": "Science 2 · Lesson 01 Key Vocabulary: What Animals Need to Grow",
+   "book": "Science 2",
+   "lesson": 1,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-01.mp3",
+   "sentences": [
+    {
+     "s": 17.25,
+     "e": 19.43,
+     "en": "lesson one",
+     "zh": "第一课"
+    },
+    {
+     "s": 19.49,
+     "e": 26.0,
+     "en": "What animals need to grow.",
+     "zh": "动物需要什么才能成长。"
+    },
+    {
+     "s": 27.57,
+     "e": 28.59,
+     "en": "shelter",
+     "zh": "住所；庇护所"
+    },
+    {
+     "s": 29.64,
+     "e": 33.81,
+     "en": "A shelter is a place where an animal can be safe.",
+     "zh": "庇护所是动物可以安全栖身的场所。"
+    },
+    {
+     "s": 35.89,
+     "e": 36.69,
+     "en": "nest",
+     "zh": "巢"
+    },
+    {
+     "s": 37.68,
+     "e": 40.49,
+     "en": "A nest is a place where birds live.",
+     "zh": "鸟巢是鸟类栖息的地方。"
+    },
+    {
+     "s": 42.49,
+     "e": 43.55,
+     "en": "oxygen",
+     "zh": "氧气"
+    },
+    {
+     "s": 44.55,
+     "e": 50.38,
+     "en": "Oxygen is a gas that is necessary for people and animals to live.",
+     "zh": "氧气是人类和动物生存所必需的气体。"
+    },
+    {
+     "s": 50.61,
+     "e": 52.65,
+     "en": "Oxygen has no color.",
+     "zh": "氧气没有颜色。"
+    },
+    {
+     "s": 54.69,
+     "e": 55.72,
+     "en": "breathe",
+     "zh": "呼吸"
+    },
+    {
+     "s": 56.75,
+     "e": 59.17,
+     "en": "Breathe means to take in oxygen.",
+     "zh": "呼吸意味着吸入氧气。"
+    },
+    {
+     "s": 61.2,
+     "e": 62.01,
+     "en": "hatch",
+     "zh": "孵化"
+    },
+    {
+     "s": 63.04,
+     "e": 65.74,
+     "en": "Hatch means to come out of an egg.",
+     "zh": "“Hatch”的意思是从蛋里孵化出来。"
+    },
+    {
+     "s": 67.77,
+     "e": 68.8,
+     "en": "store",
+     "zh": "储存"
+    },
+    {
+     "s": 69.83,
+     "e": 73.32,
+     "en": "Store means to keep something for future use.",
+     "zh": "储存是指将某物留作将来使用。"
+    },
+    {
+     "s": 75.32,
+     "e": 76.13,
+     "en": "protect",
+     "zh": "保护"
+    },
+    {
+     "s": 77.29,
+     "e": 80.55,
+     "en": "Protect means to cover and make something safe.",
+     "zh": "“保护”是指遮盖并使某物安全。"
+    },
+    {
+     "s": 82.62,
+     "e": 83.69,
+     "en": "extinct",
+     "zh": "灭绝的"
+    },
+    {
+     "s": 84.63,
+     "e": 89.29,
+     "en": "If an animal is extinct it is no longer in existence.",
+     "zh": "如果一种动物灭绝了，它就不再存在。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/qYQbUCfFGe",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_01.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 01 Reading: What Animals Need to Grow",
+   "book": "Science 2",
+   "lesson": 1,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-02.mp3",
+   "sentences": [
+    {
+     "s": 1.16,
+     "e": 3.36,
+     "en": "What animals need to grow.",
+     "zh": "动物需要什么才能成长。"
+    },
+    {
+     "s": 4.6,
+     "e": 7.21,
+     "en": "Animals need many things to live.",
+     "zh": "动物需要很多东西才能生存。"
+    },
+    {
+     "s": 7.67,
+     "e": 10.55,
+     "en": "First, animals need oxygen to breathe.",
+     "zh": "首先，动物需要氧气来呼吸。"
+    },
+    {
+     "s": 11.38,
+     "e": 14.9,
+     "en": "Oxygen has no color and is made by plants.",
+     "zh": "氧气是无色的，由植物产生。"
+    },
+    {
+     "s": 15.33,
+     "e": 18.91,
+     "en": "Second, animals need food to get energy.",
+     "zh": "其次，动物需要食物来获取能量。"
+    },
+    {
+     "s": 19.38,
+     "e": 21.66,
+     "en": "Some animals eat plants.",
+     "zh": "有些动物以植物为食。"
+    },
+    {
+     "s": 22.2,
+     "e": 24.97,
+     "en": "Some animals eat other animals.",
+     "zh": "有些动物会吃其他动物。"
+    },
+    {
+     "s": 25.69,
+     "e": 30.76,
+     "en": "And also there are animals that eat both plants and animals.",
+     "zh": "还有一些动物既吃植物也吃动物。"
+    },
+    {
+     "s": 31.57,
+     "e": 35.3,
+     "en": "Third, animals need to drink water to stay alive.",
+     "zh": "第三，动物需要喝水才能存活。"
+    },
+    {
+     "s": 35.97,
+     "e": 38.73,
+     "en": "Last, animals need shelters.",
+     "zh": "最后，动物需要栖身之所。"
+    },
+    {
+     "s": 39.29,
+     "e": 44.04,
+     "en": "Shelters help to protect animals from danger and keep them safe.",
+     "zh": "庇护所有助于保护动物免受危险，并确保它们的安全。"
+    },
+    {
+     "s": 44.69,
+     "e": 47.47,
+     "en": "For example, birds live in nests.",
+     "zh": "例如，鸟儿住在巢里。"
+    },
+    {
+     "s": 47.89,
+     "e": 52.66,
+     "en": "They store their eggs in the nests and the eggs hatch in the nests.",
+     "zh": "它们把蛋产在巢里，蛋也在巢里孵化。"
+    },
+    {
+     "s": 53.37,
+     "e": 60.92,
+     "en": "If animals do not have oxygen, food, water and shelter, they could become extinct.",
+     "zh": "如果动物没有氧气、食物、水和住所，它们可能会灭绝。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/OwhUfFprlw",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_01.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 02 Key Vocabulary: Living Things versus Non Living Things",
+   "book": "Science 2",
+   "lesson": 2,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-03.mp3",
+   "sentences": [
+    {
+     "s": 5.77,
+     "e": 7.99,
+     "en": "lesson 2",
+     "zh": "第 2 课"
+    },
+    {
+     "s": 8.05,
+     "e": 14.29,
+     "en": "Living things versus non living things.",
+     "zh": "生物与非生物。"
+    },
+    {
+     "s": 16.38,
+     "e": 17.77,
+     "en": "living things",
+     "zh": "生物"
+    },
+    {
+     "s": 18.85,
+     "e": 23.02,
+     "en": "Living things need water, air and food to live.",
+     "zh": "生物需要水、空气和食物才能生存。"
+    },
+    {
+     "s": 23.34,
+     "e": 25.96,
+     "en": "Animals and plants are living things.",
+     "zh": "动物和植物都是有生命的。"
+    },
+    {
+     "s": 28.11,
+     "e": 29.75,
+     "en": "Non living things.",
+     "zh": "生灵都"
+    },
+    {
+     "s": 30.85,
+     "e": 34.79,
+     "en": "Non living things do not need water, air and food.",
+     "zh": "非生物不需要水、空气和食物。"
+    },
+    {
+     "s": 35.12,
+     "e": 38.16,
+     "en": "Rocks and water are non living things.",
+     "zh": "岩石和水是非生物。"
+    },
+    {
+     "s": 40.23,
+     "e": 41.33,
+     "en": "environment",
+     "zh": "环境"
+    },
+    {
+     "s": 42.39,
+     "e": 45.84,
+     "en": "An environment is the place where a living thing lives.",
+     "zh": "环境是生物生存的地方。"
+    },
+    {
+     "s": 47.93,
+     "e": 48.96,
+     "en": "survive",
+     "zh": "生存"
+    },
+    {
+     "s": 50.03,
+     "e": 52.61,
+     "en": "Survive means to continue living.",
+     "zh": "“生存”意味着继续生活。"
+    },
+    {
+     "s": 52.9,
+     "e": 56.98,
+     "en": "A living thing needs water air and food to survive.",
+     "zh": "生物需要水、空气和食物才能生存。"
+    },
+    {
+     "s": 59.07,
+     "e": 59.85,
+     "en": "grow",
+     "zh": "生长"
+    },
+    {
+     "s": 60.92,
+     "e": 62.87,
+     "en": "Grow means to get bigger.",
+     "zh": "“Grow”的意思是变大。"
+    },
+    {
+     "s": 63.18,
+     "e": 66.09,
+     "en": "If you have food and water you will grow.",
+     "zh": "只要有食物和水，你就能茁壮成长。"
+    },
+    {
+     "s": 68.21,
+     "e": 68.86,
+     "en": "rock",
+     "zh": "岩石"
+    },
+    {
+     "s": 70.04,
+     "e": 73.75,
+     "en": "A rock is a small and hard non living thing.",
+     "zh": "岩石是一种小而硬的非生物。"
+    },
+    {
+     "s": 75.81,
+     "e": 76.76,
+     "en": "nature",
+     "zh": "大自然"
+    },
+    {
+     "s": 77.74,
+     "e": 81.46,
+     "en": "Nature is the world of living and non living things.",
+     "zh": "大自然是生物和非生物的世界。"
+    },
+    {
+     "s": 83.59,
+     "e": 84.39,
+     "en": "safe",
+     "zh": "安全的"
+    },
+    {
+     "s": 85.51,
+     "e": 88.52,
+     "en": "If something is safe there is no danger.",
+     "zh": "如果某样东西是安全的，那就没有危险。"
+    },
+    {
+     "s": 90.62,
+     "e": 91.59,
+     "en": "alive",
+     "zh": "活着的"
+    },
+    {
+     "s": 92.65,
+     "e": 95.73,
+     "en": "Being alive means living not dead.",
+     "zh": "活着意味着活着，而不是死去。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/xLP0UbqVsE",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_02.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 02 Reading: Living Things versus Non Living Things",
+   "book": "Science 2",
+   "lesson": 2,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-04.mp3",
+   "sentences": [
+    {
+     "s": 1.15,
+     "e": 3.94,
+     "en": "Living things versus non living things.",
+     "zh": "生物与非生物。"
+    },
+    {
+     "s": 5.24,
+     "e": 8.8,
+     "en": "Nature has many living and non living things in it.",
+     "zh": "大自然中有许多生物和非生物。"
+    },
+    {
+     "s": 9.49,
+     "e": 12.6,
+     "en": "Living things need food and water to survive.",
+     "zh": "生物需要食物和水才能生存。"
+    },
+    {
+     "s": 13.45,
+     "e": 17.2,
+     "en": "Food and water help living things to grow and change.",
+     "zh": "食物和水有助于生物的生长和变化。"
+    },
+    {
+     "s": 17.89,
+     "e": 24.29,
+     "en": "Mammals, reptiles, birds, insects, amphibians and fish are living things.",
+     "zh": "哺乳动物、爬行动物、鸟类、昆虫、两栖动物和鱼都是生物。"
+    },
+    {
+     "s": 25.04,
+     "e": 27.03,
+     "en": "People are living things too.",
+     "zh": "人也是有生命的。"
+    },
+    {
+     "s": 27.67,
+     "e": 31.86,
+     "en": "The place where a living thing lives is called its environment.",
+     "zh": "生物生活的场所称为其环境。"
+    },
+    {
+     "s": 32.73,
+     "e": 35.79,
+     "en": "A living thing must be safe in its environment.",
+     "zh": "生物必须在其环境中安全无虞。"
+    },
+    {
+     "s": 36.39,
+     "e": 38.51,
+     "en": "All living things are alive.",
+     "zh": "所有生物都是有生命的。"
+    },
+    {
+     "s": 39.26,
+     "e": 41.59,
+     "en": "Non living things are not alive.",
+     "zh": "非生物没有生命。"
+    },
+    {
+     "s": 42.32,
+     "e": 47.13,
+     "en": "Non living things do not need food or water and do not grow.",
+     "zh": "非生物不需要食物或水，也不会生长。"
+    },
+    {
+     "s": 47.56,
+     "e": 50.45,
+     "en": "Rocks and water are non living things.",
+     "zh": "岩石和水是非生物。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/qaBhS9h0g0",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_02.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 03 Key Vocabulary: Adaptations for Survival",
+   "book": "Science 2",
+   "lesson": 3,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-05.mp3",
+   "sentences": [
+    {
+     "s": 4.97,
+     "e": 7.35,
+     "en": "lesson 3",
+     "zh": "第 3 课"
+    },
+    {
+     "s": 7.41,
+     "e": 13.73,
+     "en": "Adaptations for survival.",
+     "zh": "为生存而进行的适应。"
+    },
+    {
+     "s": 15.33,
+     "e": 16.57,
+     "en": "adaptation",
+     "zh": "适应"
+    },
+    {
+     "s": 17.64,
+     "e": 24.81,
+     "en": "An adaptation is a body part or a behavior that helps a living thing meet its needs.",
+     "zh": "适应性是指帮助生物满足其需求的身体部位或行为。"
+    },
+    {
+     "s": 26.86,
+     "e": 28.12,
+     "en": "camouflage",
+     "zh": "伪装"
+    },
+    {
+     "s": 29.18,
+     "e": 34.35,
+     "en": "Camouflage is the color or shape that helps an animal hide.",
+     "zh": "伪装是指帮助动物隐藏起来的颜色或形状。"
+    },
+    {
+     "s": 36.4,
+     "e": 37.56,
+     "en": "carnivore",
+     "zh": "食肉动物"
+    },
+    {
+     "s": 38.61,
+     "e": 42.38,
+     "en": "A carnivore is an animal that only eats meat.",
+     "zh": "食肉动物是一种只吃肉的动物。"
+    },
+    {
+     "s": 42.76,
+     "e": 45.89,
+     "en": "A carnivore is at the top of the food chain.",
+     "zh": "食肉动物位于食物链的顶端。"
+    },
+    {
+     "s": 47.97,
+     "e": 49.12,
+     "en": "herbivore",
+     "zh": "食草动物"
+    },
+    {
+     "s": 50.21,
+     "e": 54.34,
+     "en": "An herbivore is an animal that only eats plants.",
+     "zh": "食草动物是一种只吃植物的动物。"
+    },
+    {
+     "s": 54.66,
+     "e": 56.85,
+     "en": "A rabbit is an herbivore.",
+     "zh": "兔子是食草动物。"
+    },
+    {
+     "s": 58.93,
+     "e": 59.96,
+     "en": "wild",
+     "zh": "野生的"
+    },
+    {
+     "s": 61.01,
+     "e": 65.38,
+     "en": "Being wild means living or growing in natural conditions.",
+     "zh": "野生是指在自然环境中生活或生长。"
+    },
+    {
+     "s": 67.47,
+     "e": 68.5,
+     "en": "spiny",
+     "zh": "多刺的"
+    },
+    {
+     "s": 69.53,
+     "e": 72.99,
+     "en": "Spiny means having sharp points like needles.",
+     "zh": "“带刺的”是指有像针一样尖锐的尖端。"
+    },
+    {
+     "s": 75.09,
+     "e": 76.0,
+     "en": "shape",
+     "zh": "形状"
+    },
+    {
+     "s": 76.97,
+     "e": 79.8,
+     "en": "Shape is the outer form of something.",
+     "zh": "形状是事物的外部形态。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/UofmpdpAPZ",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_03.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 03 Reading: Adaptations for Survival",
+   "book": "Science 2",
+   "lesson": 3,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-06.mp3",
+   "sentences": [
+    {
+     "s": 1.1,
+     "e": 3.08,
+     "en": "Adaptations for survival.",
+     "zh": "为生存而进行的适应。"
+    },
+    {
+     "s": 4.69,
+     "e": 8.78,
+     "en": "Plants and animals have adaptations that help them survive.",
+     "zh": "植物和动物都有帮助自己生存的适应特征。"
+    },
+    {
+     "s": 9.73,
+     "e": 15.75,
+     "en": "An adaptation is a body part or behavior that helps a living thing meet its need.",
+     "zh": "适应性是指帮助生物满足其需求的身体部位或行为。"
+    },
+    {
+     "s": 16.57,
+     "e": 25.79,
+     "en": "For example, some animals have spikes all around their body which are very spiny so that they protect themselves from enemies.",
+     "zh": "例如，有些动物全身长满尖刺，非常扎手，靠这个保护自己不受敌人伤害。"
+    },
+    {
+     "s": 26.4,
+     "e": 29.16,
+     "en": "Wild animals have adaptations.",
+     "zh": "野生动物具有适应性。"
+    },
+    {
+     "s": 29.69,
+     "e": 33.71,
+     "en": "Carnivores like tigers have sharp teeth for eating meat.",
+     "zh": "老虎等食肉动物有锋利的牙齿，用于吃肉。"
+    },
+    {
+     "s": 34.48,
+     "e": 39.27,
+     "en": "Unlike carnivores, herbivores have flat teeth for eating plants.",
+     "zh": "和肉食动物不同，草食动物有平坦的牙齿用来吃植物。"
+    },
+    {
+     "s": 40.09,
+     "e": 42.87,
+     "en": "Camouflage is another adaptation.",
+     "zh": "伪装是另一种适应性。"
+    },
+    {
+     "s": 43.99,
+     "e": 50.35,
+     "en": "Camouflage is the color or shape of an animal that makes it blend in with its environment.",
+     "zh": "伪装是指动物的颜色或形状使其能够融入周围环境。"
+    },
+    {
+     "s": 51.19,
+     "e": 56.54,
+     "en": "A chameleon can change the color of its body so that it cannot be seen easily.",
+     "zh": "变色龙可以改变身体的颜色，让自己不容易被发现。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/VLqZAU05UB",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_03.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 04 Key Vocabulary: The Human Life Cycle",
+   "book": "Science 2",
+   "lesson": 4,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-07.mp3",
+   "sentences": [
+    {
+     "s": 5.81,
+     "e": 7.87,
+     "en": "lesson 4",
+     "zh": "第 4 课"
+    },
+    {
+     "s": 7.93,
+     "e": 14.39,
+     "en": "The human life cycle.",
+     "zh": "人类生命周期。"
+    },
+    {
+     "s": 16.34,
+     "e": 17.19,
+     "en": "infant",
+     "zh": "婴儿"
+    },
+    {
+     "s": 18.23,
+     "e": 20.3,
+     "en": "An infant is a baby.",
+     "zh": "婴孩就是小宝宝。"
+    },
+    {
+     "s": 20.61,
+     "e": 23.59,
+     "en": "An infant cannot walk or talk.",
+     "zh": "婴儿不会走路或说话。"
+    },
+    {
+     "s": 25.69,
+     "e": 26.54,
+     "en": "toddler",
+     "zh": "学步幼儿"
+    },
+    {
+     "s": 27.61,
+     "e": 30.24,
+     "en": "A toddler is a very young child.",
+     "zh": "幼儿是指非常年幼的孩子。"
+    },
+    {
+     "s": 30.5,
+     "e": 33.15,
+     "en": "A toddler learns to walk and talk.",
+     "zh": "幼儿学会走路和说话。"
+    },
+    {
+     "s": 35.3,
+     "e": 36.21,
+     "en": "child",
+     "zh": "儿童"
+    },
+    {
+     "s": 37.2,
+     "e": 43.3,
+     "en": "A child is a very young person who is no longer a baby but not yet a teen.",
+     "zh": "儿童是指不再是婴儿但尚未成为青少年的年纪很小的人。"
+    },
+    {
+     "s": 43.63,
+     "e": 45.61,
+     "en": "A child goes to school.",
+     "zh": "一个孩子上学。"
+    },
+    {
+     "s": 47.7,
+     "e": 48.52,
+     "en": "teen",
+     "zh": "青少年"
+    },
+    {
+     "s": 49.59,
+     "e": 54.04,
+     "en": "A teen is a person between the ages of 13 and 19.",
+     "zh": "青少年是指年龄在13至19岁之间的人。"
+    },
+    {
+     "s": 54.32,
+     "e": 56.1,
+     "en": "Teens are young adults.",
+     "zh": "青少年是年轻的成年人。"
+    },
+    {
+     "s": 58.14,
+     "e": 58.95,
+     "en": "adult",
+     "zh": "成年人"
+    },
+    {
+     "s": 60.0,
+     "e": 62.66,
+     "en": "An adult is a fully grown person.",
+     "zh": "成年人是指发育完全的人。"
+    },
+    {
+     "s": 64.75,
+     "e": 65.45,
+     "en": "sleep",
+     "zh": "睡眠"
+    },
+    {
+     "s": 66.57,
+     "e": 71.13,
+     "en": "Sleep means to rest your body and mind with your eyes closed.",
+     "zh": "睡眠是指闭上眼睛让身心得到休息。"
+    },
+    {
+     "s": 73.24,
+     "e": 74.49,
+     "en": "exercise",
+     "zh": "锻炼"
+    },
+    {
+     "s": 75.53,
+     "e": 78.09,
+     "en": "Exercise makes your body strong.",
+     "zh": "锻炼使你的身体强壮。"
+    },
+    {
+     "s": 80.12,
+     "e": 80.96,
+     "en": "learn",
+     "zh": "学习"
+    },
+    {
+     "s": 82.01,
+     "e": 84.55,
+     "en": "When you study, you learn things.",
+     "zh": "当你学习时，你就能学到东西。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/bkZ0g7JubL",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_04.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 04 Reading: The Human Life Cycle",
+   "book": "Science 2",
+   "lesson": 4,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-08.mp3",
+   "sentences": [
+    {
+     "s": 1.11,
+     "e": 2.74,
+     "en": "The human life cycle.",
+     "zh": "人类生命周期。"
+    },
+    {
+     "s": 3.89,
+     "e": 6.65,
+     "en": "The life cycle of people is amazing.",
+     "zh": "人的生命周期令人惊叹。"
+    },
+    {
+     "s": 7.15,
+     "e": 10.24,
+     "en": "A person starts very small as an infant.",
+     "zh": "一个人刚开始时还是个婴儿，非常小。"
+    },
+    {
+     "s": 10.75,
+     "e": 13.14,
+     "en": "An infant cannot walk or talk.",
+     "zh": "婴儿不会走路或说话。"
+    },
+    {
+     "s": 14.02,
+     "e": 16.27,
+     "en": "An infant grows into a toddler.",
+     "zh": "婴儿成长为幼儿。"
+    },
+    {
+     "s": 17.07,
+     "e": 20.17,
+     "en": "A toddler starts to learn to walk and talk.",
+     "zh": "幼儿开始学走路和说话。"
+    },
+    {
+     "s": 20.87,
+     "e": 23.29,
+     "en": "A toddler will grow into a child.",
+     "zh": "幼儿会长成儿童。"
+    },
+    {
+     "s": 23.91,
+     "e": 26.01,
+     "en": "A child can walk and talk.",
+     "zh": "一个孩子会走路和说话。"
+    },
+    {
+     "s": 26.82,
+     "e": 29.83,
+     "en": "Children begin to go to school and learn.",
+     "zh": "孩子开始上学、开始学习。"
+    },
+    {
+     "s": 30.7,
+     "e": 35.21,
+     "en": "When a person becomes 13 years old, we call them a teen.",
+     "zh": "一个人到了13岁，我们就称他为青少年。"
+    },
+    {
+     "s": 35.86,
+     "e": 40.1,
+     "en": "A teen is a person between 13 and 19 years old.",
+     "zh": "青少年是指13到19岁之间的人。"
+    },
+    {
+     "s": 40.83,
+     "e": 45.89,
+     "en": "When a person becomes over 19 years old, we call them an adult.",
+     "zh": "一个人超过19岁，我们就称他为成年人。"
+    },
+    {
+     "s": 46.66,
+     "e": 49.03,
+     "en": "An adult is a fully grown person.",
+     "zh": "成年人是指发育完全的人。"
+    },
+    {
+     "s": 49.58,
+     "e": 52.22,
+     "en": "During this cycle we should be healthy.",
+     "zh": "在这个周期中，我们应该保持健康。"
+    },
+    {
+     "s": 52.9,
+     "e": 55.15,
+     "en": "What is important for being healthy.",
+     "zh": "保持健康的关键是什么。"
+    },
+    {
+     "s": 55.9,
+     "e": 62.29,
+     "en": "Every person should eat healthy foods and get enough sleep and exercise to be strong and healthy.",
+     "zh": "每个人都应该吃健康的食物、保证充足睡眠并坚持锻炼，才能强壮健康。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/6U4RrnyFKN",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_04.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 05 Key Vocabulary: Weather",
+   "book": "Science 2",
+   "lesson": 5,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-09.mp3",
+   "sentences": [
+    {
+     "s": 4.93,
+     "e": 13.74,
+     "en": "lesson five",
+     "zh": "第 5 课"
+    },
+    {
+     "s": 15.33,
+     "e": 16.27,
+     "en": "weather",
+     "zh": "天气"
+    },
+    {
+     "s": 17.27,
+     "e": 25.69,
+     "en": "Weather is the conditions of the air outside relating to rain, snow, heat, cold, etc.",
+     "zh": "天气是指室外空气中与雨、雪、热、冷等有关的状况。"
+    },
+    {
+     "s": 27.73,
+     "e": 28.56,
+     "en": "sunny",
+     "zh": "晴朗的"
+    },
+    {
+     "s": 29.54,
+     "e": 32.44,
+     "en": "Sunny means with a lot of sunlight.",
+     "zh": "“阳光明媚”的意思是阳光充足。"
+    },
+    {
+     "s": 34.53,
+     "e": 35.42,
+     "en": "cloudy",
+     "zh": "多云的"
+    },
+    {
+     "s": 36.46,
+     "e": 39.94,
+     "en": "Cloudy means to be covered with a lot of clouds.",
+     "zh": "“多云”是指被很多云遮住。"
+    },
+    {
+     "s": 42.09,
+     "e": 42.94,
+     "en": "windy",
+     "zh": "有风的"
+    },
+    {
+     "s": 43.97,
+     "e": 46.86,
+     "en": "Windy means with a lot of wind.",
+     "zh": "“Windy”的意思是大风。"
+    },
+    {
+     "s": 48.92,
+     "e": 49.81,
+     "en": "rainy",
+     "zh": "多雨的"
+    },
+    {
+     "s": 50.79,
+     "e": 53.34,
+     "en": "Rainy means having a lot of rain.",
+     "zh": "“多雨”是指降雨量大。"
+    },
+    {
+     "s": 55.4,
+     "e": 56.34,
+     "en": "snowy",
+     "zh": "下雪的"
+    },
+    {
+     "s": 57.35,
+     "e": 60.31,
+     "en": "Snowy means to be covered with snow.",
+     "zh": "“Snowy”意为“被雪覆盖”。"
+    },
+    {
+     "s": 62.37,
+     "e": 63.23,
+     "en": "sleet",
+     "zh": "雨夹雪"
+    },
+    {
+     "s": 64.31,
+     "e": 66.97,
+     "en": "Sleet is a mix of rain and snow.",
+     "zh": "雨夹雪是雨和雪的混合物。"
+    },
+    {
+     "s": 69.02,
+     "e": 70.13,
+     "en": "observe",
+     "zh": "观察"
+    },
+    {
+     "s": 71.12,
+     "e": 75.38,
+     "en": "Observe means to see or watch something or somebody.",
+     "zh": "“观察”是指看或注视某物或某人。"
+    },
+    {
+     "s": 77.44,
+     "e": 78.12,
+     "en": "wet",
+     "zh": "潮湿的"
+    },
+    {
+     "s": 79.14,
+     "e": 81.67,
+     "en": "Wet means to be covered with water.",
+     "zh": "“湿”是指被水覆盖。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/UBSIVTmLv5",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_05.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 05 Reading: Weather",
+   "book": "Science 2",
+   "lesson": 5,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-10.mp3",
+   "sentences": [
+    {
+     "s": 1.1,
+     "e": 1.86,
+     "en": "weather",
+     "zh": "天气"
+    },
+    {
+     "s": 3.05,
+     "e": 6.44,
+     "en": "Weather is the conditions of the air outside.",
+     "zh": "天气是指室外空气的状况。"
+    },
+    {
+     "s": 6.87,
+     "e": 9.12,
+     "en": "There are many different kinds of weather.",
+     "zh": "有 許多 不同 類型 的 混亂 。"
+    },
+    {
+     "s": 9.42,
+     "e": 12.8,
+     "en": "It can be warm, cool, hot or cold.",
+     "zh": "天气可以是温暖的、凉爽的、炎热的或寒冷的。"
+    },
+    {
+     "s": 13.17,
+     "e": 15.53,
+     "en": "You can observe how weather changes.",
+     "zh": "您可以观察天气是如何变化的。"
+    },
+    {
+     "s": 16.45,
+     "e": 19.3,
+     "en": "Sometimes there is snowy weather.",
+     "zh": "有时会下雪。"
+    },
+    {
+     "s": 19.71,
+     "e": 23.12,
+     "en": "On snowy days, the weather is very cold.",
+     "zh": "下雪天，天气非常冷。"
+    },
+    {
+     "s": 23.79,
+     "e": 25.67,
+     "en": "Sometimes there is sleet.",
+     "zh": "有时会下雨夹雪。"
+    },
+    {
+     "s": 26.25,
+     "e": 28.88,
+     "en": "Sleet is a mix of snow and rain.",
+     "zh": "雨夹雪是雪和雨的混合物。"
+    },
+    {
+     "s": 29.54,
+     "e": 32.31,
+     "en": "On rainy days, the weather is wet.",
+     "zh": "下雨天，天气很潮湿。"
+    },
+    {
+     "s": 32.97,
+     "e": 37.42,
+     "en": "The rainy season occurs between June and July in some places.",
+     "zh": "有些地方的雨季在六月到七月之间。"
+    },
+    {
+     "s": 38.03,
+     "e": 41.41,
+     "en": "On windy days, you have to be careful of the wind.",
+     "zh": "刮风的日子，你要小心风。"
+    },
+    {
+     "s": 41.84,
+     "e": 43.46,
+     "en": "It might blow you away.",
+     "zh": "风可能把你吹走。"
+    },
+    {
+     "s": 44.1,
+     "e": 48.2,
+     "en": "When the weather is cloudy, it could mean rain is coming.",
+     "zh": "天气多云时，可能意味着要下雨了。"
+    },
+    {
+     "s": 48.64,
+     "e": 53.06,
+     "en": "Sometimes the weather is beautiful and there is a lot of sun.",
+     "zh": "有时天气很好，阳光充足。"
+    },
+    {
+     "s": 53.47,
+     "e": 55.64,
+     "en": "This is called sunny weather.",
+     "zh": "这就是所谓的晴天。"
+    },
+    {
+     "s": 55.94,
+     "e": 58.9,
+     "en": "It is good for people to play outside.",
+     "zh": "人们在户外玩耍是有益的。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/JlNVmwMPrq",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_05.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 06 Key Vocabulary: Measuring the Weather",
+   "book": "Science 2",
+   "lesson": 6,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-11.mp3",
+   "sentences": [
+    {
+     "s": 5.77,
+     "e": 7.99,
+     "en": "lesson 6",
+     "zh": "第 6 课"
+    },
+    {
+     "s": 8.05,
+     "e": 14.39,
+     "en": "Measuring the weather.",
+     "zh": "测量天气。"
+    },
+    {
+     "s": 16.34,
+     "e": 17.25,
+     "en": "measure",
+     "zh": "测量"
+    },
+    {
+     "s": 18.32,
+     "e": 24.08,
+     "en": "Measure means to find the size, speed, or amount of something using a tool.",
+     "zh": "测量是指用工具求出某物的大小、速度或数量。"
+    },
+    {
+     "s": 26.09,
+     "e": 27.04,
+     "en": "temperature",
+     "zh": "温度"
+    },
+    {
+     "s": 28.07,
+     "e": 31.53,
+     "en": "Temperature is how warm or cool something is.",
+     "zh": "温度是指某样东西的冷热程度。"
+    },
+    {
+     "s": 33.63,
+     "e": 34.76,
+     "en": "thermometer",
+     "zh": "温度计"
+    },
+    {
+     "s": 35.87,
+     "e": 39.9,
+     "en": "A thermometer is a tool used to measure the temperature.",
+     "zh": "温度计是一种用于测量温度的工具。"
+    },
+    {
+     "s": 42.04,
+     "e": 43.26,
+     "en": "rain gauge",
+     "zh": "雨量计"
+    },
+    {
+     "s": 44.39,
+     "e": 48.98,
+     "en": "A rain gauge is a tool used to measure how much rain has fallen.",
+     "zh": "雨量计是一种用于测量降雨量的工具。"
+    },
+    {
+     "s": 51.04,
+     "e": 52.2,
+     "en": "wind vane",
+     "zh": "风向标"
+    },
+    {
+     "s": 53.23,
+     "e": 56.59,
+     "en": "A wind vane is a tool used to measure the direction.",
+     "zh": "风向标是用来测量风向的工具。"
+    },
+    {
+     "s": 56.65,
+     "e": 57.96,
+     "en": "The wind is blowing.",
+     "zh": "风儿在吹。"
+    },
+    {
+     "s": 59.97,
+     "e": 60.97,
+     "en": "direction",
+     "zh": "方向"
+    },
+    {
+     "s": 62.01,
+     "e": 64.51,
+     "en": "A direction is the path of something.",
+     "zh": "方向是某物的行进路线。"
+    },
+    {
+     "s": 66.54,
+     "e": 67.36,
+     "en": "blow",
+     "zh": "吹"
+    },
+    {
+     "s": 68.39,
+     "e": 71.22,
+     "en": "Blow means to move air through space.",
+     "zh": "“吹”是指使空气在空间中流动。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/49492CqzJb",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_06.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 06 Reading: Measuring the Weather",
+   "book": "Science 2",
+   "lesson": 6,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-12.mp3",
+   "sentences": [
+    {
+     "s": 1.11,
+     "e": 2.55,
+     "en": "Measuring the weather.",
+     "zh": "测量天气。"
+    },
+    {
+     "s": 3.73,
+     "e": 6.25,
+     "en": "People can use tools to measure weather.",
+     "zh": "人们可以使用工具来测量天气。"
+    },
+    {
+     "s": 6.85,
+     "e": 9.27,
+     "en": "Weather can be measured in many ways.",
+     "zh": "天气可以通过多种方式来测量。"
+    },
+    {
+     "s": 10.11,
+     "e": 13.78,
+     "en": "One way to measure is to find the temperature of the air.",
+     "zh": "一种测量方法是测定空气的温度。"
+    },
+    {
+     "s": 14.63,
+     "e": 20.99,
+     "en": "Temperature is the measure of how hot or cold something is.",
+     "zh": "温度是衡量某物冷热程度的量。"
+    },
+    {
+     "s": 21.05,
+     "e": 23.12,
+     "en": "People can use a thermometer to measure the temperature of the air.",
+     "zh": "人们可以用温度计测量空气的温度。"
+    },
+    {
+     "s": 24.0,
+     "e": 27.22,
+     "en": "People can also measure how much rain has fallen.",
+     "zh": "人们还可以测量降雨量。"
+    },
+    {
+     "s": 27.93,
+     "e": 32.32,
+     "en": "A rain gauge can be used to measure the amount of rain that has fallen.",
+     "zh": "雨量计可用于测量降雨量。"
+    },
+    {
+     "s": 33.15,
+     "e": 36.01,
+     "en": "We can measure the direction and speed of wind.",
+     "zh": "我们可以测量风向和风速。"
+    },
+    {
+     "s": 36.75,
+     "e": 40.86,
+     "en": "The direction the wind is blowing can be measured by a wind vane.",
+     "zh": "风往哪个方向吹可以用风向标测出来。"
+    },
+    {
+     "s": 41.4,
+     "e": 47.35,
+     "en": "A thermometer, rain gauge and wind vane are all tools used to measure weather.",
+     "zh": "温度计、雨量器和风向标都是测量天气的工具。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/WN8Pv48SLR",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_06.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 07 Key Vocabulary: Cycle",
+   "book": "Science 2",
+   "lesson": 7,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-13.mp3",
+   "sentences": [
+    {
+     "s": 7.45,
+     "e": 13.74,
+     "en": "Clouds and rain.",
+     "zh": "云和雨。"
+    },
+    {
+     "s": 15.34,
+     "e": 16.33,
+     "en": "cycle",
+     "zh": "循环"
+    },
+    {
+     "s": 17.32,
+     "e": 21.69,
+     "en": "A cycle is a series of events being repeated many times.",
+     "zh": "循环是一系列重复多次的事件。"
+    },
+    {
+     "s": 23.88,
+     "e": 24.76,
+     "en": "cloud",
+     "zh": "云"
+    },
+    {
+     "s": 25.76,
+     "e": 30.03,
+     "en": "A cloud is many drops of water that are together in the sky.",
+     "zh": "云是天空中聚集在一起的许多小水滴。"
+    },
+    {
+     "s": 32.03,
+     "e": 33.07,
+     "en": "evaporate",
+     "zh": "蒸发"
+    },
+    {
+     "s": 34.14,
+     "e": 38.28,
+     "en": "Evaporate means to change from water to water vapor.",
+     "zh": "蒸发是指从水变成水蒸气。"
+    },
+    {
+     "s": 40.33,
+     "e": 41.42,
+     "en": "condense",
+     "zh": "凝结"
+    },
+    {
+     "s": 42.44,
+     "e": 46.58,
+     "en": "Condense means to change from water vapor to water drops.",
+     "zh": "凝结是指从水蒸气变成水滴。"
+    },
+    {
+     "s": 48.6,
+     "e": 49.92,
+     "en": "water vapor",
+     "zh": "水蒸气"
+    },
+    {
+     "s": 50.96,
+     "e": 56.27,
+     "en": "Water vapor is the water that goes up into the air as a gas.",
+     "zh": "水蒸气是上升到空气中的水，呈气体状态。"
+    },
+    {
+     "s": 58.33,
+     "e": 59.16,
+     "en": "drop",
+     "zh": "水滴"
+    },
+    {
+     "s": 60.17,
+     "e": 62.87,
+     "en": "A drop is a small amount of water.",
+     "zh": "一滴是一小滴水。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/qNrG2tcltY",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_07.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 07 Reading: Cycle",
+   "book": "Science 2",
+   "lesson": 7,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-14.mp3",
+   "sentences": [
+    {
+     "s": 1.1,
+     "e": 2.59,
+     "en": "Clouds and rain.",
+     "zh": "云和雨。"
+    },
+    {
+     "s": 3.84,
+     "e": 6.29,
+     "en": "Water moves from place to place.",
+     "zh": "水从一个地方流向另一个地方。"
+    },
+    {
+     "s": 6.71,
+     "e": 10.54,
+     "en": "Water moves from the earth to the air and back again.",
+     "zh": "水从地球移动到空气中，然后再返回。"
+    },
+    {
+     "s": 11.04,
+     "e": 13.39,
+     "en": "This is called the water cycle.",
+     "zh": "这就是所谓的水循环。"
+    },
+    {
+     "s": 13.96,
+     "e": 16.13,
+     "en": "The sun makes water warm.",
+     "zh": "太阳使水变暖。"
+    },
+    {
+     "s": 16.48,
+     "e": 20.63,
+     "en": "Then, the water evaporates or changes into water vapor.",
+     "zh": "然后，水蒸发或变成水蒸气。"
+    },
+    {
+     "s": 21.3,
+     "e": 23.36,
+     "en": "We cannot see water vapor.",
+     "zh": "我们看不到水蒸气。"
+    },
+    {
+     "s": 23.74,
+     "e": 26.28,
+     "en": "Water vapor goes up into the air.",
+     "zh": "水蒸气升入空气中。"
+    },
+    {
+     "s": 26.76,
+     "e": 29.28,
+     "en": "Water vapor cools in the sky.",
+     "zh": "水蒸气在空中冷却。"
+    },
+    {
+     "s": 29.8,
+     "e": 35.29,
+     "en": "Then, water vapor condenses or changes into tiny water drops.",
+     "zh": "然后，水蒸气凝结或变成细小水滴。"
+    },
+    {
+     "s": 35.88,
+     "e": 38.44,
+     "en": "Many drops of water form clouds.",
+     "zh": "许多水滴聚集成云。"
+    },
+    {
+     "s": 38.98,
+     "e": 42.54,
+     "en": "Water drops in the clouds get bigger and bigger.",
+     "zh": "云中的水滴越变越大。"
+    },
+    {
+     "s": 43.0,
+     "e": 47.24,
+     "en": "They then fall back to the earth as rain or snow.",
+     "zh": "然后，它们以雨或雪的形式落回地面。"
+    },
+    {
+     "s": 47.99,
+     "e": 55.23,
+     "en": "The rain or snow falls into rivers, lakes and oceans, and the water cycle continues.",
+     "zh": "雨或雪落入河流、湖泊和海洋，水循环继续进行。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/a2Y23HduOV",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_07.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 08 Key Vocabulary: Seasons",
+   "book": "Science 2",
+   "lesson": 8,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-15.mp3",
+   "sentences": [
+    {
+     "s": 5.81,
+     "e": 8.07,
+     "en": "lesson eight",
+     "zh": "第 8 课"
+    },
+    {
+     "s": 8.13,
+     "e": 14.42,
+     "en": "seasons",
+     "zh": "四季"
+    },
+    {
+     "s": 16.34,
+     "e": 17.25,
+     "en": "season",
+     "zh": "季节"
+    },
+    {
+     "s": 18.25,
+     "e": 22.36,
+     "en": "A season is any of the four main periods of the year.",
+     "zh": "季节是指一年中的四个主要时段之一。"
+    },
+    {
+     "s": 24.36,
+     "e": 25.28,
+     "en": "spring",
+     "zh": "春天"
+    },
+    {
+     "s": 26.29,
+     "e": 29.48,
+     "en": "Spring is the season between winter and summer.",
+     "zh": "春天是冬季和夏季之间的季节。"
+    },
+    {
+     "s": 31.48,
+     "e": 32.3,
+     "en": "summer",
+     "zh": "夏天"
+    },
+    {
+     "s": 33.37,
+     "e": 35.96,
+     "en": "Summer is the warmest season of the year.",
+     "zh": "夏季是一年中最炎热的季节。"
+    },
+    {
+     "s": 36.02,
+     "e": 37.76,
+     "en": "It comes after spring.",
+     "zh": "它在春天之后到来。"
+    },
+    {
+     "s": 39.82,
+     "e": 40.6,
+     "en": "fall",
+     "zh": "秋天"
+    },
+    {
+     "s": 41.69,
+     "e": 44.85,
+     "en": "Fall is the season between summer and winter.",
+     "zh": "秋季是夏季和冬季之间的季节。"
+    },
+    {
+     "s": 46.92,
+     "e": 47.73,
+     "en": "winter",
+     "zh": "冬天"
+    },
+    {
+     "s": 48.74,
+     "e": 51.32,
+     "en": "Winter is the coldest season of the year.",
+     "zh": "冬天是一年中最冷的季节。"
+    },
+    {
+     "s": 51.38,
+     "e": 53.07,
+     "en": "It comes after fall.",
+     "zh": "它在秋天之后到来。"
+    },
+    {
+     "s": 55.13,
+     "e": 56.13,
+     "en": "daylight",
+     "zh": "日光"
+    },
+    {
+     "s": 57.1,
+     "e": 61.09,
+     "en": "Daylight is the light that comes from the sun during the day.",
+     "zh": "日光是白天来自太阳的光。"
+    },
+    {
+     "s": 63.13,
+     "e": 64.01,
+     "en": "similar",
+     "zh": "相似的"
+    },
+    {
+     "s": 65.1,
+     "e": 67.31,
+     "en": "Similar means almost alike.",
+     "zh": "“类似”意味着几乎一样。"
+    },
+    {
+     "s": 69.43,
+     "e": 70.3,
+     "en": "pattern",
+     "zh": "规律"
+    },
+    {
+     "s": 71.31,
+     "e": 74.22,
+     "en": "A pattern is something that happens in a cycle.",
+     "zh": "规律是指在周期中发生的事情。"
+    },
+    {
+     "s": 76.24,
+     "e": 77.0,
+     "en": "ripe",
+     "zh": "成熟的"
+    },
+    {
+     "s": 77.97,
+     "e": 81.22,
+     "en": "If something is ripe, it is ready to eat.",
+     "zh": "如果某物成熟了，就可以吃了。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/vOhcsD5MZC",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_08.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 08 Reading: Seasons",
+   "book": "Science 2",
+   "lesson": 8,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-16.mp3",
+   "sentences": [
+    {
+     "s": 1.12,
+     "e": 2.05,
+     "en": "seasons",
+     "zh": "四季"
+    },
+    {
+     "s": 3.21,
+     "e": 5.46,
+     "en": "A season is a time of year.",
+     "zh": "季节是一年中的一个时段。"
+    },
+    {
+     "s": 5.85,
+     "e": 7.85,
+     "en": "There are four different seasons.",
+     "zh": "这里有四季之分。"
+    },
+    {
+     "s": 8.37,
+     "e": 10.61,
+     "en": "Every season has different weather.",
+     "zh": "每个季节的天气都不一样。"
+    },
+    {
+     "s": 11.13,
+     "e": 14.27,
+     "en": "The pattern of the seasons is always the same.",
+     "zh": "四季的规律始终如一。"
+    },
+    {
+     "s": 14.33,
+     "e": 18.57,
+     "en": "Every year spring is a warm and colorful season.",
+     "zh": "每年春天都是一个温暖多彩的季节。"
+    },
+    {
+     "s": 19.06,
+     "e": 21.89,
+     "en": "There are many hours of daylight in spring.",
+     "zh": "春天有许多白天的时间。"
+    },
+    {
+     "s": 22.39,
+     "e": 25.83,
+     "en": "We can play outside and enjoy the plant blossoms.",
+     "zh": "我们可以在户外玩耍，欣赏植物开花。"
+    },
+    {
+     "s": 26.65,
+     "e": 35.09,
+     "en": "In summer, the weather is similar to spring but it becomes much hotter.",
+     "zh": "夏天，天气和春天相似，但会热得多。"
+    },
+    {
+     "s": 35.61,
+     "e": 37.93,
+     "en": "The weather becomes colder in fall.",
+     "zh": "秋天天气变冷了。"
+    },
+    {
+     "s": 38.35,
+     "e": 41.13,
+     "en": "There are less hours of daylight than in summer.",
+     "zh": "白天的时间比夏天短。"
+    },
+    {
+     "s": 41.79,
+     "e": 44.94,
+     "en": "Leaves change colors and drop from trees.",
+     "zh": "树叶变色并从树上掉落。"
+    },
+    {
+     "s": 45.61,
+     "e": 48.59,
+     "en": "Many fruits and vegetables are ripe in fall.",
+     "zh": "许多水果和蔬菜在秋天成熟。"
+    },
+    {
+     "s": 49.29,
+     "e": 52.68,
+     "en": "Winter is the coldest season in winter.",
+     "zh": "冬天是一年中最冷的季节。"
+    },
+    {
+     "s": 52.76,
+     "e": 56.12,
+     "en": "Snow falls and we have to wear our hats and gloves.",
+     "zh": "下雪了，我们得戴上帽子和手套。"
+    },
+    {
+     "s": 56.75,
+     "e": 58.37,
+     "en": "Every season is different.",
+     "zh": "每个季节都不一样。"
+    },
+    {
+     "s": 58.94,
+     "e": 62.28,
+     "en": "There are special things to do in every season.",
+     "zh": "每个季节都有特别的活动。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/rIl4bEBJge",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_08.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 09 Key Vocabulary: The Sky",
+   "book": "Science 2",
+   "lesson": 9,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-17.mp3",
+   "sentences": [
+    {
+     "s": 4.97,
+     "e": 7.07,
+     "en": "lesson nine",
+     "zh": "第 9 课"
+    },
+    {
+     "s": 7.13,
+     "e": 13.73,
+     "en": "the sky",
+     "zh": "天空"
+    },
+    {
+     "s": 15.28,
+     "e": 16.16,
+     "en": "star",
+     "zh": "恒星"
+    },
+    {
+     "s": 17.21,
+     "e": 21.87,
+     "en": "A star is a bright object in the sky that makes its own light.",
+     "zh": "恒星是天空中发光的物体，它能自己发光。"
+    },
+    {
+     "s": 23.99,
+     "e": 24.86,
+     "en": "sun",
+     "zh": "太阳"
+    },
+    {
+     "s": 25.97,
+     "e": 28.86,
+     "en": "The sun is the star closest to the earth.",
+     "zh": "太阳是距离地球最近的恒星。"
+    },
+    {
+     "s": 29.11,
+     "e": 31.8,
+     "en": "The sun gives us light and warmth.",
+     "zh": "太阳给我们带来光明和温暖。"
+    },
+    {
+     "s": 34.03,
+     "e": 34.96,
+     "en": "moon",
+     "zh": "月亮"
+    },
+    {
+     "s": 36.04,
+     "e": 40.44,
+     "en": "The moon is the round object that moves around the earth.",
+     "zh": "月亮是绕着地球运动的圆形物体。"
+    },
+    {
+     "s": 42.6,
+     "e": 43.41,
+     "en": "planet",
+     "zh": "行星"
+    },
+    {
+     "s": 44.41,
+     "e": 48.22,
+     "en": "A planet is an object that moves around the sun.",
+     "zh": "行星是围绕太阳运动的天体。"
+    },
+    {
+     "s": 50.25,
+     "e": 51.26,
+     "en": "rotate",
+     "zh": "旋转"
+    },
+    {
+     "s": 52.29,
+     "e": 54.59,
+     "en": "Rotate means to spin.",
+     "zh": "“Rotate”的意思是旋转。"
+    },
+    {
+     "s": 54.87,
+     "e": 58.32,
+     "en": "Day and night happen when the earth rotates.",
+     "zh": "地球自转时，就会有昼夜交替。"
+    },
+    {
+     "s": 60.4,
+     "e": 61.36,
+     "en": "object",
+     "zh": "物体"
+    },
+    {
+     "s": 62.45,
+     "e": 66.12,
+     "en": "An object is a thing that we can see and touch.",
+     "zh": "物体是我们能看见和触摸到的东西。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/MkZfed9RVr",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_09.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 09 Reading: The Sky",
+   "book": "Science 2",
+   "lesson": 9,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-18.mp3",
+   "sentences": [
+    {
+     "s": 1.1,
+     "e": 1.96,
+     "en": "the sky",
+     "zh": "天空"
+    },
+    {
+     "s": 3.14,
+     "e": 7.48,
+     "en": "Every day the sun looks like it is moving across the sky.",
+     "zh": "每天，太阳看起来都在天空中移动。"
+    },
+    {
+     "s": 7.95,
+     "e": 11.13,
+     "en": "But actually the sun is not moving.",
+     "zh": "但实际上太阳并没有移动。"
+    },
+    {
+     "s": 11.45,
+     "e": 15.65,
+     "en": "The sun looks like it is moving as the earth rotates.",
+     "zh": "随着地球自转，太阳看起来像是在移动。"
+    },
+    {
+     "s": 16.35,
+     "e": 20.12,
+     "en": "When the side we live on faces the sun, we have day.",
+     "zh": "当我们居住的一面朝向太阳时，就是白天。"
+    },
+    {
+     "s": 20.83,
+     "e": 25.15,
+     "en": "When the side we live on turns away from the sun, we have night.",
+     "zh": "当我们居住的一面背对太阳时，就是夜晚。"
+    },
+    {
+     "s": 25.87,
+     "e": 28.73,
+     "en": "In the day sky, we can see the sun.",
+     "zh": "白天的天空中，我们能看到太阳。"
+    },
+    {
+     "s": 29.3,
+     "e": 30.94,
+     "en": "The sun is a star.",
+     "zh": "太阳是一颗恒星。"
+    },
+    {
+     "s": 31.42,
+     "e": 34.47,
+     "en": "A star is an object that makes its own light.",
+     "zh": "恒星是一种自己发光的物体。"
+    },
+    {
+     "s": 35.09,
+     "e": 38.28,
+     "en": "The sun gives light and warmth to the earth.",
+     "zh": "太阳给地球带来光明和温暖。"
+    },
+    {
+     "s": 38.94,
+     "e": 41.35,
+     "en": "There's no sunlight in the night sky.",
+     "zh": "夜空中没有阳光。"
+    },
+    {
+     "s": 42.12,
+     "e": 51.08,
+     "en": "In the night sky, we can see planets, stars and the moon.",
+     "zh": "夜空中，我们能看见行星、星星和月亮。"
+    },
+    {
+     "s": 51.69,
+     "e": 53.19,
+     "en": "The earth is a planet.",
+     "zh": "地球是一个行星"
+    },
+    {
+     "s": 53.84,
+     "e": 57.63,
+     "en": "The moon is the object that moves around the earth.",
+     "zh": "月亮是围绕地球运动的天体。"
+    },
+    {
+     "s": 58.36,
+     "e": 64.42,
+     "en": "Planets, stars and the moon look small because they are far away from the earth.",
+     "zh": "行星、星星和月亮看起来很小，是因为它们离地球很远。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/n72U44hJ1A",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_09.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 10 Key Vocabulary: Heat",
+   "book": "Science 2",
+   "lesson": 10,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-19.mp3",
+   "sentences": [
+    {
+     "s": 5.77,
+     "e": 14.41,
+     "en": "lesson 10",
+     "zh": "第 10 课"
+    },
+    {
+     "s": 16.38,
+     "e": 17.05,
+     "en": "heat",
+     "zh": "热"
+    },
+    {
+     "s": 18.08,
+     "e": 21.28,
+     "en": "Heat is a kind of energy that makes things hot.",
+     "zh": "热是一种使物体变热的能量。"
+    },
+    {
+     "s": 23.31,
+     "e": 24.19,
+     "en": "energy",
+     "zh": "能量"
+    },
+    {
+     "s": 25.21,
+     "e": 29.6,
+     "en": "Energy is power that makes things work or causes change.",
+     "zh": "能量是使事物运转或引起变化的动力。"
+    },
+    {
+     "s": 31.64,
+     "e": 32.48,
+     "en": "warm",
+     "zh": "使温暖"
+    },
+    {
+     "s": 33.58,
+     "e": 36.04,
+     "en": "Warm means to make something hot.",
+     "zh": "“Warm”的意思是使某样东西变热。"
+    },
+    {
+     "s": 38.08,
+     "e": 38.85,
+     "en": "rub",
+     "zh": "摩擦"
+    },
+    {
+     "s": 39.9,
+     "e": 43.27,
+     "en": "Rub means to move two things together quickly.",
+     "zh": "“摩擦”是指让两样东西快速地相互接触。"
+    },
+    {
+     "s": 45.29,
+     "e": 46.23,
+     "en": "stove",
+     "zh": "炉子"
+    },
+    {
+     "s": 47.28,
+     "e": 52.59,
+     "en": "A stove is a piece of kitchen equipment that cooks food using heat.",
+     "zh": "炉子是厨房里用热量烹调食物的设备。"
+    },
+    {
+     "s": 54.6,
+     "e": 55.37,
+     "en": "lamp",
+     "zh": "灯"
+    },
+    {
+     "s": 56.39,
+     "e": 60.75,
+     "en": "A lamp is a device that uses electricity to produce light.",
+     "zh": "灯是利用电来发光的装置。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/H9IaQMK2cG",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_10.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 10 Reading: Heat",
+   "book": "Science 2",
+   "lesson": 10,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-20.mp3",
+   "sentences": [
+    {
+     "s": 1.13,
+     "e": 1.65,
+     "en": "heat",
+     "zh": "热"
+    },
+    {
+     "s": 2.82,
+     "e": 4.71,
+     "en": "Heat is a kind of energy.",
+     "zh": "热量是一种能量。"
+    },
+    {
+     "s": 5.16,
+     "e": 9.72,
+     "en": "Heat, light, sound and electricity are forms of energy.",
+     "zh": "热、光、声和电都是能量的形式。"
+    },
+    {
+     "s": 10.43,
+     "e": 17.17,
+     "en": "Energy is something that makes things work or causes changes.",
+     "zh": "能量是使物体运转或引起变化的东西。"
+    },
+    {
+     "s": 17.84,
+     "e": 21.42,
+     "en": "The sun warms the earth's land, water and air.",
+     "zh": "太阳温暖了地球的陆地、水和空气。"
+    },
+    {
+     "s": 22.16,
+     "e": 25.69,
+     "en": "We get heat from burning things like wood or gas.",
+     "zh": "我们通过燃烧木材或天然气等物质来获得热量。"
+    },
+    {
+     "s": 26.35,
+     "e": 29.16,
+     "en": "Lamps produce light and also make heat.",
+     "zh": "灯具会发光，也会发热。"
+    },
+    {
+     "s": 29.74,
+     "e": 32.66,
+     "en": "Rubbing your hands together warms your hands.",
+     "zh": "搓搓手可以暖和双手。"
+    },
+    {
+     "s": 33.25,
+     "e": 35.8,
+     "en": "Heat is an important energy for us.",
+     "zh": "热量对我们来说是一种重要的能量。"
+    },
+    {
+     "s": 36.46,
+     "e": 37.86,
+     "en": "Heat makes ice melt.",
+     "zh": "热量使冰融化。"
+    },
+    {
+     "s": 38.56,
+     "e": 41.59,
+     "en": "Heat warms our body and our homes in winter.",
+     "zh": "冬季，热量温暖着我们的身体和家。"
+    },
+    {
+     "s": 42.18,
+     "e": 43.99,
+     "en": "We also use heat to cook.",
+     "zh": "我们还用热能来烹饪。"
+    },
+    {
+     "s": 44.5,
+     "e": 46.65,
+     "en": "We can cook food on a stove.",
+     "zh": "我们可以在炉灶上烹饪食物。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/r0x3RpH9Hh",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_10.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 11 Key Vocabulary: Light",
+   "book": "Science 2",
+   "lesson": 11,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-21.mp3",
+   "sentences": [
+    {
+     "s": 4.93,
+     "e": 13.73,
+     "en": "lesson 11",
+     "zh": "第 11 课"
+    },
+    {
+     "s": 15.33,
+     "e": 16.1,
+     "en": "light",
+     "zh": "光"
+    },
+    {
+     "s": 17.16,
+     "e": 21.2,
+     "en": "Light is the energy that makes it possible to see things.",
+     "zh": "光是一种让我们能够看见事物的能量。"
+    },
+    {
+     "s": 23.24,
+     "e": 23.98,
+     "en": "dark",
+     "zh": "黑暗的"
+    },
+    {
+     "s": 25.07,
+     "e": 28.73,
+     "en": "Dark means with no or very little light.",
+     "zh": "“黑暗”是指没有光线或光线非常微弱。"
+    },
+    {
+     "s": 30.78,
+     "e": 31.79,
+     "en": "shadow",
+     "zh": "影子"
+    },
+    {
+     "s": 32.85,
+     "e": 40.54,
+     "en": "A shadow is the dark place made when an object blocks light.",
+     "zh": "影子是物体挡住光时形成的暗处。"
+    },
+    {
+     "s": 41.59,
+     "e": 44.09,
+     "en": "A street light is a lamp on the street.",
+     "zh": "路灯是街道上的灯。"
+    },
+    {
+     "s": 46.12,
+     "e": 46.96,
+     "en": "pass",
+     "zh": "穿过"
+    },
+    {
+     "s": 48.02,
+     "e": 50.17,
+     "en": "Pass means to go through.",
+     "zh": "“Pass”的意思是“通过”。"
+    },
+    {
+     "s": 52.18,
+     "e": 53.38,
+     "en": "sunglasses",
+     "zh": "太阳镜"
+    },
+    {
+     "s": 54.47,
+     "e": 59.62,
+     "en": "Sunglasses are dark glasses that protect your eyes from the sun.",
+     "zh": "太阳镜是深色眼镜，可以保护您的眼睛免受阳光照射。"
+    },
+    {
+     "s": 61.79,
+     "e": 62.79,
+     "en": "candle",
+     "zh": "蜡烛"
+    },
+    {
+     "s": 63.79,
+     "e": 67.22,
+     "en": "A candle is something that is burned for light.",
+     "zh": "蜡烛是一种燃烧以提供照明的东西。"
+    },
+    {
+     "s": 69.27,
+     "e": 70.33,
+     "en": "flashlight",
+     "zh": "手电筒"
+    },
+    {
+     "s": 71.39,
+     "e": 75.2,
+     "en": "A flashlight is a small lamp that uses batteries.",
+     "zh": "手电筒是一种使用电池的小型灯具。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/5Yj1Y8KENV",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_11.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 11 Reading: Light",
+   "book": "Science 2",
+   "lesson": 11,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-22.mp3",
+   "sentences": [
+    {
+     "s": 1.16,
+     "e": 1.77,
+     "en": "light",
+     "zh": "光"
+    },
+    {
+     "s": 2.91,
+     "e": 4.9,
+     "en": "Light is a kind of energy.",
+     "zh": "光是一种能量。"
+    },
+    {
+     "s": 5.63,
+     "e": 7.32,
+     "en": "Light comes from the sun.",
+     "zh": "光来自太阳。"
+    },
+    {
+     "s": 7.76,
+     "e": 10.23,
+     "en": "Light also comes from flashlights.",
+     "zh": "光线也来自手电筒。"
+    },
+    {
+     "s": 10.29,
+     "e": 12.31,
+     "en": "Candles and street lights.",
+     "zh": "蜡烛和路灯。"
+    },
+    {
+     "s": 12.97,
+     "e": 16.69,
+     "en": "Light is important because it lets us see things.",
+     "zh": "光线很重要，因为它让我们能看清事物。"
+    },
+    {
+     "s": 17.28,
+     "e": 19.79,
+     "en": "Light can pass through clear objects.",
+     "zh": "光线可以穿过透明物体。"
+    },
+    {
+     "s": 20.81,
+     "e": 28.8,
+     "en": "Light passes through clear glass or clear plastic but light cannot pass through objects which are not clear.",
+     "zh": "光线可以穿过透明的玻璃或透明的塑料，但光线无法穿过不透明的物体。"
+    },
+    {
+     "s": 29.27,
+     "e": 33.3,
+     "en": "Sunglasses will block some light and protect your eyes.",
+     "zh": "太阳镜会挡住部分光线，保护你的眼睛。"
+    },
+    {
+     "s": 33.93,
+     "e": 42.27,
+     "en": "When you shine a flashlight on a toy, a dark shape of the toy will be formed.",
+     "zh": "当你用手电筒照玩具时，会形成玩具的暗色轮廓。"
+    },
+    {
+     "s": 43.12,
+     "e": 46.53,
+     "en": "A shadow is made when an object blocks light.",
+     "zh": "当物体挡住光线时，就会形成阴影。"
+    },
+    {
+     "s": 47.11,
+     "e": 50.07,
+     "en": "You can see many shadows on a sunny day.",
+     "zh": "在晴朗的日子里，你可以看到很多影子。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/zfGf2wFUsg",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_11.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 12 Key Vocabulary: Sound",
+   "book": "Science 2",
+   "lesson": 12,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-23.mp3",
+   "sentences": [
+    {
+     "s": 5.77,
+     "e": 14.4,
+     "en": "lesson 12",
+     "zh": "第 12 课"
+    },
+    {
+     "s": 16.36,
+     "e": 17.19,
+     "en": "sound",
+     "zh": "声音"
+    },
+    {
+     "s": 18.25,
+     "e": 20.95,
+     "en": "Sound is the energy that you can hear.",
+     "zh": "声音是你能够听到的能量。"
+    },
+    {
+     "s": 22.99,
+     "e": 24.01,
+     "en": "vibrate",
+     "zh": "振动"
+    },
+    {
+     "s": 25.03,
+     "e": 28.44,
+     "en": "Vibrate means to move back and forth quickly.",
+     "zh": "振动是指快速地来回移动。"
+    },
+    {
+     "s": 30.43,
+     "e": 31.16,
+     "en": "pitch",
+     "zh": "音高"
+    },
+    {
+     "s": 32.19,
+     "e": 35.31,
+     "en": "Pitch is how high or low a sound is.",
+     "zh": "音高是指声音的高低。"
+    },
+    {
+     "s": 37.36,
+     "e": 38.15,
+     "en": "yell",
+     "zh": "大喊"
+    },
+    {
+     "s": 39.2,
+     "e": 40.92,
+     "en": "Yell means to shout.",
+     "zh": "“Yell”的意思是“喊叫”。"
+    },
+    {
+     "s": 42.98,
+     "e": 43.99,
+     "en": "volume",
+     "zh": "音量"
+    },
+    {
+     "s": 45.07,
+     "e": 48.51,
+     "en": "Volume is how loud or soft a sound is.",
+     "zh": "音量是指声音的大小。"
+    },
+    {
+     "s": 50.58,
+     "e": 51.57,
+     "en": "whisper",
+     "zh": "小声说"
+    },
+    {
+     "s": 52.64,
+     "e": 56.2,
+     "en": "Whisper means to speak quietly or softly.",
+     "zh": "“Whisper”的意思是轻声或低声说话。"
+    },
+    {
+     "s": 58.24,
+     "e": 59.07,
+     "en": "drum",
+     "zh": "鼓"
+    },
+    {
+     "s": 60.13,
+     "e": 64.84,
+     "en": "A drum is a musical instrument that you hit with your hands or a stick.",
+     "zh": "鼓是一种用手或鼓槌敲击的乐器。"
+    },
+    {
+     "s": 67.0,
+     "e": 67.85,
+     "en": "bell",
+     "zh": "铃"
+    },
+    {
+     "s": 68.97,
+     "e": 72.21,
+     "en": "A bell is a device that makes a ringing sound.",
+     "zh": "铃铛是一种发出叮当响声的装置。"
+    },
+    {
+     "s": 74.29,
+     "e": 75.03,
+     "en": "high",
+     "zh": "高的"
+    },
+    {
+     "s": 76.13,
+     "e": 78.38,
+     "en": "Large in amount or degree.",
+     "zh": "数量或程度很大。"
+    },
+    {
+     "s": 80.47,
+     "e": 81.29,
+     "en": "low",
+     "zh": "低的"
+    },
+    {
+     "s": 82.39,
+     "e": 84.93,
+     "en": "Small in amount or degree.",
+     "zh": "数量或程度较小。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/3gdHlVHWUw",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_12.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 12 Reading: Sound",
+   "book": "Science 2",
+   "lesson": 12,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-24.mp3",
+   "sentences": [
+    {
+     "s": 1.17,
+     "e": 1.96,
+     "en": "sound",
+     "zh": "声音"
+    },
+    {
+     "s": 3.14,
+     "e": 6.04,
+     "en": "Sound is a kind of energy that you can hear.",
+     "zh": "声音是一种你能听到的能量。"
+    },
+    {
+     "s": 6.51,
+     "e": 9.12,
+     "en": "Sound is made when something vibrates.",
+     "zh": "当物体振动时，就会产生声音。"
+    },
+    {
+     "s": 9.68,
+     "e": 12.85,
+     "en": "Vibrate means to move back and forth quickly.",
+     "zh": "振动是指快速地来回移动。"
+    },
+    {
+     "s": 13.46,
+     "e": 17.41,
+     "en": "When you talk or sing, place your hand on the side of your neck.",
+     "zh": "说话或唱歌时，把手放在脖子侧面。"
+    },
+    {
+     "s": 17.99,
+     "e": 20.51,
+     "en": "Then, you will feel your neck vibrating.",
+     "zh": "这样你会感觉到脖子在振动。"
+    },
+    {
+     "s": 21.01,
+     "e": 23.44,
+     "en": "When you hit a drum, it vibrates.",
+     "zh": "敲鼓时，鼓会振动。"
+    },
+    {
+     "s": 24.0,
+     "e": 26.67,
+     "en": "Air around the drum vibrates too.",
+     "zh": "鼓周围的空气也会振动。"
+    },
+    {
+     "s": 27.2,
+     "e": 34.0,
+     "en": "When the air reaches your ears, you hear the sound.",
+     "zh": "当空气传到你的耳朵，你就听到了声音。"
+    },
+    {
+     "s": 34.56,
+     "e": 38.71,
+     "en": "The volume of a sound is how loud or soft a sound is.",
+     "zh": "音量是指声音的响度或轻弱程度。"
+    },
+    {
+     "s": 39.38,
+     "e": 45.64,
+     "en": "When you yell, you make a loud sound.",
+     "zh": "你大喊时，就发出响亮的声音。"
+    },
+    {
+     "s": 46.25,
+     "e": 48.03,
+     "en": "All sound has pitch.",
+     "zh": "所有声音都有音高。"
+    },
+    {
+     "s": 48.56,
+     "e": 51.77,
+     "en": "Pitch is how high or low a sound is.",
+     "zh": "音高是指声音的高低。"
+    },
+    {
+     "s": 52.46,
+     "e": 55.32,
+     "en": "A drum is an instrument with a low pitch.",
+     "zh": "鼓是一种低音乐器。"
+    },
+    {
+     "s": 55.89,
+     "e": 58.96,
+     "en": "A bell is an instrument with a high pitch.",
+     "zh": "铃铛是一种音调较高的乐器。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/cNpR9Er3ph",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_12.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 13 Key Vocabulary: Electricity",
+   "book": "Science 2",
+   "lesson": 13,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-25.mp3",
+   "sentences": [
+    {
+     "s": 4.89,
+     "e": 13.74,
+     "en": "lesson 13",
+     "zh": "第 13 课"
+    },
+    {
+     "s": 15.36,
+     "e": 16.55,
+     "en": "electricity",
+     "zh": "电"
+    },
+    {
+     "s": 17.65,
+     "e": 23.53,
+     "en": "Electricity is energy that gives computers and other machines power to work.",
+     "zh": "电是让电脑和其他机器获得运转动力的能量。"
+    },
+    {
+     "s": 25.75,
+     "e": 26.8,
+     "en": "power plant",
+     "zh": "发电厂"
+    },
+    {
+     "s": 27.84,
+     "e": 34.09,
+     "en": "A power plant is a building that produces electricity for many things or people.",
+     "zh": "发电厂是为许多设备或人发电的建筑物。"
+    },
+    {
+     "s": 36.21,
+     "e": 37.1,
+     "en": "fuel",
+     "zh": "燃料"
+    },
+    {
+     "s": 38.05,
+     "e": 41.33,
+     "en": "Fuel is something burned to make heat or power.",
+     "zh": "燃料是燃烧以产生热量或动力的物质。"
+    },
+    {
+     "s": 43.36,
+     "e": 44.34,
+     "en": "battery",
+     "zh": "电池"
+    },
+    {
+     "s": 45.41,
+     "e": 49.05,
+     "en": "A battery is an object that stores electricity.",
+     "zh": "电池是一种储存电能的物体。"
+    },
+    {
+     "s": 51.17,
+     "e": 52.08,
+     "en": "wire",
+     "zh": "电线"
+    },
+    {
+     "s": 53.19,
+     "e": 60.63,
+     "en": "A wire is a long thin cable that carries electricity.",
+     "zh": "导线是一根又长又细的电缆，用于输送电力。"
+    },
+    {
+     "s": 61.64,
+     "e": 65.39,
+     "en": "An outlet is a place on a wall for electricity.",
+     "zh": "插座是墙上用于供电的地方。"
+    },
+    {
+     "s": 67.46,
+     "e": 68.27,
+     "en": "cord",
+     "zh": "电线"
+    },
+    {
+     "s": 69.25,
+     "e": 74.25,
+     "en": "A cord is a cable used to connect machines to electricity.",
+     "zh": "电线是用来把机器接到电源上的线缆。"
+    },
+    {
+     "s": 76.33,
+     "e": 77.42,
+     "en": "dangerous",
+     "zh": "危险的"
+    },
+    {
+     "s": 78.47,
+     "e": 81.44,
+     "en": "Dangerous means harmful and unsafe.",
+     "zh": "“危险”是指有害和不安全。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/6RSK6CptSl",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_13.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 13 Reading: Electricity",
+   "book": "Science 2",
+   "lesson": 13,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-26.mp3",
+   "sentences": [
+    {
+     "s": 1.14,
+     "e": 2.21,
+     "en": "electricity",
+     "zh": "电"
+    },
+    {
+     "s": 3.36,
+     "e": 7.06,
+     "en": "Many things we use every day need energy to work.",
+     "zh": "我们每天使用的许多东西都需要能量才能运作。"
+    },
+    {
+     "s": 7.68,
+     "e": 10.39,
+     "en": "Electricity is a kind of energy.",
+     "zh": "电是一种能量。"
+    },
+    {
+     "s": 11.03,
+     "e": 14.26,
+     "en": "Electricity gives many things power to work.",
+     "zh": "电力为许多事物提供运作所需的能量。"
+    },
+    {
+     "s": 15.02,
+     "e": 18.87,
+     "en": "Power plants make electricity by burning fuel.",
+     "zh": "发电厂通过燃烧燃料来发电。"
+    },
+    {
+     "s": 19.58,
+     "e": 23.8,
+     "en": "Electricity moves through wires into buildings and homes.",
+     "zh": "电通过电线进入楼房和家庭。"
+    },
+    {
+     "s": 24.43,
+     "e": 29.5,
+     "en": "Electricity moves from the outlets to the machines through the cords.",
+     "zh": "电从插座经电线传到机器。"
+    },
+    {
+     "s": 30.26,
+     "e": 36.92,
+     "en": "Electricity makes computers, lamps, refrigerators, TVs, and many machines work.",
+     "zh": "电让电脑、灯、冰箱、电视和许多机器运转。"
+    },
+    {
+     "s": 37.73,
+     "e": 40.76,
+     "en": "Electricity makes street lights shine.",
+     "zh": "电力让路灯亮起来。"
+    },
+    {
+     "s": 41.38,
+     "e": 45.39,
+     "en": "Sometimes machines get electricity from batteries.",
+     "zh": "有时，机器从电池中获取电力。"
+    },
+    {
+     "s": 46.19,
+     "e": 50.34,
+     "en": "Electricity can run through water so never use it near water.",
+     "zh": "电可以穿过水，因此切勿在水边使用。"
+    },
+    {
+     "s": 50.69,
+     "e": 53.12,
+     "en": "Electricity can be dangerous.",
+     "zh": "用电可能存在危险。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/y8ljc1pyaE",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_13.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 14 Key Vocabulary: Motion",
+   "book": "Science 2",
+   "lesson": 14,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-27.mp3",
+   "sentences": [
+    {
+     "s": 5.73,
+     "e": 14.4,
+     "en": "lesson 14",
+     "zh": "第 14 课"
+    },
+    {
+     "s": 16.36,
+     "e": 17.42,
+     "en": "motion",
+     "zh": "运动"
+    },
+    {
+     "s": 18.5,
+     "e": 20.95,
+     "en": "Motion is the act of moving.",
+     "zh": "运动是指移动的行为。"
+    },
+    {
+     "s": 23.06,
+     "e": 23.98,
+     "en": "speed",
+     "zh": "速度"
+    },
+    {
+     "s": 25.05,
+     "e": 27.91,
+     "en": "Speed is how fast something moves.",
+     "zh": "速度是指物体移动的快慢。"
+    },
+    {
+     "s": 29.97,
+     "e": 30.78,
+     "en": "force",
+     "zh": "力"
+    },
+    {
+     "s": 31.82,
+     "e": 35.06,
+     "en": "A power that produces a change in a movement.",
+     "zh": "使运动发生变化的力量。"
+    },
+    {
+     "s": 35.43,
+     "e": 38.15,
+     "en": "A push or a pull is a force.",
+     "zh": "推或拉是一种力。"
+    },
+    {
+     "s": 40.25,
+     "e": 41.29,
+     "en": "gravity",
+     "zh": "重力"
+    },
+    {
+     "s": 42.39,
+     "e": 45.96,
+     "en": "Gravity is a force that pulls things to the ground.",
+     "zh": "重力是一种将物体拉向地面的力。"
+    },
+    {
+     "s": 48.02,
+     "e": 48.66,
+     "en": "pull",
+     "zh": "拉"
+    },
+    {
+     "s": 49.7,
+     "e": 53.07,
+     "en": "Pull is a force that moves things closer to you.",
+     "zh": "拉力是一种使物体向你靠近的力。"
+    },
+    {
+     "s": 55.08,
+     "e": 55.83,
+     "en": "push",
+     "zh": "推"
+    },
+    {
+     "s": 56.84,
+     "e": 60.52,
+     "en": "Push is a force that moves things away from you.",
+     "zh": "推力是一种使物体远离你的力。"
+    },
+    {
+     "s": 62.61,
+     "e": 63.48,
+     "en": "straight",
+     "zh": "直的"
+    },
+    {
+     "s": 64.48,
+     "e": 66.78,
+     "en": "Straight means not bent.",
+     "zh": "“直”就是不弯曲。"
+    },
+    {
+     "s": 68.87,
+     "e": 69.75,
+     "en": "curved",
+     "zh": "弯曲的"
+    },
+    {
+     "s": 70.71,
+     "e": 74.38,
+     "en": "Curved means not straight and forming a curve.",
+     "zh": "“弯曲”是指不笔直，形成曲线。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/7D48dMW63w",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_14.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 14 Reading: Motion",
+   "book": "Science 2",
+   "lesson": 14,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-28.mp3",
+   "sentences": [
+    {
+     "s": 1.12,
+     "e": 1.96,
+     "en": "motion",
+     "zh": "运动"
+    },
+    {
+     "s": 3.18,
+     "e": 7.45,
+     "en": "If a car, person, animal, or other thing is in motion, it is moving.",
+     "zh": "如果汽车、人、动物或其他东西在运动中，它就是在移动。"
+    },
+    {
+     "s": 7.52,
+     "e": 11.33,
+     "en": "Things move at different speeds.",
+     "zh": "物体以不同的速度移动。"
+    },
+    {
+     "s": 11.86,
+     "e": 13.33,
+     "en": "A car moves fast.",
+     "zh": "一辆汽车开得很快。"
+    },
+    {
+     "s": 13.49,
+     "e": 15.18,
+     "en": "A person moves slowly.",
+     "zh": "一个人行动缓慢。"
+    },
+    {
+     "s": 15.89,
+     "e": 17.87,
+     "en": "Things move in different ways.",
+     "zh": "事物以不同的方式发展。"
+    },
+    {
+     "s": 18.91,
+     "e": 23.75,
+     "en": "If you take the bus to school, you move quickly from your home to school.",
+     "zh": "如果你坐公交车上学，你就能很快从家到学校。"
+    },
+    {
+     "s": 24.34,
+     "e": 28.13,
+     "en": "A train moves straight but a train track can be curved.",
+     "zh": "火车直线行驶，但火车轨道可以是弯曲的。"
+    },
+    {
+     "s": 29.06,
+     "e": 31.67,
+     "en": "Force makes things move or stop.",
+     "zh": "力使物体运动或静止。"
+    },
+    {
+     "s": 32.42,
+     "e": 34.84,
+     "en": "Force can change the speed of things.",
+     "zh": "力可以改变物体的速度。"
+    },
+    {
+     "s": 35.52,
+     "e": 37.82,
+     "en": "Pushes and pulls are forces.",
+     "zh": "推和拉都是力。"
+    },
+    {
+     "s": 38.36,
+     "e": 41.55,
+     "en": "When you push an object, it moves away from you.",
+     "zh": "你推一个物体时，它会离你远去。"
+    },
+    {
+     "s": 42.15,
+     "e": 45.39,
+     "en": "When you pull an object, it moves closer to you.",
+     "zh": "你拉一个物体时，它会靠近你。"
+    },
+    {
+     "s": 46.06,
+     "e": 50.51,
+     "en": "A force that always pulls things down to the ground is gravity.",
+     "zh": "总是把物体拉向地面的力就是重力。"
+    },
+    {
+     "s": 51.07,
+     "e": 55.1,
+     "en": "When we drop an object, it falls because of gravity.",
+     "zh": "我们丢下物体时，它会因为重力而落下。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/YOHVLgMSkD",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_14.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 15 Key Vocabulary: Magnets",
+   "book": "Science 2",
+   "lesson": 15,
+   "part": "Key Vocabulary",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-29.mp3",
+   "sentences": [
+    {
+     "s": 4.89,
+     "e": 7.31,
+     "en": "lesson 15",
+     "zh": "第 15 课"
+    },
+    {
+     "s": 7.37,
+     "e": 13.75,
+     "en": "magnets",
+     "zh": "磁铁"
+    },
+    {
+     "s": 15.33,
+     "e": 16.24,
+     "en": "magnet",
+     "zh": "磁铁"
+    },
+    {
+     "s": 17.27,
+     "e": 21.92,
+     "en": "A magnet is a piece of metal that attracts iron or steel.",
+     "zh": "磁铁是一块能吸引铁或钢的金属。"
+    },
+    {
+     "s": 24.06,
+     "e": 24.86,
+     "en": "pole",
+     "zh": "磁极"
+    },
+    {
+     "s": 25.94,
+     "e": 29.71,
+     "en": "A pole is one of the two ends of a magnet.",
+     "zh": "磁极是磁铁两端中的一端。"
+    },
+    {
+     "s": 31.78,
+     "e": 32.64,
+     "en": "attract",
+     "zh": "吸引"
+    },
+    {
+     "s": 33.7,
+     "e": 36.06,
+     "en": "Attract means to pull toward.",
+     "zh": "吸引（Attract）是指拉向自己。"
+    },
+    {
+     "s": 38.07,
+     "e": 39.0,
+     "en": "repel",
+     "zh": "排斥"
+    },
+    {
+     "s": 40.01,
+     "e": 42.14,
+     "en": "Repel means to push away.",
+     "zh": "“排斥”的意思是推开。"
+    },
+    {
+     "s": 44.28,
+     "e": 45.14,
+     "en": "iron",
+     "zh": "铁"
+    },
+    {
+     "s": 46.22,
+     "e": 50.12,
+     "en": "Iron is a metal that is used to make many things.",
+     "zh": "铁是一种用于制造许多东西的金属。"
+    },
+    {
+     "s": 52.29,
+     "e": 53.29,
+     "en": "steel",
+     "zh": "钢"
+    },
+    {
+     "s": 54.37,
+     "e": 59.0,
+     "en": "Steel is a kind of metal that is strong and has iron in it.",
+     "zh": "钢是一种坚固且含有铁的金属。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/ngqznbsS6l",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/voc_15.jpg"
+  },
+  {
+   "title": "Science 2 · Lesson 15 Reading: Magnets",
+   "book": "Science 2",
+   "lesson": 15,
+   "part": "Reading",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/audio/atr-sc-2-30.mp3",
+   "sentences": [
+    {
+     "s": 1.13,
+     "e": 2.04,
+     "en": "magnets",
+     "zh": "磁铁"
+    },
+    {
+     "s": 3.1,
+     "e": 6.01,
+     "en": "Magnets attract things made of iron.",
+     "zh": "磁铁会吸引铁制品。"
+    },
+    {
+     "s": 6.42,
+     "e": 13.37,
+     "en": "Magnets attract things like paper clips and steel spoons.",
+     "zh": "磁铁能吸引回形针、钢勺之类的东西。"
+    },
+    {
+     "s": 13.96,
+     "e": 17.23,
+     "en": "Magnets attract metals that have iron in them.",
+     "zh": "磁铁会吸引含有铁的金属。"
+    },
+    {
+     "s": 18.04,
+     "e": 26.09,
+     "en": "Magnets do not attract things made of rubber, wood, plastic, etc.",
+     "zh": "磁铁不吸引橡胶、木头、塑料等制成的东西。"
+    },
+    {
+     "s": 26.63,
+     "e": 31.8,
+     "en": "The N shows the north pole and the S shows the south pole.",
+     "zh": "N 表示北极，S 表示南极。"
+    },
+    {
+     "s": 32.39,
+     "e": 34.61,
+     "en": "Try to put two magnets together.",
+     "zh": "试着将两块磁铁放在一起。"
+    },
+    {
+     "s": 35.01,
+     "e": 38.12,
+     "en": "If the poles are different they will attract each other.",
+     "zh": "如果极性不同，它们就会相互吸引。"
+    },
+    {
+     "s": 38.52,
+     "e": 41.74,
+     "en": "If the poles are the same they will repel each other.",
+     "zh": "如果极性相同，它们就会相互排斥。"
+    }
+   ],
+   "audio_alt": "https://aka.doubaocdn.com/s/D0I4EK2fFW",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/read_15.jpg"
+  }
+ ],
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@4/atr/science-2/v1/img/cover.jpg"
 }
