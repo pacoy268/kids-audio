@@ -1,0 +1,3007 @@
+{
+"book": "Social studies 4",
+"version": 1,
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/cover.jpg",
+"courses": [
+{
+"title": "Social studies 4 · Lesson 01 Key Vocabulary: Different Cultures",
+"book": "Social studies 4",
+"lesson": 1,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-01.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-01.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_01.jpg",
+"sentences": [
+{
+"s": 20.13,
+"e": 25.79,
+"en": "Different Cultures.",
+"zh": "不同的文化。"
+},
+{
+"s": 27.5,
+"e": 28.83,
+"en": "tradition",
+"zh": "传统"
+},
+{
+"s": 29.84,
+"e": 35.31,
+"en": "Customs or beliefs which are handed down from people before you.",
+"zh": "从前人传下来的习俗或信仰。"
+},
+{
+"s": 37.27,
+"e": 38.75,
+"en": "ancestor",
+"zh": "祖先"
+},
+{
+"s": 39.71,
+"e": 43.68,
+"en": "A person in your family who lived a long time ago.",
+"zh": "家族中生活在很久以前的人。"
+},
+{
+"s": 45.68,
+"e": 46.98,
+"en": "legend",
+"zh": "传说"
+},
+{
+"s": 47.93,
+"e": 51.57,
+"en": "A story handed down as a part of tradition.",
+"zh": "作为传统一部分流传下来的故事。"
+},
+{
+"s": 53.58,
+"e": 55.04,
+"en": "diversity",
+"zh": "多样性"
+},
+{
+"s": 56.02,
+"e": 58.6,
+"en": "The quality of being different.",
+"zh": "与众不同的特质。"
+},
+{
+"s": 60.53,
+"e": 61.78,
+"en": "connect",
+"zh": "联系"
+},
+{
+"s": 62.77,
+"e": 65.26,
+"en": "To join or link together.",
+"zh": "连接或联系起来。"
+},
+{
+"s": 67.26,
+"e": 68.77,
+"en": "take part in",
+"zh": "参加"
+},
+{
+"s": 69.83,
+"e": 73.2,
+"en": "To join a group doing something together.",
+"zh": "加入一群人一起做某事。"
+},
+{
+"s": 75.27,
+"e": 76.72,
+"en": "chopsticks",
+"zh": "筷子"
+},
+{
+"s": 77.6,
+"e": 81.95,
+"en": "A pair of sticks which people use to eat food.",
+"zh": "一双用来吃东西的细棍。"
+},
+{
+"s": 83.89,
+"e": 84.87,
+"en": "meal",
+"zh": "一餐"
+},
+{
+"s": 85.82,
+"e": 88.57,
+"en": "Breakfast lunch or dinner.",
+"zh": "早餐、午餐或晚餐。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 01 Reading: Different Cultures",
+"book": "Social studies 4",
+"lesson": 1,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-02.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-02.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_01.jpg",
+"sentences": [
+{
+"s": 1.13,
+"e": 2.83,
+"en": "Different Cultures.",
+"zh": "不同的文化。"
+},
+{
+"s": 3.95,
+"e": 8.18,
+"en": "Different people and cultures have different traditions.",
+"zh": "不同的人和文化有着不同的传统。"
+},
+{
+"s": 8.67,
+"e": 10.78,
+"en": "For example in japan.",
+"zh": "例如在日本。"
+},
+{
+"s": 11.06,
+"e": 14.94,
+"en": "People wear traditional clothes called a kimono.",
+"zh": "人们穿着叫做和服的传统服装。"
+},
+{
+"s": 15.96,
+"e": 17.49,
+"en": "On the other hand.",
+"zh": "另一方面。"
+},
+{
+"s": 17.64,
+"e": 20.25,
+"en": "Korean people wear a hanbok.",
+"zh": "韩国人穿韩服。"
+},
+{
+"s": 21.06,
+"e": 25.61,
+"en": "Sometimes different cultures have similar traditions.",
+"zh": "有时不同的文化有相似的传统。"
+},
+{
+"s": 26.51,
+"e": 29.01,
+"en": "In both japan and korea.",
+"zh": "在日本和韩国。"
+},
+{
+"s": 29.31,
+"e": 32.45,
+"en": "People use chopsticks to eat their meals.",
+"zh": "人们都用筷子进餐。"
+},
+{
+"s": 33.14,
+"e": 37.8,
+"en": "Traditions come from ancestors who lived a long time ago.",
+"zh": "传统来自很久以前生活的祖先。"
+},
+{
+"s": 38.77,
+"e": 39.96,
+"en": "Interestingly.",
+"zh": "有趣的是。"
+},
+{
+"s": 40.42,
+"e": 43.27,
+"en": "Every culture has its own stories.",
+"zh": "每种文化都有自己的故事。"
+},
+{
+"s": 43.93,
+"e": 46.4,
+"en": "Legends are interesting stories.",
+"zh": "传说是有趣的故事。"
+},
+{
+"s": 46.53,
+"e": 48.83,
+"en": "Which also come from long ago.",
+"zh": "它们同样来自很久以前。"
+},
+{
+"s": 49.92,
+"e": 56.99,
+"en": "There is a lot of diversity in the united states because people there came from all over the world.",
+"zh": "美国有很大的多样性，因为那里的人来自世界各地。"
+},
+{
+"s": 57.86,
+"e": 64.56,
+"en": "Sharing customs and traditions is a way that american citizens can connect with each other.",
+"zh": "分享习俗和传统是美国公民相互联系的一种方式。"
+},
+{
+"s": 65.52,
+"e": 73.55,
+"en": "Taking part in learning about other people's traditions is a way to make their community an interesting place.",
+"zh": "参与了解别人的传统，是让社区变得有趣的一种方式。"
+},
+{
+"s": 74.43,
+"e": 79.57,
+"en": "It is also a good way to help americans get along with each other.",
+"zh": "这也是帮助美国人彼此和睦相处的好方法。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 02 Key Vocabulary: Various Celebrations",
+"book": "Social studies 4",
+"lesson": 2,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-03.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-03.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_02.jpg",
+"sentences": [
+{
+"s": 6.3,
+"e": 10.87,
+"en": "Various Celebrations.",
+"zh": "各种各样的庆祝活动。"
+},
+{
+"s": 11.84,
+"e": 12.89,
+"en": "festival",
+"zh": "节日"
+},
+{
+"s": 13.94,
+"e": 16.7,
+"en": "A day or time of celebration.",
+"zh": "庆祝的日子或时期。"
+},
+{
+"s": 18.71,
+"e": 19.86,
+"en": "religious",
+"zh": "宗教的"
+},
+{
+"s": 20.88,
+"e": 22.85,
+"en": "Relating to religion.",
+"zh": "与宗教有关的。"
+},
+{
+"s": 24.94,
+"e": 25.97,
+"en": "patriot",
+"zh": "爱国者"
+},
+{
+"s": 26.97,
+"e": 29.74,
+"en": "A person who loves his or her country.",
+"zh": "热爱自己国家的人。"
+},
+{
+"s": 31.8,
+"e": 32.76,
+"en": "parade",
+"zh": "游行"
+},
+{
+"s": 33.78,
+"e": 39.42,
+"en": "A line of people cars and a musical band that moves through a public place.",
+"zh": "由人、车辆和乐队组成、在公共场所行进的队伍。"
+},
+{
+"s": 41.48,
+"e": 42.26,
+"en": "feast",
+"zh": "盛宴"
+},
+{
+"s": 43.27,
+"e": 45.81,
+"en": "A large meal for a celebration.",
+"zh": "为庆祝准备的一顿大餐。"
+},
+{
+"s": 47.86,
+"e": 48.85,
+"en": "firework",
+"zh": "烟花"
+},
+{
+"s": 49.86,
+"e": 53.35,
+"en": "A display to show colorful lights for fun.",
+"zh": "为了好玩而展示的彩色灯光。"
+},
+{
+"s": 55.42,
+"e": 56.52,
+"en": "speech",
+"zh": "演讲"
+},
+{
+"s": 57.46,
+"e": 61.19,
+"en": "Speaking by a speaker in front of many people.",
+"zh": "演讲者在许多人面前讲话。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 02 Reading: Various Celebrations",
+"book": "Social studies 4",
+"lesson": 2,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-04.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-04.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_02.jpg",
+"sentences": [
+{
+"s": 1.09,
+"e": 3.04,
+"en": "Various Celebrations.",
+"zh": "各种各样的庆祝活动。"
+},
+{
+"s": 4.19,
+"e": 10.7,
+"en": "In the us people celebrate many different kinds of festivals and religious holidays.",
+"zh": "在美国，人们庆祝许多不同种类的节日和宗教假日。"
+},
+{
+"s": 11.29,
+"e": 17.91,
+"en": "In my town each year on memorial day and veterans day we celebrate patriots.",
+"zh": "在我住的小镇，每年阵亡将士纪念日和退伍军人节，我们都会纪念爱国者。"
+},
+{
+"s": 18.6,
+"e": 21.75,
+"en": "We try to remember what they did for our country.",
+"zh": "我们努力记住他们为国家做过的事。"
+},
+{
+"s": 22.78,
+"e": 29.33,
+"en": "This is a time when we enjoy watching a street parade with bands and performers.",
+"zh": "这段时间我们会欣赏有乐队和表演者的街头游行。"
+},
+{
+"s": 30.22,
+"e": 35.66,
+"en": "On thanksgiving day my family enjoys a delicious feast together.",
+"zh": "感恩节那天，我们一家人一起享用美味的大餐。"
+},
+{
+"s": 36.83,
+"e": 41.95,
+"en": "In the evening we watch the fireworks show and sing songs together.",
+"zh": "晚上我们看烟花表演，一起唱歌。"
+},
+{
+"s": 42.95,
+"e": 47.99,
+"en": "Easter and christmas are christian religious celebrations in the us.",
+"zh": "复活节和圣诞节是美国的基督教宗教庆祝活动。"
+},
+{
+"s": 49.23,
+"e": 54.81,
+"en": "Muslim people celebrate ramadan and jewish people celebrate passover.",
+"zh": "穆斯林庆祝斋月，犹太人庆祝逾越节。"
+},
+{
+"s": 55.82,
+"e": 59.12,
+"en": "During important festivals and celebrations.",
+"zh": "在重要的节日和庆祝活动中。"
+},
+{
+"s": 59.29,
+"e": 63.22,
+"en": "People spend time with family and do not go to work.",
+"zh": "人们与家人共度时光，不去上班。"
+},
+{
+"s": 64.06,
+"e": 67.2,
+"en": "They want to have a good time with their families.",
+"zh": "他们想和家人过得开心。"
+},
+{
+"s": 67.77,
+"e": 71.52,
+"en": "Sometimes an important person gives a speech.",
+"zh": "有时重要人物会发表演讲。"
+},
+{
+"s": 72.13,
+"e": 77.4,
+"en": "Celebrations are a fun time to enjoy music food and family.",
+"zh": "庆祝活动是享受音乐、美食和家庭乐趣的时光。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 03 Key Vocabulary: We Are Part of the World",
+"book": "Social studies 4",
+"lesson": 3,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-05.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-05.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_03.jpg",
+"sentences": [
+{
+"s": 6.58,
+"e": 11.98,
+"en": "We Are Part of the World.",
+"zh": "我们是世界的一部分。"
+},
+{
+"s": 13.8,
+"e": 14.97,
+"en": "nation",
+"zh": "国家"
+},
+{
+"s": 15.93,
+"e": 17.1,
+"en": "A country.",
+"zh": "国家。"
+},
+{
+"s": 19.24,
+"e": 20.59,
+"en": "disaster",
+"zh": "灾难"
+},
+{
+"s": 21.53,
+"e": 26.68,
+"en": "A very bad event such as fire flood or earthquake.",
+"zh": "非常糟糕的事件，如火灾、洪水或地震。"
+},
+{
+"s": 28.62,
+"e": 29.58,
+"en": "aid",
+"zh": "援助"
+},
+{
+"s": 30.67,
+"e": 32.59,
+"en": "Help or support.",
+"zh": "帮助或支持。"
+},
+{
+"s": 34.6,
+"e": 35.82,
+"en": "supply",
+"zh": "物资"
+},
+{
+"s": 36.71,
+"e": 41.41,
+"en": "Things that are needed such as food medicines or clothes.",
+"zh": "需要的东西，如食物、药品或衣服。"
+},
+{
+"s": 43.44,
+"e": 44.77,
+"en": "discuss",
+"zh": "讨论"
+},
+{
+"s": 45.65,
+"e": 51.93,
+"en": "To talk about something to make a decision.",
+"zh": "谈论某事以作出决定。"
+},
+{
+"s": 52.88,
+"e": 54.06,
+"en": "meeting",
+"zh": "会议"
+},
+{
+"s": 54.12,
+"e": 57.56,
+"en": "When people meet to discuss and decide something.",
+"zh": "人们聚在一起讨论并决定事情。"
+},
+{
+"s": 59.5,
+"e": 61.14,
+"en": "be made up of",
+"zh": "由……组成"
+},
+{
+"s": 63.11,
+"e": 64.86,
+"en": "Be composed of.",
+"zh": "由……组成。"
+},
+{
+"s": 67.0,
+"e": 68.7,
+"en": "keep in touch",
+"zh": "保持联系"
+},
+{
+"s": 70.64,
+"e": 73.83,
+"en": "To keep communicating with somebody.",
+"zh": "与某人保持联系。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 03 Reading: We Are Part of the World",
+"book": "Social studies 4",
+"lesson": 3,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-06.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-06.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_03.jpg",
+"sentences": [
+{
+"s": 1.21,
+"e": 3.52,
+"en": "We Are Part of the World.",
+"zh": "我们是世界的一部分。"
+},
+{
+"s": 4.81,
+"e": 11.3,
+"en": "We are all part of the world and the world is made up of many different nations.",
+"zh": "我们都是世界的一部分，世界由许多不同的国家组成。"
+},
+{
+"s": 12.05,
+"e": 17.95,
+"en": "These nations need each other to survive and get through difficult times.",
+"zh": "这些国家需要彼此才能生存、度过艰难时期。"
+},
+{
+"s": 18.63,
+"e": 23.26,
+"en": "Therefore nations should work together to help each other.",
+"zh": "因此国家之间应该合作互助。"
+},
+{
+"s": 24.45,
+"e": 28.97,
+"en": "During difficult times like when there is a disaster.",
+"zh": "在困难时期，比如发生灾难时。"
+},
+{
+"s": 29.28,
+"e": 33.7,
+"en": "Nations give aid and supplies to the nation having trouble.",
+"zh": "各国向遇到困难的国家提供援助和物资。"
+},
+{
+"s": 34.64,
+"e": 39.43,
+"en": "In 2011 when japan had a terrible earthquake.",
+"zh": "2011 年日本发生可怕的地震时。"
+},
+{
+"s": 39.82,
+"e": 44.2,
+"en": "Many countries sent aid to help the japanese people.",
+"zh": "许多国家送去援助帮助日本人民。"
+},
+{
+"s": 45.14,
+"e": 50.26,
+"en": "The nations of the world should do some things to help each other well.",
+"zh": "世界各国应该做一些事情来更好地互相帮助。"
+},
+{
+"s": 51.23,
+"e": 52.5,
+"en": "For example.",
+"zh": "例如。"
+},
+{
+"s": 52.73,
+"e": 56.94,
+"en": "It is important for nations to keep in touch with each other.",
+"zh": "国家之间保持联系很重要。"
+},
+{
+"s": 57.89,
+"e": 64.88,
+"en": "This can happen if the leaders of nations meet regularly and discuss problems in the world.",
+"zh": "如果各国领导人定期会面并讨论世界上的问题，就能做到这一点。"
+},
+{
+"s": 65.66,
+"e": 73.77,
+"en": "Discussing problems means that the nation's leaders will learn to help the people in trouble from the meetings.",
+"zh": "讨论问题意味着各国领导人将从会议中学会帮助陷入困境的人。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 04 Key Vocabulary: Local Government",
+"book": "Social studies 4",
+"lesson": 4,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-07.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-07.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_04.jpg",
+"sentences": [
+{
+"s": 6.27,
+"e": 10.87,
+"en": "Local Government.",
+"zh": "地方政府。"
+},
+{
+"s": 11.92,
+"e": 13.28,
+"en": "local government",
+"zh": "地方政府"
+},
+{
+"s": 14.38,
+"e": 19.88,
+"en": "A government that controls a county city or town but not a country.",
+"zh": "管理县、市或镇但不管理整个国家的政府。"
+},
+{
+"s": 21.87,
+"e": 22.72,
+"en": "tax",
+"zh": "税"
+},
+{
+"s": 23.72,
+"e": 26.37,
+"en": "Money that the government collects from you.",
+"zh": "政府向你征收的钱。"
+},
+{
+"s": 28.38,
+"e": 29.34,
+"en": "budget",
+"zh": "预算"
+},
+{
+"s": 30.35,
+"e": 33.89,
+"en": "The amount of money that is needed for a purpose.",
+"zh": "为某个目的所需的钱数。"
+},
+{
+"s": 35.98,
+"e": 37.35,
+"en": "city council",
+"zh": "市议会"
+},
+{
+"s": 38.37,
+"e": 42.23,
+"en": "A city government which makes and passes laws.",
+"zh": "制定并通过法律的市政府。"
+},
+{
+"s": 44.18,
+"e": 45.37,
+"en": "law maker",
+"zh": "立法者"
+},
+{
+"s": 46.24,
+"e": 48.32,
+"en": "A person who makes law.",
+"zh": "制定法律的人。"
+},
+{
+"s": 50.16,
+"e": 51.54,
+"en": "constitution",
+"zh": "宪法"
+},
+{
+"s": 52.59,
+"e": 55.4,
+"en": "A set of basic laws for a country.",
+"zh": "一个国家的一套基本法律。"
+},
+{
+"s": 57.56,
+"e": 58.6,
+"en": "judge",
+"zh": "法官"
+},
+{
+"s": 59.48,
+"e": 64.02,
+"en": "A person in a court who decides how the law should be applied.",
+"zh": "法庭上决定如何适用法律的人。"
+},
+{
+"s": 65.97,
+"e": 67.22,
+"en": "suggest",
+"zh": "建议"
+},
+{
+"s": 68.17,
+"e": 71.04,
+"en": "To introduce an idea or plan.",
+"zh": "提出一个想法或计划。"
+},
+{
+"s": 72.97,
+"e": 73.99,
+"en": "punishment",
+"zh": "惩罚"
+},
+{
+"s": 75.04,
+"e": 77.95,
+"en": "A penalty for doing something wrong.",
+"zh": "因做错事而受的处罚。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 04 Reading: Local Government",
+"book": "Social studies 4",
+"lesson": 4,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-08.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-08.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_04.jpg",
+"sentences": [
+{
+"s": 1.19,
+"e": 2.51,
+"en": "Local Government.",
+"zh": "地方政府。"
+},
+{
+"s": 3.62,
+"e": 10.67,
+"en": "In every community the local government works to improve the lives of its community members.",
+"zh": "在每个社区，地方政府都努力改善社区成员的生活。"
+},
+{
+"s": 11.48,
+"e": 15.77,
+"en": "Citizens have to pay taxes to keep their government working.",
+"zh": "公民必须纳税，才能让政府运转。"
+},
+{
+"s": 16.61,
+"e": 24.03,
+"en": "Taxes in a community go into the government budget and are used to make the community better.",
+"zh": "社区的税款进入政府预算，用来改善社区。"
+},
+{
+"s": 24.92,
+"e": 30.08,
+"en": "In a city or town the members of the city council act as lawmakers.",
+"zh": "在城市或城镇，市议会成员充当立法者。"
+},
+{
+"s": 30.83,
+"e": 34.62,
+"en": "They decide what kinds of rules citizens should follow.",
+"zh": "他们决定公民应遵守什么样的规则。"
+},
+{
+"s": 35.65,
+"e": 39.16,
+"en": "All local laws must follow the constitution.",
+"zh": "所有地方法律都必须遵守宪法。"
+},
+{
+"s": 39.81,
+"e": 44.01,
+"en": "The constitution is the most important law in a country.",
+"zh": "宪法是一个国家最重要的法律。"
+},
+{
+"s": 44.87,
+"e": 49.02,
+"en": "Judges in the law courts have a very important job.",
+"zh": "法院里的法官有一份非常重要的工作。"
+},
+{
+"s": 49.69,
+"e": 52.74,
+"en": "They work hard to keep the community safe.",
+"zh": "他们努力维护社区安全。"
+},
+{
+"s": 53.44,
+"e": 59.55,
+"en": "A judge has the power to decide if laws are fair and suggest law changes.",
+"zh": "法官有权判断法律是否公平，并提出修改建议。"
+},
+{
+"s": 60.41,
+"e": 64.15,
+"en": "The laws are made to keep the citizens safe and happy.",
+"zh": "制定法律是为了让公民安全快乐。"
+},
+{
+"s": 64.83,
+"e": 67.85,
+"en": "If people break them they will get a punishment.",
+"zh": "如果有人违法，就会受到惩罚。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 05 Key Vocabulary: Federal Government",
+"book": "Social studies 4",
+"lesson": 5,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-09.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-09.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_05.jpg",
+"sentences": [
+{
+"s": 6.25,
+"e": 12.0,
+"en": "Federal Government.",
+"zh": "联邦政府。"
+},
+{
+"s": 13.7,
+"e": 14.97,
+"en": "congress",
+"zh": "国会"
+},
+{
+"s": 15.93,
+"e": 19.15,
+"en": "The name for the group of us lawmakers.",
+"zh": "美国立法者团体的名称。"
+},
+{
+"s": 21.16,
+"e": 22.69,
+"en": "legislative",
+"zh": "立法的"
+},
+{
+"s": 23.59,
+"e": 26.79,
+"en": "Relating to making and passing laws.",
+"zh": "与制定和通过法律有关的。"
+},
+{
+"s": 28.74,
+"e": 30.12,
+"en": "executive",
+"zh": "行政的"
+},
+{
+"s": 31.01,
+"e": 34.79,
+"en": "Relating to managing a group or organization.",
+"zh": "与管理一个团体或组织有关的。"
+},
+{
+"s": 36.82,
+"e": 38.06,
+"en": "white house",
+"zh": "白宫"
+},
+{
+"s": 39.05,
+"e": 43.53,
+"en": "The place where the president of the us lives and works.",
+"zh": "美国总统居住和工作的地方。"
+},
+{
+"s": 45.46,
+"e": 47.08,
+"en": "supreme court",
+"zh": "最高法院"
+},
+{
+"s": 48.04,
+"e": 51.18,
+"en": "The highest court in the united states.",
+"zh": "美国最高法院。"
+},
+{
+"s": 53.12,
+"e": 54.38,
+"en": "judicial",
+"zh": "司法的"
+},
+{
+"s": 55.19,
+"e": 59.57,
+"en": "Relating to a court judge or system of law.",
+"zh": "与法院、法官或法律体系有关的。"
+},
+{
+"s": 61.44,
+"e": 62.62,
+"en": "branch",
+"zh": "分支"
+},
+{
+"s": 63.52,
+"e": 66.24,
+"en": "A part of a large organization.",
+"zh": "大型组织中的一个部门。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 05 Reading: Federal Government",
+"book": "Social studies 4",
+"lesson": 5,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-10.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-10.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_05.jpg",
+"sentences": [
+{
+"s": 1.14,
+"e": 2.59,
+"en": "Federal Government.",
+"zh": "联邦政府。"
+},
+{
+"s": 3.65,
+"e": 8.03,
+"en": "The government of the united states works for all its citizens.",
+"zh": "美国政府为所有公民服务。"
+},
+{
+"s": 8.63,
+"e": 18.06,
+"en": "The federal government is made up of three different parts because the us constitution describes a government in three branches.",
+"zh": "联邦政府由三个不同部分组成，因为美国宪法规定政府分为三个分支。"
+},
+{
+"s": 19.05,
+"e": 24.62,
+"en": "The three branches are legislative executive and judicial.",
+"zh": "这三个分支是立法、行政和司法。"
+},
+{
+"s": 25.43,
+"e": 33.38,
+"en": "Congress as a part of the legislative branch has an important role to play in making society's laws.",
+"zh": "国会作为立法分支的一部分，在制定社会法律中发挥重要作用。"
+},
+{
+"s": 34.22,
+"e": 41.0,
+"en": "The president is the head of the executive branch and should sign each law before it is carried out.",
+"zh": "总统是行政分支的首脑，每项法律都要由他签署后才能执行。"
+},
+{
+"s": 41.92,
+"e": 45.91,
+"en": "He or she lives in the white house in washington dc.",
+"zh": "他或她住在华盛顿特区的白宫。"
+},
+{
+"s": 46.8,
+"e": 51.41,
+"en": "The supreme court is the most important part of the judicial branch.",
+"zh": "最高法院是司法分支中最重要的部分。"
+},
+{
+"s": 51.53,
+"e": 54.77,
+"en": "And only the best judges are allowed to work there.",
+"zh": "只有最优秀的法官才能在那里工作。"
+},
+{
+"s": 55.64,
+"e": 60.69,
+"en": "The legislative executive and judicial branches of the government.",
+"zh": "政府的立法、行政和司法分支。"
+},
+{
+"s": 60.97,
+"e": 65.56,
+"en": "Help make the us a safer and happier place to live in.",
+"zh": "帮助美国成为更安全、更幸福的地方。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 06 Key Vocabulary: American Heritage",
+"book": "Social studies 4",
+"lesson": 6,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-11.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-11.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_06.jpg",
+"sentences": [
+{
+"s": 6.38,
+"e": 10.87,
+"en": "American Heritage.",
+"zh": "美国遗产。"
+},
+{
+"s": 11.89,
+"e": 12.93,
+"en": "heritage",
+"zh": "遗产"
+},
+{
+"s": 13.93,
+"e": 19.11,
+"en": "Important traditions and values that were handed down from ancestors.",
+"zh": "从祖先传下来的重要传统和价值观。"
+},
+{
+"s": 21.04,
+"e": 22.25,
+"en": "memorial",
+"zh": "纪念碑"
+},
+{
+"s": 23.15,
+"e": 28.84,
+"en": "A statue or stone that is built in memory of someone or something important.",
+"zh": "为纪念某人或某件重要事物而建的雕像或石碑。"
+},
+{
+"s": 30.83,
+"e": 32.0,
+"en": "remind",
+"zh": "使想起"
+},
+{
+"s": 33.0,
+"e": 36.65,
+"en": "To make someone remember something or someone else.",
+"zh": "使某人想起某事或某人。"
+},
+{
+"s": 38.66,
+"e": 39.61,
+"en": "arch",
+"zh": "拱门"
+},
+{
+"s": 40.45,
+"e": 43.15,
+"en": "A structure that has a curved top.",
+"zh": "顶部呈弧形的建筑物。"
+},
+{
+"s": 45.09,
+"e": 46.01,
+"en": "banner",
+"zh": "旗帜"
+},
+{
+"s": 46.89,
+"e": 49.76,
+"en": "A flag of a group or country.",
+"zh": "一个团体或国家的旗帜。"
+},
+{
+"s": 51.82,
+"e": 53.49,
+"en": "national anthem",
+"zh": "国歌"
+},
+{
+"s": 54.39,
+"e": 56.83,
+"en": "The official song of a country.",
+"zh": "一个国家的官方歌曲。"
+},
+{
+"s": 58.86,
+"e": 60.38,
+"en": "star spangled",
+"zh": "星条旗的"
+},
+{
+"s": 61.34,
+"e": 64.01,
+"en": "Covered or decorated with stars.",
+"zh": "饰有星星的。"
+},
+{
+"s": 66.09,
+"e": 66.81,
+"en": "fort",
+"zh": "堡垒"
+},
+{
+"s": 67.91,
+"e": 71.19,
+"en": "A building with a wall that is built for defense.",
+"zh": "为防御而建的带围墙的建筑。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 06 Reading: American Heritage",
+"book": "Social studies 4",
+"lesson": 6,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-12.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-12.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_06.jpg",
+"sentences": [
+{
+"s": 1.14,
+"e": 2.84,
+"en": "American Heritage.",
+"zh": "美国遗产。"
+},
+{
+"s": 3.95,
+"e": 10.27,
+"en": "The history of the united states can be seen in the heritage passed down from person to person.",
+"zh": "美国的历史可以从人与人之间传承的遗产中看到。"
+},
+{
+"s": 11.08,
+"e": 16.78,
+"en": "It can also be seen in the famous memorials and songs that americans have made.",
+"zh": "也可以从美国人留下的著名纪念碑和歌曲中看到。"
+},
+{
+"s": 17.79,
+"e": 21.49,
+"en": "There are many famous memorials in the united states.",
+"zh": "美国有许多著名的纪念碑。"
+},
+{
+"s": 22.2,
+"e": 25.93,
+"en": "Perhaps one of the most famous is the lincoln memorial.",
+"zh": "也许最著名的之一是林肯纪念堂。"
+},
+{
+"s": 26.69,
+"e": 32.47,
+"en": "This reminds us of abraham lincoln who was the president during the civil war.",
+"zh": "它让我们想起亚伯拉罕·林肯，他是内战时期的总统。"
+},
+{
+"s": 33.18,
+"e": 36.79,
+"en": "The gateway arch in missouri is another memorial.",
+"zh": "密苏里州的圣路易斯拱门是另一座纪念碑。"
+},
+{
+"s": 37.49,
+"e": 42.1,
+"en": "This one is dedicated to the first pioneers who moved out west.",
+"zh": "它是为纪念最早向西迁移的拓荒者而建。"
+},
+{
+"s": 43.3,
+"e": 47.91,
+"en": "The most famous song for americans is the star spangled banner.",
+"zh": "对美国人来说最著名的歌曲是《星条旗》。"
+},
+{
+"s": 48.57,
+"e": 57.72,
+"en": "This song was written about the defense of a fort by american soldiers and became the national anthem of the united states.",
+"zh": "这首歌写的是美国士兵保卫堡垒，后来成为美国国歌。"
+},
+{
+"s": 58.47,
+"e": 64.93,
+"en": "The banner of the united states has a similar name and it is called the stars and stripes.",
+"zh": "美国的旗帜有一个相似的名字，叫作星条旗。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 07 Key Vocabulary: Go West",
+"book": "Social studies 4",
+"lesson": 7,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-13.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-13.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_07.jpg",
+"sentences": [
+{
+"s": 6.58,
+"e": 12.02,
+"en": "Go West.",
+"zh": "向西进发。"
+},
+{
+"s": 13.71,
+"e": 14.88,
+"en": "pioneer",
+"zh": "拓荒者"
+},
+{
+"s": 15.93,
+"e": 21.78,
+"en": "A person who goes into a new area and explores before others.",
+"zh": "先于他人进入新地区探索的人。"
+},
+{
+"s": 23.7,
+"e": 24.76,
+"en": "trail",
+"zh": "小径"
+},
+{
+"s": 25.66,
+"e": 30.69,
+"en": "A long rough track made by the movement of people or animals.",
+"zh": "由人或动物走动踩出的漫长崎岖小路。"
+},
+{
+"s": 32.59,
+"e": 33.83,
+"en": "prepare",
+"zh": "准备"
+},
+{
+"s": 34.75,
+"e": 37.27,
+"en": "To make ready for something.",
+"zh": "为某事做好准备。"
+},
+{
+"s": 39.14,
+"e": 40.38,
+"en": "attack",
+"zh": "袭击"
+},
+{
+"s": 41.24,
+"e": 46.06,
+"en": "An act of violence to hurt a person or damage a place.",
+"zh": "伤害人或破坏地方的暴力行为。"
+},
+{
+"s": 48.04,
+"e": 49.03,
+"en": "force",
+"zh": "强迫"
+},
+{
+"s": 50.0,
+"e": 54.41,
+"en": "To make someone do something against his or her will.",
+"zh": "违背某人意愿迫使其做某事。"
+},
+{
+"s": 56.34,
+"e": 57.49,
+"en": "journal",
+"zh": "日记"
+},
+{
+"s": 58.36,
+"e": 61.68,
+"en": "A daily record of personal experience.",
+"zh": "对个人经历的每日记录。"
+},
+{
+"s": 63.52,
+"e": 64.85,
+"en": "continue",
+"zh": "继续"
+},
+{
+"s": 65.75,
+"e": 68.08,
+"en": "To keep doing something.",
+"zh": "继续做某事。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 07 Reading: Go West",
+"book": "Social studies 4",
+"lesson": 7,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-14.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-14.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_07.jpg",
+"sentences": [
+{
+"s": 1.13,
+"e": 2.55,
+"en": "Go West.",
+"zh": "向西进发。"
+},
+{
+"s": 3.65,
+"e": 6.77,
+"en": "As the united states started to grow.",
+"zh": "随着美国开始发展壮大。"
+},
+{
+"s": 7.02,
+"e": 10.94,
+"en": "President jefferson decided to explore the west.",
+"zh": "杰斐逊总统决定探索西部。"
+},
+{
+"s": 11.57,
+"e": 14.88,
+"en": "Life was very hard for the early pioneers.",
+"zh": "早期拓荒者的生活非常艰苦。"
+},
+{
+"s": 15.71,
+"e": 20.79,
+"en": "Many pioneers followed the oregon trail to go to the west.",
+"zh": "许多拓荒者沿着俄勒冈小径前往西部。"
+},
+{
+"s": 21.54,
+"e": 23.89,
+"en": "The journey was long and hard.",
+"zh": "旅程漫长而艰难。"
+},
+{
+"s": 24.08,
+"e": 27.0,
+"en": "So the pioneers had to prepare well.",
+"zh": "所以拓荒者必须做好充分准备。"
+},
+{
+"s": 28.05,
+"e": 35.41,
+"en": "Everything they had was in covered wagons including things for daily life such as ladles.",
+"zh": "他们所有的东西都装在带篷马车里，包括日常生活用品，比如长柄勺。"
+},
+{
+"s": 35.57,
+"e": 38.21,
+"en": "Plates irons and lamps.",
+"zh": "盘子、熨斗和灯。"
+},
+{
+"s": 39.11,
+"e": 43.88,
+"en": "The pioneers also had to worry about native american attacks.",
+"zh": "拓荒者还要担心印第安人的袭击。"
+},
+{
+"s": 44.75,
+"e": 53.77,
+"en": "The american government forced native americans to move from their lands so native americans would fight with the pioneers.",
+"zh": "美国政府强迫印第安人离开他们的土地，这样印第安人就会与拓荒者作战。"
+},
+{
+"s": 54.59,
+"e": 57.23,
+"en": "It was hard for the early pioneers.",
+"zh": "这对早期拓荒者来说很艰难。"
+},
+{
+"s": 57.36,
+"e": 59.97,
+"en": "But they continued to move to the west.",
+"zh": "但他们继续向西迁移。"
+},
+{
+"s": 60.3,
+"e": 63.46,
+"en": "Looking for a new land and a new life.",
+"zh": "寻找新的土地和新的生活。"
+},
+{
+"s": 64.4,
+"e": 70.71,
+"en": "Nowadays we can learn about their lives from the journals many pioneers wrote.",
+"zh": "如今我们可以从许多拓荒者写的日记中了解他们的生活。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 08 Key Vocabulary: The End of Slavery",
+"book": "Social studies 4",
+"lesson": 8,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-15.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-15.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_08.jpg",
+"sentences": [
+{
+"s": 6.3,
+"e": 10.87,
+"en": "The End of Slavery.",
+"zh": "奴隶制的终结。"
+},
+{
+"s": 11.85,
+"e": 12.94,
+"en": "slavery",
+"zh": "奴隶制"
+},
+{
+"s": 13.91,
+"e": 16.25,
+"en": "The condition of being a slave.",
+"zh": "身为奴隶的处境。"
+},
+{
+"s": 18.33,
+"e": 19.65,
+"en": "plantation",
+"zh": "种植园"
+},
+{
+"s": 20.65,
+"e": 23.65,
+"en": "A large farm where people grow crops.",
+"zh": "人们种植作物的大农场。"
+},
+{
+"s": 25.68,
+"e": 26.79,
+"en": "slave",
+"zh": "奴隶"
+},
+{
+"s": 27.75,
+"e": 33.45,
+"en": "A person who is owned by another person and works for that person without payment.",
+"zh": "被他人拥有、为其无偿劳动的人。"
+},
+{
+"s": 35.53,
+"e": 36.52,
+"en": "servant",
+"zh": "仆人"
+},
+{
+"s": 37.47,
+"e": 40.54,
+"en": "A person who works in another person's house.",
+"zh": "在别人家里干活的人。"
+},
+{
+"s": 42.65,
+"e": 43.62,
+"en": "escape",
+"zh": "逃跑"
+},
+{
+"s": 44.66,
+"e": 46.52,
+"en": "To get away from something.",
+"zh": "逃离某处。"
+},
+{
+"s": 48.64,
+"e": 49.99,
+"en": "civil war",
+"zh": "内战"
+},
+{
+"s": 50.94,
+"e": 54.98,
+"en": "The war between the southern states and the northern states.",
+"zh": "南方各州与北方各州之间的战争。"
+},
+{
+"s": 57.1,
+"e": 57.98,
+"en": "cotton",
+"zh": "棉花"
+},
+{
+"s": 58.94,
+"e": 64.28,
+"en": "A kind of plant that produces white soft hairs used to make clothes.",
+"zh": "一种产生白色柔软纤维、用来做衣服的植物。"
+},
+{
+"s": 66.37,
+"e": 67.69,
+"en": "sugarcane",
+"zh": "甘蔗"
+},
+{
+"s": 68.61,
+"e": 74.41,
+"en": "A kind of plant that produces a sweet crystal like material used for cooking.",
+"zh": "一种产生甜味结晶物、用于烹饪的植物。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 08 Reading: The End of Slavery",
+"book": "Social studies 4",
+"lesson": 8,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-16.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-16.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_08.jpg",
+"sentences": [
+{
+"s": 1.15,
+"e": 2.86,
+"en": "The End of Slavery.",
+"zh": "奴隶制的终结。"
+},
+{
+"s": 4.05,
+"e": 7.79,
+"en": "Not all people in the early united states were free.",
+"zh": "早期美国并非所有人都是自由的。"
+},
+{
+"s": 8.45,
+"e": 14.26,
+"en": "In some parts of america people taken from africa had to work in slavery.",
+"zh": "在美国一些地方，从非洲被带来的人不得不沦为奴隶劳作。"
+},
+{
+"s": 15.21,
+"e": 20.05,
+"en": "Workers on plantations worked long hard days as slaves.",
+"zh": "种植园里的工人像奴隶一样长时间辛苦劳作。"
+},
+{
+"s": 20.99,
+"e": 26.14,
+"en": "Slaves had to pick cotton in the fields or raise crops like sugarcane.",
+"zh": "奴隶们要在田里摘棉花，或种植甘蔗等作物。"
+},
+{
+"s": 26.99,
+"e": 31.05,
+"en": "Other slaves worked in the homes of slave owners as servants.",
+"zh": "其他奴隶在奴隶主家里做仆人。"
+},
+{
+"s": 32.34,
+"e": 38.31,
+"en": "The life of a slave was hard and many slaves tried to escape to freedom in the north.",
+"zh": "奴隶的生活很艰苦，许多奴隶试图逃往北方寻求自由。"
+},
+{
+"s": 39.42,
+"e": 45.11,
+"en": "Unlike the southern states of america the northern states did not support slavery.",
+"zh": "与美国南方各州不同，北方各州不支持奴隶制。"
+},
+{
+"s": 46.13,
+"e": 50.25,
+"en": "President abraham lincoln decided that slavery should end.",
+"zh": "亚伯拉罕·林肯总统决定结束奴隶制。"
+},
+{
+"s": 50.83,
+"e": 54.17,
+"en": "The southern states challenged the president's decision.",
+"zh": "南方各州挑战总统的决定。"
+},
+{
+"s": 54.99,
+"e": 63.34,
+"en": "As a result the northern and southern states fought a long and terrible civil war over the issue of slavery.",
+"zh": "结果，北方和南方各州因奴隶制问题打了一场漫长而可怕的内战。"
+},
+{
+"s": 63.85,
+"e": 67.95,
+"en": "In the end the north won and the slaves were set free.",
+"zh": "最终北方获胜，奴隶获得自由。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 09 Key Vocabulary: Changes in People's Lives",
+"book": "Social studies 4",
+"lesson": 9,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-17.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-17.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_09.jpg",
+"sentences": [
+{
+"s": 6.58,
+"e": 11.97,
+"en": "Changes in People's Lives.",
+"zh": "人们生活的变化。"
+},
+{
+"s": 13.7,
+"e": 15.04,
+"en": "museum",
+"zh": "博物馆"
+},
+{
+"s": 15.93,
+"e": 20.3,
+"en": "A place where important historical things are displayed.",
+"zh": "展示重要历史物品的地方。"
+},
+{
+"s": 22.35,
+"e": 23.75,
+"en": "artifact",
+"zh": "文物"
+},
+{
+"s": 24.58,
+"e": 28.41,
+"en": "An object that was made a very long time ago.",
+"zh": "很久以前制作的物品。"
+},
+{
+"s": 30.36,
+"e": 31.67,
+"en": "carriage",
+"zh": "马车"
+},
+{
+"s": 32.56,
+"e": 36.97,
+"en": "A kind of vehicle with wheels that is pulled by horses.",
+"zh": "由马拉的带轮子的交通工具。"
+},
+{
+"s": 38.88,
+"e": 40.29,
+"en": "invention",
+"zh": "发明"
+},
+{
+"s": 41.24,
+"e": 45.34,
+"en": "Something that someone has made for the first time.",
+"zh": "某人首次做出的东西。"
+},
+{
+"s": 47.24,
+"e": 48.69,
+"en": "communicate",
+"zh": "交流"
+},
+{
+"s": 49.57,
+"e": 55.09,
+"en": "To express ideas or feelings or to exchange information.",
+"zh": "表达想法或情感，或交换信息。"
+},
+{
+"s": 57.05,
+"e": 58.17,
+"en": "connect",
+"zh": "联系"
+},
+{
+"s": 59.24,
+"e": 64.11,
+"en": "To link something to an electrical or communication system.",
+"zh": "把某物接入电力或通讯系统。"
+},
+{
+"s": 66.11,
+"e": 67.32,
+"en": "telegraph",
+"zh": "电报"
+},
+{
+"s": 68.27,
+"e": 72.68,
+"en": "An electric system for sending a long distance message.",
+"zh": "远距离发送信息的电力系统。"
+},
+{
+"s": 74.62,
+"e": 75.92,
+"en": "internet",
+"zh": "互联网"
+},
+{
+"s": 76.84,
+"e": 79.69,
+"en": "A worldwide computer network.",
+"zh": "全球计算机网络。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 09 Reading: Changes in People's Lives",
+"book": "Social studies 4",
+"lesson": 9,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-18.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-18.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_09.jpg",
+"sentences": [
+{
+"s": 1.09,
+"e": 3.6,
+"en": "Changes in People's Lives.",
+"zh": "人们生活的变化。"
+},
+{
+"s": 4.68,
+"e": 12.58,
+"en": "It is fun to look at how people lived in america in the past and see how it has changed over time.",
+"zh": "看看过去美国人的生活，看看这些年来发生了怎样的变化，是很有趣的。"
+},
+{
+"s": 13.54,
+"e": 19.26,
+"en": "Museums are a great place to look at interesting artifacts on display.",
+"zh": "博物馆是观看展出的有趣文物的好地方。"
+},
+{
+"s": 20.32,
+"e": 24.08,
+"en": "Artifacts show us how people lived long ago.",
+"zh": "文物向我们展示很久以前人们的生活方式。"
+},
+{
+"s": 25.12,
+"e": 31.14,
+"en": "A carriage for example is just one artifact we can see in a museum.",
+"zh": "例如马车只是我们在博物馆里能看到的一件文物。"
+},
+{
+"s": 32.1,
+"e": 35.73,
+"en": "Now people use cars to move around.",
+"zh": "现在人们用汽车出行。"
+},
+{
+"s": 36.45,
+"e": 38.28,
+"en": "But a long time ago.",
+"zh": "但在很久以前。"
+},
+{
+"s": 38.48,
+"e": 41.75,
+"en": "The carriage was the fastest way to travel.",
+"zh": "马车是最快的旅行方式。"
+},
+{
+"s": 42.94,
+"e": 44.45,
+"en": "In the museums.",
+"zh": "在博物馆里。"
+},
+{
+"s": 44.75,
+"e": 49.24,
+"en": "We can see how inventions changed the way people lived.",
+"zh": "我们可以看到发明如何改变了人们的生活方式。"
+},
+{
+"s": 50.01,
+"e": 54.25,
+"en": "For example communication has changed a lot.",
+"zh": "例如通讯发生了很大变化。"
+},
+{
+"s": 55.09,
+"e": 61.37,
+"en": "In the past people used the telegraph to communicate from place to place.",
+"zh": "过去人们用电报在各地之间通讯。"
+},
+{
+"s": 62.13,
+"e": 66.06,
+"en": "But it was not an easy way to connect with other people.",
+"zh": "但那不是与他人联系的轻松方式。"
+},
+{
+"s": 67.09,
+"e": 74.19,
+"en": "Nowadays we use the internet to connect with family and friends all over the world.",
+"zh": "如今我们用互联网与全世界的家人和朋友联系。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 10 Key Vocabulary: Work and Income",
+"book": "Social studies 4",
+"lesson": 10,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-19.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-19.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_10.jpg",
+"sentences": [
+{
+"s": 6.3,
+"e": 10.87,
+"en": "Work and Income.",
+"zh": "工作与收入。"
+},
+{
+"s": 11.87,
+"e": 13.1,
+"en": "occupation",
+"zh": "职业"
+},
+{
+"s": 14.21,
+"e": 16.49,
+"en": "A job that a person has.",
+"zh": "一个人所从事的工作。"
+},
+{
+"s": 18.59,
+"e": 19.55,
+"en": "skill",
+"zh": "技能"
+},
+{
+"s": 20.57,
+"e": 23.54,
+"en": "The ability that is needed to do something.",
+"zh": "做某事所需的能力。"
+},
+{
+"s": 25.57,
+"e": 26.54,
+"en": "training",
+"zh": "培训"
+},
+{
+"s": 27.61,
+"e": 32.27,
+"en": "Learning skills or knowledge that a person needs to do a job.",
+"zh": "学习胜任一份工作所需的技能或知识。"
+},
+{
+"s": 34.24,
+"e": 36.04,
+"en": "free enterprise",
+"zh": "自由企业"
+},
+{
+"s": 36.99,
+"e": 40.11,
+"en": "The freedom to run a business to earn money.",
+"zh": "经营企业赚钱的自由。"
+},
+{
+"s": 42.21,
+"e": 43.14,
+"en": "income",
+"zh": "收入"
+},
+{
+"s": 44.16,
+"e": 48.28,
+"en": "The money that a person earns from his or her job.",
+"zh": "一个人从工作中挣到的钱。"
+},
+{
+"s": 50.23,
+"e": 51.63,
+"en": "service job",
+"zh": "服务性工作"
+},
+{
+"s": 52.6,
+"e": 59.93,
+"en": "A job that provides people with a service such as a mail carrier bus driver hair stylist.",
+"zh": "为人们提供服务的工作，如邮递员、公交车司机、发型师。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 10 Reading: Work and Income",
+"book": "Social studies 4",
+"lesson": 10,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-20.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-20.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_10.jpg",
+"sentences": [
+{
+"s": 1.23,
+"e": 3.07,
+"en": "Work and Income.",
+"zh": "工作与收入。"
+},
+{
+"s": 4.25,
+"e": 9.12,
+"en": "In the united states people have many different occupations.",
+"zh": "在美国，人们有许多不同的职业。"
+},
+{
+"s": 9.51,
+"e": 13.8,
+"en": "Each different occupation requires a different skill.",
+"zh": "每一种不同的职业都需要不同的技能。"
+},
+{
+"s": 14.58,
+"e": 20.68,
+"en": "It is important to get good training so you can be good at your occupation.",
+"zh": "接受良好的培训很重要，这样你才能胜任你的职业。"
+},
+{
+"s": 21.27,
+"e": 25.98,
+"en": "If you are very good at something you can start your own business.",
+"zh": "如果你在某方面非常擅长，你可以自己创业。"
+},
+{
+"s": 26.89,
+"e": 33.16,
+"en": "In the us free enterprise means that anyone can start their own business.",
+"zh": "在美国，自由企业意味着任何人都可以自己创业。"
+},
+{
+"s": 33.79,
+"e": 38.75,
+"en": "Having your own business is quite different from working for other people.",
+"zh": "拥有自己的企业与为别人工作大不相同。"
+},
+{
+"s": 39.22,
+"e": 42.52,
+"en": "But there are some similarities between the two.",
+"zh": "但两者之间也有一些相似之处。"
+},
+{
+"s": 43.36,
+"e": 56.08,
+"en": "For example whether you work for yourself or for others you receive income which is used to pay bills and pay for things like food and services.",
+"zh": "例如，无论你是为自己工作还是为别人工作，你都会获得收入，用来付账单，支付食物和服务等费用。"
+},
+{
+"s": 57.02,
+"e": 60.98,
+"en": "There are many people who give different services to us.",
+"zh": "有很多人为我们提供不同的服务。"
+},
+{
+"s": 61.61,
+"e": 68.0,
+"en": "For instance a hair stylist and a shop assistant are people who do service jobs.",
+"zh": "比如发型师和店员就是从事服务性工作的人。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 11 Key Vocabulary: Making Money Choices",
+"book": "Social studies 4",
+"lesson": 11,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-21.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-21.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_11.jpg",
+"sentences": [
+{
+"s": 6.58,
+"e": 11.95,
+"en": "Making Money Choices.",
+"zh": "做理财选择。"
+},
+{
+"s": 13.74,
+"e": 14.86,
+"en": "plan",
+"zh": "计划"
+},
+{
+"s": 15.76,
+"e": 19.35,
+"en": "To think about and decide what you will do.",
+"zh": "思考并决定要做什么。"
+},
+{
+"s": 21.24,
+"e": 22.51,
+"en": "predict",
+"zh": "预测"
+},
+{
+"s": 23.46,
+"e": 27.13,
+"en": "To think and tell what will happen in the future.",
+"zh": "思考并说出将来会发生什么。"
+},
+{
+"s": 29.03,
+"e": 30.3,
+"en": "give up",
+"zh": "放弃"
+},
+{
+"s": 31.2,
+"e": 33.55,
+"en": "To stop doing something.",
+"zh": "停止做某事。"
+},
+{
+"s": 35.44,
+"e": 36.67,
+"en": "shopper",
+"zh": "购物者"
+},
+{
+"s": 37.58,
+"e": 40.8,
+"en": "A person who buys things from a shop.",
+"zh": "从商店买东西的人。"
+},
+{
+"s": 42.64,
+"e": 43.73,
+"en": "choice",
+"zh": "选择"
+},
+{
+"s": 44.66,
+"e": 48.1,
+"en": "Choosing one thing from among other things.",
+"zh": "从众多事物中挑选一个。"
+},
+{
+"s": 50.17,
+"e": 51.48,
+"en": "scarce",
+"zh": "稀缺的"
+},
+{
+"s": 52.43,
+"e": 55.05,
+"en": "Not enough.",
+"zh": "不够的。"
+},
+{
+"s": 56.99,
+"e": 58.39,
+"en": "figure out",
+"zh": "算出"
+},
+{
+"s": 59.36,
+"e": 62.51,
+"en": "To be able to understand something.",
+"zh": "能够理解某事。"
+},
+{
+"s": 64.4,
+"e": 65.84,
+"en": "put aside",
+"zh": "留出"
+},
+{
+"s": 66.86,
+"e": 69.44,
+"en": "To save something for later.",
+"zh": "把某物留到以后。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 11 Reading: Making Money Choices",
+"book": "Social studies 4",
+"lesson": 11,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-22.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-22.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_11.jpg",
+"sentences": [
+{
+"s": 1.08,
+"e": 3.04,
+"en": "Making Money Choices.",
+"zh": "做理财选择。"
+},
+{
+"s": 4.21,
+"e": 9.5,
+"en": "When we think about what we need to buy we have to plan carefully.",
+"zh": "当我们考虑需要买什么时，必须仔细计划。"
+},
+{
+"s": 10.33,
+"e": 14.33,
+"en": "Each month we should think about the money we have.",
+"zh": "每个月我们都应该想想自己有多少钱。"
+},
+{
+"s": 15.26,
+"e": 20.05,
+"en": "We can figure out how to use money for our needs and wants.",
+"zh": "我们可以想清楚如何把钱用在需要和想要的东西上。"
+},
+{
+"s": 20.81,
+"e": 29.12,
+"en": "Needs are things we must have to live such as clothing shelter food and water.",
+"zh": "需要是我们生存必须拥有的东西，比如衣服、住所、食物和水。"
+},
+{
+"s": 29.88,
+"e": 32.4,
+"en": "Wants are things we want to have.",
+"zh": "想要是我们希望拥有的东西。"
+},
+{
+"s": 33.29,
+"e": 38.87,
+"en": "We can predict how much money we will need for groceries and other needs.",
+"zh": "我们可以预测买食品杂货和其他必需品需要多少钱。"
+},
+{
+"s": 39.44,
+"e": 42.95,
+"en": "And we can put aside some money for savings.",
+"zh": "我们还可以留出一些钱来储蓄。"
+},
+{
+"s": 43.68,
+"e": 47.35,
+"en": "Sometimes we should give up what we want.",
+"zh": "有时我们应该放弃自己想要的东西。"
+},
+{
+"s": 48.29,
+"e": 55.17,
+"en": "A good shopper will make smart choices so they can buy the best food at the lowest price.",
+"zh": "善于购物的人会做出明智的选择，以便用最低的价格买到最好的食物。"
+},
+{
+"s": 56.11,
+"e": 58.42,
+"en": "Money is sometimes scarce.",
+"zh": "钱有时是稀缺的。"
+},
+{
+"s": 58.48,
+"e": 62.49,
+"en": "But it is the job of every shopper to think carefully.",
+"zh": "但每位购物者的任务就是仔细思考。"
+},
+{
+"s": 62.62,
+"e": 64.84,
+"en": "About what they are going to buy.",
+"zh": "自己打算买什么。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 12 Key Vocabulary: In the Bank",
+"book": "Social studies 4",
+"lesson": 12,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-23.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-23.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_12.jpg",
+"sentences": [
+{
+"s": 6.34,
+"e": 10.87,
+"en": "In the Bank.",
+"zh": "在银行。"
+},
+{
+"s": 11.87,
+"e": 12.96,
+"en": "deposit",
+"zh": "存钱"
+},
+{
+"s": 14.02,
+"e": 16.11,
+"en": "To put money in a bank.",
+"zh": "把钱存进银行。"
+},
+{
+"s": 18.13,
+"e": 19.5,
+"en": "in return",
+"zh": "作为回报"
+},
+{
+"s": 20.42,
+"e": 23.3,
+"en": "As a way of paying someone for something.",
+"zh": "作为对某人的回报。"
+},
+{
+"s": 25.43,
+"e": 26.49,
+"en": "interest",
+"zh": "利息"
+},
+{
+"s": 27.51,
+"e": 31.96,
+"en": "The extra money that you receive from having money in a bank.",
+"zh": "因为把钱存在银行而获得的额外利息。"
+},
+{
+"s": 34.06,
+"e": 34.77,
+"en": "check",
+"zh": "支票"
+},
+{
+"s": 35.85,
+"e": 41.27,
+"en": "A piece of paper that orders a bank to pay money from a checking account.",
+"zh": "命令银行从支票账户付款的一张纸。"
+},
+{
+"s": 43.33,
+"e": 44.28,
+"en": "bill",
+"zh": "账单"
+},
+{
+"s": 45.33,
+"e": 51.88,
+"en": "A piece of paper listing costs that you should pay for using goods or services.",
+"zh": "列出你使用商品或服务应付费用的单据。"
+},
+{
+"s": 53.82,
+"e": 55.04,
+"en": "credit card",
+"zh": "信用卡"
+},
+{
+"s": 56.16,
+"e": 60.13,
+"en": "A plastic card that you can use instead of cash.",
+"zh": "可以代替现金使用的塑料卡片。"
+},
+{
+"s": 62.16,
+"e": 63.7,
+"en": "savings account",
+"zh": "储蓄账户"
+},
+{
+"s": 64.67,
+"e": 67.48,
+"en": "A bank account that earns interest.",
+"zh": "能获得利息的银行账户。"
+},
+{
+"s": 69.54,
+"e": 70.95,
+"en": "checking account",
+"zh": "支票账户"
+},
+{
+"s": 72.01,
+"e": 79.19,
+"en": "A bank account which you can take money out of at any time using your checkbook or cash card.",
+"zh": "可以随时用支票簿或取款卡取钱的银行账户。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 12 Reading: In the Bank",
+"book": "Social studies 4",
+"lesson": 12,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-24.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-24.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_12.jpg",
+"sentences": [
+{
+"s": 1.27,
+"e": 2.22,
+"en": "In the Bank.",
+"zh": "在银行。"
+},
+{
+"s": 3.3,
+"e": 5.96,
+"en": "We all need to spend and save money.",
+"zh": "我们都需要花钱和存钱。"
+},
+{
+"s": 6.47,
+"e": 10.68,
+"en": "Using a bank is the usual way that people save their money.",
+"zh": "使用银行是人们存钱的常见方式。"
+},
+{
+"s": 11.43,
+"e": 20.89,
+"en": "Each week my parents give me 5 i keep 3 and i deposit 2 in my savings account.",
+"zh": "每周父母给我 5 美元，我留下 3 美元，把 2 美元存进储蓄账户。"
+},
+{
+"s": 21.6,
+"e": 28.5,
+"en": "In return the bank gives me interest so that my 2 grows into more money.",
+"zh": "作为回报，银行给我利息，让我的 2 美元变成更多的钱。"
+},
+{
+"s": 29.44,
+"e": 32.5,
+"en": "That is why people save money in a bank.",
+"zh": "这就是人们把钱存进银行的原因。"
+},
+{
+"s": 33.32,
+"e": 36.59,
+"en": "My parents also deposit money in a bank.",
+"zh": "我父母也把钱存进银行。"
+},
+{
+"s": 37.52,
+"e": 43.66,
+"en": "My dad writes a check to pay bills for things like electricity and gas.",
+"zh": "我爸爸开支票支付电费和燃气费等账单。"
+},
+{
+"s": 44.61,
+"e": 48.28,
+"en": "The money is taken out of the checking account each month.",
+"zh": "这些钱每月从支票账户中扣除。"
+},
+{
+"s": 49.4,
+"e": 52.11,
+"en": "My parents also have a credit card.",
+"zh": "我父母还有一张信用卡。"
+},
+{
+"s": 52.76,
+"e": 58.03,
+"en": "They use this to pay for expensive things like cars or tvs.",
+"zh": "他们用它来支付汽车或电视等昂贵的东西。"
+},
+{
+"s": 59.09,
+"e": 65.59,
+"en": "When i get older i will also use a checking account and a credit card to spend my money.",
+"zh": "等我长大后，我也会用支票账户和信用卡来花钱。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 13 Key Vocabulary: Maps and Locations",
+"book": "Social studies 4",
+"lesson": 13,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-25.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-25.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_13.jpg",
+"sentences": [
+{
+"s": 6.77,
+"e": 11.97,
+"en": "Maps and Locations.",
+"zh": "地图与位置。"
+},
+{
+"s": 13.75,
+"e": 15.97,
+"en": "absolute location",
+"zh": "绝对位置"
+},
+{
+"s": 16.91,
+"e": 19.92,
+"en": "The exact location of a place.",
+"zh": "一个地方的准确位置。"
+},
+{
+"s": 21.91,
+"e": 24.01,
+"en": "relative location",
+"zh": "相对位置"
+},
+{
+"s": 24.89,
+"e": 30.0,
+"en": "A way of telling a location by comparing a place to another.",
+"zh": "通过把一个地方与另一个地方比较来说明位置的方法。"
+},
+{
+"s": 32.07,
+"e": 33.21,
+"en": "column",
+"zh": "列"
+},
+{
+"s": 34.15,
+"e": 40.08,
+"en": "A line of words or numbers written under each other that goes down a page.",
+"zh": "页面上自上而下排列的一列文字或数字。"
+},
+{
+"s": 42.07,
+"e": 43.11,
+"en": "row",
+"zh": "行"
+},
+{
+"s": 44.14,
+"e": 47.13,
+"en": "A line of things next to each other.",
+"zh": "彼此相邻的一排东西。"
+},
+{
+"s": 49.1,
+"e": 50.57,
+"en": "map grid",
+"zh": "地图网格"
+},
+{
+"s": 51.58,
+"e": 55.86,
+"en": "A set of straight lines on a map that make squares.",
+"zh": "地图上构成方格的一组直线。"
+},
+{
+"s": 57.88,
+"e": 59.09,
+"en": "separate",
+"zh": "分开的"
+},
+{
+"s": 60.17,
+"e": 62.01,
+"en": "Apart from another.",
+"zh": "与另一个分开的。"
+},
+{
+"s": 64.09,
+"e": 65.37,
+"en": "envelope",
+"zh": "信封"
+},
+{
+"s": 66.21,
+"e": 71.14,
+"en": "A paper container in which people put a letter or card.",
+"zh": "人们用来装信件或卡片的纸袋。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 13 Reading: Maps and Locations",
+"book": "Social studies 4",
+"lesson": 13,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-26.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-26.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_13.jpg",
+"sentences": [
+{
+"s": 1.15,
+"e": 3.46,
+"en": "Maps and Locations.",
+"zh": "地图与位置。"
+},
+{
+"s": 4.72,
+"e": 7.09,
+"en": "Everything has a location.",
+"zh": "每样东西都有一个位置。"
+},
+{
+"s": 7.97,
+"e": 12.14,
+"en": "We can use maps to find the location of something.",
+"zh": "我们可以用地图找到某物的位置。"
+},
+{
+"s": 13.15,
+"e": 15.9,
+"en": "There are two kinds of location.",
+"zh": "位置有两种。"
+},
+{
+"s": 16.64,
+"e": 20.73,
+"en": "Absolute location and relative location.",
+"zh": "绝对位置和相对位置。"
+},
+{
+"s": 21.67,
+"e": 23.46,
+"en": "To take an example.",
+"zh": "举个例子。"
+},
+{
+"s": 23.69,
+"e": 25.76,
+"en": "Nick lives in westlake.",
+"zh": "尼克住在西湖镇。"
+},
+{
+"s": 26.61,
+"e": 29.82,
+"en": "The absolute location of nick's house.",
+"zh": "尼克家的绝对位置。"
+},
+{
+"s": 29.9,
+"e": 33.33,
+"en": "Is 17 crumble street westlake.",
+"zh": "是西湖镇克伦布尔街 17 号。"
+},
+{
+"s": 34.35,
+"e": 37.14,
+"en": "It is the address of nick's house.",
+"zh": "这就是尼克家的地址。"
+},
+{
+"s": 37.96,
+"e": 43.2,
+"en": "The relative location of nick's house is near the post office.",
+"zh": "尼克家的相对位置是在邮局附近。"
+},
+{
+"s": 44.11,
+"e": 47.56,
+"en": "It's easy to find nick's house on a map.",
+"zh": "在地图上很容易找到尼克的家。"
+},
+{
+"s": 48.37,
+"e": 51.85,
+"en": "Using the columns and rows of a map grid.",
+"zh": "利用地图网格的列和行。"
+},
+{
+"s": 52.21,
+"e": 54.93,
+"en": "His house can be found on the map.",
+"zh": "就能在地图上找到他的家。"
+},
+{
+"s": 55.84,
+"e": 59.86,
+"en": "Both of them show the location of nick's house.",
+"zh": "两者都显示了尼克家的位置。"
+},
+{
+"s": 60.83,
+"e": 65.56,
+"en": "The map shows both the absolute and relative locations.",
+"zh": "地图上既显示绝对位置，也显示相对位置。"
+},
+{
+"s": 66.51,
+"e": 70.73,
+"en": "Sometimes nick writes letters to his uncle.",
+"zh": "有时尼克给叔叔写信。"
+},
+{
+"s": 71.85,
+"e": 76.18,
+"en": "His uncle lives in a separate town from nick's family.",
+"zh": "他叔叔住在与尼克家分开的另一座镇上。"
+},
+{
+"s": 77.31,
+"e": 84.22,
+"en": "Nick has to write his absolute location on the envelope before he posts the letter.",
+"zh": "尼克寄信前必须在信封上写下自己的绝对位置。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 14 Key Vocabulary: Various Landforms",
+"book": "Social studies 4",
+"lesson": 14,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-27.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-27.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_14.jpg",
+"sentences": [
+{
+"s": 6.46,
+"e": 10.87,
+"en": "Various Landforms.",
+"zh": "各种地貌。"
+},
+{
+"s": 11.92,
+"e": 13.06,
+"en": "landform",
+"zh": "地貌"
+},
+{
+"s": 14.11,
+"e": 16.66,
+"en": "A shape on the surface of the earth.",
+"zh": "地球表面的形状。"
+},
+{
+"s": 18.72,
+"e": 19.7,
+"en": "stretch",
+"zh": "延伸"
+},
+{
+"s": 20.75,
+"e": 22.11,
+"en": "To reach out.",
+"zh": "向外延伸。"
+},
+{
+"s": 24.05,
+"e": 25.66,
+"en": "mountain range",
+"zh": "山脉"
+},
+{
+"s": 26.61,
+"e": 28.46,
+"en": "A series of mountains.",
+"zh": "一连串的山。"
+},
+{
+"s": 30.56,
+"e": 31.32,
+"en": "gulf",
+"zh": "海湾"
+},
+{
+"s": 32.37,
+"e": 36.37,
+"en": "An area of water that is partly surrounded by land.",
+"zh": "部分被陆地包围的水域。"
+},
+{
+"s": 38.43,
+"e": 39.54,
+"en": "located",
+"zh": "位于"
+},
+{
+"s": 40.62,
+"e": 44.06,
+"en": "Being or existing in a certain place.",
+"zh": "位于或存在于某个地方。"
+},
+{
+"s": 45.95,
+"e": 47.04,
+"en": "peninsula",
+"zh": "半岛"
+},
+{
+"s": 48.03,
+"e": 52.51,
+"en": "An area of land that has water around its three sides.",
+"zh": "三面环水的陆地。"
+},
+{
+"s": 54.46,
+"e": 55.46,
+"en": "trace",
+"zh": "描画"
+},
+{
+"s": 56.33,
+"e": 57.82,
+"en": "To follow something.",
+"zh": "沿着某物描画。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 14 Reading: Various Landforms",
+"book": "Social studies 4",
+"lesson": 14,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-28.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-28.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_14.jpg",
+"sentences": [
+{
+"s": 1.11,
+"e": 2.87,
+"en": "Various Landforms.",
+"zh": "各种地貌。"
+},
+{
+"s": 3.97,
+"e": 9.65,
+"en": "You can see many different natural features such as mountains on the earth's surface.",
+"zh": "你可以在地球表面看到许多不同的自然特征，比如山脉。"
+},
+{
+"s": 10.34,
+"e": 12.44,
+"en": "They are called landforms.",
+"zh": "它们被称为地貌。"
+},
+{
+"s": 13.09,
+"e": 17.67,
+"en": "The landforms in north america change from place to place.",
+"zh": "北美洲的地貌因地而异。"
+},
+{
+"s": 18.38,
+"e": 24.76,
+"en": "In central north america the great plains stretch out for thousands of miles.",
+"zh": "在北美洲中部，大平原延伸数千英里。"
+},
+{
+"s": 25.88,
+"e": 31.99,
+"en": "To the west of the great plains the rocky mountain ranges reach up to the sky.",
+"zh": "大平原以西，落基山脉高耸入云。"
+},
+{
+"s": 32.94,
+"e": 39.17,
+"en": "Travel further west and you come to a large body of water called the pacific ocean.",
+"zh": "继续向西走，你会来到一片叫作太平洋的大水域。"
+},
+{
+"s": 40.17,
+"e": 45.3,
+"en": "If you trace your finger down the map you will come to the gulf of mexico.",
+"zh": "如果你用手指沿着地图往下描，就会来到墨西哥湾。"
+},
+{
+"s": 46.14,
+"e": 51.47,
+"en": "The gulf of mexico is located between the united states and mexico.",
+"zh": "墨西哥湾位于美国和墨西哥之间。"
+},
+{
+"s": 52.34,
+"e": 56.62,
+"en": "East of the gulf of mexico is the florida peninsula.",
+"zh": "墨西哥湾以东是佛罗里达半岛。"
+},
+{
+"s": 57.18,
+"e": 62.55,
+"en": "This is a large body of land sticking out of the north american continent.",
+"zh": "这是一块从北美大陆伸出来的大片陆地。"
+},
+{
+"s": 63.44,
+"e": 68.48,
+"en": "The north american continent has many different kinds of landforms.",
+"zh": "北美大陆有许多不同种类的地貌。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 15 Key Vocabulary: Earth's Resources",
+"book": "Social studies 4",
+"lesson": 15,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-29.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-29.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/voc_15.jpg",
+"sentences": [
+{
+"s": 6.97,
+"e": 11.98,
+"en": "Earth's Resources.",
+"zh": "地球的资源。"
+},
+{
+"s": 13.75,
+"e": 14.81,
+"en": "coal",
+"zh": "煤"
+},
+{
+"s": 15.71,
+"e": 20.7,
+"en": "A kind of mineral that is black and hard and burned for heat.",
+"zh": "一种黑色坚硬的矿物，燃烧取暖。"
+},
+{
+"s": 22.56,
+"e": 23.82,
+"en": "replace",
+"zh": "替换"
+},
+{
+"s": 24.87,
+"e": 27.74,
+"en": "To be used instead of something else.",
+"zh": "被用来代替别的东西。"
+},
+{
+"s": 29.85,
+"e": 31.23,
+"en": "environment",
+"zh": "环境"
+},
+{
+"s": 32.23,
+"e": 37.26,
+"en": "The air water land and living things around you.",
+"zh": "你周围的空气、水、土地和生物。"
+},
+{
+"s": 39.15,
+"e": 40.29,
+"en": "soil",
+"zh": "土壤"
+},
+{
+"s": 41.28,
+"e": 44.25,
+"en": "The top part of the earth or ground.",
+"zh": "地球或地面的表层。"
+},
+{
+"s": 46.18,
+"e": 47.38,
+"en": "pollute",
+"zh": "污染"
+},
+{
+"s": 48.25,
+"e": 53.22,
+"en": "To make something dirty or add harmful materials to it.",
+"zh": "使某物变脏或向其加入有害物质。"
+},
+{
+"s": 55.11,
+"e": 56.8,
+"en": "conservation",
+"zh": "保护"
+},
+{
+"s": 57.69,
+"e": 61.26,
+"en": "Protecting something from harm or damage.",
+"zh": "保护某物免受伤害或破坏。"
+},
+{
+"s": 63.32,
+"e": 64.72,
+"en": "run out",
+"zh": "用完"
+},
+{
+"s": 65.63,
+"e": 68.07,
+"en": "To use all of something.",
+"zh": "把某物用完。"
+}
+]
+},
+{
+"title": "Social studies 4 · Lesson 15 Reading: Earth's Resources",
+"book": "Social studies 4",
+"lesson": 15,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-30.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/audio/atr-so-4-30.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@49/atr/social-4/v1/img/read_15.jpg",
+"sentences": [
+{
+"s": 1.23,
+"e": 2.87,
+"en": "Earth's Resources.",
+"zh": "地球的资源。"
+},
+{
+"s": 4.02,
+"e": 9.47,
+"en": "The earth has many natural resources that people need to live.",
+"zh": "地球上有许多人们生存所需的自然资源。"
+},
+{
+"s": 10.2,
+"e": 16.32,
+"en": "Trees coal oil and water are all natural resources.",
+"zh": "树木、煤、石油和水都是自然资源。"
+},
+{
+"s": 17.24,
+"e": 20.17,
+"en": "Some resources can be replaced.",
+"zh": "有些资源可以替换。"
+},
+{
+"s": 20.77,
+"e": 27.06,
+"en": "If we plant another tree after we cut a tree down new trees will grow.",
+"zh": "如果我们砍倒一棵树后再种一棵，新的树就会长出来。"
+},
+{
+"s": 28.06,
+"e": 31.23,
+"en": "But some resources cannot be replaced.",
+"zh": "但有些资源无法替换。"
+},
+{
+"s": 31.85,
+"e": 36.68,
+"en": "Resources like oil and coal will not last forever.",
+"zh": "石油和煤这样的资源不会永远存在。"
+},
+{
+"s": 37.4,
+"e": 39.77,
+"en": "One day they will run out.",
+"zh": "总有一天它们会用完。"
+},
+{
+"s": 40.62,
+"e": 44.67,
+"en": "So we must be careful when using these resources.",
+"zh": "所以使用这些资源时必须小心。"
+},
+{
+"s": 45.76,
+"e": 48.82,
+"en": "Using too many natural resources.",
+"zh": "使用过多的自然资源。"
+},
+{
+"s": 49.02,
+"e": 51.91,
+"en": "Can have a bad effect on the environment.",
+"zh": "会对环境产生不良影响。"
+},
+{
+"s": 52.76,
+"e": 56.65,
+"en": "If that happens it will make our lives difficult.",
+"zh": "如果发生这种情况，我们的生活会变得困难。"
+},
+{
+"s": 57.67,
+"e": 64.59,
+"en": "If we cut down too many trees the soil will be washed away by rain and wind.",
+"zh": "如果我们砍伐太多树木，土壤会被雨水和风冲走。"
+},
+{
+"s": 65.46,
+"e": 68.92,
+"en": "Using too much coal will pollute the air.",
+"zh": "使用太多煤会污染空气。"
+},
+{
+"s": 70.09,
+"e": 75.26,
+"en": "We should have conservation plans to use our resources carefully.",
+"zh": "我们应该制定保护计划，谨慎使用资源。"
+},
+{
+"s": 76.3,
+"e": 80.79,
+"en": "If we do this we can enjoy our resources longer.",
+"zh": "如果这样做，我们就能更长久地享用资源。"
+}
+]
+}
+]
+}
