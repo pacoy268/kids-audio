@@ -1,22 +1,23 @@
 {
 "book": "Reading for Vocabulary B",
 "version": 1,
-"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/cover.jpg",
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/cover.jpg",
 "courses": [
 {
 "title": "Reading for Vocabulary B · Lesson 01 Key Vocabulary: Sharks",
 "book": "Reading for Vocabulary B",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-01.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-01.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-01.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_01.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_01.jpg",
 "sentences": [
 {
 "s": 20.96,
 "e": 21.74,
 "en": "creature",
-"zh": "生物；动物"
+"zh": "生物；动物",
+"v": 1
 },
 {
 "s": 21.75,
@@ -39,7 +40,8 @@
 "s": 26.81,
 "e": 27.69,
 "en": "hunter",
-"zh": "猎人"
+"zh": "猎人",
+"v": 1
 },
 {
 "s": 27.7,
@@ -62,7 +64,8 @@
 "s": 32.57,
 "e": 33.67,
 "en": "amazing",
-"zh": "令人惊叹的"
+"zh": "令人惊叹的",
+"v": 1
 },
 {
 "s": 33.68,
@@ -85,7 +88,8 @@
 "s": 39.62,
 "e": 40.48,
 "en": "change",
-"zh": "变化；改变"
+"zh": "变化；改变",
+"v": 1
 },
 {
 "s": 40.49,
@@ -108,7 +112,8 @@
 "s": 46.74,
 "e": 47.63,
 "en": "drop",
-"zh": "一滴；少量液体"
+"zh": "一滴；少量液体",
+"v": 1
 },
 {
 "s": 47.64,
@@ -131,7 +136,8 @@
 "s": 53.35,
 "e": 54.0,
 "en": "teeth",
-"zh": "牙齿（tooth 的复数）"
+"zh": "牙齿（tooth 的复数）",
+"v": 1
 },
 {
 "s": 54.01,
@@ -154,7 +160,8 @@
 "s": 59.43,
 "e": 60.27,
 "en": "tiny",
-"zh": "极小的"
+"zh": "极小的",
+"v": 1
 },
 {
 "s": 60.28,
@@ -177,7 +184,8 @@
 "s": 65.64,
 "e": 66.51,
 "en": "appear",
-"zh": "出现"
+"zh": "出现",
+"v": 1
 },
 {
 "s": 66.52,
@@ -200,7 +208,8 @@
 "s": 72.11,
 "e": 72.82,
 "en": "blood",
-"zh": "血；血液"
+"zh": "血；血液",
+"v": 1
 },
 {
 "s": 72.83,
@@ -223,7 +232,8 @@
 "s": 78.21,
 "e": 79.13,
 "en": "scary",
-"zh": "吓人的"
+"zh": "吓人的",
+"v": 1
 },
 {
 "s": 79.14,
@@ -246,7 +256,8 @@
 "s": 84.18,
 "e": 85.16,
 "en": "strong",
-"zh": "强壮的"
+"zh": "强壮的",
+"v": 1
 },
 {
 "s": 85.17,
@@ -269,7 +280,8 @@
 "s": 90.95,
 "e": 91.71,
 "en": "shark",
-"zh": "鲨鱼"
+"zh": "鲨鱼",
+"v": 1
 },
 {
 "s": 91.72,
@@ -292,7 +304,8 @@
 "s": 96.64,
 "e": 97.36,
 "en": "dark",
-"zh": "黑暗的"
+"zh": "黑暗的",
+"v": 1
 },
 {
 "s": 97.37,
@@ -315,7 +328,8 @@
 "s": 103.73,
 "e": 104.47,
 "en": "hide",
-"zh": "躲藏"
+"zh": "躲藏",
+"v": 1
 },
 {
 "s": 104.48,
@@ -338,7 +352,8 @@
 "s": 109.78,
 "e": 110.67,
 "en": "swim",
-"zh": "游泳"
+"zh": "游泳",
+"v": 1
 },
 {
 "s": 110.68,
@@ -361,7 +376,8 @@
 "s": 115.66,
 "e": 116.53,
 "en": "open",
-"zh": "开着的"
+"zh": "开着的",
+"v": 1
 },
 {
 "s": 116.54,
@@ -387,9 +403,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-02.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-02.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-02.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_01.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_01.jpg",
 "sentences": [
 {
 "s": 7.72,
@@ -572,15 +588,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-03.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-03.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-03.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_02.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_02.jpg",
 "sentences": [
 {
 "s": 10.57,
 "e": 11.28,
 "en": "imagine",
-"zh": "想象"
+"zh": "想象",
+"v": 1
 },
 {
 "s": 11.29,
@@ -603,7 +620,8 @@
 "s": 15.71,
 "e": 16.81,
 "en": "surround",
-"zh": "环绕；包围"
+"zh": "环绕；包围",
+"v": 1
 },
 {
 "s": 16.82,
@@ -626,7 +644,8 @@
 "s": 22.0,
 "e": 22.78,
 "en": "peaceful",
-"zh": "平静的"
+"zh": "平静的",
+"v": 1
 },
 {
 "s": 22.79,
@@ -649,7 +668,8 @@
 "s": 28.63,
 "e": 29.41,
 "en": "mystery",
-"zh": "谜；奥秘"
+"zh": "谜；奥秘",
+"v": 1
 },
 {
 "s": 29.42,
@@ -672,7 +692,8 @@
 "s": 34.55,
 "e": 35.32,
 "en": "sail",
-"zh": "航行"
+"zh": "航行",
+"v": 1
 },
 {
 "s": 35.33,
@@ -695,7 +716,8 @@
 "s": 40.5,
 "e": 41.19,
 "en": "clear",
-"zh": "清澈的"
+"zh": "清澈的",
+"v": 1
 },
 {
 "s": 41.2,
@@ -718,7 +740,8 @@
 "s": 45.87,
 "e": 46.88,
 "en": "explore",
-"zh": "探索"
+"zh": "探索",
+"v": 1
 },
 {
 "s": 46.89,
@@ -741,7 +764,8 @@
 "s": 52.08,
 "e": 52.86,
 "en": "calm",
-"zh": "平静的"
+"zh": "平静的",
+"v": 1
 },
 {
 "s": 52.87,
@@ -764,7 +788,8 @@
 "s": 57.75,
 "e": 58.52,
 "en": "wave",
-"zh": "海浪"
+"zh": "海浪",
+"v": 1
 },
 {
 "s": 58.53,
@@ -787,7 +812,8 @@
 "s": 64.34,
 "e": 64.95,
 "en": "ship",
-"zh": "大船"
+"zh": "大船",
+"v": 1
 },
 {
 "s": 64.96,
@@ -810,7 +836,8 @@
 "s": 69.56,
 "e": 70.45,
 "en": "enjoy",
-"zh": "享受"
+"zh": "享受",
+"v": 1
 },
 {
 "s": 70.46,
@@ -833,7 +860,8 @@
 "s": 75.84,
 "e": 76.85,
 "en": "across",
-"zh": "穿过"
+"zh": "穿过",
+"v": 1
 },
 {
 "s": 76.86,
@@ -856,7 +884,8 @@
 "s": 82.47,
 "e": 83.24,
 "en": "ride",
-"zh": "骑行；乘坐"
+"zh": "骑行；乘坐",
+"v": 1
 },
 {
 "s": 83.25,
@@ -879,7 +908,8 @@
 "s": 88.61,
 "e": 89.56,
 "en": "relaxing",
-"zh": "令人放松的"
+"zh": "令人放松的",
+"v": 1
 },
 {
 "s": 89.57,
@@ -902,7 +932,8 @@
 "s": 95.03,
 "e": 95.74,
 "en": "bottom",
-"zh": "底部"
+"zh": "底部",
+"v": 1
 },
 {
 "s": 95.75,
@@ -925,7 +956,8 @@
 "s": 101.36,
 "e": 102.42,
 "en": "scientist",
-"zh": "科学家"
+"zh": "科学家",
+"v": 1
 },
 {
 "s": 102.43,
@@ -951,9 +983,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-04.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-04.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-04.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_02.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_02.jpg",
 "sentences": [
 {
 "s": 7.48,
@@ -1118,15 +1150,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-05.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-05.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-05.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_03.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_03.jpg",
 "sentences": [
 {
 "s": 10.56,
 "e": 11.49,
 "en": "pollution",
-"zh": "污染"
+"zh": "污染",
+"v": 1
 },
 {
 "s": 11.5,
@@ -1149,7 +1182,8 @@
 "s": 16.99,
 "e": 17.98,
 "en": "harmful",
-"zh": "有害的"
+"zh": "有害的",
+"v": 1
 },
 {
 "s": 17.99,
@@ -1172,7 +1206,8 @@
 "s": 23.63,
 "e": 24.46,
 "en": "prevent",
-"zh": "防止"
+"zh": "防止",
+"v": 1
 },
 {
 "s": 24.47,
@@ -1195,7 +1230,8 @@
 "s": 29.79,
 "e": 30.72,
 "en": "factory",
-"zh": "工厂"
+"zh": "工厂",
+"v": 1
 },
 {
 "s": 30.73,
@@ -1218,7 +1254,8 @@
 "s": 36.11,
 "e": 37.05,
 "en": "dirty",
-"zh": "脏的"
+"zh": "脏的",
+"v": 1
 },
 {
 "s": 37.06,
@@ -1241,7 +1278,8 @@
 "s": 41.81,
 "e": 42.38,
 "en": "earth",
-"zh": "地球"
+"zh": "地球",
+"v": 1
 },
 {
 "s": 42.39,
@@ -1264,7 +1302,8 @@
 "s": 48.21,
 "e": 49.02,
 "en": "water",
-"zh": "水"
+"zh": "水",
+"v": 1
 },
 {
 "s": 49.03,
@@ -1287,7 +1326,8 @@
 "s": 54.65,
 "e": 55.43,
 "en": "breathe",
-"zh": "呼吸"
+"zh": "呼吸",
+"v": 1
 },
 {
 "s": 55.44,
@@ -1310,7 +1350,8 @@
 "s": 60.74,
 "e": 61.5,
 "en": "mix",
-"zh": "混合"
+"zh": "混合",
+"v": 1
 },
 {
 "s": 61.51,
@@ -1333,7 +1374,8 @@
 "s": 66.61,
 "e": 67.32,
 "en": "smoke",
-"zh": "烟"
+"zh": "烟",
+"v": 1
 },
 {
 "s": 67.33,
@@ -1356,7 +1398,8 @@
 "s": 72.69,
 "e": 73.44,
 "en": "dust",
-"zh": "灰尘"
+"zh": "灰尘",
+"v": 1
 },
 {
 "s": 73.45,
@@ -1379,7 +1422,9 @@
 "s": 78.94,
 "e": 80.96,
 "en": "sick",
-"zh": "生病的"
+"zh": "生病的",
+"v": 1,
+"cut": 79.66
 },
 {
 "s": 80.97,
@@ -1402,7 +1447,8 @@
 "s": 85.27,
 "e": 86.04,
 "en": "pick up",
-"zh": "捡起"
+"zh": "捡起",
+"v": 1
 },
 {
 "s": 86.05,
@@ -1425,7 +1471,8 @@
 "s": 91.39,
 "e": 92.31,
 "en": "driving",
-"zh": "驾驶"
+"zh": "驾驶",
+"v": 1
 },
 {
 "s": 92.32,
@@ -1448,7 +1495,8 @@
 "s": 97.4,
 "e": 98.26,
 "en": "trash",
-"zh": "垃圾"
+"zh": "垃圾",
+"v": 1
 },
 {
 "s": 98.27,
@@ -1471,7 +1519,8 @@
 "s": 103.68,
 "e": 104.37,
 "en": "kill",
-"zh": "杀死"
+"zh": "杀死",
+"v": 1
 },
 {
 "s": 104.38,
@@ -1497,9 +1546,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-06.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-06.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-06.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_03.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_03.jpg",
 "sentences": [
 {
 "s": 7.64,
@@ -1670,15 +1719,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-07.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-07.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-07.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_04.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_04.jpg",
 "sentences": [
 {
 "s": 10.57,
 "e": 11.27,
 "en": "diamond",
-"zh": "钻石"
+"zh": "钻石",
+"v": 1
 },
 {
 "s": 11.28,
@@ -1701,7 +1751,8 @@
 "s": 16.64,
 "e": 17.45,
 "en": "jewelry",
-"zh": "珠宝"
+"zh": "珠宝",
+"v": 1
 },
 {
 "s": 17.46,
@@ -1724,7 +1775,8 @@
 "s": 23.29,
 "e": 23.68,
 "en": "search",
-"zh": "寻找"
+"zh": "寻找",
+"v": 1
 },
 {
 "s": 23.69,
@@ -1747,7 +1799,8 @@
 "s": 29.01,
 "e": 29.73,
 "en": "mining",
-"zh": "采矿"
+"zh": "采矿",
+"v": 1
 },
 {
 "s": 29.74,
@@ -1770,7 +1823,8 @@
 "s": 35.41,
 "e": 36.06,
 "en": "pay",
-"zh": "支付"
+"zh": "支付",
+"v": 1
 },
 {
 "s": 36.07,
@@ -1793,7 +1847,8 @@
 "s": 41.7,
 "e": 42.5,
 "en": "shiny",
-"zh": "闪亮的"
+"zh": "闪亮的",
+"v": 1
 },
 {
 "s": 42.51,
@@ -1816,7 +1871,8 @@
 "s": 47.34,
 "e": 48.12,
 "en": "rare",
-"zh": "稀有的"
+"zh": "稀有的",
+"v": 1
 },
 {
 "s": 48.13,
@@ -1839,7 +1895,8 @@
 "s": 53.81,
 "e": 54.65,
 "en": "soft",
-"zh": "柔软的"
+"zh": "柔软的",
+"v": 1
 },
 {
 "s": 54.66,
@@ -1862,7 +1919,8 @@
 "s": 59.98,
 "e": 60.66,
 "en": "buy",
-"zh": "买"
+"zh": "买",
+"v": 1
 },
 {
 "s": 60.67,
@@ -1885,7 +1943,8 @@
 "s": 66.16,
 "e": 66.94,
 "en": "crazy",
-"zh": "疯狂的"
+"zh": "疯狂的",
+"v": 1
 },
 {
 "s": 66.95,
@@ -1908,7 +1967,8 @@
 "s": 72.94,
 "e": 73.93,
 "en": "inside",
-"zh": "在里面"
+"zh": "在里面",
+"v": 1
 },
 {
 "s": 73.94,
@@ -1931,7 +1991,8 @@
 "s": 79.91,
 "e": 80.72,
 "en": "guess",
-"zh": "猜测"
+"zh": "猜测",
+"v": 1
 },
 {
 "s": 80.73,
@@ -1954,7 +2015,8 @@
 "s": 85.94,
 "e": 86.63,
 "en": "dig",
-"zh": "挖"
+"zh": "挖",
+"v": 1
 },
 {
 "s": 86.64,
@@ -1977,7 +2039,8 @@
 "s": 91.33,
 "e": 92.07,
 "en": "deep",
-"zh": "深的"
+"zh": "深的",
+"v": 1
 },
 {
 "s": 92.08,
@@ -2000,7 +2063,8 @@
 "s": 97.24,
 "e": 97.91,
 "en": "river",
-"zh": "河流"
+"zh": "河流",
+"v": 1
 },
 {
 "s": 97.92,
@@ -2023,7 +2087,8 @@
 "s": 102.91,
 "e": 103.56,
 "en": "lake",
-"zh": "湖"
+"zh": "湖",
+"v": 1
 },
 {
 "s": 103.57,
@@ -2049,9 +2114,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-08.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-08.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-08.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_04.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_04.jpg",
 "sentences": [
 {
 "s": 7.52,
@@ -2258,15 +2323,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-09.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-09.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-09.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_05.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_05.jpg",
 "sentences": [
 {
 "s": 10.6,
 "e": 11.56,
 "en": "arrowhead",
-"zh": "箭头"
+"zh": "箭头",
+"v": 1
 },
 {
 "s": 11.57,
@@ -2289,7 +2355,8 @@
 "s": 17.29,
 "e": 18.1,
 "en": "hammer",
-"zh": "锤子"
+"zh": "锤子",
+"v": 1
 },
 {
 "s": 18.11,
@@ -2312,7 +2379,8 @@
 "s": 23.16,
 "e": 24.1,
 "en": "useful",
-"zh": "有用的"
+"zh": "有用的",
+"v": 1
 },
 {
 "s": 24.11,
@@ -2335,7 +2403,8 @@
 "s": 29.44,
 "e": 30.26,
 "en": "famous",
-"zh": "著名的"
+"zh": "著名的",
+"v": 1
 },
 {
 "s": 30.27,
@@ -2358,7 +2427,8 @@
 "s": 35.2,
 "e": 35.97,
 "en": "tool",
-"zh": "工具"
+"zh": "工具",
+"v": 1
 },
 {
 "s": 35.98,
@@ -2381,7 +2451,8 @@
 "s": 41.61,
 "e": 42.47,
 "en": "sharp",
-"zh": "锋利的"
+"zh": "锋利的",
+"v": 1
 },
 {
 "s": 42.48,
@@ -2404,7 +2475,8 @@
 "s": 47.5,
 "e": 48.34,
 "en": "chisel",
-"zh": "凿子"
+"zh": "凿子",
+"v": 1
 },
 {
 "s": 48.35,
@@ -2427,7 +2499,8 @@
 "s": 54.24,
 "e": 55.27,
 "en": "statue",
-"zh": "雕像"
+"zh": "雕像",
+"v": 1
 },
 {
 "s": 55.28,
@@ -2450,7 +2523,8 @@
 "s": 61.06,
 "e": 61.82,
 "en": "find",
-"zh": "找到"
+"zh": "找到",
+"v": 1
 },
 {
 "s": 61.83,
@@ -2473,7 +2547,8 @@
 "s": 67.54,
 "e": 68.31,
 "en": "throw",
-"zh": "扔"
+"zh": "扔",
+"v": 1
 },
 {
 "s": 68.32,
@@ -2496,7 +2571,8 @@
 "s": 74.5,
 "e": 75.31,
 "en": "pond",
-"zh": "池塘"
+"zh": "池塘",
+"v": 1
 },
 {
 "s": 75.32,
@@ -2519,7 +2595,8 @@
 "s": 81.25,
 "e": 82.18,
 "en": "stone",
-"zh": "石头"
+"zh": "石头",
+"v": 1
 },
 {
 "s": 82.19,
@@ -2542,7 +2619,8 @@
 "s": 87.7,
 "e": 88.51,
 "en": "bowl",
-"zh": "碗"
+"zh": "碗",
+"v": 1
 },
 {
 "s": 88.52,
@@ -2565,7 +2643,8 @@
 "s": 94.05,
 "e": 94.77,
 "en": "knife",
-"zh": "刀"
+"zh": "刀",
+"v": 1
 },
 {
 "s": 94.78,
@@ -2588,7 +2667,8 @@
 "s": 99.55,
 "e": 100.4,
 "en": "bow",
-"zh": "弓"
+"zh": "弓",
+"v": 1
 },
 {
 "s": 100.41,
@@ -2611,7 +2691,8 @@
 "s": 105.78,
 "e": 106.56,
 "en": "flat",
-"zh": "平的"
+"zh": "平的",
+"v": 1
 },
 {
 "s": 106.57,
@@ -2637,9 +2718,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-10.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-10.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-10.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_05.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_05.jpg",
 "sentences": [
 {
 "s": 7.6,
@@ -2786,15 +2867,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-11.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-11.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-11.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_06.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_06.jpg",
 "sentences": [
 {
 "s": 10.55,
 "e": 11.43,
 "en": "expensive",
-"zh": "昂贵的"
+"zh": "昂贵的",
+"v": 1
 },
 {
 "s": 11.44,
@@ -2817,7 +2899,8 @@
 "s": 16.39,
 "e": 17.31,
 "en": "dynamite",
-"zh": "炸药"
+"zh": "炸药",
+"v": 1
 },
 {
 "s": 17.32,
@@ -2840,7 +2923,8 @@
 "s": 22.38,
 "e": 23.39,
 "en": "dangerous",
-"zh": "危险的"
+"zh": "危险的",
+"v": 1
 },
 {
 "s": 23.4,
@@ -2863,7 +2947,8 @@
 "s": 28.36,
 "e": 29.15,
 "en": "finish",
-"zh": "完成"
+"zh": "完成",
+"v": 1
 },
 {
 "s": 29.16,
@@ -2886,7 +2971,8 @@
 "s": 34.1,
 "e": 34.92,
 "en": "artist",
-"zh": "艺术家"
+"zh": "艺术家",
+"v": 1
 },
 {
 "s": 34.93,
@@ -2909,7 +2995,8 @@
 "s": 40.0,
 "e": 40.81,
 "en": "face",
-"zh": "脸"
+"zh": "脸",
+"v": 1
 },
 {
 "s": 40.82,
@@ -2932,7 +3019,8 @@
 "s": 45.78,
 "e": 46.6,
 "en": "mountain",
-"zh": "山"
+"zh": "山",
+"v": 1
 },
 {
 "s": 46.61,
@@ -2955,7 +3043,8 @@
 "s": 52.11,
 "e": 52.87,
 "en": "crack",
-"zh": "裂缝"
+"zh": "裂缝",
+"v": 1
 },
 {
 "s": 52.88,
@@ -2978,7 +3067,8 @@
 "s": 57.9,
 "e": 58.6,
 "en": "shape",
-"zh": "形状"
+"zh": "形状",
+"v": 1
 },
 {
 "s": 58.61,
@@ -3001,7 +3091,8 @@
 "s": 64.12,
 "e": 65.01,
 "en": "large",
-"zh": "大的"
+"zh": "大的",
+"v": 1
 },
 {
 "s": 65.02,
@@ -3024,7 +3115,8 @@
 "s": 70.46,
 "e": 71.25,
 "en": "million",
-"zh": "百万"
+"zh": "百万",
+"v": 1
 },
 {
 "s": 71.26,
@@ -3047,7 +3139,8 @@
 "s": 76.96,
 "e": 77.66,
 "en": "high",
-"zh": "高的"
+"zh": "高的",
+"v": 1
 },
 {
 "s": 77.67,
@@ -3070,7 +3163,8 @@
 "s": 83.21,
 "e": 83.95,
 "en": "easy",
-"zh": "容易的"
+"zh": "容易的",
+"v": 1
 },
 {
 "s": 83.96,
@@ -3093,7 +3187,8 @@
 "s": 89.1,
 "e": 89.84,
 "en": "long",
-"zh": "长的"
+"zh": "长的",
+"v": 1
 },
 {
 "s": 89.85,
@@ -3116,7 +3211,8 @@
 "s": 95.52,
 "e": 96.12,
 "en": "hurt",
-"zh": "疼；伤害"
+"zh": "疼；伤害",
+"v": 1
 },
 {
 "s": 96.13,
@@ -3139,7 +3235,8 @@
 "s": 100.61,
 "e": 101.34,
 "en": "die",
-"zh": "死亡"
+"zh": "死亡",
+"v": 1
 },
 {
 "s": 101.35,
@@ -3165,9 +3262,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-12.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-12.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-12.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_06.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_06.jpg",
 "sentences": [
 {
 "s": 7.8,
@@ -3374,15 +3471,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-13.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-13.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-13.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_07.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_07.jpg",
 "sentences": [
 {
 "s": 10.52,
 "e": 11.57,
 "en": "astronaut",
-"zh": "宇航员"
+"zh": "宇航员",
+"v": 1
 },
 {
 "s": 11.58,
@@ -3405,7 +3503,8 @@
 "s": 17.07,
 "e": 17.94,
 "en": "training",
-"zh": "训练"
+"zh": "训练",
+"v": 1
 },
 {
 "s": 17.95,
@@ -3428,7 +3527,8 @@
 "s": 23.25,
 "e": 24.28,
 "en": "satellite",
-"zh": "卫星"
+"zh": "卫星",
+"v": 1
 },
 {
 "s": 24.29,
@@ -3451,7 +3551,8 @@
 "s": 29.78,
 "e": 30.9,
 "en": "newspaper",
-"zh": "报纸"
+"zh": "报纸",
+"v": 1
 },
 {
 "s": 30.91,
@@ -3474,7 +3575,8 @@
 "s": 36.29,
 "e": 37.15,
 "en": "study",
-"zh": "学习"
+"zh": "学习",
+"v": 1
 },
 {
 "s": 37.16,
@@ -3497,7 +3599,8 @@
 "s": 41.8,
 "e": 42.93,
 "en": "space shuttle",
-"zh": "航天飞机"
+"zh": "航天飞机",
+"v": 1
 },
 {
 "s": 42.94,
@@ -3520,7 +3623,8 @@
 "s": 48.39,
 "e": 49.2,
 "en": "planet",
-"zh": "行星"
+"zh": "行星",
+"v": 1
 },
 {
 "s": 49.21,
@@ -3543,7 +3647,8 @@
 "s": 54.76,
 "e": 55.46,
 "en": "flight",
-"zh": "飞行"
+"zh": "飞行",
+"v": 1
 },
 {
 "s": 55.47,
@@ -3566,7 +3671,8 @@
 "s": 60.06,
 "e": 61.06,
 "en": "wonderful",
-"zh": "极好的"
+"zh": "极好的",
+"v": 1
 },
 {
 "s": 61.07,
@@ -3589,7 +3695,8 @@
 "s": 65.9,
 "e": 66.77,
 "en": "space",
-"zh": "太空"
+"zh": "太空",
+"v": 1
 },
 {
 "s": 66.78,
@@ -3612,7 +3719,8 @@
 "s": 72.48,
 "e": 73.42,
 "en": "science",
-"zh": "科学"
+"zh": "科学",
+"v": 1
 },
 {
 "s": 73.43,
@@ -3635,7 +3743,8 @@
 "s": 79.0,
 "e": 79.71,
 "en": "need",
-"zh": "需要"
+"zh": "需要",
+"v": 1
 },
 {
 "s": 79.72,
@@ -3658,7 +3767,8 @@
 "s": 84.57,
 "e": 85.2,
 "en": "pick",
-"zh": "挑选"
+"zh": "挑选",
+"v": 1
 },
 {
 "s": 85.21,
@@ -3681,7 +3791,8 @@
 "s": 90.04,
 "e": 90.84,
 "en": "learn",
-"zh": "学到"
+"zh": "学到",
+"v": 1
 },
 {
 "s": 90.85,
@@ -3704,7 +3815,8 @@
 "s": 96.11,
 "e": 97.02,
 "en": "around",
-"zh": "在……周围"
+"zh": "在……周围",
+"v": 1
 },
 {
 "s": 97.03,
@@ -3727,7 +3839,8 @@
 "s": 102.6,
 "e": 103.25,
 "en": "picture",
-"zh": "照片；图片"
+"zh": "照片；图片",
+"v": 1
 },
 {
 "s": 103.26,
@@ -3753,9 +3866,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-14.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-14.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-14.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_07.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_07.jpg",
 "sentences": [
 {
 "s": 7.48,
@@ -3908,15 +4021,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-15.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-15.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-15.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_08.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_08.jpg",
 "sentences": [
 {
 "s": 10.56,
 "e": 11.53,
 "en": "disappear",
-"zh": "消失"
+"zh": "消失",
+"v": 1
 },
 {
 "s": 11.54,
@@ -3939,7 +4053,8 @@
 "s": 16.31,
 "e": 17.14,
 "en": "demon",
-"zh": "恶魔"
+"zh": "恶魔",
+"v": 1
 },
 {
 "s": 17.15,
@@ -3962,7 +4077,8 @@
 "s": 22.1,
 "e": 22.96,
 "en": "forever",
-"zh": "永远"
+"zh": "永远",
+"v": 1
 },
 {
 "s": 22.97,
@@ -3985,7 +4101,8 @@
 "s": 28.1,
 "e": 29.16,
 "en": "explain",
-"zh": "解释"
+"zh": "解释",
+"v": 1
 },
 {
 "s": 29.17,
@@ -4008,7 +4125,8 @@
 "s": 34.57,
 "e": 35.21,
 "en": "block",
-"zh": "阻挡"
+"zh": "阻挡",
+"v": 1
 },
 {
 "s": 35.22,
@@ -4031,7 +4149,8 @@
 "s": 41.09,
 "e": 41.81,
 "en": "evil",
-"zh": "邪恶的"
+"zh": "邪恶的",
+"v": 1
 },
 {
 "s": 41.82,
@@ -4054,7 +4173,8 @@
 "s": 47.38,
 "e": 48.11,
 "en": "gather",
-"zh": "聚集"
+"zh": "聚集",
+"v": 1
 },
 {
 "s": 48.12,
@@ -4077,7 +4197,8 @@
 "s": 53.69,
 "e": 54.42,
 "en": "drum",
-"zh": "鼓"
+"zh": "鼓",
+"v": 1
 },
 {
 "s": 54.43,
@@ -4100,7 +4221,8 @@
 "s": 59.33,
 "e": 60.26,
 "en": "eclipse",
-"zh": "日食"
+"zh": "日食",
+"v": 1
 },
 {
 "s": 60.27,
@@ -4123,7 +4245,8 @@
 "s": 65.57,
 "e": 66.48,
 "en": "afraid",
-"zh": "害怕的"
+"zh": "害怕的",
+"v": 1
 },
 {
 "s": 66.49,
@@ -4146,7 +4269,8 @@
 "s": 71.33,
 "e": 72.02,
 "en": "silly",
-"zh": "傻的"
+"zh": "傻的",
+"v": 1
 },
 {
 "s": 72.03,
@@ -4169,7 +4293,8 @@
 "s": 76.84,
 "e": 77.56,
 "en": "hungry",
-"zh": "饥饿的"
+"zh": "饥饿的",
+"v": 1
 },
 {
 "s": 77.57,
@@ -4192,7 +4317,8 @@
 "s": 82.54,
 "e": 83.16,
 "en": "clap",
-"zh": "拍手"
+"zh": "拍手",
+"v": 1
 },
 {
 "s": 83.17,
@@ -4215,7 +4341,8 @@
 "s": 88.31,
 "e": 89.15,
 "en": "most",
-"zh": "大多数"
+"zh": "大多数",
+"v": 1
 },
 {
 "s": 89.16,
@@ -4238,7 +4365,8 @@
 "s": 94.19,
 "e": 94.98,
 "en": "town",
-"zh": "城镇"
+"zh": "城镇",
+"v": 1
 },
 {
 "s": 94.99,
@@ -4261,7 +4389,8 @@
 "s": 100.24,
 "e": 100.98,
 "en": "shout",
-"zh": "喊叫"
+"zh": "喊叫",
+"v": 1
 },
 {
 "s": 100.99,
@@ -4287,9 +4416,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-16.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-16.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-16.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_08.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_08.jpg",
 "sentences": [
 {
 "s": 7.76,
@@ -4454,15 +4583,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-17.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-17.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-17.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_09.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_09.jpg",
 "sentences": [
 {
 "s": 10.54,
 "e": 11.53,
 "en": "impossible",
-"zh": "不可能的"
+"zh": "不可能的",
+"v": 1
 },
 {
 "s": 11.54,
@@ -4485,7 +4615,8 @@
 "s": 17.25,
 "e": 18.22,
 "en": "gravity",
-"zh": "重力"
+"zh": "重力",
+"v": 1
 },
 {
 "s": 18.23,
@@ -4508,7 +4639,8 @@
 "s": 24.13,
 "e": 24.85,
 "en": "light",
-"zh": "轻的"
+"zh": "轻的",
+"v": 1
 },
 {
 "s": 24.86,
@@ -4531,7 +4663,8 @@
 "s": 29.67,
 "e": 30.41,
 "en": "heavy",
-"zh": "重的"
+"zh": "重的",
+"v": 1
 },
 {
 "s": 30.42,
@@ -4554,7 +4687,8 @@
 "s": 35.66,
 "e": 36.48,
 "en": "weigh",
-"zh": "重（多少）"
+"zh": "重（多少）",
+"v": 1
 },
 {
 "s": 36.49,
@@ -4577,7 +4711,8 @@
 "s": 41.58,
 "e": 42.49,
 "en": "Jupiter",
-"zh": "木星"
+"zh": "木星",
+"v": 1
 },
 {
 "s": 42.5,
@@ -4600,7 +4735,8 @@
 "s": 48.71,
 "e": 49.53,
 "en": "double",
-"zh": "双倍的"
+"zh": "双倍的",
+"v": 1
 },
 {
 "s": 49.54,
@@ -4623,7 +4759,8 @@
 "s": 55.12,
 "e": 55.92,
 "en": "diet",
-"zh": "节食；饮食"
+"zh": "节食；饮食",
+"v": 1
 },
 {
 "s": 55.93,
@@ -4646,7 +4783,8 @@
 "s": 61.86,
 "e": 62.71,
 "en": "lose",
-"zh": "丢失；减轻"
+"zh": "丢失；减轻",
+"v": 1
 },
 {
 "s": 62.72,
@@ -4669,7 +4807,8 @@
 "s": 67.62,
 "e": 68.44,
 "en": "jump",
-"zh": "跳"
+"zh": "跳",
+"v": 1
 },
 {
 "s": 68.45,
@@ -4692,7 +4831,8 @@
 "s": 73.24,
 "e": 73.97,
 "en": "pull",
-"zh": "拉"
+"zh": "拉",
+"v": 1
 },
 {
 "s": 73.98,
@@ -4715,7 +4855,8 @@
 "s": 79.23,
 "e": 80.14,
 "en": "down",
-"zh": "向下"
+"zh": "向下",
+"v": 1
 },
 {
 "s": 80.15,
@@ -4738,7 +4879,8 @@
 "s": 86.07,
 "e": 86.85,
 "en": "hard",
-"zh": "困难的"
+"zh": "困难的",
+"v": 1
 },
 {
 "s": 86.86,
@@ -4761,7 +4903,8 @@
 "s": 92.21,
 "e": 93.14,
 "en": "different",
-"zh": "不同的"
+"zh": "不同的",
+"v": 1
 },
 {
 "s": 93.15,
@@ -4784,7 +4927,8 @@
 "s": 98.04,
 "e": 98.87,
 "en": "carry",
-"zh": "搬运"
+"zh": "搬运",
+"v": 1
 },
 {
 "s": 98.88,
@@ -4807,7 +4951,8 @@
 "s": 104.73,
 "e": 105.47,
 "en": "friend",
-"zh": "朋友"
+"zh": "朋友",
+"v": 1
 },
 {
 "s": 105.48,
@@ -4833,9 +4978,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-18.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-18.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-18.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_09.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_09.jpg",
 "sentences": [
 {
 "s": 7.56,
@@ -5006,15 +5151,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-19.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-19.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-19.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_10.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_10.jpg",
 "sentences": [
 {
 "s": 10.55,
 "e": 11.17,
 "en": "straight",
-"zh": "直的"
+"zh": "直的",
+"v": 1
 },
 {
 "s": 11.18,
@@ -5037,7 +5183,8 @@
 "s": 15.51,
 "e": 16.29,
 "en": "stomach",
-"zh": "胃"
+"zh": "胃",
+"v": 1
 },
 {
 "s": 16.3,
@@ -5060,7 +5207,8 @@
 "s": 21.84,
 "e": 22.54,
 "en": "protect",
-"zh": "保护"
+"zh": "保护",
+"v": 1
 },
 {
 "s": 22.55,
@@ -5083,7 +5231,8 @@
 "s": 27.93,
 "e": 29.04,
 "en": "exercise",
-"zh": "锻炼"
+"zh": "锻炼",
+"v": 1
 },
 {
 "s": 29.05,
@@ -5106,7 +5255,8 @@
 "s": 34.14,
 "e": 34.96,
 "en": "grab",
-"zh": "抓住"
+"zh": "抓住",
+"v": 1
 },
 {
 "s": 34.97,
@@ -5129,7 +5279,8 @@
 "s": 39.85,
 "e": 40.7,
 "en": "skin",
-"zh": "皮肤"
+"zh": "皮肤",
+"v": 1
 },
 {
 "s": 40.71,
@@ -5152,7 +5303,8 @@
 "s": 46.39,
 "e": 46.81,
 "en": "reach",
-"zh": "伸手够到"
+"zh": "伸手够到",
+"v": 1
 },
 {
 "s": 46.82,
@@ -5175,7 +5327,8 @@
 "s": 52.51,
 "e": 53.31,
 "en": "curved",
-"zh": "弯曲的"
+"zh": "弯曲的",
+"v": 1
 },
 {
 "s": 53.32,
@@ -5198,7 +5351,8 @@
 "s": 59.13,
 "e": 59.92,
 "en": "move",
-"zh": "移动"
+"zh": "移动",
+"v": 1
 },
 {
 "s": 59.93,
@@ -5221,7 +5375,8 @@
 "s": 65.67,
 "e": 66.09,
 "en": "touch",
-"zh": "触摸"
+"zh": "触摸",
+"v": 1
 },
 {
 "s": 66.1,
@@ -5244,7 +5399,8 @@
 "s": 71.84,
 "e": 72.66,
 "en": "bone",
-"zh": "骨头"
+"zh": "骨头",
+"v": 1
 },
 {
 "s": 72.67,
@@ -5267,7 +5423,8 @@
 "s": 78.55,
 "e": 79.27,
 "en": "arm",
-"zh": "手臂"
+"zh": "手臂",
+"v": 1
 },
 {
 "s": 79.28,
@@ -5290,7 +5447,8 @@
 "s": 83.91,
 "e": 84.65,
 "en": "rib",
-"zh": "肋骨"
+"zh": "肋骨",
+"v": 1
 },
 {
 "s": 84.66,
@@ -5313,7 +5471,8 @@
 "s": 90.36,
 "e": 91.16,
 "en": "close",
-"zh": "近的"
+"zh": "近的",
+"v": 1
 },
 {
 "s": 91.17,
@@ -5336,7 +5495,8 @@
 "s": 96.16,
 "e": 96.98,
 "en": "cage",
-"zh": "笼子"
+"zh": "笼子",
+"v": 1
 },
 {
 "s": 96.99,
@@ -5359,7 +5519,8 @@
 "s": 102.0,
 "e": 102.78,
 "en": "leg",
-"zh": "腿"
+"zh": "腿",
+"v": 1
 },
 {
 "s": 102.79,
@@ -5385,9 +5546,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-20.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-20.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-20.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_10.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_10.jpg",
 "sentences": [
 {
 "s": 7.52,
@@ -5582,15 +5743,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-21.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-21.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-21.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_11.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_11.jpg",
 "sentences": [
 {
 "s": 10.53,
 "e": 11.54,
 "en": "boy scout",
-"zh": "男童子军"
+"zh": "男童子军",
+"v": 1
 },
 {
 "s": 11.55,
@@ -5613,7 +5775,8 @@
 "s": 17.58,
 "e": 18.44,
 "en": "history",
-"zh": "历史"
+"zh": "历史",
+"v": 1
 },
 {
 "s": 18.45,
@@ -5636,7 +5799,8 @@
 "s": 25.06,
 "e": 26.0,
 "en": "custom",
-"zh": "定制的"
+"zh": "定制的",
+"v": 1
 },
 {
 "s": 26.01,
@@ -5659,7 +5823,8 @@
 "s": 31.71,
 "e": 32.61,
 "en": "stamp",
-"zh": "邮票"
+"zh": "邮票",
+"v": 1
 },
 {
 "s": 32.62,
@@ -5682,7 +5847,8 @@
 "s": 38.07,
 "e": 38.92,
 "en": "giant",
-"zh": "巨人"
+"zh": "巨人",
+"v": 1
 },
 {
 "s": 38.93,
@@ -5705,7 +5871,8 @@
 "s": 44.44,
 "e": 45.34,
 "en": "normal",
-"zh": "普通的"
+"zh": "普通的",
+"v": 1
 },
 {
 "s": 45.35,
@@ -5728,7 +5895,8 @@
 "s": 51.01,
 "e": 51.87,
 "en": "ceiling",
-"zh": "天花板"
+"zh": "天花板",
+"v": 1
 },
 {
 "s": 51.88,
@@ -5751,7 +5919,8 @@
 "s": 57.77,
 "e": 58.55,
 "en": "collect",
-"zh": "收集"
+"zh": "收集",
+"v": 1
 },
 {
 "s": 58.56,
@@ -5774,7 +5943,8 @@
 "s": 64.06,
 "e": 64.81,
 "en": "tall",
-"zh": "高的"
+"zh": "高的",
+"v": 1
 },
 {
 "s": 64.82,
@@ -5797,7 +5967,8 @@
 "s": 70.32,
 "e": 71.19,
 "en": "store",
-"zh": "商店"
+"zh": "商店",
+"v": 1
 },
 {
 "s": 71.2,
@@ -5820,7 +5991,8 @@
 "s": 76.63,
 "e": 77.35,
 "en": "help",
-"zh": "帮助"
+"zh": "帮助",
+"v": 1
 },
 {
 "s": 77.36,
@@ -5843,7 +6015,8 @@
 "s": 82.66,
 "e": 83.64,
 "en": "clothes",
-"zh": "衣服"
+"zh": "衣服",
+"v": 1
 },
 {
 "s": 83.65,
@@ -5866,7 +6039,8 @@
 "s": 88.44,
 "e": 89.07,
 "en": "fit",
-"zh": "合身"
+"zh": "合身",
+"v": 1
 },
 {
 "s": 89.08,
@@ -5889,7 +6063,8 @@
 "s": 93.97,
 "e": 94.67,
 "en": "seat",
-"zh": "座位"
+"zh": "座位",
+"v": 1
 },
 {
 "s": 94.68,
@@ -5912,7 +6087,8 @@
 "s": 100.0,
 "e": 100.66,
 "en": "head",
-"zh": "头"
+"zh": "头",
+"v": 1
 },
 {
 "s": 100.67,
@@ -5935,7 +6111,8 @@
 "s": 105.98,
 "e": 106.72,
 "en": "parent",
-"zh": "父母（一方）"
+"zh": "父母（一方）",
+"v": 1
 },
 {
 "s": 106.73,
@@ -5961,9 +6138,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-22.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-22.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-22.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_11.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_11.jpg",
 "sentences": [
 {
 "s": 7.88,
@@ -6152,15 +6329,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-23.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-23.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-23.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_12.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_12.jpg",
 "sentences": [
 {
 "s": 10.58,
 "e": 11.15,
 "en": "healthy",
-"zh": "健康的"
+"zh": "健康的",
+"v": 1
 },
 {
 "s": 11.16,
@@ -6183,7 +6361,8 @@
 "s": 16.89,
 "e": 17.64,
 "en": "bad",
-"zh": "坏的"
+"zh": "坏的",
+"v": 1
 },
 {
 "s": 17.65,
@@ -6206,7 +6385,8 @@
 "s": 22.81,
 "e": 23.65,
 "en": "junk food",
-"zh": "垃圾食品"
+"zh": "垃圾食品",
+"v": 1
 },
 {
 "s": 23.66,
@@ -6229,7 +6409,8 @@
 "s": 29.48,
 "e": 30.17,
 "en": "muscle",
-"zh": "肌肉"
+"zh": "肌肉",
+"v": 1
 },
 {
 "s": 30.18,
@@ -6252,7 +6433,8 @@
 "s": 35.6,
 "e": 36.34,
 "en": "energy",
-"zh": "能量"
+"zh": "能量",
+"v": 1
 },
 {
 "s": 36.35,
@@ -6275,7 +6457,8 @@
 "s": 42.34,
 "e": 43.07,
 "en": "build",
-"zh": "建造"
+"zh": "建造",
+"v": 1
 },
 {
 "s": 43.08,
@@ -6298,7 +6481,8 @@
 "s": 47.61,
 "e": 48.4,
 "en": "rest",
-"zh": "休息"
+"zh": "休息",
+"v": 1
 },
 {
 "s": 48.41,
@@ -6321,7 +6505,8 @@
 "s": 53.15,
 "e": 53.97,
 "en": "tired",
-"zh": "疲劳的"
+"zh": "疲劳的",
+"v": 1
 },
 {
 "s": 53.98,
@@ -6344,7 +6529,8 @@
 "s": 58.99,
 "e": 59.68,
 "en": "run",
-"zh": "跑"
+"zh": "跑",
+"v": 1
 },
 {
 "s": 59.69,
@@ -6367,7 +6553,8 @@
 "s": 64.5,
 "e": 65.15,
 "en": "heart",
-"zh": "心脏"
+"zh": "心脏",
+"v": 1
 },
 {
 "s": 65.16,
@@ -6390,7 +6577,8 @@
 "s": 70.42,
 "e": 71.21,
 "en": "children",
-"zh": "孩子们"
+"zh": "孩子们",
+"v": 1
 },
 {
 "s": 71.22,
@@ -6413,7 +6601,8 @@
 "s": 76.25,
 "e": 76.9,
 "en": "think",
-"zh": "思考"
+"zh": "思考",
+"v": 1
 },
 {
 "s": 76.91,
@@ -6436,7 +6625,8 @@
 "s": 82.08,
 "e": 82.85,
 "en": "live",
-"zh": "生活；居住"
+"zh": "生活；居住",
+"v": 1
 },
 {
 "s": 82.86,
@@ -6459,7 +6649,8 @@
 "s": 87.93,
 "e": 88.58,
 "en": "cake",
-"zh": "蛋糕"
+"zh": "蛋糕",
+"v": 1
 },
 {
 "s": 88.59,
@@ -6482,7 +6673,8 @@
 "s": 93.92,
 "e": 94.66,
 "en": "candy",
-"zh": "糖果"
+"zh": "糖果",
+"v": 1
 },
 {
 "s": 94.67,
@@ -6505,7 +6697,8 @@
 "s": 99.39,
 "e": 100.03,
 "en": "keep",
-"zh": "保持"
+"zh": "保持",
+"v": 1
 },
 {
 "s": 100.04,
@@ -6531,9 +6724,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-24.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-24.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-24.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_12.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_12.jpg",
 "sentences": [
 {
 "s": 7.84,
@@ -6734,15 +6927,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-25.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-25.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-25.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_13.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_13.jpg",
 "sentences": [
 {
 "s": 10.5,
 "e": 11.25,
 "en": "candle",
-"zh": "蜡烛"
+"zh": "蜡烛",
+"v": 1
 },
 {
 "s": 11.26,
@@ -6765,7 +6959,8 @@
 "s": 16.7,
 "e": 17.73,
 "en": "inventor",
-"zh": "发明家"
+"zh": "发明家",
+"v": 1
 },
 {
 "s": 17.74,
@@ -6788,7 +6983,8 @@
 "s": 24.93,
 "e": 25.84,
 "en": "improve",
-"zh": "改进"
+"zh": "改进",
+"v": 1
 },
 {
 "s": 25.85,
@@ -6811,7 +7007,8 @@
 "s": 32.15,
 "e": 33.03,
 "en": "burn",
-"zh": "燃烧"
+"zh": "燃烧",
+"v": 1
 },
 {
 "s": 33.04,
@@ -6834,7 +7031,8 @@
 "s": 37.92,
 "e": 38.75,
 "en": "wizard",
-"zh": "巫师"
+"zh": "巫师",
+"v": 1
 },
 {
 "s": 38.76,
@@ -6857,7 +7055,8 @@
 "s": 44.36,
 "e": 45.09,
 "en": "lamp",
-"zh": "灯"
+"zh": "灯",
+"v": 1
 },
 {
 "s": 45.1,
@@ -6880,7 +7079,8 @@
 "s": 50.78,
 "e": 51.65,
 "en": "carbon",
-"zh": "碳"
+"zh": "碳",
+"v": 1
 },
 {
 "s": 51.66,
@@ -6903,7 +7103,8 @@
 "s": 56.88,
 "e": 57.81,
 "en": "simple",
-"zh": "简单的"
+"zh": "简单的",
+"v": 1
 },
 {
 "s": 57.82,
@@ -6926,7 +7127,8 @@
 "s": 62.78,
 "e": 63.63,
 "en": "cost",
-"zh": "花费"
+"zh": "花费",
+"v": 1
 },
 {
 "s": 63.64,
@@ -6949,7 +7151,8 @@
 "s": 68.78,
 "e": 69.83,
 "en": "turn on",
-"zh": "打开（电器）"
+"zh": "打开（电器）",
+"v": 1
 },
 {
 "s": 69.84,
@@ -6972,7 +7175,8 @@
 "s": 74.66,
 "e": 75.54,
 "en": "magic",
-"zh": "魔法"
+"zh": "魔法",
+"v": 1
 },
 {
 "s": 75.55,
@@ -6995,7 +7199,8 @@
 "s": 81.55,
 "e": 82.65,
 "en": "light bulb",
-"zh": "灯泡"
+"zh": "灯泡",
+"v": 1
 },
 {
 "s": 82.66,
@@ -7018,7 +7223,8 @@
 "s": 88.15,
 "e": 88.99,
 "en": "try",
-"zh": "尝试"
+"zh": "尝试",
+"v": 1
 },
 {
 "s": 89.0,
@@ -7041,7 +7247,8 @@
 "s": 94.16,
 "e": 94.99,
 "en": "money",
-"zh": "钱"
+"zh": "钱",
+"v": 1
 },
 {
 "s": 95.0,
@@ -7064,7 +7271,8 @@
 "s": 100.12,
 "e": 101.04,
 "en": "quickly",
-"zh": "快速地"
+"zh": "快速地",
+"v": 1
 },
 {
 "s": 101.05,
@@ -7087,7 +7295,8 @@
 "s": 106.46,
 "e": 107.55,
 "en": "slowly",
-"zh": "缓慢地"
+"zh": "缓慢地",
+"v": 1
 },
 {
 "s": 107.56,
@@ -7113,9 +7322,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-26.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-26.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-26.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_13.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_13.jpg",
 "sentences": [
 {
 "s": 7.68,
@@ -7274,15 +7483,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-27.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-27.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-27.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_14.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_14.jpg",
 "sentences": [
 {
 "s": 10.63,
 "e": 11.23,
 "en": "dream",
-"zh": "梦想"
+"zh": "梦想",
+"v": 1
 },
 {
 "s": 11.24,
@@ -7305,7 +7515,8 @@
 "s": 16.73,
 "e": 17.62,
 "en": "remember",
-"zh": "记得"
+"zh": "记得",
+"v": 1
 },
 {
 "s": 17.63,
@@ -7328,7 +7539,8 @@
 "s": 23.48,
 "e": 24.3,
 "en": "join",
-"zh": "加入"
+"zh": "加入",
+"v": 1
 },
 {
 "s": 24.31,
@@ -7351,7 +7563,8 @@
 "s": 29.97,
 "e": 30.75,
 "en": "brave",
-"zh": "勇敢的"
+"zh": "勇敢的",
+"v": 1
 },
 {
 "s": 30.76,
@@ -7374,7 +7587,8 @@
 "s": 36.15,
 "e": 36.99,
 "en": "apart",
-"zh": "分开"
+"zh": "分开",
+"v": 1
 },
 {
 "s": 37.0,
@@ -7397,7 +7611,8 @@
 "s": 41.93,
 "e": 42.77,
 "en": "upset",
-"zh": "使难过"
+"zh": "使难过",
+"v": 1
 },
 {
 "s": 42.78,
@@ -7420,7 +7635,8 @@
 "s": 47.83,
 "e": 48.56,
 "en": "law",
-"zh": "法律"
+"zh": "法律",
+"v": 1
 },
 {
 "s": 48.57,
@@ -7443,7 +7659,8 @@
 "s": 54.15,
 "e": 54.86,
 "en": "equal",
-"zh": "相等的"
+"zh": "相等的",
+"v": 1
 },
 {
 "s": 54.87,
@@ -7466,7 +7683,8 @@
 "s": 61.27,
 "e": 62.03,
 "en": "happen",
-"zh": "发生"
+"zh": "发生",
+"v": 1
 },
 {
 "s": 62.04,
@@ -7489,7 +7707,8 @@
 "s": 66.67,
 "e": 67.36,
 "en": "both",
-"zh": "两者都"
+"zh": "两者都",
+"v": 1
 },
 {
 "s": 67.37,
@@ -7512,7 +7731,8 @@
 "s": 72.6,
 "e": 73.23,
 "en": "sit",
-"zh": "坐"
+"zh": "坐",
+"v": 1
 },
 {
 "s": 73.24,
@@ -7535,7 +7755,8 @@
 "s": 78.45,
 "e": 79.12,
 "en": "front",
-"zh": "前面的"
+"zh": "前面的",
+"v": 1
 },
 {
 "s": 79.13,
@@ -7558,7 +7779,8 @@
 "s": 85.03,
 "e": 85.79,
 "en": "same",
-"zh": "相同的"
+"zh": "相同的",
+"v": 1
 },
 {
 "s": 85.8,
@@ -7581,7 +7803,8 @@
 "s": 91.05,
 "e": 91.87,
 "en": "world",
-"zh": "世界"
+"zh": "世界",
+"v": 1
 },
 {
 "s": 91.88,
@@ -7604,7 +7827,8 @@
 "s": 97.7,
 "e": 98.37,
 "en": "true",
-"zh": "真的"
+"zh": "真的",
+"v": 1
 },
 {
 "s": 98.38,
@@ -7627,7 +7851,8 @@
 "s": 103.65,
 "e": 104.33,
 "en": "come",
-"zh": "来"
+"zh": "来",
+"v": 1
 },
 {
 "s": 104.34,
@@ -7653,9 +7878,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-28.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-28.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-28.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_14.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_14.jpg",
 "sentences": [
 {
 "s": 7.72,
@@ -7790,15 +8015,16 @@
 "book": "Reading for Vocabulary B",
 "lesson": 15,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-29.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-29.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-29.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/voc_15.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/voc_15.jpg",
 "sentences": [
 {
 "s": 10.63,
 "e": 11.46,
 "en": "medicine",
-"zh": "药"
+"zh": "药",
+"v": 1
 },
 {
 "s": 11.47,
@@ -7821,7 +8047,8 @@
 "s": 17.08,
 "e": 18.08,
 "en": "hospital",
-"zh": "医院"
+"zh": "医院",
+"v": 1
 },
 {
 "s": 18.09,
@@ -7844,7 +8071,8 @@
 "s": 24.01,
 "e": 24.99,
 "en": "earthquake",
-"zh": "地震"
+"zh": "地震",
+"v": 1
 },
 {
 "s": 25.0,
@@ -7867,7 +8095,8 @@
 "s": 31.43,
 "e": 32.64,
 "en": "understand",
-"zh": "理解"
+"zh": "理解",
+"v": 1
 },
 {
 "s": 32.65,
@@ -7890,7 +8119,8 @@
 "s": 38.05,
 "e": 38.7,
 "en": "quit",
-"zh": "放弃；戒掉"
+"zh": "放弃；戒掉",
+"v": 1
 },
 {
 "s": 38.71,
@@ -7913,7 +8143,8 @@
 "s": 43.6,
 "e": 44.38,
 "en": "truth",
-"zh": "真相"
+"zh": "真相",
+"v": 1
 },
 {
 "s": 44.39,
@@ -7936,7 +8167,8 @@
 "s": 49.55,
 "e": 50.42,
 "en": "crash",
-"zh": "坠毁；撞毁"
+"zh": "坠毁；撞毁",
+"v": 1
 },
 {
 "s": 50.43,
@@ -7959,7 +8191,8 @@
 "s": 56.21,
 "e": 56.95,
 "en": "visit",
-"zh": "拜访"
+"zh": "拜访",
+"v": 1
 },
 {
 "s": 56.96,
@@ -7982,7 +8215,8 @@
 "s": 61.97,
 "e": 62.76,
 "en": "great",
-"zh": "极好的"
+"zh": "极好的",
+"v": 1
 },
 {
 "s": 62.77,
@@ -8005,7 +8239,8 @@
 "s": 67.94,
 "e": 68.6,
 "en": "kid",
-"zh": "小孩"
+"zh": "小孩",
+"v": 1
 },
 {
 "s": 68.61,
@@ -8028,7 +8263,8 @@
 "s": 73.56,
 "e": 74.42,
 "en": "player",
-"zh": "运动员；选手"
+"zh": "运动员；选手",
+"v": 1
 },
 {
 "s": 74.43,
@@ -8051,7 +8287,8 @@
 "s": 81.19,
 "e": 82.02,
 "en": "speak",
-"zh": "说"
+"zh": "说",
+"v": 1
 },
 {
 "s": 82.03,
@@ -8074,7 +8311,8 @@
 "s": 87.67,
 "e": 88.74,
 "en": "always",
-"zh": "总是"
+"zh": "总是",
+"v": 1
 },
 {
 "s": 88.75,
@@ -8097,7 +8335,8 @@
 "s": 94.16,
 "e": 94.98,
 "en": "kind",
-"zh": "友善的"
+"zh": "友善的",
+"v": 1
 },
 {
 "s": 94.99,
@@ -8120,7 +8359,8 @@
 "s": 101.43,
 "e": 102.3,
 "en": "plane",
-"zh": "飞机"
+"zh": "飞机",
+"v": 1
 },
 {
 "s": 102.31,
@@ -8143,7 +8383,8 @@
 "s": 107.7,
 "e": 108.67,
 "en": "soon",
-"zh": "很快"
+"zh": "很快",
+"v": 1
 },
 {
 "s": 108.68,
@@ -8169,9 +8410,9 @@
 "book": "Reading for Vocabulary B",
 "lesson": 15,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/audio/atr-rv-b-30.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/audio/atr-rv-b-30.mp3",
 "audio_alt": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-30.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@55/atr/rv-b/v1/img/read_15.jpg",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@57/atr/rv-b/v1/img/read_15.jpg",
 "sentences": [
 {
 "s": 8.0,
