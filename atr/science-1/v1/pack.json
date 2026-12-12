@@ -1,96 +1,96 @@
 {
 "book": "Science 1",
 "version": "20261211",
-"cover": "",
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/cover.jpg",
 "courses": [
 {
 "title": "Science 1 · Lesson 01 Key Vocabulary: Parts of Plants",
 "book": "Science 1",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-01.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-01.mp3",
 "sentences": [
 {
 "s": 19.33,
-"e": 27.51,
+"e": 25.97,
 "en": "Parts of plants.",
 "zh": "植物的各个部分。"
 },
 {
 "s": 27.57,
-"e": 29.32,
+"e": 28.35,
 "en": "plant",
 "zh": "植物"
 },
 {
 "s": 29.38,
-"e": 38.72,
+"e": 36.69,
 "en": "A plant is a living thing that grows in the ground, it needs air, water and sunlight.",
 "zh": "植物是生长在土壤里的生物，它需要空气、水和阳光。"
 },
 {
 "s": 38.78,
-"e": 40.62,
+"e": 39.58,
 "en": "root",
 "zh": "根"
 },
 {
 "s": 40.68,
-"e": 48.04,
+"e": 46.04,
 "en": "The roots of a plant take in water and hold the plant in the soil.",
 "zh": "植物的根吸收水分，并把植物固定在土壤里。"
 },
 {
 "s": 48.1,
-"e": 50.07,
+"e": 49.05,
 "en": "stem",
 "zh": "茎"
 },
 {
 "s": 50.13,
-"e": 60.4,
+"e": 58.37,
 "en": "A stem carries food and water through the plant, it holds up the plant.",
 "zh": "茎把养分和水分输送到植物全身，并支撑着植物。"
 },
 {
 "s": 60.46,
-"e": 62.28,
+"e": 61.26,
 "en": "leaf",
 "zh": "叶"
 },
 {
 "s": 62.34,
-"e": 70.19,
+"e": 68.15,
 "en": "A leaf takes in light and air, leaves help the plant get food.",
 "zh": "叶子吸收光和空气，叶子帮助植物获取养分。"
 },
 {
 "s": 70.25,
-"e": 72.19,
+"e": 71.2,
 "en": "flower",
 "zh": "花"
 },
 {
 "s": 72.25,
-"e": 80.29,
+"e": 78.26,
 "en": "Plants have flowers, flowers make fruit, and flowers are very beautiful.",
 "zh": "植物会开花，花结出果实，花非常美丽。"
 },
 {
 "s": 80.35,
-"e": 82.15,
+"e": 81.14,
 "en": "fruit",
 "zh": "果实"
 },
 {
 "s": 82.21,
-"e": 91.31,
+"e": 89.21,
 "en": "Fruit is the part of the plant with seeds, apples and lemons are common types of fruit.",
 "zh": "果实是植物带种子的部分，苹果和柠檬是常见的果实。"
 },
 {
 "s": 91.37,
-"e": 93.23,
+"e": 92.29,
 "en": "branch",
 "zh": "树枝"
 },
@@ -101,6 +101,7 @@
 "zh": "树枝是树上像手臂一样的部分。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_01.jpg",
 "audio_alt": "atr-sc-1-01.mp3"
 },
 {
@@ -108,77 +109,77 @@
 "book": "Science 1",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-02.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-02.mp3",
 "sentences": [
 {
 "s": 1.08,
-"e": 3.47,
+"e": 2.36,
 "en": "Parts of plants.",
 "zh": "植物的各个部分。"
 },
 {
 "s": 3.53,
-"e": 9.64,
+"e": 9.15,
 "en": "There are many different parts of plants, the parts help a plant to grow.",
 "zh": "植物有许多不同的部分，这些部分帮助植物生长。"
 },
 {
 "s": 9.7,
-"e": 15.83,
+"e": 15.19,
 "en": "The roots of a plant take in water and hold the plant in the ground.",
 "zh": "植物的根吸收水分，并把植物固定在土壤里。"
 },
 {
 "s": 15.89,
-"e": 22.62,
+"e": 21.97,
 "en": "The stem carries food and water through the plant and holds up the plant.",
 "zh": "茎把养分和水分输送到植物全身，并支撑着植物。"
 },
 {
 "s": 22.68,
-"e": 28.37,
+"e": 27.32,
 "en": "The leaves of a plant take in air and light for the plant.",
 "zh": "植物的叶子为植物吸收空气和光。"
 },
 {
 "s": 28.43,
-"e": 31.23,
+"e": 30.76,
 "en": "The flowers of plants make fruit.",
 "zh": "植物的花结出果实。"
 },
 {
 "s": 31.29,
-"e": 34.18,
+"e": 33.5,
 "en": "Flowers are very beautiful.",
 "zh": "花非常美丽。"
 },
 {
 "s": 34.24,
-"e": 36.7,
+"e": 36.14,
 "en": "People can eat the fruit.",
 "zh": "人们可以吃果实。"
 },
 {
 "s": 36.76,
-"e": 39.0,
+"e": 38.36,
 "en": "The fruit holds seeds.",
 "zh": "果实里含有种子。"
 },
 {
 "s": 39.06,
-"e": 45.09,
+"e": 44.49,
 "en": "Oranges, apples, lemons and bananas are delicious fruit.",
 "zh": "橙子、苹果、柠檬和香蕉都是美味的水果。"
 },
 {
 "s": 45.15,
-"e": 48.19,
+"e": 47.62,
 "en": "Trees are very big plants.",
 "zh": "树是很大的植物。"
 },
 {
 "s": 48.25,
-"e": 50.27,
+"e": 49.92,
 "en": "Trees have branches.",
 "zh": "树有树枝。"
 },
@@ -189,6 +190,7 @@
 "zh": "树枝是树的手臂，上面长着叶子。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_01.jpg",
 "audio_alt": "atr-sc-1-02.mp3"
 },
 {
@@ -196,89 +198,89 @@
 "book": "Science 1",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-03.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-03.mp3",
 "sentences": [
 {
 "s": 8.05,
-"e": 16.27,
+"e": 14.4,
 "en": "Life cycle of a plant.",
 "zh": "植物的生命周期。"
 },
 {
 "s": 16.33,
-"e": 18.65,
+"e": 17.65,
 "en": "life cycle",
 "zh": "生命周期"
 },
 {
 "s": 18.71,
-"e": 25.99,
+"e": 23.97,
 "en": "A life cycle is a series of changes occurring in an animal or plant.",
 "zh": "生命周期是动物或植物身上发生的一系列变化。"
 },
 {
 "s": 26.05,
-"e": 27.9,
+"e": 26.89,
 "en": "seed",
 "zh": "种子"
 },
 {
 "s": 27.96,
-"e": 34.84,
+"e": 32.84,
 "en": "A seed is the small part of a plant from which a new plant may grow.",
 "zh": "种子是植物的一小部分，新植物可以从种子长出来。"
 },
 {
 "s": 34.9,
-"e": 36.98,
+"e": 36.02,
 "en": "seedling",
 "zh": "幼苗"
 },
 {
 "s": 37.04,
-"e": 43.17,
+"e": 41.17,
 "en": "A seedling is a young plant that grows out from a seed.",
 "zh": "幼苗是从种子里长出来的小植物。"
 },
 {
 "s": 43.23,
-"e": 45.14,
+"e": 44.16,
 "en": "sprout",
 "zh": "发芽"
 },
 {
 "s": 45.2,
-"e": 52.2,
+"e": 50.24,
 "en": "If a plant or seed sprouts new leaves begin to grow on it.",
 "zh": "如果植物或种子发芽，上面就会开始长出新的叶子。"
 },
 {
 "s": 52.26,
-"e": 54.47,
+"e": 53.52,
 "en": "seed coat",
 "zh": "种皮"
 },
 {
 "s": 54.53,
-"e": 60.12,
+"e": 58.12,
 "en": "A seed coat covers and protects a seed.",
 "zh": "种皮覆盖并保护种子。"
 },
 {
 "s": 60.18,
-"e": 62.03,
+"e": 61.03,
 "en": "cone",
 "zh": "松果"
 },
 {
 "s": 62.09,
-"e": 68.84,
+"e": 66.83,
 "en": "A cone that has many seeds is the fruit of the pine tree.",
 "zh": "含有很多种子的松果是松树的果实。"
 },
 {
 "s": 68.9,
-"e": 70.83,
+"e": 69.75,
 "en": "adult",
 "zh": "成年（的）"
 },
@@ -289,6 +291,7 @@
 "zh": "Adult 意思是完全长成的。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_02.jpg",
 "audio_alt": "atr-sc-1-03.mp3"
 },
 {
@@ -296,65 +299,65 @@
 "book": "Science 1",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-04.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-04.mp3",
 "sentences": [
 {
 "s": 1.18,
-"e": 4.09,
+"e": 2.95,
 "en": "Life cycle of a plant.",
 "zh": "植物的生命周期。"
 },
 {
 "s": 4.15,
-"e": 10.94,
+"e": 10.43,
 "en": "A plant changes as it grows, all of these changes make a plant's life cycle.",
 "zh": "植物在生长过程中会发生变化，所有这些变化构成了植物的生命周期。"
 },
 {
 "s": 11.0,
-"e": 15.14,
+"e": 14.6,
 "en": "A plant goes through many stages in its life cycle.",
 "zh": "植物在生命周期中要经历许多阶段。"
 },
 {
 "s": 15.2,
-"e": 18.34,
+"e": 17.85,
 "en": "A plant begins life as a seed.",
 "zh": "植物的生命从种子开始。"
 },
 {
 "s": 18.4,
-"e": 24.84,
+"e": 24.26,
 "en": "Flowers make fruit that hold seeds, a seed has a baby plant inside.",
 "zh": "花结出含有种子的果实，种子里有一株小植物。"
 },
 {
 "s": 24.9,
-"e": 28.81,
+"e": 28.23,
 "en": "Seeds have special seed coats to protect them.",
 "zh": "种子有特殊的种皮来保护自己。"
 },
 {
 "s": 28.87,
-"e": 32.04,
+"e": 31.44,
 "en": "The seed can also come from a cone.",
 "zh": "种子也可以来自松果。"
 },
 {
 "s": 32.1,
-"e": 35.48,
+"e": 34.82,
 "en": "The seed sprouts and becomes a seedling.",
 "zh": "种子发芽，长成幼苗。"
 },
 {
 "s": 35.54,
-"e": 42.62,
+"e": 42.05,
 "en": "A seedling is a young plant, as it grows up it becomes taller and thicker.",
 "zh": "幼苗是小植物，随着它长大，会变得更高更粗。"
 },
 {
 "s": 42.68,
-"e": 46.14,
+"e": 45.52,
 "en": "The seedling grows into an adult plant.",
 "zh": "幼苗长成一株成年植物。"
 },
@@ -365,6 +368,7 @@
 "zh": "当植物长大后，新的种子会开始一个新的生命周期。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_02.jpg",
 "audio_alt": "atr-sc-1-04.mp3"
 },
 {
@@ -372,101 +376,101 @@
 "book": "Science 1",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-05.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-05.mp3",
 "sentences": [
 {
 "s": 6.97,
-"e": 15.26,
+"e": 13.71,
 "en": "What plants need to grow.",
 "zh": "植物生长需要什么。"
 },
 {
 "s": 15.32,
-"e": 17.34,
+"e": 16.33,
 "en": "sunlight",
 "zh": "阳光"
 },
 {
 "s": 17.4,
-"e": 23.21,
+"e": 21.2,
 "en": "The light from the sun, it helps plants to grow.",
 "zh": "来自太阳的光，它帮助植物生长。"
 },
 {
 "s": 23.27,
-"e": 25.01,
+"e": 24.02,
 "en": "air",
 "zh": "空气"
 },
 {
 "s": 25.07,
-"e": 33.2,
+"e": 31.18,
 "en": "The gases that surround the earth, we cannot see air but it is everywhere.",
 "zh": "环绕地球的气体，我们看不见空气，但它无处不在。"
 },
 {
 "s": 33.26,
-"e": 35.05,
+"e": 34.14,
 "en": "water",
 "zh": "水"
 },
 {
 "s": 35.11,
-"e": 43.67,
+"e": 41.61,
 "en": "A liquid that is necessary for life, water moves food to the parts of a plant.",
 "zh": "生命必需的一种液体，水把养分运送到植物的各个部分。"
 },
 {
 "s": 43.73,
-"e": 45.65,
+"e": 44.71,
 "en": "space",
 "zh": "空间"
 },
 {
 "s": 45.71,
-"e": 55.19,
+"e": 53.15,
 "en": "The area available for use, if there is space a plant can grow big and strong.",
 "zh": "可使用的地方，如果有空间，植物就能长得又大又壮。"
 },
 {
 "s": 55.25,
-"e": 57.23,
+"e": 56.19,
 "en": "soil",
 "zh": "土壤"
 },
 {
 "s": 57.29,
-"e": 64.63,
+"e": 62.45,
 "en": "Soil is where plants grow, soil is the top part of the earth.",
 "zh": "土壤是植物生长的地方，土壤是地球的最表层。"
 },
 {
 "s": 64.69,
-"e": 66.71,
+"e": 65.61,
 "en": "warmth",
 "zh": "温暖"
 },
 {
 "s": 66.77,
-"e": 72.8,
+"e": 70.77,
 "en": "Warmth is the state or quality of being warm.",
 "zh": "温暖是暖和的状态或性质。"
 },
 {
 "s": 72.86,
-"e": 74.76,
+"e": 73.82,
 "en": "carry",
 "zh": "运送"
 },
 {
 "s": 74.82,
-"e": 80.06,
+"e": 78.08,
 "en": "To take something from one place to another.",
 "zh": "把某物从一个地方带到另一个地方。"
 },
 {
 "s": 80.12,
-"e": 82.1,
+"e": 81.13,
 "en": "ground",
 "zh": "地面"
 },
@@ -477,6 +481,7 @@
 "zh": "植物生长的土地。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_03.jpg",
 "audio_alt": "atr-sc-1-05.mp3"
 },
 {
@@ -484,71 +489,71 @@
 "book": "Science 1",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-06.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-06.mp3",
 "sentences": [
 {
 "s": 1.16,
-"e": 4.16,
+"e": 3.06,
 "en": "What plants need to grow.",
 "zh": "植物生长需要什么。"
 },
 {
 "s": 4.22,
-"e": 7.96,
+"e": 7.41,
 "en": "A plant needs many things to help it grow.",
 "zh": "植物需要很多东西来帮助它生长。"
 },
 {
 "s": 8.02,
-"e": 13.4,
+"e": 12.88,
 "en": "It needs sunlight, water and air to help it grow.",
 "zh": "它需要阳光、水和空气来帮助它生长。"
 },
 {
 "s": 13.46,
-"e": 16.03,
+"e": 15.54,
 "en": "Sunlight comes from the sun.",
 "zh": "阳光来自太阳。"
 },
 {
 "s": 16.09,
-"e": 18.87,
+"e": 18.13,
 "en": "It gives the plant warmth.",
 "zh": "它给植物温暖。"
 },
 {
 "s": 18.93,
-"e": 21.79,
+"e": 21.2,
 "en": "A plant needs water to grow.",
 "zh": "植物需要水才能生长。"
 },
 {
 "s": 21.85,
-"e": 27.05,
+"e": 26.37,
 "en": "Water helps carry food from the soil to all its parts.",
 "zh": "水帮助把养分从土壤运送到植物的各个部分。"
 },
 {
 "s": 27.11,
-"e": 31.88,
+"e": 31.21,
 "en": "Soil has food for plants to grow big and strong.",
 "zh": "土壤里有养分，让植物长得又大又壮。"
 },
 {
 "s": 31.94,
-"e": 38.31,
+"e": 37.54,
 "en": "We cannot see air but it is also important for the plant to grow.",
 "zh": "我们看不见空气，但它对植物生长也很重要。"
 },
 {
 "s": 38.37,
-"e": 40.9,
+"e": 40.34,
 "en": "Plants grow in the ground.",
 "zh": "植物长在地里。"
 },
 {
 "s": 40.96,
-"e": 45.04,
+"e": 44.39,
 "en": "A plant needs space in the ground to grow bigger.",
 "zh": "植物需要地里的空间才能长得更大。"
 },
@@ -559,6 +564,7 @@
 "zh": "你能记住植物长得又大又壮需要的所有重要东西吗？"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_03.jpg",
 "audio_alt": "atr-sc-1-06.mp3"
 },
 {
@@ -566,125 +572,125 @@
 "book": "Science 1",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-07.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-07.mp3",
 "sentences": [
 {
 "s": 8.01,
-"e": 16.28,
+"e": 14.41,
 "en": "Types of animals.",
 "zh": "动物的种类。"
 },
 {
 "s": 16.34,
-"e": 18.2,
+"e": 17.24,
 "en": "mammal",
 "zh": "哺乳动物"
 },
 {
 "s": 18.26,
-"e": 24.8,
+"e": 22.81,
 "en": "A mammal is an animal with hair that gives birth to live babies.",
 "zh": "哺乳动物是长有毛发、直接生下幼崽的动物。"
 },
 {
 "s": 24.86,
-"e": 26.91,
+"e": 25.92,
 "en": "reptile",
 "zh": "爬行动物"
 },
 {
 "s": 26.97,
-"e": 33.8,
+"e": 31.75,
 "en": "A reptile is an animal that lives on land and has dry skin.",
 "zh": "爬行动物是生活在陆地上、皮肤干燥的动物。"
 },
 {
 "s": 33.86,
-"e": 36.08,
+"e": 35.07,
 "en": "amphibian",
 "zh": "两栖动物"
 },
 {
 "s": 36.14,
-"e": 47.49,
+"e": 45.52,
 "en": "Any animal that can live both on land and in water is an amphibian, amphibians have smooth wet skin.",
 "zh": "任何既能在陆地上又能在水中生活的动物都是两栖动物，两栖动物有光滑湿润的皮肤。"
 },
 {
 "s": 47.55,
-"e": 49.37,
+"e": 48.39,
 "en": "bird",
 "zh": "鸟"
 },
 {
 "s": 49.43,
-"e": 56.33,
+"e": 54.36,
 "en": "A bird has feathers and two wings, most birds can fly.",
 "zh": "鸟有羽毛和两只翅膀，大多数鸟会飞。"
 },
 {
 "s": 56.39,
-"e": 58.31,
+"e": 57.2,
 "en": "insect",
 "zh": "昆虫"
 },
 {
 "s": 58.37,
-"e": 67.51,
+"e": 65.52,
 "en": "An insect is a small creature with three body parts and six legs, insects have no bones.",
 "zh": "昆虫是身体分三部分、有六条腿的小生物，昆虫没有骨头。"
 },
 {
 "s": 67.57,
-"e": 69.27,
+"e": 68.3,
 "en": "fish",
 "zh": "鱼"
 },
 {
 "s": 69.33,
-"e": 79.22,
+"e": 77.24,
 "en": "A fish is a creature that lives in water and breathes through gills, fish use fins and a tail to swim.",
 "zh": "鱼是生活在水里、用鳃呼吸的生物，鱼用鳍和尾巴游泳。"
 },
 {
 "s": 79.28,
-"e": 81.24,
+"e": 80.28,
 "en": "scale",
 "zh": "鳞片"
 },
 {
 "s": 81.3,
-"e": 87.88,
+"e": 85.89,
 "en": "A scale is a section of the skin on a fish or a reptile.",
 "zh": "鳞片是鱼或爬行动物皮肤上的一片。"
 },
 {
 "s": 87.94,
-"e": 89.75,
+"e": 88.75,
 "en": "young",
 "zh": "幼崽"
 },
 {
 "s": 89.81,
-"e": 94.26,
+"e": 92.24,
 "en": "Young is the babies of animals.",
 "zh": "幼崽是动物的小宝宝。"
 },
 {
 "s": 94.32,
-"e": 96.25,
+"e": 95.25,
 "en": "bone",
 "zh": "骨头"
 },
 {
 "s": 96.31,
-"e": 103.2,
+"e": 101.25,
 "en": "A bone is a hard white part that makes up the frame of the body.",
 "zh": "骨头是构成身体骨架的坚硬白色部分。"
 },
 {
 "s": 103.26,
-"e": 104.95,
+"e": 103.98,
 "en": "egg",
 "zh": "蛋"
 },
@@ -695,6 +701,7 @@
 "zh": "蛋是圆形的壳，鸟或爬行动物的宝宝在里面成长。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_04.jpg",
 "audio_alt": "atr-sc-1-07.mp3"
 },
 {
@@ -702,77 +709,77 @@
 "book": "Science 1",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-08.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-08.mp3",
 "sentences": [
 {
 "s": 1.16,
-"e": 3.68,
+"e": 2.53,
 "en": "Types of animals.",
 "zh": "动物的种类。"
 },
 {
 "s": 3.74,
-"e": 10.34,
+"e": 9.83,
 "en": "There are many kinds of animals, some lay eggs and some give birth to live young.",
 "zh": "动物有很多种，有的下蛋，有的直接生下幼崽。"
 },
 {
 "s": 10.4,
-"e": 18.28,
+"e": 17.62,
 "en": "Some have smooth skin and some have scales, some live in the water and some live on land.",
 "zh": "有的皮肤光滑，有的长着鳞片；有的生活在水里，有的生活在陆地上。"
 },
 {
 "s": 18.34,
-"e": 24.31,
+"e": 23.82,
 "en": "A mammal is an animal with hair on its body, it gives birth to live young.",
 "zh": "哺乳动物是身上长毛的动物，它直接生下幼崽。"
 },
 {
 "s": 24.37,
-"e": 28.57,
+"e": 27.88,
 "en": "A reptile has dry skin and lays eggs.",
 "zh": "爬行动物皮肤干燥，会下蛋。"
 },
 {
 "s": 28.63,
-"e": 30.51,
+"e": 30.16,
 "en": "Fish live in the water.",
 "zh": "鱼生活在水里。"
 },
 {
 "s": 30.57,
-"e": 35.03,
+"e": 34.03,
 "en": "They have scales on their bodies and they lay eggs.",
 "zh": "它们身上有鳞片，并且会下蛋。"
 },
 {
 "s": 35.09,
-"e": 40.4,
+"e": 39.43,
 "en": "Amphibians have smooth wet skin and most lay eggs.",
 "zh": "两栖动物皮肤光滑湿润，大多数会下蛋。"
 },
 {
 "s": 40.46,
-"e": 45.82,
+"e": 45.18,
 "en": "A bird is an animal with feathers on its body, it has wings.",
 "zh": "鸟是身上长羽毛的动物，它有翅膀。"
 },
 {
 "s": 45.88,
-"e": 49.05,
+"e": 48.51,
 "en": "Many animals have bones in their bodies.",
 "zh": "许多动物身体里有骨头。"
 },
 {
 "s": 49.11,
-"e": 53.22,
+"e": 52.42,
 "en": "Bones are hard and give animals body shape.",
 "zh": "骨头很硬，让动物有体形。"
 },
 {
 "s": 53.28,
-"e": 59.2,
+"e": 58.51,
 "en": "Insects have three body parts and six legs, they do not have bones.",
 "zh": "昆虫身体分三部分、有六条腿，它们没有骨头。"
 },
@@ -783,6 +790,7 @@
 "zh": "你每天能看到哪些动物？"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_04.jpg",
 "audio_alt": "atr-sc-1-08.mp3"
 },
 {
@@ -790,125 +798,125 @@
 "book": "Science 1",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-09.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-09.mp3",
 "sentences": [
 {
 "s": 7.17,
-"e": 15.25,
+"e": 13.72,
 "en": "Body parts of animals.",
 "zh": "动物的身体部位。"
 },
 {
 "s": 15.31,
-"e": 17.23,
+"e": 16.21,
 "en": "feather",
 "zh": "羽毛"
 },
 {
 "s": 17.29,
-"e": 25.48,
+"e": 23.48,
 "en": "A feather is one of the many soft thin parts that cover a bird's body.",
 "zh": "羽毛是覆盖鸟身体的许多柔软细薄部分之一。"
 },
 {
 "s": 25.54,
-"e": 27.35,
+"e": 26.36,
 "en": "wing",
 "zh": "翅膀"
 },
 {
 "s": 27.41,
-"e": 35.67,
+"e": 33.65,
 "en": "A wing is the part of a bird that helps it fly, birds have two wings.",
 "zh": "翅膀是鸟身上帮助它飞行的部分，鸟有两只翅膀。"
 },
 {
 "s": 35.73,
-"e": 37.48,
+"e": 36.5,
 "en": "beak",
 "zh": "喙"
 },
 {
 "s": 37.54,
-"e": 47.52,
+"e": 45.53,
 "en": "A hard and pointed part of a bird's mouth, a bird uses its beak to find food in the ground.",
 "zh": "鸟嘴坚硬而尖的部分，鸟用喙在地里找食物。"
 },
 {
 "s": 47.58,
-"e": 49.41,
+"e": 48.42,
 "en": "fur",
 "zh": "兽毛"
 },
 {
 "s": 49.47,
-"e": 59.3,
+"e": 57.28,
 "en": "Fur is the soft thick hair that grows on the body of mammals, fur keeps an animal warm.",
 "zh": "兽毛是哺乳动物身上长出的柔软浓密的毛，兽毛让动物保暖。"
 },
 {
 "s": 59.36,
-"e": 61.14,
+"e": 60.21,
 "en": "lung",
 "zh": "肺"
 },
 {
 "s": 61.2,
-"e": 67.24,
+"e": 65.27,
 "en": "A lung is an organ that helps some animals breathe.",
 "zh": "肺是帮助一些动物呼吸的器官。"
 },
 {
 "s": 67.3,
-"e": 69.09,
+"e": 68.27,
 "en": "gill",
 "zh": "鳃"
 },
 {
 "s": 69.15,
-"e": 79.25,
+"e": 77.26,
 "en": "A gill is one of the openings on the side of a fish's head, gills help a fish breathe underwater.",
 "zh": "鳃是鱼头两侧的开口之一，鳃帮助鱼在水下呼吸。"
 },
 {
 "s": 79.31,
-"e": 81.34,
+"e": 80.31,
 "en": "skin",
 "zh": "皮肤"
 },
 {
 "s": 81.4,
-"e": 87.43,
+"e": 85.4,
 "en": "Skin is the layer of tissue that covers the body.",
 "zh": "皮肤是覆盖身体的一层组织。"
 },
 {
 "s": 87.49,
-"e": 89.53,
+"e": 88.59,
 "en": "smooth",
 "zh": "光滑"
 },
 {
 "s": 89.59,
-"e": 95.45,
+"e": 93.28,
 "en": "Smooth means flat without any rough areas.",
 "zh": "Smooth 意思是平整，没有任何粗糙的地方。"
 },
 {
 "s": 95.51,
-"e": 97.39,
+"e": 96.36,
 "en": "hair",
 "zh": "毛发"
 },
 {
 "s": 97.45,
-"e": 105.06,
+"e": 103.06,
 "en": "Hair is thin fine parts on the skin of a person or an animal.",
 "zh": "毛发是人或动物皮肤上细小的部分。"
 },
 {
 "s": 105.12,
-"e": 107.12,
+"e": 106.02,
 "en": "feed",
 "zh": "喂养"
 },
@@ -919,6 +927,7 @@
 "zh": "Feed 意思是给人或动物食物。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_05.jpg",
 "audio_alt": "atr-sc-1-09.mp3"
 },
 {
@@ -926,83 +935,83 @@
 "book": "Science 1",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-10.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-10.mp3",
 "sentences": [
 {
 "s": 1.13,
-"e": 4.38,
+"e": 3.21,
 "en": "Body parts of animals.",
 "zh": "动物的身体部位。"
 },
 {
 "s": 4.44,
-"e": 9.2,
+"e": 8.56,
 "en": "Animals have many different kinds of bodies and skin.",
 "zh": "动物有许多不同种类的身体和皮肤。"
 },
 {
 "s": 9.26,
-"e": 12.97,
+"e": 12.4,
 "en": "A bird has many feathers on its body.",
 "zh": "鸟身上有许多羽毛。"
 },
 {
 "s": 13.03,
-"e": 15.82,
+"e": 15.19,
 "en": "It has two wings and a beak.",
 "zh": "它有两只翅膀和一个喙。"
 },
 {
 "s": 15.88,
-"e": 19.04,
+"e": 18.3,
 "en": "The wings help the bird to fly.",
 "zh": "翅膀帮助鸟飞行。"
 },
 {
 "s": 19.1,
-"e": 22.53,
+"e": 21.92,
 "en": "The beak is the hard part of a bird's mouth.",
 "zh": "喙是鸟嘴坚硬的部分。"
 },
 {
 "s": 22.59,
-"e": 25.68,
+"e": 25.03,
 "en": "A bird uses its beak to feed.",
 "zh": "鸟用喙进食。"
 },
 {
 "s": 25.74,
-"e": 28.99,
+"e": 28.4,
 "en": "Many animals breathe using lungs.",
 "zh": "许多动物用肺呼吸。"
 },
 {
 "s": 29.05,
-"e": 33.4,
+"e": 32.81,
 "en": "Fish breathe using gills on the side of its body.",
 "zh": "鱼用身体两侧的鳃呼吸。"
 },
 {
 "s": 33.46,
-"e": 37.22,
+"e": 36.6,
 "en": "Some animals have very smooth skin.",
 "zh": "有些动物皮肤非常光滑。"
 },
 {
 "s": 37.28,
-"e": 40.32,
+"e": 39.74,
 "en": "A frog has very smooth skin.",
 "zh": "青蛙的皮肤非常光滑。"
 },
 {
 "s": 40.38,
-"e": 43.69,
+"e": 43.16,
 "en": "All mammals have hair on their bodies.",
 "zh": "所有哺乳动物身上都长毛。"
 },
 {
 "s": 43.75,
-"e": 47.51,
+"e": 46.81,
 "en": "Some animals have fur on their bodies.",
 "zh": "有些动物身上长着兽毛。"
 },
@@ -1013,6 +1022,7 @@
 "zh": "人头上有很多头发。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_05.jpg",
 "audio_alt": "atr-sc-1-10.mp3"
 },
 {
@@ -1020,113 +1030,113 @@
 "book": "Science 1",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-11.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-11.mp3",
 "sentences": [
 {
 "s": 8.29,
-"e": 16.27,
+"e": 14.42,
 "en": "Where animals live.",
 "zh": "动物住在哪里。"
 },
 {
 "s": 16.33,
-"e": 18.34,
+"e": 17.34,
 "en": "habitat",
 "zh": "栖息地"
 },
 {
 "s": 18.4,
-"e": 23.58,
+"e": 21.59,
 "en": "A habitat is a place where an animal lives.",
 "zh": "栖息地是动物生活的地方。"
 },
 {
 "s": 23.64,
-"e": 25.44,
+"e": 24.46,
 "en": "forest",
 "zh": "森林"
 },
 {
 "s": 25.5,
-"e": 31.15,
+"e": 29.18,
 "en": "A forest is an area with many trees and plants.",
 "zh": "森林是长着许多树木和植物的地方。"
 },
 {
 "s": 31.21,
-"e": 33.42,
+"e": 32.41,
 "en": "rainforest",
 "zh": "雨林"
 },
 {
 "s": 33.48,
-"e": 39.7,
+"e": 37.75,
 "en": "A rainforest is a forest in an area where it rains a lot.",
 "zh": "雨林是降雨很多地区的一种森林。"
 },
 {
 "s": 39.76,
-"e": 41.67,
+"e": 40.7,
 "en": "desert",
 "zh": "沙漠"
 },
 {
 "s": 41.73,
-"e": 47.36,
+"e": 45.36,
 "en": "A desert is a place that gets little or no rain.",
 "zh": "沙漠是几乎不下雨或很少下雨的地方。"
 },
 {
 "s": 47.42,
-"e": 49.25,
+"e": 48.28,
 "en": "ocean",
 "zh": "海洋"
 },
 {
 "s": 49.31,
-"e": 55.1,
+"e": 53.13,
 "en": "An ocean is a very large area of salt water.",
 "zh": "海洋是非常大的一片咸水。"
 },
 {
 "s": 55.16,
-"e": 56.95,
+"e": 55.97,
 "en": "arctic",
 "zh": "北极地区"
 },
 {
 "s": 57.01,
-"e": 63.02,
+"e": 61.05,
 "en": "The arctic is an icy and cold place near the north pole.",
 "zh": "北极是靠近北极点的冰天雪地的寒冷地方。"
 },
 {
 "s": 63.08,
-"e": 65.04,
+"e": 64.06,
 "en": "wetland",
 "zh": "湿地"
 },
 {
 "s": 65.1,
-"e": 70.95,
+"e": 69.01,
 "en": "A wetland is an area covered with water and plants.",
 "zh": "湿地是被水和植物覆盖的地方。"
 },
 {
 "s": 71.01,
-"e": 73.13,
+"e": 72.13,
 "en": "grassland",
 "zh": "草原"
 },
 {
 "s": 73.19,
-"e": 79.37,
+"e": 77.38,
 "en": "Grassland is a large flat area with a lot of grass.",
 "zh": "草原是长满草的大片平坦地区。"
 },
 {
 "s": 79.43,
-"e": 81.13,
+"e": 80.2,
 "en": "cover",
 "zh": "覆盖（提供庇护）"
 },
@@ -1137,6 +1147,7 @@
 "zh": "覆盖某物意思是给它庇护，让它安全。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_06.jpg",
 "audio_alt": "atr-sc-1-11.mp3"
 },
 {
@@ -1144,83 +1155,83 @@
 "book": "Science 1",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-12.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-12.mp3",
 "sentences": [
 {
 "s": 1.08,
-"e": 3.87,
+"e": 2.71,
 "en": "Where animals live.",
 "zh": "动物住在哪里。"
 },
 {
 "s": 3.93,
-"e": 7.33,
+"e": 6.86,
 "en": "A habitat is a place where animals live.",
 "zh": "栖息地是动物生活的地方。"
 },
 {
 "s": 7.39,
-"e": 10.18,
+"e": 9.63,
 "en": "There are many kinds of habitats.",
 "zh": "栖息地有很多种。"
 },
 {
 "s": 10.24,
-"e": 14.02,
+"e": 13.47,
 "en": "Forests are a good habitat for animals to live.",
 "zh": "森林是动物生活的好栖息地。"
 },
 {
 "s": 14.08,
-"e": 18.35,
+"e": 17.82,
 "en": "In a forest there are many trees, plants and food.",
 "zh": "森林里有许多树木、植物和食物。"
 },
 {
 "s": 18.41,
-"e": 23.68,
+"e": 22.94,
 "en": "In a rainforest there are also many trees and it rains a lot.",
 "zh": "雨林里也有很多树木，而且降雨很多。"
 },
 {
 "s": 23.74,
-"e": 26.41,
+"e": 25.97,
 "en": "The ocean is another habitat.",
 "zh": "海洋是另一种栖息地。"
 },
 {
 "s": 26.47,
-"e": 33.97,
+"e": 33.29,
 "en": "The ocean is a large area of salt water, many animals that can swim live in the ocean.",
 "zh": "海洋是大片的咸水，许多会游泳的动物生活在海洋里。"
 },
 {
 "s": 34.03,
-"e": 41.83,
+"e": 41.06,
 "en": "In a wetland there is a lot of water and plants, its water can be salty or not salty.",
 "zh": "湿地里有很多水和植物，它的水可能是咸的，也可能不是咸的。"
 },
 {
 "s": 41.89,
-"e": 45.94,
+"e": 45.25,
 "en": "A grassland is flat and has a lot of grass.",
 "zh": "草原很平坦，长着很多草。"
 },
 {
 "s": 46.0,
-"e": 51.67,
+"e": 51.09,
 "en": "The arctic and the desert are not good habitats for animals to live in.",
 "zh": "北极和沙漠不是动物生活的好栖息地。"
 },
 {
 "s": 51.73,
-"e": 54.23,
+"e": 53.73,
 "en": "The arctic is very cold.",
 "zh": "北极非常寒冷。"
 },
 {
 "s": 54.29,
-"e": 57.44,
+"e": 56.85,
 "en": "A desert is very hot and dry.",
 "zh": "沙漠非常炎热干燥。"
 },
@@ -1231,6 +1242,7 @@
 "zh": "沙漠里很少下雨。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_06.jpg",
 "audio_alt": "atr-sc-1-12.mp3"
 },
 {
@@ -1238,71 +1250,71 @@
 "book": "Science 1",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-13.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-13.mp3",
 "sentences": [
 {
 "s": 7.25,
-"e": 15.25,
+"e": 13.72,
 "en": "Land and water.",
 "zh": "陆地和河流。"
 },
 {
 "s": 15.31,
-"e": 17.21,
+"e": 16.22,
 "en": "river",
 "zh": "河流"
 },
 {
 "s": 17.27,
-"e": 22.55,
+"e": 20.52,
 "en": "A river is a long moving piece of water.",
 "zh": "河流是长长流动的水。"
 },
 {
 "s": 22.61,
-"e": 24.35,
+"e": 23.35,
 "en": "lake",
 "zh": "湖泊"
 },
 {
 "s": 24.41,
-"e": 32.31,
+"e": 30.26,
 "en": "A lake is a large area of water, a lake is smaller than an ocean.",
 "zh": "湖泊是大片的水，湖泊比海洋小。"
 },
 {
 "s": 32.37,
-"e": 34.43,
+"e": 33.38,
 "en": "mountain",
 "zh": "山"
 },
 {
 "s": 34.49,
-"e": 41.85,
+"e": 39.74,
 "en": "A mountain is the highest kind of land, a mountain is very steep.",
 "zh": "山是最高的陆地，山非常陡峭。"
 },
 {
 "s": 41.91,
-"e": 43.77,
+"e": 42.76,
 "en": "plain",
 "zh": "平原"
 },
 {
 "s": 43.83,
-"e": 50.6,
+"e": 48.64,
 "en": "A plain is a flat land, there are not many trees on a plain.",
 "zh": "平原是平坦的土地，平原上树木不多。"
 },
 {
 "s": 50.66,
-"e": 52.41,
+"e": 51.44,
 "en": "hill",
 "zh": "小山"
 },
 {
 "s": 52.47,
-"e": 60.26,
+"e": 58.25,
 "en": "A hill is a high area of land, a hill is smaller than a mountain.",
 "zh": "小山是较高的陆地，小山比山小。"
 },
@@ -1314,25 +1326,25 @@
 },
 {
 "s": 60.81,
-"e": 67.73,
+"e": 65.64,
 "en": "A cliff is a high steep part of the land.",
 "zh": "悬崖是陆地上又高又陡的部分。"
 },
 {
 "s": 67.79,
-"e": 69.75,
+"e": 68.8,
 "en": "valley",
 "zh": "山谷"
 },
 {
 "s": 69.81,
-"e": 75.26,
+"e": 73.27,
 "en": "The low land between mountains or hills.",
 "zh": "山与山之间低洼的陆地。"
 },
 {
 "s": 75.32,
-"e": 77.37,
+"e": 76.32,
 "en": "stream",
 "zh": "小溪"
 },
@@ -1343,6 +1355,7 @@
 "zh": "小溪是小河，小溪通常从山上流下来。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_07.jpg",
 "audio_alt": "atr-sc-1-13.mp3"
 },
 {
@@ -1350,77 +1363,77 @@
 "book": "Science 1",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-14.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-14.mp3",
 "sentences": [
 {
 "s": 1.1,
-"e": 4.0,
+"e": 2.8,
 "en": "Land and water.",
 "zh": "陆地和河流。"
 },
 {
 "s": 4.06,
-"e": 9.94,
+"e": 9.37,
 "en": "The earth has many different shapes, there are many different kinds of land.",
 "zh": "地球有许多不同的形状，有许多不同种类的陆地。"
 },
 {
 "s": 10.0,
-"e": 17.04,
+"e": 16.38,
 "en": "At the end of land there are many cliffs, a cliff is a high steep part of land.",
 "zh": "陆地的尽头有许多悬崖，悬崖是又高又陡的陆地。"
 },
 {
 "s": 17.1,
-"e": 20.46,
+"e": 19.88,
 "en": "A mountain is the highest kind of land.",
 "zh": "山是最高的陆地。"
 },
 {
 "s": 20.52,
-"e": 22.53,
+"e": 21.78,
 "en": "It is very steep.",
 "zh": "它非常陡峭。"
 },
 {
 "s": 22.59,
-"e": 28.93,
+"e": 27.54,
 "en": "A hill is a high area of land, it is smaller than a mountain.",
 "zh": "小山是较高的陆地，它比山小。"
 },
 {
 "s": 28.99,
-"e": 35.46,
+"e": 34.87,
 "en": "Valleys and plains are low lands, a valley is a low land between mountains.",
 "zh": "山谷和平原是低地，山谷是山之间的低地。"
 },
 {
 "s": 35.52,
-"e": 38.85,
+"e": 38.12,
 "en": "A plain is a flat area of land.",
 "zh": "平原是平坦的陆地。"
 },
 {
 "s": 38.91,
-"e": 42.29,
+"e": 41.56,
 "en": "There are not many trees on a plain.",
 "zh": "平原上树木不多。"
 },
 {
 "s": 42.35,
-"e": 46.0,
+"e": 45.38,
 "en": "A river is a large moving piece of water.",
 "zh": "河流是大片流动的水。"
 },
 {
 "s": 46.06,
-"e": 49.03,
+"e": 48.29,
 "en": "A stream is a small river.",
 "zh": "小溪是小河。"
 },
 {
 "s": 49.09,
-"e": 54.53,
+"e": 53.93,
 "en": "Streams usually start at a mountain and finish at a beach.",
 "zh": "小溪通常从山上开始，流到海滩结束。"
 },
@@ -1431,6 +1444,7 @@
 "zh": "湖泊是大片的水。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_07.jpg",
 "audio_alt": "atr-sc-1-14.mp3"
 },
 {
@@ -1438,101 +1452,101 @@
 "book": "Science 1",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-15.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-15.mp3",
 "sentences": [
 {
 "s": 7.81,
-"e": 16.28,
+"e": 14.42,
 "en": "How does earth change.",
 "zh": "地球是如何变化的。"
 },
 {
 "s": 16.34,
-"e": 18.03,
+"e": 17.09,
 "en": "flood",
 "zh": "洪水"
 },
 {
 "s": 18.09,
-"e": 25.14,
+"e": 23.17,
 "en": "A flood happens when it rains a lot and the rivers and streams overflow.",
 "zh": "当下雨很多、河流和小溪的水溢出时就发生洪水。"
 },
 {
 "s": 25.2,
-"e": 27.02,
+"e": 26.04,
 "en": "drought",
 "zh": "干旱"
 },
 {
 "s": 27.08,
-"e": 35.27,
+"e": 33.27,
 "en": "A long period of time when there is little or no rain, the land gets very dry.",
 "zh": "很长时间里几乎不下雨，土地变得非常干燥。"
 },
 {
 "s": 35.33,
-"e": 37.1,
+"e": 36.11,
 "en": "crack",
 "zh": "裂缝"
 },
 {
 "s": 37.16,
-"e": 44.11,
+"e": 42.15,
 "en": "An opening in the ground, a crack is made when the land is dry.",
 "zh": "地上的裂口，土地干燥时就会产生裂缝。"
 },
 {
 "s": 44.17,
-"e": 46.15,
+"e": 45.2,
 "en": "weathering",
 "zh": "风化"
 },
 {
 "s": 46.21,
-"e": 53.53,
+"e": 51.51,
 "en": "The breakdown of rocks by the action of rain, snow, wind and so on.",
 "zh": "岩石在雨、雪、风等作用下破碎。"
 },
 {
 "s": 53.59,
-"e": 55.71,
+"e": 54.66,
 "en": "erosion",
 "zh": "侵蚀"
 },
 {
 "s": 55.77,
-"e": 62.77,
+"e": 60.77,
 "en": "When rocks and soil are moved by wind or water to a new place.",
 "zh": "岩石和土壤被风或水搬到新的地方。"
 },
 {
 "s": 62.83,
-"e": 64.66,
+"e": 63.7,
 "en": "dig",
 "zh": "挖"
 },
 {
 "s": 64.72,
-"e": 70.35,
+"e": 68.32,
 "en": "Dig means to move soil from one place to another.",
 "zh": "Dig 意思是把土壤从一个地方搬到另一个地方。"
 },
 {
 "s": 70.41,
-"e": 72.19,
+"e": 71.21,
 "en": "break",
 "zh": "破碎"
 },
 {
 "s": 72.25,
-"e": 77.18,
+"e": 75.22,
 "en": "To separate into different parts.",
 "zh": "分成不同的部分。"
 },
 {
 "s": 77.24,
-"e": 78.97,
+"e": 78.0,
 "en": "dirt",
 "zh": "泥土"
 },
@@ -1543,6 +1557,7 @@
 "zh": "泥土或土壤。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_08.jpg",
 "audio_alt": "atr-sc-1-15.mp3"
 },
 {
@@ -1550,71 +1565,71 @@
 "book": "Science 1",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-16.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-16.mp3",
 "sentences": [
 {
 "s": 1.13,
-"e": 4.03,
+"e": 2.89,
 "en": "How does earth change.",
 "zh": "地球是如何变化的。"
 },
 {
 "s": 4.09,
-"e": 7.55,
+"e": 7.14,
 "en": "The weather can change the earth in many ways.",
 "zh": "天气能以许多方式改变地球。"
 },
 {
 "s": 7.61,
-"e": 17.35,
+"e": 16.61,
 "en": "If it rains too much it can flood, if there is too much water in the rivers and streams, water can flow onto the land.",
 "zh": "如果雨下得太多就会发洪水，如果河流和小溪里的水太多，水就会流到陆地上。"
 },
 {
 "s": 17.41,
-"e": 20.63,
+"e": 19.99,
 "en": "A drought happens if there is no rain.",
 "zh": "如果没有下雨就会发生干旱。"
 },
 {
 "s": 20.69,
-"e": 24.9,
+"e": 24.3,
 "en": "The land gets very dry and sometimes it cracks.",
 "zh": "土地变得非常干燥，有时还会开裂。"
 },
 {
 "s": 24.96,
-"e": 28.04,
+"e": 27.4,
 "en": "Weathering can also change the land.",
 "zh": "风化也能改变陆地。"
 },
 {
 "s": 28.1,
-"e": 31.73,
+"e": 31.24,
 "en": "Weathering happens when rocks break and change.",
 "zh": "岩石破碎和变化时就发生风化。"
 },
 {
 "s": 31.79,
-"e": 36.69,
+"e": 35.96,
 "en": "Erosion happens when wind or water moves rocks and dirt.",
 "zh": "风或水搬动岩石和泥土时就发生侵蚀。"
 },
 {
 "s": 36.75,
-"e": 41.85,
+"e": 41.15,
 "en": "To prevent erosion you can dig the earth and plant a tree.",
 "zh": "为了防止侵蚀，你可以挖土并种树。"
 },
 {
 "s": 41.91,
-"e": 45.32,
+"e": 44.73,
 "en": "The land can change quickly or slowly.",
 "zh": "陆地可以很快或很慢地变化。"
 },
 {
 "s": 45.38,
-"e": 48.78,
+"e": 48.22,
 "en": "The shape of the land is always changing.",
 "zh": "陆地的形状一直在变化。"
 },
@@ -1625,6 +1640,7 @@
 "zh": "雨、风和冰都能使陆地发生变化。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_08.jpg",
 "audio_alt": "atr-sc-1-16.mp3"
 },
 {
@@ -1632,17 +1648,17 @@
 "book": "Science 1",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-17.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-17.mp3",
 "sentences": [
 {
 "s": 7.01,
-"e": 15.26,
+"e": 13.73,
 "en": "Natural resources",
 "zh": "自然资源"
 },
 {
 "s": 15.32,
-"e": 18.04,
+"e": 16.97,
 "en": "natural resource",
 "zh": "自然资源"
 },
@@ -1654,97 +1670,97 @@
 },
 {
 "s": 22.42,
-"e": 29.08,
+"e": 27.07,
 "en": "Water, air, wood and minerals are natural resources.",
 "zh": "水、空气、木材和矿物都是自然资源。"
 },
 {
 "s": 29.14,
-"e": 31.08,
+"e": 30.11,
 "en": "mineral",
 "zh": "矿物"
 },
 {
 "s": 31.14,
-"e": 39.04,
+"e": 37.05,
 "en": "A substance that comes from rock and soil, minerals are non living things.",
 "zh": "来自岩石和土壤的物质，矿物是非生物。"
 },
 {
 "s": 39.1,
-"e": 40.88,
+"e": 39.93,
 "en": "wood",
 "zh": "木材"
 },
 {
 "s": 40.94,
-"e": 48.23,
+"e": 46.23,
 "en": "The material from trees used to make paper, furniture and so on.",
 "zh": "来自树木的材料，用来造纸、做家具等。"
 },
 {
 "s": 48.29,
-"e": 50.22,
+"e": 49.26,
 "en": "gold",
 "zh": "黄金"
 },
 {
 "s": 50.28,
-"e": 56.85,
+"e": 54.87,
 "en": "A precious yellow mineral, gold is used for jewelry.",
 "zh": "一种珍贵的黄色矿物，黄金用来做首饰。"
 },
 {
 "s": 56.91,
-"e": 58.98,
+"e": 57.96,
 "en": "silver",
 "zh": "银"
 },
 {
 "s": 59.04,
-"e": 67.21,
+"e": 65.14,
 "en": "A shiny gray mineral, silver is used for making knives and forks.",
 "zh": "一种闪亮的灰色矿物，银用来做刀叉。"
 },
 {
 "s": 67.27,
-"e": 69.22,
+"e": 68.2,
 "en": "copper",
 "zh": "铜"
 },
 {
 "s": 69.28,
-"e": 76.05,
+"e": 73.97,
 "en": "An orange mineral, electricity travels through copper.",
 "zh": "一种橙色的矿物，电可以通过铜传导。"
 },
 {
 "s": 76.11,
-"e": 78.2,
+"e": 77.18,
 "en": "harmful",
 "zh": "有害的"
 },
 {
 "s": 78.26,
-"e": 79.81,
+"e": 79.5,
 "en": "Harmful means causing harm.",
 "zh": "Harmful 意思是造成伤害。"
 },
 {
 "s": 79.87,
-"e": 86.04,
+"e": 84.02,
 "en": "Some factories give off harmful materials into the air.",
 "zh": "有些工厂把有害物质排放到空气中。"
 },
 {
 "s": 86.1,
-"e": 88.0,
+"e": 87.03,
 "en": "clean",
 "zh": "干净的"
 },
 {
 "s": 88.06,
-"e": 89.54,
+"e": 89.24,
 "en": "Clean means not dirty.",
 "zh": "Clean 意思是不脏的。"
 },
@@ -1755,6 +1771,7 @@
 "zh": "干净的空气和水对人有益。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_09.jpg",
 "audio_alt": "atr-sc-1-17.mp3"
 },
 {
@@ -1762,77 +1779,77 @@
 "book": "Science 1",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-18.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-18.mp3",
 "sentences": [
 {
 "s": 1.06,
-"e": 4.0,
+"e": 2.79,
 "en": "Natural resources",
 "zh": "自然资源"
 },
 {
 "s": 4.06,
-"e": 11.77,
+"e": 11.2,
 "en": "There are many natural resources, we use natural resources in different ways every day.",
 "zh": "自然资源有很多，我们每天以不同方式使用自然资源。"
 },
 {
 "s": 11.83,
-"e": 15.19,
+"e": 14.79,
 "en": "Air and water are natural resources.",
 "zh": "空气和水是自然资源。"
 },
 {
 "s": 15.25,
-"e": 18.89,
+"e": 18.46,
 "en": "People need clean water and air to live.",
 "zh": "人们需要干净的水和空气才能生活。"
 },
 {
 "s": 18.95,
-"e": 24.39,
+"e": 23.86,
 "en": "We need to breathe clean air and drink clean water to keep us healthy.",
 "zh": "我们需要呼吸干净的空气、喝干净的水来保持健康。"
 },
 {
 "s": 24.45,
-"e": 31.85,
+"e": 31.4,
 "en": "Dirty water and air are harmful for us, oil is another natural resource.",
 "zh": "脏水和脏空气对我们有害，石油是另一种自然资源。"
 },
 {
 "s": 31.91,
-"e": 36.72,
+"e": 36.19,
 "en": "Oil helps a car move and cars help people travel.",
 "zh": "石油让汽车行驶，汽车帮助人们出行。"
 },
 {
 "s": 36.78,
-"e": 40.24,
+"e": 39.71,
 "en": "Minerals are also natural resources.",
 "zh": "矿物也是自然资源。"
 },
 {
 "s": 40.3,
-"e": 43.65,
+"e": 43.21,
 "en": "Minerals come from rocks and soil.",
 "zh": "矿物来自岩石和土壤。"
 },
 {
 "s": 43.71,
-"e": 50.09,
+"e": 49.82,
 "en": "Gold, silver and copper are minerals, gold is the color of the sun.",
 "zh": "金、银和铜都是矿物，金是太阳的颜色。"
 },
 {
 "s": 50.15,
-"e": 54.95,
+"e": 54.16,
 "en": "Silver is shiny gray and copper is orange.",
 "zh": "银是闪亮的灰色，铜是橙色。"
 },
 {
 "s": 55.01,
-"e": 58.51,
+"e": 57.99,
 "en": "Wood is also a natural resource.",
 "zh": "木材也是自然资源。"
 },
@@ -1843,6 +1860,7 @@
 "zh": "木材来自树木，我们可以用木材造纸。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_09.jpg",
 "audio_alt": "atr-sc-1-18.mp3"
 },
 {
@@ -1850,89 +1868,89 @@
 "book": "Science 1",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-19.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-19.mp3",
 "sentences": [
 {
 "s": 8.25,
-"e": 16.28,
+"e": 14.42,
 "en": "Rocks and soil.",
 "zh": "岩石和土壤。"
 },
 {
 "s": 16.34,
-"e": 18.2,
+"e": 17.22,
 "en": "sand",
 "zh": "沙子"
 },
 {
 "s": 18.26,
-"e": 25.82,
+"e": 23.77,
 "en": "This is a material that comes from rocks, there is a lot of sand on a beach.",
 "zh": "这是一种来自岩石的材料，海滩上有很多沙子。"
 },
 {
 "s": 25.88,
-"e": 27.69,
+"e": 26.66,
 "en": "clay",
 "zh": "黏土"
 },
 {
 "s": 27.75,
-"e": 33.48,
+"e": 31.47,
 "en": "This is a sticky and soft material from the earth.",
 "zh": "这是一种来自地下的黏黏的柔软材料。"
 },
 {
 "s": 33.54,
-"e": 35.56,
+"e": 34.61,
 "en": "topsoil",
 "zh": "表土"
 },
 {
 "s": 35.62,
-"e": 43.94,
+"e": 41.9,
 "en": "This is the soil nearest the surface of the ground, topsoil is loose and soft.",
 "zh": "这是最接近地面的土壤，表土疏松柔软。"
 },
 {
 "s": 44.0,
-"e": 45.89,
+"e": 44.93,
 "en": "humus",
 "zh": "腐殖质"
 },
 {
 "s": 45.95,
-"e": 53.84,
+"e": 51.88,
 "en": "This is a substance made from dead plants and animals, humus is in soil.",
 "zh": "这是由死亡动植物形成的物质，腐殖质在土壤里。"
 },
 {
 "s": 53.9,
-"e": 55.81,
+"e": 54.8,
 "en": "granite",
 "zh": "花岗岩"
 },
 {
 "s": 55.87,
-"e": 60.91,
+"e": 58.77,
 "en": "This is a very hard dull colored rock.",
 "zh": "这是一种非常坚硬的暗色岩石。"
 },
 {
 "s": 60.97,
-"e": 62.78,
+"e": 61.81,
 "en": "build",
 "zh": "建造"
 },
 {
 "s": 62.84,
-"e": 70.89,
+"e": 68.9,
 "en": "Build means to make or to construct something, people build houses and apartments.",
 "zh": "Build 意思是制作或建造某物，人们建造房屋和公寓。"
 },
 {
 "s": 70.95,
-"e": 72.69,
+"e": 71.75,
 "en": "rough",
 "zh": "粗糙的"
 },
@@ -1943,6 +1961,7 @@
 "zh": "表面不平整或不光滑。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_10.jpg",
 "audio_alt": "atr-sc-1-19.mp3"
 },
 {
@@ -1950,65 +1969,65 @@
 "book": "Science 1",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-20.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-20.mp3",
 "sentences": [
 {
 "s": 1.14,
-"e": 3.74,
+"e": 2.55,
 "en": "Rocks and soil.",
 "zh": "岩石和土壤。"
 },
 {
 "s": 3.8,
-"e": 11.07,
+"e": 10.59,
 "en": "There are many different kinds of materials in the earth, some materials are rough and others are smooth.",
 "zh": "地球里有许多不同种类的材料，有些材料粗糙，有些光滑。"
 },
 {
 "s": 11.13,
-"e": 13.8,
+"e": 13.42,
 "en": "Granite is a kind of hard rock, it is very strong and good to build things.",
 "zh": "花岗岩是一种坚硬的岩石，它非常结实，适合建造东西。"
 },
 {
 "s": 13.86,
-"e": 20.06,
+"e": 19.48,
 "en": "We can make buildings with granite.",
 "zh": "我们可以用花岗岩建造楼房。"
 },
 {
 "s": 20.12,
-"e": 23.53,
+"e": 22.96,
 "en": "Sand is a material that comes from rocks.",
 "zh": "沙子是来自岩石的材料。"
 },
 {
 "s": 23.59,
-"e": 28.21,
+"e": 27.49,
 "en": "Sand is very rough and there is a lot of it on a beach.",
 "zh": "沙子很粗糙，海滩上有很多沙子。"
 },
 {
 "s": 28.27,
-"e": 30.34,
+"e": 29.85,
 "en": "Clay comes from soil.",
 "zh": "黏土来自土壤。"
 },
 {
 "s": 30.4,
-"e": 35.42,
+"e": 34.38,
 "en": "It is sticky and soft but it becomes hard when it is dry.",
 "zh": "它黏黏的、软软的，但干了以后会变硬。"
 },
 {
 "s": 35.48,
-"e": 41.96,
+"e": 41.45,
 "en": "Humus is pieces of dead plants and animals, humus comes from the topsoil.",
 "zh": "腐殖质是死去的动植物的碎片，腐殖质来自表土。"
 },
 {
 "s": 42.02,
-"e": 45.78,
+"e": 45.28,
 "en": "Sand clay and humus are kinds of soil.",
 "zh": "沙、黏土和腐殖质都是土壤的种类。"
 },
@@ -2019,6 +2038,7 @@
 "zh": "土壤是地球的最上层。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_10.jpg",
 "audio_alt": "atr-sc-1-20.mp3"
 },
 {
@@ -2026,95 +2046,95 @@
 "book": "Science 1",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-21.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-21.mp3",
 "sentences": [
 {
 "s": 7.37,
-"e": 15.28,
+"e": 13.73,
 "en": "Saving natural resources.",
 "zh": "节约自然资源。"
 },
 {
 "s": 15.34,
-"e": 17.33,
+"e": 16.38,
 "en": "reduce",
 "zh": "减少"
 },
 {
 "s": 17.39,
-"e": 22.93,
+"e": 20.85,
 "en": "If you reduce you use less of something.",
 "zh": "如果你减少，你就会少用一些东西。"
 },
 {
 "s": 22.99,
-"e": 25.14,
+"e": 24.15,
 "en": "reuse",
 "zh": "重复使用"
 },
 {
 "s": 25.2,
-"e": 31.6,
+"e": 29.56,
 "en": "If you reuse it means you use something again.",
 "zh": "如果你重复使用，意思是你再次使用某物。"
 },
 {
 "s": 31.66,
-"e": 33.82,
+"e": 32.86,
 "en": "recycle",
 "zh": "回收利用"
 },
 {
 "s": 33.88,
-"e": 40.42,
+"e": 38.36,
 "en": "If you recycle you make something new from something old.",
 "zh": "如果你回收利用，你就用旧东西做出新东西。"
 },
 {
 "s": 40.48,
-"e": 42.54,
+"e": 41.58,
 "en": "pollution",
 "zh": "污染"
 },
 {
 "s": 42.6,
-"e": 47.93,
+"e": 45.89,
 "en": "Pollution is harmful materials in the environment.",
 "zh": "污染是环境中的有害物质。"
 },
 {
 "s": 47.99,
-"e": 50.14,
+"e": 49.13,
 "en": "conserve",
 "zh": "节约（保护）"
 },
 {
 "s": 50.2,
-"e": 56.36,
+"e": 54.38,
 "en": "Conserve means to use carefully and without waste.",
 "zh": "Conserve 意思是小心使用、不浪费。"
 },
 {
 "s": 56.42,
-"e": 58.27,
+"e": 57.31,
 "en": "trash",
 "zh": "垃圾"
 },
 {
 "s": 58.33,
-"e": 65.81,
+"e": 63.8,
 "en": "Trash is another word for rubbish, this is something you do not need.",
 "zh": "垃圾是 rubbish 的另一种说法，就是你不需要的东西。"
 },
 {
 "s": 65.87,
-"e": 67.78,
+"e": 66.77,
 "en": "plastic",
 "zh": "塑料"
 },
 {
 "s": 67.84,
-"e": 73.85,
+"e": 71.82,
 "en": "Plastic is a light strong material made by people.",
 "zh": "塑料是人们制造的一种轻而结实的材料。"
 },
@@ -2131,6 +2151,7 @@
 "zh": "工厂是制造东西的地方。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_11.jpg",
 "audio_alt": "atr-sc-1-21.mp3"
 },
 {
@@ -2138,77 +2159,77 @@
 "book": "Science 1",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-22.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-22.mp3",
 "sentences": [
 {
 "s": 1.17,
-"e": 4.49,
+"e": 3.42,
 "en": "Saving natural resources.",
 "zh": "节约自然资源。"
 },
 {
 "s": 4.55,
-"e": 11.1,
+"e": 10.74,
 "en": "The earth has many natural resources, but they will not last forever.",
 "zh": "地球有很多自然资源，但它们不会永远用不完。"
 },
 {
 "s": 11.16,
-"e": 15.12,
+"e": 14.22,
 "en": "So it is very important to conserve them.",
 "zh": "所以保护它们非常重要。"
 },
 {
 "s": 15.18,
-"e": 19.79,
+"e": 19.28,
 "en": "It is a good idea to recycle and reuse resources.",
 "zh": "回收利用和重复使用资源是个好主意。"
 },
 {
 "s": 19.85,
-"e": 23.25,
+"e": 22.79,
 "en": "It is also important to reduce our trash.",
 "zh": "减少垃圾也很重要。"
 },
 {
 "s": 23.31,
-"e": 32.03,
+"e": 31.35,
 "en": "When you recycle something you send an old product to a factory and the factory makes a new product from it.",
 "zh": "当你回收某物时，你把旧产品送到工厂，工厂用它做出新产品。"
 },
 {
 "s": 32.09,
-"e": 37.38,
+"e": 36.85,
 "en": "People can make a new plastic object from an old plastic bottle.",
 "zh": "人们可以用旧塑料瓶做出新的塑料制品。"
 },
 {
 "s": 37.44,
-"e": 40.96,
+"e": 40.54,
 "en": "When you reuse something you use it again.",
 "zh": "当你重复使用某物时，你再次使用它。"
 },
 {
 "s": 41.02,
-"e": 44.83,
+"e": 44.39,
 "en": "You can use an old shoe box to plant flowers.",
 "zh": "你可以用旧鞋盒种花。"
 },
 {
 "s": 44.89,
-"e": 52.52,
+"e": 51.88,
 "en": "You can use plastic bags again when you buy something, you can write on both sides of paper.",
 "zh": "买东西时你可以再次使用塑料袋，你可以在纸的两面都写字。"
 },
 {
 "s": 52.58,
-"e": 58.62,
+"e": 58.13,
 "en": "You can reduce by using less of things, we should reduce pollution too.",
 "zh": "你可以通过少用东西来减少，我们也应该减少污染。"
 },
 {
 "s": 58.68,
-"e": 62.67,
+"e": 62.19,
 "en": "Pollution can be harmful for the air and water.",
 "zh": "污染会对空气和水造成危害。"
 },
@@ -2219,6 +2240,7 @@
 "zh": "重复使用、回收利用和减少用量都会帮助我们的地球。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_11.jpg",
 "audio_alt": "atr-sc-1-22.mp3"
 },
 {
@@ -2226,113 +2248,113 @@
 "book": "Science 1",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-23.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-23.mp3",
 "sentences": [
 {
 "s": 8.05,
-"e": 16.31,
+"e": 14.42,
 "en": "Matter and senses.",
 "zh": "物质与感官。"
 },
 {
 "s": 16.37,
-"e": 18.14,
+"e": 17.15,
 "en": "hearing",
 "zh": "听觉"
 },
 {
 "s": 18.2,
-"e": 22.46,
+"e": 20.49,
 "en": "Hearing is the ability to hear.",
 "zh": "听觉是听见声音的能力。"
 },
 {
 "s": 22.52,
-"e": 24.27,
+"e": 23.32,
 "en": "sight",
 "zh": "视觉"
 },
 {
 "s": 24.33,
-"e": 28.74,
+"e": 26.74,
 "en": "Sight is the ability to see.",
 "zh": "视觉是看见东西的能力。"
 },
 {
 "s": 28.8,
-"e": 30.75,
+"e": 29.72,
 "en": "smell",
 "zh": "嗅觉"
 },
 {
 "s": 30.81,
-"e": 37.02,
+"e": 35.02,
 "en": "Smell is the sense of being aware of things through one's nose.",
 "zh": "嗅觉是通过鼻子感知事物的感觉。"
 },
 {
 "s": 37.08,
-"e": 38.87,
+"e": 37.9,
 "en": "taste",
 "zh": "味觉"
 },
 {
 "s": 38.93,
-"e": 44.2,
+"e": 42.19,
 "en": "Taste is the sense of being aware of flavor.",
 "zh": "味觉是感知味道的感觉。"
 },
 {
 "s": 44.26,
-"e": 46.03,
+"e": 45.03,
 "en": "touch",
 "zh": "触觉"
 },
 {
 "s": 46.09,
-"e": 51.19,
+"e": 49.18,
 "en": "Touch is the sense by which we feel things.",
 "zh": "触觉是我们感知事物的感觉。"
 },
 {
 "s": 51.25,
-"e": 53.07,
+"e": 52.07,
 "en": "matter",
 "zh": "物质"
 },
 {
 "s": 53.13,
-"e": 60.11,
+"e": 58.09,
 "en": "All things are made of matter, matter has weight and takes up space.",
 "zh": "一切事物都由物质构成，物质有重量并占据空间。"
 },
 {
 "s": 60.17,
-"e": 61.92,
+"e": 60.86,
 "en": "shape",
 "zh": "形状"
 },
 {
 "s": 61.98,
-"e": 65.99,
+"e": 63.93,
 "en": "The outer form of something.",
 "zh": "某物的外部形态。"
 },
 {
 "s": 66.05,
-"e": 67.76,
+"e": 66.78,
 "en": "color",
 "zh": "颜色"
 },
 {
 "s": 67.82,
-"e": 74.14,
+"e": 72.14,
 "en": "The quality of being red, blue, yellow and so on.",
 "zh": "呈现红色、蓝色、黄色等的性质。"
 },
 {
 "s": 74.2,
-"e": 76.2,
+"e": 75.19,
 "en": "size",
 "zh": "大小"
 },
@@ -2343,6 +2365,7 @@
 "zh": "某物有多大或多小。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_12.jpg",
 "audio_alt": "atr-sc-1-23.mp3"
 },
 {
@@ -2350,71 +2373,71 @@
 "book": "Science 1",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-24.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-24.mp3",
 "sentences": [
 {
 "s": 1.14,
-"e": 3.77,
+"e": 2.67,
 "en": "Matter and senses.",
 "zh": "物质与感官。"
 },
 {
 "s": 3.83,
-"e": 13.51,
+"e": 12.88,
 "en": "People use senses to learn about matter, there are five senses: hearing, sight, smell, taste and touch.",
 "zh": "人们用感官来认识物质，一共有五种感官：听觉、视觉、嗅觉、味觉和触觉。"
 },
 {
 "s": 13.57,
-"e": 17.14,
+"e": 16.57,
 "en": "Hearing is the ability to hear with your ears.",
 "zh": "听觉是用耳朵听见声音的能力。"
 },
 {
 "s": 17.2,
-"e": 22.94,
+"e": 22.33,
 "en": "You use your hearing so you can recognize which dog makes which sound.",
 "zh": "你用听觉来分辨哪只狗发出哪种声音。"
 },
 {
 "s": 23.0,
-"e": 32.98,
+"e": 32.41,
 "en": "Sight is the ability to see with your eyes, you can recognize whether something is big or small, or has dark or bright colors.",
 "zh": "视觉是用眼睛看东西的能力，你可以分辨东西是大是小，或是深色还是亮色。"
 },
 {
 "s": 33.04,
-"e": 37.8,
+"e": 37.02,
 "en": "Smell is the sense of being aware of things with your nose.",
 "zh": "嗅觉是用鼻子感知事物的感觉。"
 },
 {
 "s": 37.86,
-"e": 40.88,
+"e": 40.24,
 "en": "Flowers smell sweet in spring.",
 "zh": "花在春天里很香。"
 },
 {
 "s": 40.94,
-"e": 46.28,
+"e": 46.26,
 "en": "Taste is the sense of being aware of flavor with your mouth.",
 "zh": "味觉是用嘴感知味道的感觉。"
 },
 {
 "s": 46.34,
-"e": 52.77,
+"e": 51.97,
 "en": "When you taste you can recognize if the food is sweet, salty, sour or bitter.",
 "zh": "当你品尝时，你能分辨食物是甜、咸、酸还是苦。"
 },
 {
 "s": 52.83,
-"e": 57.58,
+"e": 56.77,
 "en": "Touch is the sense by which we feel things with our skin.",
 "zh": "触觉是我们用皮肤感知事物的感觉。"
 },
 {
 "s": 57.64,
-"e": 61.78,
+"e": 61.29,
 "en": "When you touch a cat's fur it feels very soft.",
 "zh": "当你摸猫的毛时，感觉非常柔软。"
 },
@@ -2425,6 +2448,7 @@
 "zh": "借助五种感官，人们可以研究物质的形状、颜色、大小等。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_12.jpg",
 "audio_alt": "atr-sc-1-24.mp3"
 },
 {
@@ -2432,113 +2456,113 @@
 "book": "Science 1",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-25.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-25.mp3",
 "sentences": [
 {
 "s": 7.49,
-"e": 15.25,
+"e": 13.73,
 "en": "Observing matter",
 "zh": "观察物质"
 },
 {
 "s": 15.31,
-"e": 17.64,
+"e": 16.64,
 "en": "magnify",
 "zh": "放大"
 },
 {
 "s": 17.7,
-"e": 23.44,
+"e": 21.44,
 "en": "Magnify means to make something look larger.",
 "zh": "Magnify 意思是使某物看起来更大。"
 },
 {
 "s": 23.5,
-"e": 25.41,
+"e": 24.35,
 "en": "heavy",
 "zh": "重的"
 },
 {
 "s": 25.47,
-"e": 31.24,
+"e": 29.2,
 "en": "Heavy means having a lot of weight not light.",
 "zh": "Heavy 意思是重量大，不轻。"
 },
 {
 "s": 31.3,
-"e": 33.0,
+"e": 32.02,
 "en": "light",
 "zh": "轻的"
 },
 {
 "s": 33.06,
-"e": 38.36,
+"e": 36.36,
 "en": "Light means having little weight not heavy.",
 "zh": "Light 意思是重量小，不重。"
 },
 {
 "s": 38.42,
-"e": 40.3,
+"e": 39.28,
 "en": "hard",
 "zh": "硬的"
 },
 {
 "s": 40.36,
-"e": 45.65,
+"e": 43.66,
 "en": "Hard means not easy to break or bend.",
 "zh": "Hard 意思是不容易折断或弯曲。"
 },
 {
 "s": 45.71,
-"e": 47.68,
+"e": 46.67,
 "en": "soft",
 "zh": "软的"
 },
 {
 "s": 47.74,
-"e": 53.47,
+"e": 51.47,
 "en": "Soft means easy to bend cut or fold.",
 "zh": "Soft 意思是容易弯曲、剪开或折叠。"
 },
 {
 "s": 53.53,
-"e": 55.6,
+"e": 54.59,
 "en": "balance",
 "zh": "天平"
 },
 {
 "s": 55.66,
-"e": 61.02,
+"e": 58.97,
 "en": "A tool used to find how heavy something is.",
 "zh": "用来称量某物有多重的工具。"
 },
 {
 "s": 61.08,
-"e": 63.19,
+"e": 62.18,
 "en": "property",
 "zh": "性质"
 },
 {
 "s": 63.25,
-"e": 69.66,
+"e": 67.63,
 "en": "Anything you learn about an object by using your senses.",
 "zh": "你用感官了解到的关于物体的任何特点。"
 },
 {
 "s": 69.72,
-"e": 71.48,
+"e": 70.49,
 "en": "float",
 "zh": "漂浮"
 },
 {
 "s": 71.54,
-"e": 75.63,
+"e": 73.66,
 "en": "To stay on top of a liquid.",
 "zh": "停留在液体表面。"
 },
 {
 "s": 75.69,
-"e": 77.29,
+"e": 76.34,
 "en": "sink",
 "zh": "下沉"
 },
@@ -2549,6 +2573,7 @@
 "zh": "沉到液体底部。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_13.jpg",
 "audio_alt": "atr-sc-1-25.mp3"
 },
 {
@@ -2556,65 +2581,65 @@
 "book": "Science 1",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-26.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-26.mp3",
 "sentences": [
 {
 "s": 1.1,
-"e": 3.76,
+"e": 2.49,
 "en": "Observing matter",
 "zh": "观察物质"
 },
 {
 "s": 3.82,
-"e": 6.63,
+"e": 5.84,
 "en": "All matter has properties.",
 "zh": "所有物质都有性质。"
 },
 {
 "s": 6.69,
-"e": 14.4,
+"e": 13.6,
 "en": "A property is the way something looks, tastes, feels, sounds or smells.",
 "zh": "性质是某物看起来、尝起来、摸起来、听起来或闻起来的样子。"
 },
 {
 "s": 14.46,
-"e": 18.95,
+"e": 18.47,
 "en": "Size, shape and color are also properties.",
 "zh": "大小、形状和颜色也是性质。"
 },
 {
 "s": 19.01,
-"e": 24.36,
+"e": 23.94,
 "en": "For example, a broom is hard but a rabbit's fur is soft.",
 "zh": "例如，扫帚是硬的，而兔子的毛是软的。"
 },
 {
 "s": 24.42,
-"e": 31.08,
+"e": 30.26,
 "en": "A piece of iron sinks to the bottom of water but a leaf floats on the water.",
 "zh": "一块铁会沉到水底，而一片叶子会浮在水面上。"
 },
 {
 "s": 31.14,
-"e": 35.44,
+"e": 34.97,
 "en": "An elephant is big but an ant is very small.",
 "zh": "大象很大，而蚂蚁很小。"
 },
 {
 "s": 35.5,
-"e": 39.26,
+"e": 38.61,
 "en": "Rocks are heavy but a feather is light.",
 "zh": "岩石很重，而羽毛很轻。"
 },
 {
 "s": 39.32,
-"e": 43.52,
+"e": 42.87,
 "en": "You can use tools to learn more about the properties.",
 "zh": "你可以用工具了解更多性质。"
 },
 {
 "s": 43.58,
-"e": 50.5,
+"e": 49.84,
 "en": "You can use a hand lens to magnify, making a very tiny thing look big.",
 "zh": "你可以用放大镜放大，让很小的东西看起来很大。"
 },
@@ -2631,6 +2656,7 @@
 "zh": "另外，你可以用尺子量出东西有多长。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_13.jpg",
 "audio_alt": "atr-sc-1-26.mp3"
 },
 {
@@ -2638,113 +2664,113 @@
 "book": "Science 1",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-27.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-27.mp3",
 "sentences": [
 {
 "s": 8.49,
-"e": 16.29,
+"e": 14.41,
 "en": "Solid liquid gas.",
 "zh": "固体、液体和气体。"
 },
 {
 "s": 16.35,
-"e": 18.22,
+"e": 17.21,
 "en": "solid",
 "zh": "固体"
 },
 {
 "s": 18.28,
-"e": 23.69,
+"e": 21.78,
 "en": "A solid is a form of matter with its own shape.",
 "zh": "固体是有自己形状的一种物质形态。"
 },
 {
 "s": 23.75,
-"e": 25.61,
+"e": 24.63,
 "en": "liquid",
 "zh": "液体"
 },
 {
 "s": 25.67,
-"e": 32.31,
+"e": 30.34,
 "en": "A liquid is matter that flows and takes the shape of its container.",
 "zh": "液体是会流动、并随容器改变形状的物质。"
 },
 {
 "s": 32.37,
-"e": 34.26,
+"e": 33.23,
 "en": "gas",
 "zh": "气体"
 },
 {
 "s": 34.32,
-"e": 40.75,
+"e": 38.78,
 "en": "A gas is matter that changes shape to fill its container.",
 "zh": "气体是改变形状充满容器的物质。"
 },
 {
 "s": 40.81,
-"e": 42.58,
+"e": 41.66,
 "en": "vapor",
 "zh": "水蒸气"
 },
 {
 "s": 42.64,
-"e": 48.78,
+"e": 46.78,
 "en": "Vapor is water in the air that you can sometimes see.",
 "zh": "水蒸气是空气中的水，有时你能看见。"
 },
 {
 "s": 48.84,
-"e": 50.71,
+"e": 49.73,
 "en": "freeze",
 "zh": "结冰"
 },
 {
 "s": 50.77,
-"e": 56.14,
+"e": 54.12,
 "en": "Freeze means to change from a liquid to a solid.",
 "zh": "Freeze 意思是从液体变成固体。"
 },
 {
 "s": 56.2,
-"e": 58.21,
+"e": 57.2,
 "en": "container",
 "zh": "容器"
 },
 {
 "s": 58.27,
-"e": 63.98,
+"e": 61.95,
 "en": "A container is something that you can put things in.",
 "zh": "容器是你可以往里放东西的东西。"
 },
 {
 "s": 64.04,
-"e": 65.79,
+"e": 64.79,
 "en": "melt",
 "zh": "融化"
 },
 {
 "s": 65.85,
-"e": 71.34,
+"e": 69.36,
 "en": "Melt means to change from a solid to a liquid.",
 "zh": "Melt 意思是从固体变成液体。"
 },
 {
 "s": 71.4,
-"e": 73.29,
+"e": 72.26,
 "en": "boil",
 "zh": "煮沸"
 },
 {
 "s": 73.35,
-"e": 77.94,
+"e": 75.93,
 "en": "Boil means to make a liquid hot.",
 "zh": "Boil 意思是把液体加热。"
 },
 {
 "s": 78.0,
-"e": 79.84,
+"e": 78.85,
 "en": "flow",
 "zh": "流动"
 },
@@ -2755,6 +2781,7 @@
 "zh": "Flow 意思是液体平稳地移动。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_14.jpg",
 "audio_alt": "atr-sc-1-27.mp3"
 },
 {
@@ -2762,107 +2789,107 @@
 "book": "Science 1",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-28.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-28.mp3",
 "sentences": [
 {
 "s": 1.16,
-"e": 4.76,
+"e": 3.68,
 "en": "Solid liquid gas.",
 "zh": "固体、液体和气体。"
 },
 {
 "s": 4.82,
-"e": 12.98,
+"e": 12.46,
 "en": "All things are made of matter, matter has three forms, they are solid, liquid and gas.",
 "zh": "一切事物都由物质构成，物质有三种形态：固体、液体和气体。"
 },
 {
 "s": 13.04,
-"e": 16.45,
+"e": 15.83,
 "en": "A solid is matter with its own shape.",
 "zh": "固体是有自己形状的物质。"
 },
 {
 "s": 16.51,
-"e": 19.68,
+"e": 19.02,
 "en": "A rock and a book are solids.",
 "zh": "岩石和书都是固体。"
 },
 {
 "s": 19.74,
-"e": 23.89,
+"e": 23.0,
 "en": "Even if we move a solid it keeps its shape.",
 "zh": "即使我们移动固体，它也保持自己的形状。"
 },
 {
 "s": 23.95,
-"e": 26.58,
+"e": 26.13,
 "en": "A liquid is matter that flows.",
 "zh": "液体是会流动的物质。"
 },
 {
 "s": 26.64,
-"e": 29.49,
+"e": 28.9,
 "en": "Water and oil are liquids.",
 "zh": "水和油都是液体。"
 },
 {
 "s": 29.55,
-"e": 32.71,
+"e": 31.9,
 "en": "A liquid does not have its own shape.",
 "zh": "液体没有自己的形状。"
 },
 {
 "s": 32.77,
-"e": 36.25,
+"e": 35.49,
 "en": "A liquid takes the shape of its container.",
 "zh": "液体随容器改变形状。"
 },
 {
 "s": 36.31,
-"e": 41.17,
+"e": 40.48,
 "en": "A gas is matter that does not have its own shape, like a liquid.",
 "zh": "气体和液体一样，是没有自己形状的物质。"
 },
 {
 "s": 41.23,
-"e": 45.55,
+"e": 44.99,
 "en": "A gas spreads to fill all the space of its container.",
 "zh": "气体会扩散，充满容器的全部空间。"
 },
 {
 "s": 45.61,
-"e": 51.45,
+"e": 50.83,
 "en": "When you blow up a balloon, the air spreads and fills all the space of it.",
 "zh": "当你吹气球时，空气扩散并充满气球里的全部空间。"
 },
 {
 "s": 51.51,
-"e": 53.83,
+"e": 53.39,
 "en": "Matter can change forms.",
 "zh": "物质可以改变形态。"
 },
 {
 "s": 53.89,
-"e": 57.57,
+"e": 57.03,
 "en": "Freeze a liquid and it changes to a solid.",
 "zh": "把液体冷冻，它就会变成固体。"
 },
 {
 "s": 57.63,
-"e": 61.35,
+"e": 60.68,
 "en": "If you freeze water it changes to ice.",
 "zh": "如果你把水冷冻，它就会变成冰。"
 },
 {
 "s": 61.41,
-"e": 65.13,
+"e": 64.5,
 "en": "Melt a solid and it changes to a liquid.",
 "zh": "把固体融化，它就会变成液体。"
 },
 {
 "s": 65.19,
-"e": 68.35,
+"e": 67.61,
 "en": "Ice cream melts in hot weather.",
 "zh": "冰淇淋在热天会融化。"
 },
@@ -2873,6 +2900,7 @@
 "zh": "把水煮沸，它就会变成水蒸气。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_14.jpg",
 "audio_alt": "atr-sc-1-28.mp3"
 },
 {
@@ -2880,101 +2908,101 @@
 "book": "Science 1",
 "lesson": 15,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-29.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-29.mp3",
 "sentences": [
 {
 "s": 7.37,
-"e": 15.26,
+"e": 13.74,
 "en": "Matter and its changes.",
 "zh": "物质及其变化。"
 },
 {
 "s": 15.32,
-"e": 17.24,
+"e": 16.28,
 "en": "mix",
 "zh": "混合"
 },
 {
 "s": 17.3,
-"e": 22.4,
+"e": 20.46,
 "en": "Mix means to combine two or more things.",
 "zh": "Mix 意思是把两样或更多东西合在一起。"
 },
 {
 "s": 22.46,
-"e": 24.49,
+"e": 23.49,
 "en": "mixture",
 "zh": "混合物"
 },
 {
 "s": 24.55,
-"e": 30.63,
+"e": 28.61,
 "en": "A mixture is two or more kinds of matter put together.",
 "zh": "混合物是两种或更多种物质放在一起。"
 },
 {
 "s": 30.69,
-"e": 32.72,
+"e": 31.74,
 "en": "separate",
 "zh": "分离"
 },
 {
 "s": 32.78,
-"e": 38.94,
+"e": 36.94,
 "en": "Separate means to keep things apart from each other.",
 "zh": "Separate 意思是使东西彼此分开。"
 },
 {
 "s": 39.0,
-"e": 41.16,
+"e": 40.15,
 "en": "dissolve",
 "zh": "溶解"
 },
 {
 "s": 41.22,
-"e": 48.81,
+"e": 46.78,
 "en": "Dissolve means to put something into a liquid and make it seem to disappear.",
 "zh": "Dissolve 意思是把某物放进液体中，让它看起来消失了。"
 },
 {
 "s": 48.87,
-"e": 50.69,
+"e": 49.69,
 "en": "tear",
 "zh": "撕"
 },
 {
 "s": 50.75,
-"e": 56.75,
+"e": 54.71,
 "en": "Tear means to separate or be separated by force.",
 "zh": "Tear 意思是用外力分开或被分开。"
 },
 {
 "s": 56.81,
-"e": 58.71,
+"e": 57.73,
 "en": "burn",
 "zh": "燃烧"
 },
 {
 "s": 58.77,
-"e": 63.69,
+"e": 61.56,
 "en": "Burn means to destroy with fire.",
 "zh": "Burn 意思是用火烧毁。"
 },
 {
 "s": 63.75,
-"e": 65.61,
+"e": 64.59,
 "en": "ash",
 "zh": "灰"
 },
 {
 "s": 65.67,
-"e": 71.61,
+"e": 69.4,
 "en": "After burning, ash is the material that is left.",
 "zh": "燃烧之后，灰就是留下的东西。"
 },
 {
 "s": 71.67,
-"e": 73.47,
+"e": 72.55,
 "en": "fold",
 "zh": "折叠"
 },
@@ -2985,6 +3013,7 @@
 "zh": "弯折，使一部分盖住另一部分。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/voc_15.jpg",
 "audio_alt": "atr-sc-1-29.mp3"
 },
 {
@@ -2992,59 +3021,59 @@
 "book": "Science 1",
 "lesson": 15,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@23/atr/science-1/v1/audio/atr-sc-1-30.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@29/atr/science-1/v1/audio/atr-sc-1-30.mp3",
 "sentences": [
 {
 "s": 1.14,
-"e": 4.44,
+"e": 3.27,
 "en": "Matter and its changes.",
 "zh": "物质及其变化。"
 },
 {
 "s": 4.5,
-"e": 10.72,
+"e": 10.3,
 "en": "Matter can change in many ways, you can tear, bend or fold a solid.",
 "zh": "物质能以许多方式变化，你可以撕、弯或折叠固体。"
 },
 {
 "s": 10.78,
-"e": 16.11,
+"e": 15.71,
 "en": "The solid will look different but it is still the same thing.",
 "zh": "固体看起来会不一样，但它还是同一样东西。"
 },
 {
 "s": 16.17,
-"e": 20.1,
+"e": 19.67,
 "en": "However, matter can change into something else.",
 "zh": "不过，物质也能变成别的东西。"
 },
 {
 "s": 20.16,
-"e": 24.25,
+"e": 23.62,
 "en": "When you burn wood it changes into ash.",
 "zh": "当你烧木头时，它会变成灰。"
 },
 {
 "s": 24.31,
-"e": 27.88,
+"e": 27.26,
 "en": "You can mix things and make a mixture.",
 "zh": "你可以把东西混合，做成混合物。"
 },
 {
 "s": 27.94,
-"e": 32.3,
+"e": 31.68,
 "en": "A mixture is two or more kinds of matter put together.",
 "zh": "混合物是两种或更多种物质放在一起。"
 },
 {
 "s": 32.36,
-"e": 37.59,
+"e": 37.03,
 "en": "When you mix solids they don't change, and they are easy to separate.",
 "zh": "当你混合固体时，它们不会改变，而且很容易分开。"
 },
 {
 "s": 37.65,
-"e": 47.83,
+"e": 47.33,
 "en": "But some mixtures are hard to separate, when you put a solid into a liquid some solids will dissolve and make a mixture.",
 "zh": "但有些混合物很难分开，当你把固体放进液体时，有些固体会溶解并形成混合物。"
 },
@@ -3055,6 +3084,7 @@
 "zh": "如果你把糖放进热水，就很难把糖和水分开。"
 }
 ],
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@11/atr/science-1/v1/img/read_15.jpg",
 "audio_alt": "atr-sc-1-30.mp3"
 }
 ]
