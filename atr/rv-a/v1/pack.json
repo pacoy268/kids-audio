@@ -1,22 +1,29 @@
 {
 "book": "Reading for Vocabulary A",
 "version": 1,
-"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/cover.jpg",
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/cover.jpg",
 "courses": [
 {
 "title": "Reading for Vocabulary A · Lesson 01 Key Vocabulary: We Eat Flowers!",
 "book": "Reading for Vocabulary A",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-01.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-01.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_01.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-01.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-01.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_01.jpg",
 "sentences": [
 {
 "s": 20.95,
 "e": 23.98,
 "en": "vegetable",
 "zh": "蔬菜"
+},
+{
+"s": 23.99,
+"e": 26.7,
+"en": "The part of a plant that we eat.",
+"zh": "我们吃的植物的那一部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-01.mp3"
 },
 {
 "s": 24.9,
@@ -31,6 +38,13 @@
 "zh": "花；花朵"
 },
 {
+"s": 32.61,
+"e": 35.8,
+"en": "The part of a plant that makes seeds.",
+"zh": "植物里用来结种子的部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-02.mp3"
+},
+{
 "s": 33.6,
 "e": 35.87,
 "en": "Flowers are very beautiful.",
@@ -41,6 +55,13 @@
 "e": 40.53,
 "en": "leaf",
 "zh": "叶子"
+},
+{
+"s": 40.54,
+"e": 43.85,
+"en": "The flat, green parts of a plant.",
+"zh": "植物扁平、绿色的部分（叶子）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-03.mp3"
 },
 {
 "s": 41.55,
@@ -55,6 +76,13 @@
 "zh": "根"
 },
 {
+"s": 48.97,
+"e": 52.47,
+"en": "The part of a plant that grows down in the dirt.",
+"zh": "植物往泥土下面生长的部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-04.mp3"
+},
+{
 "s": 49.87,
 "e": 52.18,
 "en": "The plant has short roots.",
@@ -65,6 +93,13 @@
 "e": 56.97,
 "en": "stem",
 "zh": "茎"
+},
+{
+"s": 56.98,
+"e": 60.27,
+"en": "The part of a plant that holds the plant up.",
+"zh": "把整株植物撑起来的部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-05.mp3"
 },
 {
 "s": 57.93,
@@ -79,6 +114,13 @@
 "zh": "种子"
 },
 {
+"s": 64.93,
+"e": 68.55,
+"en": "The part of a plant that grows into a new plant.",
+"zh": "会长成一株新植物的部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-06.mp3"
+},
+{
 "s": 65.86,
 "e": 68.65,
 "en": "These seeds will grow into flowers.",
@@ -89,6 +131,13 @@
 "e": 73.14,
 "en": "carrot",
 "zh": "胡萝卜"
+},
+{
+"s": 73.15,
+"e": 75.77,
+"en": "A long orange vegetable.",
+"zh": "一种橙色的长条蔬菜。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-07.mp3"
 },
 {
 "s": 74.01,
@@ -103,6 +152,13 @@
 "zh": "吃"
 },
 {
+"s": 79.97,
+"e": 83.81,
+"en": "To put food into your mouth and chew and swallow it.",
+"zh": "把食物放进嘴里，嚼碎再吞下去。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-08.mp3"
+},
+{
 "s": 80.85,
 "e": 83.11,
 "en": "The boy is eating a hamburger.",
@@ -113,6 +169,13 @@
 "e": 88.35,
 "en": "potato",
 "zh": "土豆"
+},
+{
+"s": 88.36,
+"e": 91.79,
+"en": "Round white vegetables that grow in the dirt.",
+"zh": "长在泥土里的圆形白色蔬菜。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-09.mp3"
 },
 {
 "s": 89.33,
@@ -127,6 +190,13 @@
 "zh": "生菜"
 },
 {
+"s": 96.69,
+"e": 99.71,
+"en": "A plant with large green leaves.",
+"zh": "一种长着大片绿叶的植物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-10.mp3"
+},
+{
 "s": 97.64,
 "e": 100.56,
 "en": "My father grows lettuce in the garden.",
@@ -137,6 +207,13 @@
 "e": 105.16,
 "en": "pea",
 "zh": "豌豆"
+},
+{
+"s": 105.17,
+"e": 108.15,
+"en": "The seed of a pea plant that we eat.",
+"zh": "豌豆这种植物结的、我们吃的种子。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-11.mp3"
 },
 {
 "s": 106.16,
@@ -151,6 +228,13 @@
 "zh": "闻；有气味"
 },
 {
+"s": 113.91,
+"e": 115.9,
+"en": "To have an odor.",
+"zh": "有气味。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-01-12.mp3"
+},
+{
 "s": 114.85,
 "e": 117.01,
 "en": "This flower smells nice.",
@@ -163,9 +247,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-02.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-02.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_01.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-02.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-02.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_01.jpg",
 "sentences": [
 {
 "s": 7.44,
@@ -348,15 +432,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-03.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-03.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_02.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-03.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-03.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_02.jpg",
 "sentences": [
 {
 "s": 10.51,
 "e": 13.38,
 "en": "toothpaste",
 "zh": "牙膏"
+},
+{
+"s": 13.39,
+"e": 16.08,
+"en": "We brush our teeth with this.",
+"zh": "我们用它来刷牙的东西（牙膏）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-01.mp3"
 },
 {
 "s": 14.32,
@@ -371,6 +462,13 @@
 "zh": "柠檬"
 },
 {
+"s": 21.34,
+"e": 24.34,
+"en": "Yellow fruit that tastes sour.",
+"zh": "味道很酸的黄色水果。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-02.mp3"
+},
+{
 "s": 22.26,
 "e": 25.18,
 "en": "Lemons are used to make drinks and jams.",
@@ -381,6 +479,13 @@
 "e": 30.0,
 "en": "perfume",
 "zh": "香水"
+},
+{
+"s": 30.01,
+"e": 33.44,
+"en": "The liquid that girls use to smell nice.",
+"zh": "女孩子用来让自己闻着香的液体。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-03.mp3"
 },
 {
 "s": 30.96,
@@ -395,6 +500,13 @@
 "zh": "油"
 },
 {
+"s": 37.76,
+"e": 40.16,
+"en": "We cook food in this.",
+"zh": "我们用它来炒菜的东西（油）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-04.mp3"
+},
+{
 "s": 38.75,
 "e": 40.79,
 "en": "Let's cook the fish in oil.",
@@ -405,6 +517,13 @@
 "e": 45.24,
 "en": "rope",
 "zh": "绳子"
+},
+{
+"s": 45.25,
+"e": 48.35,
+"en": "A strong line we tie to things.",
+"zh": "我们用来捆东西的结实绳子。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-05.mp3"
 },
 {
 "s": 46.15,
@@ -419,6 +538,13 @@
 "zh": "肥皂"
 },
 {
+"s": 52.68,
+"e": 55.3,
+"en": "Something that you wash with.",
+"zh": "你洗手洗澡时用的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-06.mp3"
+},
+{
 "s": 53.74,
 "e": 55.66,
 "en": "Wash your hands with soap.",
@@ -429,6 +555,13 @@
 "e": 60.18,
 "en": "food",
 "zh": "食物"
+},
+{
+"s": 60.19,
+"e": 62.78,
+"en": "What we eat to get energy.",
+"zh": "我们吃下去补充能量的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-07.mp3"
 },
 {
 "s": 61.14,
@@ -443,6 +576,13 @@
 "zh": "薄荷"
 },
 {
+"s": 68.17,
+"e": 71.46,
+"en": "A plant with a fresh smell and taste.",
+"zh": "一种闻起来、吃起来都很清新的植物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-08.mp3"
+},
+{
 "s": 69.34,
 "e": 71.56,
 "en": "I like the smell of mint leaves.",
@@ -453,6 +593,13 @@
 "e": 76.57,
 "en": "lemonade",
 "zh": "柠檬水"
+},
+{
+"s": 76.58,
+"e": 79.36,
+"en": "A drink with a lemon flavor.",
+"zh": "带柠檬味的饮料。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-09.mp3"
 },
 {
 "s": 77.67,
@@ -467,6 +614,13 @@
 "zh": "玉米"
 },
 {
+"s": 84.62,
+"e": 88.65,
+"en": "A long, yellow vegetable that has a green skin.",
+"zh": "一种长着绿皮的长条黄色蔬菜。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-10.mp3"
+},
+{
 "s": 85.58,
 "e": 88.39,
 "en": "My grandfather gave corn to the chickens.",
@@ -477,6 +631,13 @@
 "e": 93.28,
 "en": "jump rope",
 "zh": "跳绳"
+},
+{
+"s": 93.29,
+"e": 97.25,
+"en": "An exercise in which the player jumps over a rope.",
+"zh": "一种玩家从绳子上跳过去的运动。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-11.mp3"
 },
 {
 "s": 94.17,
@@ -491,6 +652,13 @@
 "zh": "拔河"
 },
 {
+"s": 101.55,
+"e": 106.06,
+"en": "A game in which two teams hold a rope and pull against each other.",
+"zh": "两队各拉绳子一端、互相用力的游戏。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-02-12.mp3"
+},
+{
 "s": 102.52,
 "e": 104.71,
 "en": "The children are playing tug of war.",
@@ -503,9 +671,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-04.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-04.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_02.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-04.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-04.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_02.jpg",
 "sentences": [
 {
 "s": 7.52,
@@ -652,15 +820,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-05.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-05.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_03.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-05.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-05.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_03.jpg",
 "sentences": [
 {
 "s": 10.55,
 "e": 13.32,
 "en": "jacket",
 "zh": "夹克；短外套"
+},
+{
+"s": 13.33,
+"e": 15.97,
+"en": "A warm coat with sleeves.",
+"zh": "带袖子的暖和外套。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-01.mp3"
 },
 {
 "s": 14.27,
@@ -675,6 +850,13 @@
 "zh": "手套"
 },
 {
+"s": 21.33,
+"e": 24.45,
+"en": "The warm thing that you wear on your hand.",
+"zh": "戴在手上保暖的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-02.mp3"
+},
+{
 "s": 22.37,
 "e": 24.72,
 "en": "I need a pair of new gloves.",
@@ -685,6 +867,13 @@
 "e": 29.28,
 "en": "cuddle",
 "zh": "依偎；搂抱"
+},
+{
+"s": 29.29,
+"e": 32.36,
+"en": "To hold somebody close in your arms.",
+"zh": "把某人紧紧抱在怀里。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-03.mp3"
 },
 {
 "s": 30.23,
@@ -699,6 +888,13 @@
 "zh": "厚的"
 },
 {
+"s": 37.06,
+"e": 38.91,
+"en": "Not thin.",
+"zh": "不薄。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-04.mp3"
+},
+{
 "s": 38.03,
 "e": 40.64,
 "en": "My father is reading a thick book.",
@@ -709,6 +905,13 @@
 "e": 45.16,
 "en": "fur",
 "zh": "毛皮；软毛"
+},
+{
+"s": 45.17,
+"e": 48.27,
+"en": "Hair that covers an animal's body.",
+"zh": "盖在动物身上的毛。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-05.mp3"
 },
 {
 "s": 46.1,
@@ -723,6 +926,13 @@
 "zh": "围巾"
 },
 {
+"s": 53.7,
+"e": 57.06,
+"en": "A piece of cloth you wear around your neck.",
+"zh": "围在脖子上的一块布。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-06.mp3"
+},
+{
 "s": 54.71,
 "e": 56.71,
 "en": "She has a colorful scarf.",
@@ -733,6 +943,13 @@
 "e": 61.82,
 "en": "polar bear",
 "zh": "北极熊"
+},
+{
+"s": 61.83,
+"e": 64.64,
+"en": "A large animal with thick fur.",
+"zh": "一种长着厚厚毛皮的大型动物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-07.mp3"
 },
 {
 "s": 62.86,
@@ -747,6 +964,13 @@
 "zh": "寒冷的"
 },
 {
+"s": 69.75,
+"e": 72.25,
+"en": "Having a low temperature.",
+"zh": "温度低。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-08.mp3"
+},
+{
 "s": 70.74,
 "e": 72.51,
 "en": "It is cold in winter.",
@@ -757,6 +981,13 @@
 "e": 77.2,
 "en": "warm",
 "zh": "温暖的"
+},
+{
+"s": 77.21,
+"e": 80.11,
+"en": "Not very hot or very cold.",
+"zh": "不太热也不太冷。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-09.mp3"
 },
 {
 "s": 78.14,
@@ -771,6 +1002,13 @@
 "zh": "帽子"
 },
 {
+"s": 84.5,
+"e": 87.14,
+"en": "Something you wear on your head.",
+"zh": "戴在头上的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-10.mp3"
+},
+{
 "s": 85.42,
 "e": 87.55,
 "en": "Jane forgot to wear her hat.",
@@ -781,6 +1019,13 @@
 "e": 92.22,
 "en": "fat",
 "zh": "脂肪"
+},
+{
+"s": 92.23,
+"e": 95.66,
+"en": "The soft part of your body under your skin.",
+"zh": "皮肤下面那块软软的部分（脂肪）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-11.mp3"
 },
 {
 "s": 93.23,
@@ -795,6 +1040,13 @@
 "zh": "鱼"
 },
 {
+"s": 100.84,
+"e": 103.72,
+"en": "An animal that lives in the water.",
+"zh": "生活在水里的动物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-03-12.mp3"
+},
+{
 "s": 101.82,
 "e": 103.74,
 "en": "I caught a fish yesterday.",
@@ -807,9 +1059,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-06.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-06.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_03.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-06.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-06.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_03.jpg",
 "sentences": [
 {
 "s": 7.4,
@@ -968,15 +1220,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-07.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-07.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_04.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-07.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-07.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_04.jpg",
 "sentences": [
 {
 "s": 10.53,
 "e": 13.21,
 "en": "doorbell",
 "zh": "门铃"
+},
+{
+"s": 13.22,
+"e": 15.72,
+"en": "A bell outside the door.",
+"zh": "装在门外的门铃。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-01.mp3"
 },
 {
 "s": 14.27,
@@ -991,6 +1250,13 @@
 "zh": "电话"
 },
 {
+"s": 22.08,
+"e": 25.27,
+"en": "Something you use to talk to your friend.",
+"zh": "你用来和朋友讲话的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-02.mp3"
+},
+{
 "s": 23.27,
 "e": 25.74,
 "en": "I talked to Roy on the telephone.",
@@ -1001,6 +1267,13 @@
 "e": 31.24,
 "en": "alarm clock",
 "zh": "闹钟"
+},
+{
+"s": 31.25,
+"e": 34.37,
+"en": "A clock that wakes you up in the morning.",
+"zh": "早上把你叫醒的钟。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-03.mp3"
 },
 {
 "s": 32.21,
@@ -1015,6 +1288,13 @@
 "zh": "孤独的"
 },
 {
+"s": 40.07,
+"e": 42.9,
+"en": "Unhappy because you are alone.",
+"zh": "因为一个人而感到难过。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-04.mp3"
+},
+{
 "s": 41.16,
 "e": 44.23,
 "en": "I feel lonely because I have no friends.",
@@ -1025,6 +1305,13 @@
 "e": 49.24,
 "en": "wild",
 "zh": "野外的；荒野"
+},
+{
+"s": 49.25,
+"e": 52.27,
+"en": "Somewhere where only animals live.",
+"zh": "只有动物生活的地方（野外）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-05.mp3"
 },
 {
 "s": 50.3,
@@ -1039,6 +1326,13 @@
 "zh": "有帮助的"
 },
 {
+"s": 57.55,
+"e": 59.42,
+"en": "Giving help.",
+"zh": "给人帮助。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-06.mp3"
+},
+{
 "s": 58.47,
 "e": 61.51,
 "en": "The dog is very helpful to the blind person.",
@@ -1049,6 +1343,13 @@
 "e": 65.77,
 "en": "pet",
 "zh": "宠物"
+},
+{
+"s": 65.78,
+"e": 68.78,
+"en": "A small animal that lives with you.",
+"zh": "和你一起生活的小动物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-07.mp3"
 },
 {
 "s": 66.84,
@@ -1063,6 +1364,13 @@
 "zh": "乐趣"
 },
 {
+"s": 73.2,
+"e": 75.82,
+"en": "Exciting and not boring.",
+"zh": "让人兴奋、不无聊。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-08.mp3"
+},
+{
 "s": 74.13,
 "e": 76.4,
 "en": "The boy is having a fun time.",
@@ -1073,6 +1381,13 @@
 "e": 81.21,
 "en": "blind",
 "zh": "失明的"
+},
+{
+"s": 81.22,
+"e": 83.48,
+"en": "Not able to see.",
+"zh": "看不见。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-09.mp3"
 },
 {
 "s": 82.18,
@@ -1087,6 +1402,13 @@
 "zh": "穿过；横过"
 },
 {
+"s": 88.99,
+"e": 91.89,
+"en": "To move from one side to the other.",
+"zh": "从一边走到另一边。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-10.mp3"
+},
+{
 "s": 89.98,
 "e": 92.12,
 "en": "Be careful when you cross the street.",
@@ -1097,6 +1419,13 @@
 "e": 96.87,
 "en": "listen",
 "zh": "听"
+},
+{
+"s": 96.88,
+"e": 99.81,
+"en": "To try to hear sounds carefully.",
+"zh": "努力仔细地听声音。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-11.mp3"
 },
 {
 "s": 97.9,
@@ -1111,6 +1440,13 @@
 "zh": "等待"
 },
 {
+"s": 104.38,
+"e": 107.28,
+"en": "To stay until something happens.",
+"zh": "待在原地等到某件事发生。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-04-12.mp3"
+},
+{
 "s": 105.46,
 "e": 107.74,
 "en": "The boys are waiting for the bus.",
@@ -1123,9 +1459,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-08.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-08.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_04.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-08.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-08.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_04.jpg",
 "sentences": [
 {
 "s": 7.48,
@@ -1278,15 +1614,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-09.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-09.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_05.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-09.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-09.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_05.jpg",
 "sentences": [
 {
 "s": 10.67,
 "e": 13.54,
 "en": "glasses",
 "zh": "眼镜"
+},
+{
+"s": 13.55,
+"e": 15.97,
+"en": "Things that help you see.",
+"zh": "帮你看清东西的东西（眼镜）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-01.mp3"
 },
 {
 "s": 14.51,
@@ -1301,6 +1644,13 @@
 "zh": "甜的"
 },
 {
+"s": 21.94,
+"e": 24.22,
+"en": "The taste of candy.",
+"zh": "糖果的味道。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-02.mp3"
+},
+{
 "s": 22.92,
 "e": 25.27,
 "en": "This ice cream is so sweet.",
@@ -1311,6 +1661,13 @@
 "e": 29.83,
 "en": "feather",
 "zh": "羽毛"
+},
+{
+"s": 29.84,
+"e": 32.82,
+"en": "Something that grows on a bird's wing.",
+"zh": "长在鸟翅膀上的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-03.mp3"
 },
 {
 "s": 30.81,
@@ -1325,6 +1682,13 @@
 "zh": "酸的"
 },
 {
+"s": 38.18,
+"e": 40.58,
+"en": "The taste of lemons.",
+"zh": "柠檬的味道。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-04.mp3"
+},
+{
 "s": 39.16,
 "e": 41.87,
 "en": "These grapes taste sweet and sour.",
@@ -1335,6 +1699,13 @@
 "e": 46.47,
 "en": "safe",
 "zh": "安全的"
+},
+{
+"s": 46.48,
+"e": 48.62,
+"en": "Out of harm's way.",
+"zh": "远离危险、很安全。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-05.mp3"
 },
 {
 "s": 47.44,
@@ -1349,6 +1720,13 @@
 "zh": "岩石"
 },
 {
+"s": 54.3,
+"e": 56.03,
+"en": "Stone.",
+"zh": "石头。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-06.mp3"
+},
+{
 "s": 55.24,
 "e": 57.53,
 "en": "He threw the rock into the water.",
@@ -1359,6 +1737,13 @@
 "e": 62.3,
 "en": "eye",
 "zh": "眼睛"
+},
+{
+"s": 62.31,
+"e": 64.81,
+"en": "You see things with this.",
+"zh": "你用它来看东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-07.mp3"
 },
 {
 "s": 63.32,
@@ -1373,6 +1758,13 @@
 "zh": "耳朵"
 },
 {
+"s": 69.76,
+"e": 71.99,
+"en": "You hear with this.",
+"zh": "你用它来听声音。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-08.mp3"
+},
+{
 "s": 70.73,
 "e": 72.49,
 "en": "He has big ears.",
@@ -1383,6 +1775,13 @@
 "e": 76.84,
 "en": "wet",
 "zh": "湿的"
+},
+{
+"s": 76.85,
+"e": 79.01,
+"en": "Covered with water.",
+"zh": "被水弄湿了。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-09.mp3"
 },
 {
 "s": 77.77,
@@ -1397,6 +1796,13 @@
 "zh": "响亮的"
 },
 {
+"s": 84.7,
+"e": 87.12,
+"en": "Making a big noise.",
+"zh": "发出很大的声音。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-10.mp3"
+},
+{
 "s": 85.69,
 "e": 87.67,
 "en": "Her voice is too loud.",
@@ -1407,6 +1813,13 @@
 "e": 92.37,
 "en": "taste",
 "zh": "尝；味道"
+},
+{
+"s": 92.38,
+"e": 95.12,
+"en": "To have a particular flavor.",
+"zh": "有某种味道。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-11.mp3"
 },
 {
 "s": 93.31,
@@ -1421,6 +1834,13 @@
 "zh": "看见"
 },
 {
+"s": 100.04,
+"e": 102.2,
+"en": "To look at something.",
+"zh": "看某样东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-05-12.mp3"
+},
+{
 "s": 100.96,
 "e": 102.77,
 "en": "I can't see his face.",
@@ -1433,9 +1853,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-10.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-10.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_05.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-10.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-10.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_05.jpg",
 "sentences": [
 {
 "s": 7.6,
@@ -1594,15 +2014,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-11.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-11.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_06.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-11.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-11.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_06.jpg",
 "sentences": [
 {
 "s": 12.36,
 "e": 13.04,
 "en": "toddler",
 "zh": "学步的幼儿"
+},
+{
+"s": 13.05,
+"e": 17.39,
+"en": "A child who is learning to walk (1-3 years old).",
+"zh": "正在学走路的小孩（1 到 3 岁）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-01.mp3"
 },
 {
 "s": 14.04,
@@ -1617,6 +2044,13 @@
 "zh": "婴儿"
 },
 {
+"s": 20.79,
+"e": 24.61,
+"en": "A very young child (0-1 year old).",
+"zh": "很小的孩子（0 到 1 岁）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-02.mp3"
+},
+{
 "s": 21.67,
 "e": 23.85,
 "en": "A baby can't walk or talk.",
@@ -1627,6 +2061,13 @@
 "e": 28.48,
 "en": "child",
 "zh": "孩子"
+},
+{
+"s": 28.49,
+"e": 32.33,
+"en": "A boy or girl between 3 and 12 years old.",
+"zh": "3 到 12 岁的男孩或女孩。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-03.mp3"
 },
 {
 "s": 29.46,
@@ -1641,6 +2082,13 @@
 "zh": "青少年"
 },
 {
+"s": 36.15,
+"e": 40.45,
+"en": "A boy or girl between 13 and 19 years old.",
+"zh": "13 到 19 岁的男孩或女孩。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-04.mp3"
+},
+{
 "s": 37.11,
 "e": 39.23,
 "en": "The teens are friends with each other.",
@@ -1651,6 +2099,13 @@
 "e": 43.69,
 "en": "adult",
 "zh": "成年人"
+},
+{
+"s": 43.7,
+"e": 47.08,
+"en": "A man or woman over 20 years old.",
+"zh": "20 岁以上的男人或女人。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-05.mp3"
 },
 {
 "s": 44.59,
@@ -1665,6 +2120,13 @@
 "zh": "生长"
 },
 {
+"s": 51.15,
+"e": 53.62,
+"en": "To get bigger and taller.",
+"zh": "变得更大更高。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-06.mp3"
+},
+{
 "s": 52.08,
 "e": 53.82,
 "en": "Everybody will grow old.",
@@ -1675,6 +2137,13 @@
 "e": 58.25,
 "en": "sleep",
 "zh": "睡觉"
+},
+{
+"s": 58.26,
+"e": 61.04,
+"en": "To rest with your eyes closed.",
+"zh": "闭上眼睛休息。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-07.mp3"
 },
 {
 "s": 59.18,
@@ -1689,6 +2158,13 @@
 "zh": "出生"
 },
 {
+"s": 65.87,
+"e": 68.03,
+"en": "To begin life.",
+"zh": "生命开始（出生）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-08.mp3"
+},
+{
 "s": 66.81,
 "e": 69.22,
 "en": "My baby brother was born last month.",
@@ -1699,6 +2175,13 @@
 "e": 73.86,
 "en": "walk",
 "zh": "走路"
+},
+{
+"s": 73.87,
+"e": 76.46,
+"en": "To go by moving your feet.",
+"zh": "用脚一步步走过去。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-09.mp3"
 },
 {
 "s": 74.78,
@@ -1713,6 +2196,13 @@
 "zh": "说话"
 },
 {
+"s": 81.04,
+"e": 83.2,
+"en": "To say things.",
+"zh": "说话。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-10.mp3"
+},
+{
 "s": 82.02,
 "e": 83.81,
 "en": "They are talking in English.",
@@ -1723,6 +2213,13 @@
 "e": 88.32,
 "en": "draw",
 "zh": "画画"
+},
+{
+"s": 88.33,
+"e": 91.67,
+"en": "To make pictures with a pen or pencil.",
+"zh": "用笔或铅笔画画。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-11.mp3"
 },
 {
 "s": 89.29,
@@ -1737,6 +2234,13 @@
 "zh": "可爱的"
 },
 {
+"s": 95.16,
+"e": 97.66,
+"en": "Very nice to look at.",
+"zh": "看起来非常可爱。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-06-12.mp3"
+},
+{
 "s": 96.11,
 "e": 97.95,
 "en": "My cat is very cute.",
@@ -1749,9 +2253,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-12.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-12.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_06.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-12.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-12.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_06.jpg",
 "sentences": [
 {
 "s": 7.52,
@@ -1916,15 +2420,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-13.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-13.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_07.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-13.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-13.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_07.jpg",
 "sentences": [
 {
 "s": 10.6,
 "e": 12.99,
 "en": "wood",
 "zh": "木头"
+},
+{
+"s": 13.0,
+"e": 15.93,
+"en": "Trees cut up for making something.",
+"zh": "把树砍下来做东西用的木材。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-01.mp3"
 },
 {
 "s": 14.05,
@@ -1939,6 +2450,13 @@
 "zh": "树干"
 },
 {
+"s": 20.67,
+"e": 23.19,
+"en": "The main stem of a tree.",
+"zh": "树的主干。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-02.mp3"
+},
+{
 "s": 21.62,
 "e": 23.96,
 "en": "The trunk of this tree is big.",
@@ -1949,6 +2467,13 @@
 "e": 28.59,
 "en": "ring",
 "zh": "年轮；圈"
+},
+{
+"s": 28.6,
+"e": 31.58,
+"en": "A circle inside a tree trunk.",
+"zh": "树干里的一圈圆圈（年轮）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-03.mp3"
 },
 {
 "s": 29.57,
@@ -1963,6 +2488,13 @@
 "zh": "巨大的"
 },
 {
+"s": 36.95,
+"e": 38.82,
+"en": "Very big.",
+"zh": "非常大。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-04.mp3"
+},
+{
 "s": 37.95,
 "e": 39.97,
 "en": "I saw a huge tree.",
@@ -1973,6 +2505,13 @@
 "e": 44.8,
 "en": "center",
 "zh": "中心"
+},
+{
+"s": 44.81,
+"e": 47.4,
+"en": "The middle point of something.",
+"zh": "某样东西的正中间。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-05.mp3"
 },
 {
 "s": 45.83,
@@ -1987,6 +2526,13 @@
 "zh": "大量；充足"
 },
 {
+"s": 53.09,
+"e": 55.23,
+"en": "More than enough.",
+"zh": "比需要的还要多。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-06.mp3"
+},
+{
 "s": 54.01,
 "e": 56.87,
 "en": "I eat plenty of fruits and vegetables.",
@@ -1997,6 +2543,13 @@
 "e": 61.49,
 "en": "look at",
 "zh": "看"
+},
+{
+"s": 61.5,
+"e": 63.68,
+"en": "To watch something.",
+"zh": "看着某样东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-07.mp3"
 },
 {
 "s": 62.51,
@@ -2011,6 +2564,13 @@
 "zh": "砍倒"
 },
 {
+"s": 70.04,
+"e": 72.61,
+"en": "To make a tree fall down.",
+"zh": "把树砍倒。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-08.mp3"
+},
+{
 "s": 71.08,
 "e": 73.34,
 "en": "I cut down the huge tree.",
@@ -2021,6 +2581,13 @@
 "e": 78.16,
 "en": "circle",
 "zh": "圆圈"
+},
+{
+"s": 78.17,
+"e": 80.21,
+"en": "Something round.",
+"zh": "圆圆的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-09.mp3"
 },
 {
 "s": 79.13,
@@ -2035,6 +2602,13 @@
 "zh": "外面"
 },
 {
+"s": 86.55,
+"e": 88.59,
+"en": "Not inside.",
+"zh": "不在里面。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-10.mp3"
+},
+{
 "s": 87.62,
 "e": 90.47,
 "en": "We have a garden outside of the house.",
@@ -2045,6 +2619,13 @@
 "e": 94.95,
 "en": "count",
 "zh": "数；计数"
+},
+{
+"s": 94.96,
+"e": 97.6,
+"en": "To add up to find the total.",
+"zh": "加起来算出总数。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-11.mp3"
 },
 {
 "s": 95.93,
@@ -2059,6 +2640,13 @@
 "zh": "细的；薄的"
 },
 {
+"s": 102.57,
+"e": 104.44,
+"en": "Not thick.",
+"zh": "不厚。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-07-12.mp3"
+},
+{
 "s": 103.59,
 "e": 106.05,
 "en": "The man on the left is thin.",
@@ -2071,9 +2659,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-14.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-14.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_07.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-14.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-14.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_07.jpg",
 "sentences": [
 {
 "s": 7.56,
@@ -2220,15 +2808,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-15.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-15.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_08.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-15.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-15.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_08.jpg",
 "sentences": [
 {
 "s": 10.61,
 "e": 13.3,
 "en": "forest",
 "zh": "森林"
+},
+{
+"s": 13.31,
+"e": 16.21,
+"en": "A place with trees and animals.",
+"zh": "长着树、住着动物的地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-01.mp3"
 },
 {
 "s": 14.28,
@@ -2243,6 +2838,13 @@
 "zh": "庇护所；藏身处"
 },
 {
+"s": 21.66,
+"e": 24.01,
+"en": "A safe place to be.",
+"zh": "一个安全的所在。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-02.mp3"
+},
+{
 "s": 22.62,
 "e": 25.61,
 "en": "Small animals find shelter in trees.",
@@ -2253,6 +2855,13 @@
 "e": 30.05,
 "en": "climb",
 "zh": "爬"
+},
+{
+"s": 30.06,
+"e": 32.51,
+"en": "To go up like a monkey.",
+"zh": "像猴子一样往上爬。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-03.mp3"
 },
 {
 "s": 30.96,
@@ -2267,6 +2876,13 @@
 "zh": "巢"
 },
 {
+"s": 37.61,
+"e": 40.08,
+"en": "A home built by a bird.",
+"zh": "鸟搭起来的家。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-04.mp3"
+},
+{
 "s": 38.55,
 "e": 41.15,
 "en": "The birds built their nest on the tree.",
@@ -2277,6 +2893,13 @@
 "e": 45.73,
 "en": "cave",
 "zh": "洞穴"
+},
+{
+"s": 45.74,
+"e": 47.97,
+"en": "A home in the ground.",
+"zh": "地底下的家（洞穴）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-05.mp3"
 },
 {
 "s": 46.72,
@@ -2291,6 +2914,13 @@
 "zh": "水果"
 },
 {
+"s": 53.27,
+"e": 56.44,
+"en": "The plant part that holds the seeds.",
+"zh": "植物里包着种子的那部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-06.mp3"
+},
+{
 "s": 54.23,
 "e": 56.5,
 "en": "Bananas are tropical fruits.",
@@ -2301,6 +2931,13 @@
 "e": 60.95,
 "en": "bug",
 "zh": "虫子"
+},
+{
+"s": 60.96,
+"e": 62.74,
+"en": "Insect.",
+"zh": "昆虫。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-07.mp3"
 },
 {
 "s": 61.91,
@@ -2315,6 +2952,13 @@
 "zh": "猴子"
 },
 {
+"s": 68.36,
+"e": 71.98,
+"en": "An animal with long arms and a long tail.",
+"zh": "长着长手臂和长尾巴的动物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-08.mp3"
+},
+{
 "s": 69.38,
 "e": 71.49,
 "en": "Monkeys can climb trees.",
@@ -2325,6 +2969,13 @@
 "e": 76.04,
 "en": "house",
 "zh": "房子"
+},
+{
+"s": 76.05,
+"e": 78.67,
+"en": "A place where people live.",
+"zh": "人们居住的地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-09.mp3"
 },
 {
 "s": 77.03,
@@ -2339,6 +2990,13 @@
 "zh": "船"
 },
 {
+"s": 83.39,
+"e": 86.39,
+"en": "Something used to travel on water.",
+"zh": "在水上走的交通工具。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-10.mp3"
+},
+{
 "s": 84.35,
 "e": 86.53,
 "en": "We cross the river by boat.",
@@ -2349,6 +3007,13 @@
 "e": 90.87,
 "en": "clean",
 "zh": "干净的；打扫"
+},
+{
+"s": 90.88,
+"e": 92.75,
+"en": "Not dirty.",
+"zh": "不脏。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-11.mp3"
 },
 {
 "s": 91.93,
@@ -2363,6 +3028,13 @@
 "zh": "鸟"
 },
 {
+"s": 98.7,
+"e": 101.82,
+"en": "An animal with feathers and wings.",
+"zh": "长着羽毛和翅膀的动物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-08-12.mp3"
+},
+{
 "s": 99.75,
 "e": 102.25,
 "en": "Some small birds eat bugs.",
@@ -2375,9 +3047,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-16.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-16.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_08.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-16.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-16.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_08.jpg",
 "sentences": [
 {
 "s": 7.56,
@@ -2530,15 +3202,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-17.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-17.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_09.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-17.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-17.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_09.jpg",
 "sentences": [
 {
 "s": 10.54,
 "e": 13.3,
 "en": "spring",
 "zh": "春天"
+},
+{
+"s": 13.31,
+"e": 15.93,
+"en": "A warm and rainy season.",
+"zh": "温暖又多雨的季节。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-01.mp3"
 },
 {
 "s": 14.32,
@@ -2553,6 +3232,13 @@
 "zh": "夏天"
 },
 {
+"s": 21.77,
+"e": 23.91,
+"en": "A hot season.",
+"zh": "炎热的季节。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-02.mp3"
+},
+{
 "s": 22.76,
 "e": 25.36,
 "en": "It's fun to swim in the summer.",
@@ -2563,6 +3249,13 @@
 "e": 29.92,
 "en": "fall",
 "zh": "秋天"
+},
+{
+"s": 29.93,
+"e": 32.43,
+"en": "A dry and cool season.",
+"zh": "干燥又凉爽的季节。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-03.mp3"
 },
 {
 "s": 30.93,
@@ -2577,6 +3270,13 @@
 "zh": "冬天"
 },
 {
+"s": 38.58,
+"e": 40.72,
+"en": "A cold season.",
+"zh": "寒冷的季节。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-04.mp3"
+},
+{
 "s": 39.56,
 "e": 42.39,
 "en": "You wear warm clothes in winter.",
@@ -2587,6 +3287,13 @@
 "e": 47.45,
 "en": "season",
 "zh": "季节"
+},
+{
+"s": 47.46,
+"e": 50.56,
+"en": "A time of the year with special weather.",
+"zh": "一年中天气比较特别的一段时间。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-05.mp3"
 },
 {
 "s": 48.48,
@@ -2601,6 +3308,13 @@
 "zh": "新鲜的"
 },
 {
+"s": 56.09,
+"e": 58.13,
+"en": "Clean and new.",
+"zh": "干净又新鲜。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-06.mp3"
+},
+{
 "s": 57.02,
 "e": 58.91,
 "en": "The vegetables are fresh.",
@@ -2611,6 +3325,13 @@
 "e": 63.38,
 "en": "big",
 "zh": "大的"
+},
+{
+"s": 63.39,
+"e": 65.36,
+"en": "Not small.",
+"zh": "不小。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-07.mp3"
 },
 {
 "s": 64.43,
@@ -2625,6 +3346,13 @@
 "zh": "热的"
 },
 {
+"s": 72.87,
+"e": 74.84,
+"en": "Very warm.",
+"zh": "很热。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-08.mp3"
+},
+{
 "s": 73.84,
 "e": 76.61,
 "en": "A fan cools you when it is hot.",
@@ -2635,6 +3363,13 @@
 "e": 81.22,
 "en": "fly",
 "zh": "飞；放（风筝）"
+},
+{
+"s": 81.23,
+"e": 83.94,
+"en": "To move through the air like a bird.",
+"zh": "像鸟一样在空中飞。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-09.mp3"
 },
 {
 "s": 82.23,
@@ -2649,6 +3384,13 @@
 "zh": "下雨；雨"
 },
 {
+"s": 89.55,
+"e": 92.5,
+"en": "For water to fall from clouds.",
+"zh": "水从云里落下来。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-10.mp3"
+},
+{
 "s": 90.5,
 "e": 93.01,
 "en": "It is raining on the girl.",
@@ -2659,6 +3401,13 @@
 "e": 97.71,
 "en": "young",
 "zh": "年幼的"
+},
+{
+"s": 97.72,
+"e": 100.29,
+"en": "Being alive a short time.",
+"zh": "活的时间还不长（年轻）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-11.mp3"
 },
 {
 "s": 98.65,
@@ -2673,6 +3422,13 @@
 "zh": "准备"
 },
 {
+"s": 106.56,
+"e": 108.48,
+"en": "To get ready.",
+"zh": "做好准备。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-09-12.mp3"
+},
+{
 "s": 107.5,
 "e": 110.13,
 "en": "She will prepare a big meal.",
@@ -2685,9 +3441,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-18.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-18.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_09.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-18.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-18.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_09.jpg",
 "sentences": [
 {
 "s": 7.48,
@@ -2870,15 +3626,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-19.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-19.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_10.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-19.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-19.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_10.jpg",
 "sentences": [
 {
 "s": 10.59,
 "e": 13.07,
 "en": "cause",
 "zh": "导致；引起"
+},
+{
+"s": 13.08,
+"e": 15.19,
+"en": "To make to happen.",
+"zh": "让某件事发生。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-01.mp3"
 },
 {
 "s": 14.04,
@@ -2893,6 +3656,13 @@
 "zh": "有风的"
 },
 {
+"s": 20.72,
+"e": 23.5,
+"en": "Weather with fast moving air.",
+"zh": "空气快速流动的天气。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-02.mp3"
+},
+{
 "s": 21.76,
 "e": 24.09,
 "en": "The windy weather is blowing the girl.",
@@ -2903,6 +3673,13 @@
 "e": 28.93,
 "en": "storm",
 "zh": "暴风雨"
+},
+{
+"s": 28.94,
+"e": 31.48,
+"en": "Strong dangerous weather.",
+"zh": "猛烈又危险的天气。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-03.mp3"
 },
 {
 "s": 29.96,
@@ -2917,6 +3694,13 @@
 "zh": "闪电"
 },
 {
+"s": 36.66,
+"e": 39.71,
+"en": "Dangerous bright light from storms.",
+"zh": "暴风雨里危险又刺眼的闪光。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-04.mp3"
+},
+{
 "s": 37.59,
 "e": 39.55,
 "en": "There is lightning in the sky.",
@@ -2927,6 +3711,13 @@
 "e": 44.43,
 "en": "destroy",
 "zh": "摧毁"
+},
+{
+"s": 44.44,
+"e": 46.7,
+"en": "To make into nothing.",
+"zh": "摧毁得什么都不剩。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-05.mp3"
 },
 {
 "s": 45.38,
@@ -2941,6 +3732,13 @@
 "zh": "洪水"
 },
 {
+"s": 52.36,
+"e": 55.48,
+"en": "A lot of water that goes onto land.",
+"zh": "大量涌到陆地上的水。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-06.mp3"
+},
+{
 "s": 53.36,
 "e": 55.61,
 "en": "The flood made them leave the house.",
@@ -2951,6 +3749,13 @@
 "e": 60.22,
 "en": "start",
 "zh": "开始；引发"
+},
+{
+"s": 60.23,
+"e": 62.08,
+"en": "To begin.",
+"zh": "开始。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-07.mp3"
 },
 {
 "s": 61.24,
@@ -2965,6 +3770,13 @@
 "zh": "使倒下"
 },
 {
+"s": 67.81,
+"e": 69.97,
+"en": "To make to fall.",
+"zh": "使倒下。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-08.mp3"
+},
+{
 "s": 68.8,
 "e": 71.0,
 "en": "My brother toppled the blocks.",
@@ -2975,6 +3787,13 @@
 "e": 76.28,
 "en": "weather report",
 "zh": "天气预报"
+},
+{
+"s": 76.29,
+"e": 79.0,
+"en": "News that tells us the weather.",
+"zh": "告诉我们天气的新闻。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-09.mp3"
 },
 {
 "s": 77.27,
@@ -2989,6 +3808,13 @@
 "zh": "雨伞"
 },
 {
+"s": 84.56,
+"e": 87.63,
+"en": "A tool we hold to keep the rain off.",
+"zh": "我们举着挡雨的工具。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-10.mp3"
+},
+{
 "s": 85.48,
 "e": 87.6,
 "en": "The umbrella has many colors.",
@@ -2999,6 +3825,13 @@
 "e": 92.08,
 "en": "shade",
 "zh": "阴凉处"
+},
+{
+"s": 92.09,
+"e": 95.04,
+"en": "An outside place with no sun.",
+"zh": "外面照不到太阳的地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-11.mp3"
 },
 {
 "s": 92.97,
@@ -3013,6 +3846,13 @@
 "zh": "吹"
 },
 {
+"s": 99.34,
+"e": 101.21,
+"en": "To move air.",
+"zh": "吹动空气。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-10-12.mp3"
+},
+{
 "s": 100.29,
 "e": 102.8,
 "en": "The wind can blow the flower over.",
@@ -3025,9 +3865,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-20.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-20.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_10.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-20.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-20.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_10.jpg",
 "sentences": [
 {
 "s": 7.52,
@@ -3186,15 +4026,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-21.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-21.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_11.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-21.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-21.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_11.jpg",
 "sentences": [
 {
 "s": 10.55,
 "e": 13.65,
 "en": "turn into",
 "zh": "变成"
+},
+{
+"s": 13.66,
+"e": 16.16,
+"en": "To become something else.",
+"zh": "变成别的东西。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-01.mp3"
 },
 {
 "s": 14.59,
@@ -3209,6 +4056,13 @@
 "zh": "矿物质"
 },
 {
+"s": 22.37,
+"e": 25.06,
+"en": "An important part of rocks.",
+"zh": "岩石中很重要的一部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-02.mp3"
+},
+{
 "s": 23.28,
 "e": 25.8,
 "en": "The water has important minerals in it.",
@@ -3219,6 +4073,13 @@
 "e": 30.08,
 "en": "dead",
 "zh": "死的"
+},
+{
+"s": 30.09,
+"e": 32.06,
+"en": "Not alive.",
+"zh": "没有生命。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-03.mp3"
 },
 {
 "s": 31.05,
@@ -3233,6 +4094,13 @@
 "zh": "腐烂"
 },
 {
+"s": 36.77,
+"e": 38.81,
+"en": "To break down.",
+"zh": "腐烂分解。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-04.mp3"
+},
+{
 "s": 37.74,
 "e": 40.02,
 "en": "The dung will rot in the heat.",
@@ -3243,6 +4111,13 @@
 "e": 44.5,
 "en": "top",
 "zh": "顶部"
+},
+{
+"s": 44.51,
+"e": 46.84,
+"en": "Highest in position.",
+"zh": "位置最高的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-05.mp3"
 },
 {
 "s": 45.43,
@@ -3257,6 +4132,13 @@
 "zh": "空气"
 },
 {
+"s": 52.32,
+"e": 54.72,
+"en": "The gas that we breathe.",
+"zh": "我们呼吸的气体。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-06.mp3"
+},
+{
 "s": 53.23,
 "e": 55.38,
 "en": "The pump puts air in balls.",
@@ -3267,6 +4149,13 @@
 "e": 59.65,
 "en": "hold",
 "zh": "握住；支撑"
+},
+{
+"s": 59.66,
+"e": 61.94,
+"en": "To keep in place.",
+"zh": "固定住、托住。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-07.mp3"
 },
 {
 "s": 60.63,
@@ -3281,6 +4170,13 @@
 "zh": "到处"
 },
 {
+"s": 67.46,
+"e": 69.67,
+"en": "In all places.",
+"zh": "在所有地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-08.mp3"
+},
+{
 "s": 68.41,
 "e": 70.82,
 "en": "Sand is everywhere in the desert.",
@@ -3291,6 +4187,13 @@
 "e": 75.5,
 "en": "below",
 "zh": "在……下面"
+},
+{
+"s": 75.51,
+"e": 77.81,
+"en": "At a lower place.",
+"zh": "在更低的地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-09.mp3"
 },
 {
 "s": 76.46,
@@ -3305,6 +4208,13 @@
 "zh": "腐殖质"
 },
 {
+"s": 84.04,
+"e": 87.04,
+"en": "A mix of rotting stuff and soil.",
+"zh": "腐烂的东西和泥土混合成的腐殖土。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-10.mp3"
+},
+{
 "s": 84.98,
 "e": 86.84,
 "en": "The worm lives in humus.",
@@ -3315,6 +4225,13 @@
 "e": 91.37,
 "en": "other",
 "zh": "其他的"
+},
+{
+"s": 91.38,
+"e": 93.4,
+"en": "Not the same.",
+"zh": "不是同一个、不一样的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-11.mp3"
 },
 {
 "s": 92.26,
@@ -3329,6 +4246,13 @@
 "zh": "重要的"
 },
 {
+"s": 99.01,
+"e": 101.51,
+"en": "Having a special use.",
+"zh": "有特别的用处。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-11-12.mp3"
+},
+{
 "s": 99.99,
 "e": 102.73,
 "en": "The teddy bear is important to the girl.",
@@ -3341,9 +4265,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-22.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-22.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_11.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-22.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-22.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_11.jpg",
 "sentences": [
 {
 "s": 7.8,
@@ -3484,15 +4408,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-23.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-23.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_12.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-23.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-23.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_12.jpg",
 "sentences": [
 {
 "s": 10.58,
 "e": 12.82,
 "en": "home",
 "zh": "家"
+},
+{
+"s": 12.83,
+"e": 15.61,
+"en": "A place where something lives.",
+"zh": "某样东西居住的地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-01.mp3"
 },
 {
 "s": 13.79,
@@ -3507,6 +4438,13 @@
 "zh": "烘烤"
 },
 {
+"s": 20.22,
+"e": 22.4,
+"en": "To cook in an oven.",
+"zh": "在烤箱里烤。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-02.mp3"
+},
+{
 "s": 21.29,
 "e": 23.22,
 "en": "The bread is finished baking.",
@@ -3517,6 +4455,13 @@
 "e": 27.54,
 "en": "oven",
 "zh": "烤箱"
+},
+{
+"s": 27.55,
+"e": 30.67,
+"en": "A space for cooking at a high heat.",
+"zh": "用高温做饭的空间（烤箱）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-03.mp3"
 },
 {
 "s": 28.51,
@@ -3531,6 +4476,13 @@
 "zh": "结实的"
 },
 {
+"s": 35.4,
+"e": 37.8,
+"en": "Strong and lasting.",
+"zh": "结实又耐用。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-04.mp3"
+},
+{
 "s": 36.29,
 "e": 38.32,
 "en": "The castle is very sturdy.",
@@ -3541,6 +4493,13 @@
 "e": 42.85,
 "en": "wall",
 "zh": "墙"
+},
+{
+"s": 42.86,
+"e": 45.16,
+"en": "What holds a roof up.",
+"zh": "把屋顶撑起来的部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-05.mp3"
 },
 {
 "s": 43.89,
@@ -3555,6 +4514,13 @@
 "zh": "砖"
 },
 {
+"s": 50.54,
+"e": 53.37,
+"en": "A block used to build things.",
+"zh": "用来盖东西的砖块。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-06.mp3"
+},
+{
 "s": 51.47,
 "e": 53.73,
 "en": "We use bricks to build houses.",
@@ -3565,6 +4531,13 @@
 "e": 58.38,
 "en": "stack",
 "zh": "堆放"
+},
+{
+"s": 58.39,
+"e": 60.67,
+"en": "To put on top of.",
+"zh": "一层一层堆上去。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-07.mp3"
 },
 {
 "s": 59.36,
@@ -3579,6 +4552,13 @@
 "zh": "一排；一行"
 },
 {
+"s": 66.02,
+"e": 68.11,
+"en": "A straight line.",
+"zh": "笔直的一排。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-08.mp3"
+},
+{
 "s": 67.0,
 "e": 69.01,
 "en": "The seats are in rows.",
@@ -3589,6 +4569,13 @@
 "e": 73.71,
 "en": "square",
 "zh": "方形的；正方形"
+},
+{
+"s": 73.72,
+"e": 76.5,
+"en": "Having four straight sides.",
+"zh": "有四条直边（方形）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-09.mp3"
 },
 {
 "s": 74.65,
@@ -3603,6 +4590,13 @@
 "zh": "建筑工人"
 },
 {
+"s": 81.01,
+"e": 83.27,
+"en": "Someone who builds.",
+"zh": "盖房子的人。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-10.mp3"
+},
+{
 "s": 81.95,
 "e": 84.1,
 "en": "The builder is making a wall.",
@@ -3613,6 +4607,13 @@
 "e": 88.71,
 "en": "stir",
 "zh": "搅拌"
+},
+{
+"s": 88.72,
+"e": 90.88,
+"en": "To mix together.",
+"zh": "搅拌在一起。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-11.mp3"
 },
 {
 "s": 89.69,
@@ -3627,6 +4628,13 @@
 "zh": "水泥"
 },
 {
+"s": 96.51,
+"e": 99.27,
+"en": "Glue made from sand and water.",
+"zh": "用沙子和水做成的胶（水泥）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-12-12.mp3"
+},
+{
 "s": 97.57,
 "e": 99.74,
 "en": "Cement holds bricks together.",
@@ -3639,9 +4647,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-24.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-24.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_12.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-24.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-24.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_12.jpg",
 "sentences": [
 {
 "s": 7.84,
@@ -3782,15 +4790,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-25.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-25.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_13.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-25.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-25.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_13.jpg",
 "sentences": [
 {
 "s": 10.56,
 "e": 13.38,
 "en": "window",
 "zh": "窗户"
+},
+{
+"s": 13.39,
+"e": 16.46,
+"en": "A hole in a building that we look through.",
+"zh": "建筑物上让我们往外看的洞（窗户）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-01.mp3"
 },
 {
 "s": 14.35,
@@ -3805,6 +4820,13 @@
 "zh": "影子"
 },
 {
+"s": 21.18,
+"e": 24.06,
+"en": "A place where light doesn't go.",
+"zh": "光照不到的地方（影子）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-02.mp3"
+},
+{
 "s": 22.16,
 "e": 24.97,
 "en": "The boy and man make a shadow together.",
@@ -3815,6 +4837,13 @@
 "e": 29.36,
 "en": "catch",
 "zh": "抓住；接住"
+},
+{
+"s": 29.37,
+"e": 31.55,
+"en": "To trap and hold.",
+"zh": "抓住并留住。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-03.mp3"
 },
 {
 "s": 30.32,
@@ -3829,6 +4858,13 @@
 "zh": "阻止；停下"
 },
 {
+"s": 36.85,
+"e": 39.08,
+"en": "To keep from going.",
+"zh": "让某样东西不再前进。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-04.mp3"
+},
+{
 "s": 37.77,
 "e": 39.34,
 "en": "Stop where you are.",
@@ -3839,6 +4875,13 @@
 "e": 43.58,
 "en": "heat",
 "zh": "热；加热"
+},
+{
+"s": 43.59,
+"e": 46.35,
+"en": "Energy that warms things.",
+"zh": "让东西变暖的能量（热量）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-05.mp3"
 },
 {
 "s": 44.78,
@@ -3853,6 +4896,13 @@
 "zh": "烹饪"
 },
 {
+"s": 50.9,
+"e": 53.61,
+"en": "To use heat to change food.",
+"zh": "用加热把食物做熟。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-06.mp3"
+},
+{
 "s": 51.87,
 "e": 54.04,
 "en": "The chef can cook tasty food.",
@@ -3863,6 +4913,13 @@
 "e": 58.84,
 "en": "sound",
 "zh": "声音"
+},
+{
+"s": 58.85,
+"e": 60.99,
+"en": "Something we hear.",
+"zh": "我们听到的东西（声音）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-07.mp3"
 },
 {
 "s": 59.85,
@@ -3877,6 +4934,13 @@
 "zh": "给"
 },
 {
+"s": 66.27,
+"e": 69.08,
+"en": "To pass a thing to someone else.",
+"zh": "把东西交给别人。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-08.mp3"
+},
+{
 "s": 67.29,
 "e": 69.08,
 "en": "I will give you this basket.",
@@ -3887,6 +4951,13 @@
 "e": 73.31,
 "en": "work",
 "zh": "工作"
+},
+{
+"s": 73.32,
+"e": 75.72,
+"en": "What makes things happen.",
+"zh": "让事情发生的那个东西（做功）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-09.mp3"
 },
 {
 "s": 74.32,
@@ -3901,6 +4972,13 @@
 "zh": "站"
 },
 {
+"s": 81.59,
+"e": 84.11,
+"en": "To be straight on your feet.",
+"zh": "双脚站稳站直。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-10.mp3"
+},
+{
 "s": 82.53,
 "e": 85.02,
 "en": "The girl is standing with an apple.",
@@ -3911,6 +4989,13 @@
 "e": 89.62,
 "en": "sun",
 "zh": "太阳"
+},
+{
+"s": 89.63,
+"e": 92.51,
+"en": "A huge ball of light and heat.",
+"zh": "巨大的光和热的球体。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-11.mp3"
 },
 {
 "s": 90.62,
@@ -3925,6 +5010,13 @@
 "zh": "快的"
 },
 {
+"s": 97.33,
+"e": 99.44,
+"en": "Moving quickly.",
+"zh": "移动得很快。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-13-12.mp3"
+},
+{
 "s": 98.31,
 "e": 100.46,
 "en": "The bus is going really fast.",
@@ -3937,9 +5029,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-26.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-26.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_13.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-26.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-26.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_13.jpg",
 "sentences": [
 {
 "s": 7.72,
@@ -4104,15 +5196,22 @@
 "book": "Reading for Vocabulary A",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-27.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-27.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/voc_14.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-27.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-27.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/voc_14.jpg",
 "sentences": [
 {
 "s": 10.67,
 "e": 13.16,
 "en": "turbine",
 "zh": "涡轮机"
+},
+{
+"s": 13.17,
+"e": 15.28,
+"en": "A giant fan.",
+"zh": "一个巨大的风扇。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-01.mp3"
 },
 {
 "s": 14.24,
@@ -4127,6 +5226,13 @@
 "zh": "插座"
 },
 {
+"s": 20.64,
+"e": 23.78,
+"en": "A spot where you can get electricity.",
+"zh": "你可以取到电的地方（插座）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-02.mp3"
+},
+{
 "s": 21.72,
 "e": 23.71,
 "en": "The outlet has two holes.",
@@ -4137,6 +5243,13 @@
 "e": 28.29,
 "en": "send",
 "zh": "传送；发送"
+},
+{
+"s": 28.3,
+"e": 31.18,
+"en": "To move something to somewhere else.",
+"zh": "把东西送到别的地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-03.mp3"
 },
 {
 "s": 29.31,
@@ -4151,6 +5264,13 @@
 "zh": "电线"
 },
 {
+"s": 36.11,
+"e": 38.77,
+"en": "A long thin piece of metal.",
+"zh": "一根又长又细的金属（电线）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-04.mp3"
+},
+{
 "s": 36.97,
 "e": 39.53,
 "en": "One wire carries a lot of electricity.",
@@ -4161,6 +5281,13 @@
 "e": 44.8,
 "en": "power plant",
 "zh": "发电厂"
+},
+{
+"s": 44.81,
+"e": 47.93,
+"en": "A building where electricity is made.",
+"zh": "制造电的建筑物（发电厂）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-05.mp3"
 },
 {
 "s": 45.72,
@@ -4175,6 +5302,13 @@
 "zh": "传播；旅行"
 },
 {
+"s": 52.19,
+"e": 55.14,
+"en": "To move from one place to another.",
+"zh": "从一个地方移动到另一个地方。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-06.mp3"
+},
+{
 "s": 53.12,
 "e": 55.37,
 "en": "Birds travel south in the winter.",
@@ -4185,6 +5319,13 @@
 "e": 59.9,
 "en": "cord",
 "zh": "电线；软线"
+},
+{
+"s": 59.91,
+"e": 63.25,
+"en": "A short wire for moving electricity.",
+"zh": "用来输送电的短电线。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-07.mp3"
 },
 {
 "s": 60.84,
@@ -4199,6 +5340,13 @@
 "zh": "插头"
 },
 {
+"s": 67.45,
+"e": 70.86,
+"en": "The part of a cord that goes into an outlet.",
+"zh": "电线末端插进插座的那部分。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-08.mp3"
+},
+{
 "s": 68.43,
 "e": 70.2,
 "en": "Put the plug in the outlet.",
@@ -4209,6 +5357,13 @@
 "e": 74.83,
 "en": "deadly",
 "zh": "致命的"
+},
+{
+"s": 74.84,
+"e": 76.9,
+"en": "Causing death.",
+"zh": "会致命的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-09.mp3"
 },
 {
 "s": 75.73,
@@ -4223,6 +5378,13 @@
 "zh": "电；力量"
 },
 {
+"s": 82.1,
+"e": 83.88,
+"en": "Energy.",
+"zh": "能量；电。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-10.mp3"
+},
+{
 "s": 83.08,
 "e": 85.58,
 "en": "There is power between the hands.",
@@ -4233,6 +5395,13 @@
 "e": 91.17,
 "en": "solar panel",
 "zh": "太阳能板"
+},
+{
+"s": 91.18,
+"e": 95.07,
+"en": "A device that turns sunlight into electricity.",
+"zh": "把阳光变成电的装置。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-11.mp3"
 },
 {
 "s": 92.19,
@@ -4247,6 +5416,13 @@
 "zh": "电脑"
 },
 {
+"s": 99.09,
+"e": 102.28,
+"en": "A device we use for many things.",
+"zh": "我们用来做很多事的一种设备。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/def/atr-rv-a-def-14-12.mp3"
+},
+{
 "s": 100.06,
 "e": 102.09,
 "en": "The boy is using a computer.",
@@ -4259,9 +5435,9 @@
 "book": "Reading for Vocabulary A",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-28.mp3",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/audio/atr-rv-a-28.mp3",
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@50/atr/rv-a/v1/img/read_14.jpg",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-28.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/audio/atr-rv-a-28.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@51/atr/rv-a/v1/img/read_14.jpg",
 "sentences": [
 {
 "s": 7.76,
