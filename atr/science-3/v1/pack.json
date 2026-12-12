@@ -7,11 +7,11 @@
 "book": "Science 3",
 "lesson": 1,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-01.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-01.mp3",
 "sentences": [
 {
 "s": 18.85,
-"e": 24.91,
+"e": 25.36,
 "en": "Living and non living things, the best.",
 "zh": "生物与非生物。"
 },
@@ -118,21 +118,20 @@
 "zh": "健康的"
 },
 {
-"s": 85.69,
+"s": 85.54,
 "e": 87.37,
 "en": "Strong and well.",
 "zh": "强壮、身体好。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_01.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-01.mp3"
+"audio_alt": "atr-sc-3-01.mp3"
 },
 {
 "title": "Science 3 · Lesson 01 Reading: Living and Non Living Things",
 "book": "Science 3",
 "lesson": 1,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-02.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-02.mp3",
 "sentences": [
 {
 "s": 1.25,
@@ -142,12 +141,12 @@
 },
 {
 "s": 4.93,
-"e": 10.13,
+"e": 9.71,
 "en": "In the world there are living things and non living things.",
 "zh": "世界上有生物，也有非生物。"
 },
 {
-"s": 10.17,
+"s": 9.77,
 "e": 13.69,
 "en": "A living thing is something that is alive.",
 "zh": "生物就是有生命的东西。"
@@ -214,12 +213,12 @@
 },
 {
 "s": 49.29,
-"e": 51.85,
+"e": 51.29,
 "en": "A chicken can make an egg.",
 "zh": "母鸡能下蛋。"
 },
 {
-"s": 51.85,
+"s": 51.35,
 "e": 54.49,
 "en": "A chick comes from an egg.",
 "zh": "小鸡是从蛋里出来的。"
@@ -273,19 +272,18 @@
 "zh": "非生物不能繁殖。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_01.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-02.mp3"
+"audio_alt": "atr-sc-3-02.mp3"
 },
 {
 "title": "Science 3 · Lesson 02 Key Vocabulary: Plant Parts",
 "book": "Science 3",
 "lesson": 2,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-03.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-03.mp3",
 "sentences": [
 {
-"s": 8.21,
-"e": 10.01,
+"s": 7.61,
+"e": 10.61,
 "en": "plant parts",
 "zh": "植物的各个部分"
 },
@@ -350,7 +348,7 @@
 "zh": "固定：把东西固定在原处。"
 },
 {
-"s": 53.93,
+"s": 53.78,
 "e": 55.03,
 "en": "spread",
 "zh": "蔓延"
@@ -398,15 +396,14 @@
 "zh": "植物能抓住东西的部分。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_02.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-03.mp3"
+"audio_alt": "atr-sc-3-03.mp3"
 },
 {
 "title": "Science 3 · Lesson 02 Reading: Plant Parts",
 "book": "Science 3",
 "lesson": 2,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-04.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-04.mp3",
 "sentences": [
 {
 "s": 1.25,
@@ -416,24 +413,24 @@
 },
 {
 "s": 3.77,
-"e": 7.17,
+"e": 6.87,
 "en": "Petals are the thin parts of a flower.",
 "zh": "花瓣是花朵上薄薄的片。"
 },
 {
-"s": 7.21,
+"s": 6.93,
 "e": 10.09,
 "en": "They can be large or small.",
 "zh": "它们可以很大，也可以很小。"
 },
 {
 "s": 10.29,
-"e": 13.29,
+"e": 13.08,
 "en": "Petals are colorful and smell nice.",
 "zh": "花瓣色彩鲜艳，气味好闻。"
 },
 {
-"s": 13.29,
+"s": 13.14,
 "e": 15.49,
 "en": "They attract insects.",
 "zh": "它们吸引昆虫。"
@@ -457,7 +454,7 @@
 "zh": "有些植物的茎上长着刺。"
 },
 {
-"s": 27.53,
+"s": 27.39,
 "e": 30.69,
 "en": "These thorns are sharp and can hurt.",
 "zh": "这些刺很尖，会扎伤人。"
@@ -470,24 +467,24 @@
 },
 {
 "s": 33.77,
-"e": 37.85,
+"e": 37.46,
 "en": "A cactus is a plant that has many thorns.",
 "zh": "仙人掌是长着很多刺的植物。"
 },
 {
-"s": 37.93,
+"s": 37.52,
 "e": 43.57,
 "en": "Cactus plants live in areas where there is little water like a desert.",
 "zh": "仙人掌生长在缺水的地方，比如沙漠。"
 },
 {
-"s": 44.17,
-"e": 46.93,
+"s": 44.07,
+"e": 46.53,
 "en": "They store water in their stems.",
 "zh": "它们把水存在茎里。"
 },
 {
-"s": 47.05,
+"s": 46.59,
 "e": 49.97,
 "en": "Animals want to drink this water.",
 "zh": "动物想要喝掉这些水。"
@@ -506,18 +503,18 @@
 },
 {
 "s": 59.77,
-"e": 65.97,
+"e": 65.6,
 "en": "Vines have tendrils they are like fingers they grab onto things.",
 "zh": "藤蔓有卷须，它们像手指一样抓住东西。"
 },
 {
-"s": 65.97,
+"s": 65.66,
 "e": 70.33,
 "en": "The tendrils support the vine and hold it in place.",
 "zh": "卷须支撑着藤，把它固定在原处。"
 },
 {
-"s": 70.77,
+"s": 70.64,
 "e": 73.77,
 "en": "Vines can spread a long way.",
 "zh": "藤能蔓延很远。"
@@ -529,25 +526,24 @@
 "zh": "豆子和西瓜都长在藤上。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_02.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-04.mp3"
+"audio_alt": "atr-sc-3-04.mp3"
 },
 {
 "title": "Science 3 · Lesson 03 Key Vocabulary: Growth and Change",
 "book": "Science 3",
 "lesson": 3,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-05.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-05.mp3",
 "sentences": [
 {
-"s": 4.73,
+"s": 4.14,
 "e": 6.45,
 "en": "lesson three",
 "zh": "第3课"
 },
 {
 "s": 7.09,
-"e": 9.09,
+"e": 9.67,
 "en": "Growth and change.",
 "zh": "生长与变化。"
 },
@@ -588,7 +584,7 @@
 "zh": "动物、植物或人的父亲或母亲。"
 },
 {
-"s": 36.61,
+"s": 36.48,
 "e": 37.73,
 "en": "adult",
 "zh": "成年人"
@@ -600,7 +596,7 @@
 "zh": "成年：完全长成的动物或植物。"
 },
 {
-"s": 43.53,
+"s": 43.4,
 "e": 44.63,
 "en": "young",
 "zh": "幼崽"
@@ -672,15 +668,14 @@
 "zh": "变得看不见。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_03.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-05.mp3"
+"audio_alt": "atr-sc-3-05.mp3"
 },
 {
 "title": "Science 3 · Lesson 03 Reading: Growth and Change",
 "book": "Science 3",
 "lesson": 3,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-06.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-06.mp3",
 "sentences": [
 {
 "s": 1.05,
@@ -695,7 +690,7 @@
 "zh": "植物通常通过种子繁殖，并且分阶段生长。"
 },
 {
-"s": 9.69,
+"s": 9.54,
 "e": 13.33,
 "en": "First, a seed germinates and begins to grow.",
 "zh": "首先，种子发芽并开始生长。"
@@ -714,12 +709,12 @@
 },
 {
 "s": 20.81,
-"e": 24.25,
+"e": 23.75,
 "en": "Next, the stem grows leaves.",
 "zh": "接着，茎上长出叶子。"
 },
 {
-"s": 24.29,
+"s": 23.81,
 "e": 27.01,
 "en": "It now looks like its parents.",
 "zh": "它现在看起来像它的父母。"
@@ -809,19 +804,18 @@
 "zh": "成年以后它们就长得像父母了。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_03.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-06.mp3"
+"audio_alt": "atr-sc-3-06.mp3"
 },
 {
 "title": "Science 3 · Lesson 04 Key Vocabulary: Animals with and without Backbones",
 "book": "Science 3",
 "lesson": 4,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-07.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-07.mp3",
 "sentences": [
 {
-"s": 7.81,
-"e": 11.49,
+"s": 7.21,
+"e": 11.94,
 "en": "Animals with and without backbones.",
 "zh": "有脊椎和无脊椎的动物。"
 },
@@ -922,15 +916,14 @@
 "zh": "后腿很长、能跳得很高的昆虫。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_04.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-07.mp3"
+"audio_alt": "atr-sc-3-07.mp3"
 },
 {
 "title": "Science 3 · Lesson 04 Reading: Animals with and without Backbones",
 "book": "Science 3",
 "lesson": 4,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-08.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-08.mp3",
 "sentences": [
 {
 "s": 1.09,
@@ -988,42 +981,42 @@
 },
 {
 "s": 41.01,
-"e": 46.25,
+"e": 45.87,
 "en": "Insects do not have backbones they have hard coverings.",
 "zh": "昆虫没有脊椎，它们有坚硬的外壳。"
 },
 {
-"s": 46.25,
+"s": 45.93,
 "e": 50.45,
 "en": "The coverings help insects move and protect them.",
 "zh": "外壳帮助昆虫活动，也保护它们。"
 },
 {
 "s": 50.73,
-"e": 53.21,
+"e": 52.96,
 "en": "Insects have six legs.",
 "zh": "昆虫有六条腿。"
 },
 {
-"s": 53.33,
-"e": 55.97,
+"s": 53.02,
+"e": 55.55,
 "en": "They can climb very well.",
 "zh": "它们很会爬。"
 },
 {
-"s": 55.97,
+"s": 55.61,
 "e": 58.41,
 "en": "Many insects can hop.",
 "zh": "许多昆虫会蹦跳。"
 },
 {
 "s": 58.61,
-"e": 62.57,
+"e": 62.13,
 "en": "A grasshopper can hop a very long way.",
 "zh": "蚱蜢能蹦得很远。"
 },
 {
-"s": 62.65,
+"s": 62.19,
 "e": 67.37,
 "en": "A grasshopper has wings it can also fly.",
 "zh": "蚱蜢有翅膀，它也能飞。"
@@ -1036,12 +1029,12 @@
 },
 {
 "s": 72.61,
-"e": 74.93,
+"e": 74.34,
 "en": "The shell protects it.",
 "zh": "壳保护着它。"
 },
 {
-"s": 74.93,
+"s": 74.4,
 "e": 77.61,
 "en": "A crab can swim like fish.",
 "zh": "螃蟹能像鱼一样游泳。"
@@ -1053,24 +1046,23 @@
 "zh": "龟是特别的动物，它们既有脊椎又有壳。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_04.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-08.mp3"
+"audio_alt": "atr-sc-3-08.mp3"
 },
 {
 "title": "Science 3 · Lesson 05 Key Vocabulary: Plant Adaptations",
 "book": "Science 3",
 "lesson": 5,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-09.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-09.mp3",
 "sentences": [
 {
-"s": 7.37,
-"e": 9.53,
+"s": 7.24,
+"e": 9.67,
 "en": "plant adaptations",
 "zh": "植物的适应"
 },
 {
-"s": 15.81,
+"s": 15.52,
 "e": 16.91,
 "en": "hairy",
 "zh": "有毛的"
@@ -1142,7 +1134,7 @@
 "zh": "自然环境。"
 },
 {
-"s": 59.61,
+"s": 59.51,
 "e": 60.73,
 "en": "near",
 "zh": "靠近"
@@ -1166,15 +1158,14 @@
 "zh": "通常用于缝纫的细而尖的东西。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_05.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-09.mp3"
+"audio_alt": "atr-sc-3-09.mp3"
 },
 {
 "title": "Science 3 · Lesson 05 Reading: Plant Adaptations",
 "book": "Science 3",
 "lesson": 5,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-10.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-10.mp3",
 "sentences": [
 {
 "s": 1.25,
@@ -1183,7 +1174,7 @@
 "zh": "植物的适应"
 },
 {
-"s": 4.41,
+"s": 4.3,
 "e": 8.41,
 "en": "Plants have adapted to live in their habitats.",
 "zh": "植物已经适应了各自生活的栖息地。"
@@ -1195,7 +1186,7 @@
 "zh": "苔原是寒冷又多风的栖息地。"
 },
 {
-"s": 12.85,
+"s": 12.72,
 "e": 15.69,
 "en": "Most tundra plants are hairy.",
 "zh": "苔原上的大多数植物都长着毛。"
@@ -1237,7 +1228,7 @@
 "zh": "这有助于植物保住水分。"
 },
 {
-"s": 44.53,
+"s": 44.39,
 "e": 46.61,
 "en": "Leaves lose water.",
 "zh": "叶子会失去水分。"
@@ -1261,7 +1252,7 @@
 "zh": "冬天水会结冰，植物无法利用它。"
 },
 {
-"s": 62.45,
+"s": 62.32,
 "e": 65.89,
 "en": "Maple trees have wide flat leaves.",
 "zh": "枫树长着宽而平的叶子。"
@@ -1280,36 +1271,35 @@
 },
 {
 "s": 73.33,
-"e": 77.29,
+"e": 76.86,
 "en": "Pine trees have narrow needle shaped leaves.",
 "zh": "松树的叶子是细长的针形。"
 },
 {
-"s": 77.37,
+"s": 76.92,
 "e": 81.49,
 "en": "They do not drop off and they lose little water.",
 "zh": "它们不会掉落，而且失水很少。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_05.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-10.mp3"
+"audio_alt": "atr-sc-3-10.mp3"
 },
 {
 "title": "Science 3 · Lesson 06 Key Vocabulary: Soil",
 "book": "Science 3",
 "lesson": 6,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-11.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-11.mp3",
 "sentences": [
 {
-"s": 5.81,
-"e": 7.49,
+"s": 5.21,
+"e": 7.76,
 "en": "lesson six",
 "zh": "第六课"
 },
 {
-"s": 8.33,
-"e": 9.43,
+"s": 7.82,
+"e": 9.68,
 "en": "soil",
 "zh": "土壤"
 },
@@ -1410,15 +1400,14 @@
 "zh": "层层堆叠的一堆东西。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_06.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-11.mp3"
+"audio_alt": "atr-sc-3-11.mp3"
 },
 {
 "title": "Science 3 · Lesson 06 Reading: Soil",
 "book": "Science 3",
 "lesson": 6,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-12.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-12.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -1445,7 +1434,7 @@
 "zh": "沙子是岩石的颗粒。"
 },
 {
-"s": 18.49,
+"s": 18.38,
 "e": 21.97,
 "en": "Grains can be carried by water or wind.",
 "zh": "颗粒可以被水或风带走。"
@@ -1488,44 +1477,43 @@
 },
 {
 "s": 51.09,
-"e": 57.53,
+"e": 57.14,
 "en": "The middle layer has less humus and more small rocks and minerals in it.",
 "zh": "中间层腐殖质较少，小石块和矿物较多。"
 },
 {
-"s": 57.65,
-"e": 60.57,
+"s": 57.2,
+"e": 60.19,
 "en": "The bottom layer is mostly rock.",
 "zh": "最下层主要是岩石。"
 },
 {
-"s": 60.69,
+"s": 60.25,
 "e": 63.25,
 "en": "Some animals live in soil.",
 "zh": "有些动物生活在土壤里。"
 },
 {
 "s": 63.69,
-"e": 67.77,
+"e": 67.54,
 "en": "When they dig into the soil they move humus down.",
 "zh": "它们挖土时会把腐殖质带到下面。"
 },
 {
-"s": 67.85,
+"s": 67.6,
 "e": 71.53,
 "en": "This makes the soil richer in nutrients.",
 "zh": "这让土壤的养分更丰富。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_06.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-12.mp3"
+"audio_alt": "atr-sc-3-12.mp3"
 },
 {
 "title": "Science 3 · Lesson 07 Key Vocabulary: Fossils",
 "book": "Science 3",
 "lesson": 7,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-13.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-13.mp3",
 "sentences": [
 {
 "s": 4.85,
@@ -1534,8 +1522,8 @@
 "zh": "第七课"
 },
 {
-"s": 7.33,
-"e": 8.97,
+"s": 7.24,
+"e": 9.53,
 "en": "fossils",
 "zh": "化石"
 },
@@ -1552,7 +1540,7 @@
 "zh": "数量减少，最终不再存在。"
 },
 {
-"s": 24.73,
+"s": 24.51,
 "e": 25.83,
 "en": "bury",
 "zh": "埋"
@@ -1636,15 +1624,14 @@
 "zh": "变得干燥。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_07.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-13.mp3"
+"audio_alt": "atr-sc-3-13.mp3"
 },
 {
 "title": "Science 3 · Lesson 07 Reading: Fossils",
 "book": "Science 3",
 "lesson": 7,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-14.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-14.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -1725,7 +1712,7 @@
 "zh": "泥土变干变硬，印痕就保留了下来。"
 },
 {
-"s": 67.69,
+"s": 67.6,
 "e": 71.97,
 "en": "Over a very long time the mud turns into rock.",
 "zh": "经过很长很长时间，泥土变成了岩石。"
@@ -1737,19 +1724,18 @@
 "zh": "这块岩石现在就是化石。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_07.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-14.mp3"
+"audio_alt": "atr-sc-3-14.mp3"
 },
 {
 "title": "Science 3 · Lesson 08 Key Vocabulary: Different Types of Natural Resources",
 "book": "Science 3",
 "lesson": 8,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-15.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-15.mp3",
 "sentences": [
 {
-"s": 7.93,
-"e": 11.13,
+"s": 7.33,
+"e": 11.28,
 "en": "Different types of natural resources.",
 "zh": "不同类型的自然资源。"
 },
@@ -1814,7 +1800,7 @@
 "zh": "用新的替换损坏、被偷或丢失的东西。"
 },
 {
-"s": 57.49,
+"s": 57.38,
 "e": 58.65,
 "en": "supply",
 "zh": "供应量"
@@ -1826,15 +1812,14 @@
 "zh": "你拥有的某物的数量。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_08.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-15.mp3"
+"audio_alt": "atr-sc-3-15.mp3"
 },
 {
 "title": "Science 3 · Lesson 08 Reading: Different Types of Natural Resources",
 "book": "Science 3",
 "lesson": 8,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-16.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-16.mp3",
 "sentences": [
 {
 "s": 1.09,
@@ -1868,12 +1853,12 @@
 },
 {
 "s": 19.57,
-"e": 23.69,
+"e": 23.45,
 "en": "If we cut down the tree another one can grow.",
 "zh": "如果我们砍掉这棵树，另一棵还能长起来。"
 },
 {
-"s": 23.81,
+"s": 23.51,
 "e": 26.29,
 "en": "But it takes many years.",
 "zh": "但这需要很多年。"
@@ -1898,30 +1883,30 @@
 },
 {
 "s": 36.37,
-"e": 38.53,
+"e": 38.11,
 "en": "Ores contain metal.",
 "zh": "矿石含有金属。"
 },
 {
-"s": 38.61,
-"e": 46.13,
+"s": 38.17,
+"e": 45.95,
 "en": "We use metal for making many goods some natural resources like coal and ore.",
 "zh": "我们用金属制造许多物品，煤和矿石这类自然资源就是如此。"
 },
 {
-"s": 46.21,
+"s": 46.01,
 "e": 48.93,
 "en": "Take millions of years to be made.",
 "zh": "需要数百万年才能形成。"
 },
 {
 "s": 49.21,
-"e": 51.45,
+"e": 51.08,
 "en": "Their supply is limited.",
 "zh": "它们的供应是有限的。"
 },
 {
-"s": 51.49,
+"s": 51.14,
 "e": 55.65,
 "en": "Once used they cannot be replaced quickly.",
 "zh": "一旦用完，就无法很快补充。"
@@ -1945,18 +1930,17 @@
 "zh": "如果煤和矿石都用光了，电和物品就只能用别的办法来生产。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_08.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-16.mp3"
+"audio_alt": "atr-sc-3-16.mp3"
 },
 {
 "title": "Science 3 · Lesson 09 Key Vocabulary: Parts of Weather",
 "book": "Science 3",
 "lesson": 9,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-17.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-17.mp3",
 "sentences": [
 {
-"s": 4.69,
+"s": 4.14,
 "e": 6.37,
 "en": "lesson nine",
 "zh": "第 9 课"
@@ -1986,7 +1970,7 @@
 "zh": "降水"
 },
 {
-"s": 26.17,
+"s": 25.92,
 "e": 30.01,
 "en": "Water that falls from the clouds to the ground.",
 "zh": "从云中落到地面的水。"
@@ -2040,15 +2024,14 @@
 "zh": "研究天气状况的科学家。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_09.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-17.mp3"
+"audio_alt": "atr-sc-3-17.mp3"
 },
 {
 "title": "Science 3 · Lesson 09 Reading: Parts of Weather",
 "book": "Science 3",
 "lesson": 9,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-18.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-18.mp3",
 "sentences": [
 {
 "s": 1.09,
@@ -2112,12 +2095,12 @@
 },
 {
 "s": 48.17,
-"e": 50.13,
+"e": 49.86,
 "en": "When it is cold.",
 "zh": "天冷的时候。"
 },
 {
-"s": 50.21,
+"s": 49.92,
 "e": 53.93,
 "en": "Precipitation might fall as hail or snow.",
 "zh": "降水也可能以冰雹或雪的形式落下。"
@@ -2159,19 +2142,18 @@
 "zh": "风向标显示风的来向。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_09.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-18.mp3"
+"audio_alt": "atr-sc-3-18.mp3"
 },
 {
 "title": "Science 3 · Lesson 10 Key Vocabulary: Day Night and Seasons",
 "book": "Science 3",
 "lesson": 10,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-19.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-19.mp3",
 "sentences": [
 {
-"s": 7.93,
-"e": 11.09,
+"s": 7.33,
+"e": 11.65,
 "en": "Day night and seasons.",
 "zh": "昼、夜与四季。"
 },
@@ -2236,7 +2218,7 @@
 "zh": "早晨第一次看到太阳的时间。"
 },
 {
-"s": 52.33,
+"s": 52.2,
 "e": 53.45,
 "en": "sunset",
 "zh": "日落"
@@ -2248,15 +2230,14 @@
 "zh": "傍晚最后看到太阳的时间。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_10.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-19.mp3"
+"audio_alt": "atr-sc-3-19.mp3"
 },
 {
 "title": "Science 3 · Lesson 10 Reading: Day Night and Seasons",
 "book": "Science 3",
 "lesson": 10,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-20.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-20.mp3",
 "sentences": [
 {
 "s": 1.21,
@@ -2265,7 +2246,7 @@
 "zh": "昼、夜与四季。"
 },
 {
-"s": 4.97,
+"s": 4.88,
 "e": 9.73,
 "en": "Earth's axis is an imaginary line that goes through it.",
 "zh": "地轴是一条穿过地球的假想线。"
@@ -2284,12 +2265,12 @@
 },
 {
 "s": 19.37,
-"e": 23.41,
+"e": 22.98,
 "en": "There it is the day there is light.",
 "zh": "那一半是白天，有光。"
 },
 {
-"s": 23.49,
+"s": 23.04,
 "e": 31.25,
 "en": "The other half of earth does not face the sun, so there it is night and there is darkness.",
 "zh": "地球的另一半背着太阳，所以那里是夜晚，一片黑暗。"
@@ -2301,19 +2282,19 @@
 "zh": "日出是太阳刚出现在天空的时候，那是一天的开始。"
 },
 {
-"s": 39.29,
+"s": 39.14,
 "e": 45.57,
 "en": "Sunset is when the sun disappears from the sky, it is the start of night.",
 "zh": "日落是太阳从天空消失的时候，那是夜晚的开始。"
 },
 {
 "s": 46.09,
-"e": 49.53,
+"e": 49.24,
 "en": "The rotating earth causes night and day.",
 "zh": "地球的自转造成了昼夜。"
 },
 {
-"s": 49.61,
+"s": 49.3,
 "e": 52.77,
 "en": "The earth's axis is tilted.",
 "zh": "地球的自转轴是倾斜的。"
@@ -2338,29 +2319,28 @@
 },
 {
 "s": 65.05,
-"e": 70.13,
+"e": 69.77,
 "en": "The part of earth that tilts toward the sun slowly changes.",
 "zh": "地球向太阳倾斜的那部分会慢慢改变。"
 },
 {
-"s": 70.17,
+"s": 69.83,
 "e": 73.01,
 "en": "This is why the seasons change.",
 "zh": "这就是季节变化的原因。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_10.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-20.mp3"
+"audio_alt": "atr-sc-3-20.mp3"
 },
 {
 "title": "Science 3 · Lesson 11 Key Vocabulary: Describing Matter",
 "book": "Science 3",
 "lesson": 11,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-21.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-21.mp3",
 "sentences": [
 {
-"s": 7.45,
+"s": 7.3,
 "e": 9.33,
 "en": "describing matter",
 "zh": "描述物质"
@@ -2462,15 +2442,14 @@
 "zh": "把软的物质做成某个形状。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_11.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-21.mp3"
+"audio_alt": "atr-sc-3-21.mp3"
 },
 {
 "title": "Science 3 · Lesson 11 Reading: Describing Matter",
 "book": "Science 3",
 "lesson": 11,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-22.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-22.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -2569,24 +2548,23 @@
 "zh": "我们用量杯测量液体的体积。"
 },
 {
-"s": 69.17,
+"s": 69.06,
 "e": 78.25,
 "en": "Shape, color, smell and taste are just some of the other properties we can use to describe matter.",
 "zh": "形状、颜色、气味和味道只是我们用来描述物质的一部分其他性质。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_11.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-22.mp3"
+"audio_alt": "atr-sc-3-22.mp3"
 },
 {
 "title": "Science 3 · Lesson 12 Key Vocabulary: Changing Matter",
 "book": "Science 3",
 "lesson": 12,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-23.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-23.mp3",
 "sentences": [
 {
-"s": 8.29,
+"s": 7.69,
 "e": 9.93,
 "en": "changing matter",
 "zh": "物质的变化"
@@ -2640,7 +2618,7 @@
 "zh": "液体由液态变成气态。"
 },
 {
-"s": 50.09,
+"s": 49.99,
 "e": 51.19,
 "en": "rust",
 "zh": "生锈"
@@ -2664,15 +2642,14 @@
 "zh": "产生新物质的物质变化。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_12.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-23.mp3"
+"audio_alt": "atr-sc-3-23.mp3"
 },
 {
 "title": "Science 3 · Lesson 12 Reading: Changing Matter",
 "book": "Science 3",
 "lesson": 12,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-24.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-24.mp3",
 "sentences": [
 {
 "s": 1.25,
@@ -2682,18 +2659,18 @@
 },
 {
 "s": 3.53,
-"e": 9.73,
+"e": 9.46,
 "en": "Matter can change if you cut paper into pieces it looks different.",
 "zh": "物质会变化：把纸剪碎，它看起来就不一样了。"
 },
 {
-"s": 9.73,
-"e": 13.37,
+"s": 9.52,
+"e": 12.97,
 "en": "But each piece of paper is still paper.",
 "zh": "但每一片纸仍然是纸。"
 },
 {
-"s": 13.37,
+"s": 13.03,
 "e": 15.97,
 "en": "This is a physical change.",
 "zh": "这是物理变化。"
@@ -2735,25 +2712,25 @@
 "zh": "烧纸会产生烟和灰。"
 },
 {
-"s": 51.13,
+"s": 50.98,
 "e": 56.09,
 "en": "Smoke and ash are not paper this is a chemical change.",
 "zh": "烟和灰不是纸，这是化学变化。"
 },
 {
 "s": 56.37,
-"e": 60.93,
+"e": 60.49,
 "en": "A chemical change means new matter is made.",
 "zh": "化学变化意味着产生了新物质。"
 },
 {
-"s": 60.97,
+"s": 60.55,
 "e": 63.77,
 "en": "The metal iron can rust.",
 "zh": "金属铁会生锈。"
 },
 {
-"s": 64.05,
+"s": 63.92,
 "e": 66.89,
 "en": "Rusting is a chemical change.",
 "zh": "生锈是一种化学变化。"
@@ -2765,18 +2742,17 @@
 "zh": "铁的一部分变成了新物质，那已经不是铁了。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_12.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-24.mp3"
+"audio_alt": "atr-sc-3-24.mp3"
 },
 {
 "title": "Science 3 · Lesson 13 Key Vocabulary: Exploring Magnets",
 "book": "Science 3",
 "lesson": 13,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-25.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-25.mp3",
 "sentences": [
 {
-"s": 7.53,
+"s": 7.24,
 "e": 9.73,
 "en": "exploring magnets",
 "zh": "认识磁铁"
@@ -2854,15 +2830,14 @@
 "zh": "磁铁周围能感受到磁力的区域。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_13.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-25.mp3"
+"audio_alt": "atr-sc-3-25.mp3"
 },
 {
 "title": "Science 3 · Lesson 13 Reading: Exploring Magnets",
 "book": "Science 3",
 "lesson": 13,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-26.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-26.mp3",
 "sentences": [
 {
 "s": 1.13,
@@ -2949,7 +2924,7 @@
 "zh": "磁铁不吸引无磁性的物体。"
 },
 {
-"s": 68.57,
+"s": 68.47,
 "e": 70.89,
 "en": "Paper is non magnetic.",
 "zh": "纸没有磁性。"
@@ -2967,19 +2942,18 @@
 "zh": "隔着纸，磁铁仍然能吸住回形针。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_13.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-26.mp3"
+"audio_alt": "atr-sc-3-26.mp3"
 },
 {
 "title": "Science 3 · Lesson 14 Key Vocabulary: Position and Motion",
 "book": "Science 3",
 "lesson": 14,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-27.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-27.mp3",
 "sentences": [
 {
-"s": 8.13,
-"e": 10.57,
+"s": 7.53,
+"e": 11.17,
 "en": "Position and motion.",
 "zh": "位置与运动。"
 },
@@ -3032,7 +3006,7 @@
 "zh": "跳跃：大幅地跳。"
 },
 {
-"s": 43.37,
+"s": 43.22,
 "e": 44.47,
 "en": "roll",
 "zh": "滚动"
@@ -3056,15 +3030,14 @@
 "zh": "运动：移动的过程。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_14.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-27.mp3"
+"audio_alt": "atr-sc-3-27.mp3"
 },
 {
 "title": "Science 3 · Lesson 14 Reading: Position and Motion",
 "book": "Science 3",
 "lesson": 14,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-28.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-28.mp3",
 "sentences": [
 {
 "s": 1.05,
@@ -3092,12 +3065,12 @@
 },
 {
 "s": 16.29,
-"e": 21.61,
+"e": 21.39,
 "en": "If the ball's position is changing then the ball is in motion.",
 "zh": "如果球的位置在变化，球就在运动。"
 },
 {
-"s": 21.65,
+"s": 21.45,
 "e": 23.61,
 "en": "The ball is moving.",
 "zh": "球在移动。"
@@ -3109,19 +3082,19 @@
 "zh": "物体可以用不同的方式运动。"
 },
 {
-"s": 27.41,
+"s": 27.31,
 "e": 31.17,
 "en": "Some objects can move fast and others slow.",
 "zh": "有些物体动得快，有些动得慢。"
 },
 {
 "s": 31.61,
-"e": 34.57,
+"e": 34.32,
 "en": "An object can move in a straight line.",
 "zh": "物体可以沿直线运动。"
 },
 {
-"s": 34.69,
+"s": 34.38,
 "e": 37.97,
 "en": "A ball can roll in a straight line.",
 "zh": "球可以沿直线滚动。"
@@ -3146,35 +3119,34 @@
 },
 {
 "s": 54.93,
-"e": 62.77,
+"e": 62.35,
 "en": "If you leap off a table your motion will be up and away from the table, and then down to the ground.",
 "zh": "从桌子上跳下，你的运动会先向上、离开桌子，再向下落到地面。"
 },
 {
-"s": 62.81,
+"s": 62.41,
 "e": 66.57,
 "en": "When you leap you follow a curved line.",
 "zh": "跳跃时你走的是曲线。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_14.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-28.mp3"
+"audio_alt": "atr-sc-3-28.mp3"
 },
 {
 "title": "Science 3 · Lesson 15 Key Vocabulary: Sound Waves",
 "book": "Science 3",
 "lesson": 15,
 "part": "Key Vocabulary",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-29.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-29.mp3",
 "sentences": [
 {
-"s": 7.97,
-"e": 9.49,
+"s": 7.82,
+"e": 9.64,
 "en": "sound waves",
 "zh": "声波"
 },
 {
-"s": 15.69,
+"s": 15.56,
 "e": 17.21,
 "en": "sound wave",
 "zh": "声波"
@@ -3258,24 +3230,23 @@
 "zh": "两手相击发出声音。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/voc_15.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-29.mp3"
+"audio_alt": "atr-sc-3-29.mp3"
 },
 {
 "title": "Science 3 · Lesson 15 Reading: Sound Waves",
 "book": "Science 3",
 "lesson": 15,
 "part": "Reading",
-"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-30.mp3",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@19/atr/science-3/v1/audio/atr-sc-3-30.mp3",
 "sentences": [
 {
-"s": 1.37,
+"s": 1.22,
 "e": 3.13,
 "en": "sound waves",
 "zh": "声波"
 },
 {
-"s": 4.17,
+"s": 4.02,
 "e": 6.01,
 "en": "Sound is energy.",
 "zh": "声音是能量。"
@@ -3293,13 +3264,13 @@
 "zh": "振动的物体会产生声波。"
 },
 {
-"s": 14.89,
+"s": 14.74,
 "e": 20.49,
 "en": "Sound waves can travel through solids liquids and gases.",
 "zh": "声波能通过固体、液体和气体传播。"
 },
 {
-"s": 21.29,
+"s": 21.14,
 "e": 25.49,
 "en": "Sound waves enter our ear and then our eardrum.",
 "zh": "声波进入我们的耳朵，然后到达鼓膜。"
@@ -3312,12 +3283,12 @@
 },
 {
 "s": 29.89,
-"e": 34.53,
+"e": 34.31,
 "en": "If you tap an object it does not vibrate much.",
 "zh": "轻敲一个物体，它振动不大。"
 },
 {
-"s": 34.57,
+"s": 34.37,
 "e": 37.25,
 "en": "And so a soft sound is mained.",
 "zh": "所以发出的是轻柔的声音。"
@@ -3336,18 +3307,18 @@
 },
 {
 "s": 51.61,
-"e": 53.37,
+"e": 53.09,
 "en": "When you speak.",
 "zh": "当你说话时。"
 },
 {
-"s": 53.45,
-"e": 55.41,
+"s": 53.15,
+"e": 55.03,
 "en": "Shout or whisper.",
 "zh": "喊叫或低语。"
 },
 {
-"s": 55.53,
+"s": 55.09,
 "e": 58.01,
 "en": "Sound waves come out of your mouth.",
 "zh": "声波从你的嘴里发出。"
@@ -3365,7 +3336,7 @@
 "zh": "我们就是这样和别人交流的。"
 },
 {
-"s": 68.33,
+"s": 68.18,
 "e": 71.61,
 "en": "Sound waves can bounce off objects.",
 "zh": "声波会被物体反射。"
@@ -3383,9 +3354,7 @@
 "zh": "声波碰到墙后反弹回来传到你耳中。"
 }
 ],
-"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/read_15.jpg",
-"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/audio/atr-sc-3-30.mp3"
+"audio_alt": "atr-sc-3-30.mp3"
 }
-],
-"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@7/atr/science-3/v1/img/cover.jpg"
+]
 }
