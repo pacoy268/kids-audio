@@ -1,0 +1,7381 @@
+{
+"book": "Reading for Vocabulary B",
+"version": 1,
+"cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/cover.jpg",
+"courses": [
+{
+"title": "Reading for Vocabulary B · Lesson 01 Key Vocabulary: Sharks",
+"book": "Reading for Vocabulary B",
+"lesson": 1,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-01.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-01.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_01.jpg",
+"sentences": [
+{
+"s": 20.96,
+"e": 21.74,
+"en": "creature",
+"zh": "生物；动物"
+},
+{
+"s": 21.75,
+"e": 23.79,
+"en": "A living being.",
+"zh": "生物；动物。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-01.mp3"
+},
+{
+"s": 22.66,
+"e": 24.87,
+"en": "Some creatures live with us.",
+"zh": "有些生物和我们一起生活。"
+},
+{
+"s": 26.81,
+"e": 27.69,
+"en": "hunter",
+"zh": "猎人"
+},
+{
+"s": 27.7,
+"e": 30.72,
+"en": "One who finds and kills animals.",
+"zh": "猎人。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-02.mp3"
+},
+{
+"s": 28.64,
+"e": 30.65,
+"en": "Spiders are good hunters.",
+"zh": "蜘蛛是出色的猎手。"
+},
+{
+"s": 32.57,
+"e": 33.67,
+"en": "amazing",
+"zh": "令人惊叹的"
+},
+{
+"s": 33.68,
+"e": 36.66,
+"en": "Very surprising and wonderful.",
+"zh": "令人惊叹的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-03.mp3"
+},
+{
+"s": 34.6,
+"e": 37.67,
+"en": "The amazing present made the boy happy.",
+"zh": "这份令人惊叹的礼物让男孩很开心。"
+},
+{
+"s": 39.62,
+"e": 40.48,
+"en": "change",
+"zh": "变化；改变"
+},
+{
+"s": 40.49,
+"e": 42.75,
+"en": "To become different.",
+"zh": "变化；改变。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-04.mp3"
+},
+{
+"s": 41.45,
+"e": 44.8,
+"en": "It gets warmer when winter changes into spring.",
+"zh": "冬天变成春天时，天气会变暖。"
+},
+{
+"s": 46.74,
+"e": 47.63,
+"en": "drop",
+"zh": "一滴；少量液体"
+},
+{
+"s": 47.64,
+"e": 50.18,
+"en": "A small amount of liquid.",
+"zh": "一滴；少量液体。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-05.mp3"
+},
+{
+"s": 48.49,
+"e": 51.39,
+"en": "A drop of water fell into the pond.",
+"zh": "一滴水落进了池塘。"
+},
+{
+"s": 53.35,
+"e": 54.0,
+"en": "teeth",
+"zh": "牙齿（tooth 的复数）"
+},
+{
+"s": 54.01,
+"e": 56.77,
+"en": "Hard white parts in the mouth.",
+"zh": "牙齿（tooth 的复数）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-06.mp3"
+},
+{
+"s": 55.07,
+"e": 57.36,
+"en": "Sharks have very sharp teeth.",
+"zh": "鲨鱼的牙齿非常锋利。"
+},
+{
+"s": 59.43,
+"e": 60.27,
+"en": "tiny",
+"zh": "极小的"
+},
+{
+"s": 60.28,
+"e": 62.27,
+"en": "Very small.",
+"zh": "极小的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-07.mp3"
+},
+{
+"s": 61.27,
+"e": 63.6,
+"en": "The food on the plate is tiny.",
+"zh": "盘子里的食物很小。"
+},
+{
+"s": 65.64,
+"e": 66.51,
+"en": "appear",
+"zh": "出现"
+},
+{
+"s": 66.52,
+"e": 68.66,
+"en": "To come into view.",
+"zh": "出现。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-08.mp3"
+},
+{
+"s": 67.53,
+"e": 70.09,
+"en": "My father appeared from the trees.",
+"zh": "我爸爸从树林里出现了。"
+},
+{
+"s": 72.11,
+"e": 72.82,
+"en": "blood",
+"zh": "血；血液"
+},
+{
+"s": 72.83,
+"e": 75.71,
+"en": "Red liquid inside your body.",
+"zh": "血；血液。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-09.mp3"
+},
+{
+"s": 73.76,
+"e": 76.24,
+"en": "She gave her blood to sick people.",
+"zh": "她把血捐给了生病的人。"
+},
+{
+"s": 78.21,
+"e": 79.13,
+"en": "scary",
+"zh": "吓人的"
+},
+{
+"s": 79.14,
+"e": 81.18,
+"en": "Causing fear.",
+"zh": "吓人的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-10.mp3"
+},
+{
+"s": 80.16,
+"e": 82.2,
+"en": "I saw a scary ghost.",
+"zh": "我看到一个吓人的鬼。"
+},
+{
+"s": 84.18,
+"e": 85.16,
+"en": "strong",
+"zh": "强壮的"
+},
+{
+"s": 85.17,
+"e": 87.47,
+"en": "Having much power.",
+"zh": "强壮的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-11.mp3"
+},
+{
+"s": 86.09,
+"e": 88.91,
+"en": "The girl is small but very strong.",
+"zh": "这个女孩个子小，但很强壮。"
+},
+{
+"s": 90.95,
+"e": 91.71,
+"en": "shark",
+"zh": "鲨鱼"
+},
+{
+"s": 91.72,
+"e": 95.01,
+"en": "A large fish in the sea with sharp teeth.",
+"zh": "鲨鱼。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-12.mp3"
+},
+{
+"s": 92.76,
+"e": 94.65,
+"en": "Some sharks attack people.",
+"zh": "有些鲨鱼会攻击人。"
+},
+{
+"s": 96.64,
+"e": 97.36,
+"en": "dark",
+"zh": "黑暗的"
+},
+{
+"s": 97.37,
+"e": 100.03,
+"en": "Having little or no light.",
+"zh": "黑暗的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-13.mp3"
+},
+{
+"s": 98.4,
+"e": 101.69,
+"en": "Turn the car lights on when the road gets dark.",
+"zh": "路变黑时把车灯打开。"
+},
+{
+"s": 103.73,
+"e": 104.47,
+"en": "hide",
+"zh": "躲藏"
+},
+{
+"s": 104.48,
+"e": 107.72,
+"en": "To go somewhere where nobody can see you.",
+"zh": "躲藏。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-14.mp3"
+},
+{
+"s": 105.39,
+"e": 107.8,
+"en": "The man was hiding under the desk.",
+"zh": "那个男人躲在桌子下面。"
+},
+{
+"s": 109.78,
+"e": 110.67,
+"en": "swim",
+"zh": "游泳"
+},
+{
+"s": 110.68,
+"e": 113.61,
+"en": "To move in the water like a fish.",
+"zh": "游泳。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-15.mp3"
+},
+{
+"s": 111.59,
+"e": 113.71,
+"en": "He can swim very fast.",
+"zh": "他游泳能游得很快。"
+},
+{
+"s": 115.66,
+"e": 116.53,
+"en": "open",
+"zh": "开着的"
+},
+{
+"s": 116.54,
+"e": 118.53,
+"en": "Not closed.",
+"zh": "开着的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-01-16.mp3"
+},
+{
+"s": 117.57,
+"e": 120.66,
+"en": "I don't have the key but the door is open.",
+"zh": "我没有钥匙，但门是开着的。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 01 Reading: Sharks",
+"book": "Reading for Vocabulary B",
+"lesson": 1,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-02.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-02.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_01.jpg",
+"sentences": [
+{
+"s": 7.72,
+"e": 13.83,
+"en": "Sharks.",
+"zh": "鲨鱼。"
+},
+{
+"s": 15.84,
+"e": 18.19,
+"en": "Many ocean creatures are hunters.",
+"zh": "海洋里的很多生物都是猎手。"
+},
+{
+"s": 18.48,
+"e": 20.39,
+"en": "They find and eat other fish.",
+"zh": "它们找到并吃掉别的鱼。"
+},
+{
+"s": 20.77,
+"e": 23.39,
+"en": "But none of them can hunt like a shark.",
+"zh": "但没有谁能像鲨鱼那样捕猎。"
+},
+{
+"s": 23.97,
+"e": 26.27,
+"en": "Sharks are the best hunters in the water.",
+"zh": "鲨鱼是水里最厉害的猎手。"
+},
+{
+"s": 26.81,
+"e": 29.17,
+"en": "Is it because of their big strong teeth?",
+"zh": "是因为它们又大又锋利的牙齿吗？"
+},
+{
+"s": 29.86,
+"e": 31.46,
+"en": "They do have scary teeth.",
+"zh": "它们的牙齿确实很吓人。"
+},
+{
+"s": 31.53,
+"e": 33.7,
+"en": "But their senses are even scarier.",
+"zh": "但它们的感官更吓人。"
+},
+{
+"s": 34.52,
+"e": 37.52,
+"en": "A tiny drop of blood falls into the ocean.",
+"zh": "一滴小小的血落进海里。"
+},
+{
+"s": 37.98,
+"e": 40.74,
+"en": "A few minutes later ten sharks appear.",
+"zh": "几分钟后，十条鲨鱼出现了。"
+},
+{
+"s": 41.22,
+"e": 42.43,
+"en": "How did they know?",
+"zh": "它们是怎么知道的？"
+},
+{
+"s": 43.2,
+"e": 45.71,
+"en": "Sharks have a very good sense of smell.",
+"zh": "鲨鱼的嗅觉非常好。"
+},
+{
+"s": 46.09,
+"e": 48.08,
+"en": "Their noses are amazing.",
+"zh": "它们的鼻子很神奇。"
+},
+{
+"s": 48.69,
+"e": 51.99,
+"en": "They know exactly where a smell is coming from.",
+"zh": "它们能准确知道气味从哪里来。"
+},
+{
+"s": 52.72,
+"e": 57.14,
+"en": "If a shark smells a fish, it knows which way to swim to find it.",
+"zh": "如果鲨鱼闻到一条鱼，它就知道该往哪边游去找它。"
+},
+{
+"s": 57.69,
+"e": 60.4,
+"en": "Sharks can also see very well too.",
+"zh": "鲨鱼也能看得非常清楚。"
+},
+{
+"s": 60.96,
+"e": 63.71,
+"en": "Some parts of the ocean don't get much light.",
+"zh": "海洋里有些地方光线很少。"
+},
+{
+"s": 64.1,
+"e": 67.83,
+"en": "Sharks can find fish even in these dark places.",
+"zh": "即使在这些黑暗的地方，鲨鱼也能找到鱼。"
+},
+{
+"s": 68.56,
+"e": 71.12,
+"en": "Still don't think sharks are the best hunters?",
+"zh": "还是不相信鲨鱼是最厉害的猎手吗？"
+},
+{
+"s": 71.64,
+"e": 73.35,
+"en": "Try hiding from a shark.",
+"zh": "试着躲开一条鲨鱼。"
+},
+{
+"s": 73.75,
+"e": 74.92,
+"en": "It's not easy.",
+"zh": "那可不容易。"
+},
+{
+"s": 75.41,
+"e": 77.09,
+"en": "It will find you easily.",
+"zh": "它会很轻易地找到你。"
+},
+{
+"s": 77.7,
+"e": 80.42,
+"en": "Sharks can feel things moving in the water.",
+"zh": "鲨鱼能感觉到水里的东西在动。"
+},
+{
+"s": 80.97,
+"e": 84.78,
+"en": "They can feel the water change if something swims near them.",
+"zh": "如果有什么在它们附近游动，它们能感觉到水的波动。"
+},
+{
+"s": 85.58,
+"e": 89.03,
+"en": "Did you know that some sharks sleep with their eyes open?",
+"zh": "你知道有些鲨鱼是睁着眼睛睡觉的吗？"
+},
+{
+"s": 89.45,
+"e": 90.4,
+"en": "It's true.",
+"zh": "这是真的。"
+},
+{
+"s": 90.95,
+"e": 93.3,
+"en": "How do we know if a shark is sleeping?",
+"zh": "我们怎么知道鲨鱼是在睡觉？"
+},
+{
+"s": 93.48,
+"e": 95.26,
+"en": "Or looking for something to eat.",
+"zh": "还是在找东西吃呢？"
+},
+{
+"s": 95.69,
+"e": 99.1,
+"en": "We don't! And there's only one way to find out.",
+"zh": "我们不知道！而且只有一个办法能弄清楚。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 02 Key Vocabulary: The Pacific Ocean",
+"book": "Reading for Vocabulary B",
+"lesson": 2,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-03.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-03.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_02.jpg",
+"sentences": [
+{
+"s": 10.57,
+"e": 11.28,
+"en": "imagine",
+"zh": "想象"
+},
+{
+"s": 11.29,
+"e": 13.69,
+"en": "To picture in your mind.",
+"zh": "想象。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-01.mp3"
+},
+{
+"s": 12.25,
+"e": 13.71,
+"en": "Imagine your future.",
+"zh": "想象一下你的未来。"
+},
+{
+"s": 15.71,
+"e": 16.81,
+"en": "surround",
+"zh": "环绕；包围"
+},
+{
+"s": 16.82,
+"e": 19.24,
+"en": "To be on all sides.",
+"zh": "环绕；包围。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-02.mp3"
+},
+{
+"s": 17.82,
+"e": 19.94,
+"en": "Children are surrounding the world.",
+"zh": "孩子们正围着地球。"
+},
+{
+"s": 22.0,
+"e": 22.78,
+"en": "peaceful",
+"zh": "平静的"
+},
+{
+"s": 22.79,
+"e": 25.17,
+"en": "Calm and not violent.",
+"zh": "平静的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-03.mp3"
+},
+{
+"s": 23.77,
+"e": 26.64,
+"en": "The bird family is having a peaceful time.",
+"zh": "这一家鸟正在度过平静的时光。"
+},
+{
+"s": 28.63,
+"e": 29.41,
+"en": "mystery",
+"zh": "谜；奥秘"
+},
+{
+"s": 29.42,
+"e": 31.92,
+"en": "A puzzle or secret.",
+"zh": "谜；奥秘。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-04.mp3"
+},
+{
+"s": 30.43,
+"e": 32.59,
+"en": "Who made this is still a mystery?",
+"zh": "这是谁做的仍然是个谜。"
+},
+{
+"s": 34.55,
+"e": 35.32,
+"en": "sail",
+"zh": "航行"
+},
+{
+"s": 35.33,
+"e": 38.21,
+"en": "To move by boat using the wind.",
+"zh": "航行。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-05.mp3"
+},
+{
+"s": 36.3,
+"e": 38.47,
+"en": "We are sailing across the ocean.",
+"zh": "我们正航行穿过海洋。"
+},
+{
+"s": 40.5,
+"e": 41.19,
+"en": "clear",
+"zh": "清澈的"
+},
+{
+"s": 41.2,
+"e": 43.02,
+"en": "See-through.",
+"zh": "清澈的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-06.mp3"
+},
+{
+"s": 42.18,
+"e": 43.85,
+"en": "The sky is clear.",
+"zh": "天空很晴朗。"
+},
+{
+"s": 45.87,
+"e": 46.88,
+"en": "explore",
+"zh": "探索"
+},
+{
+"s": 46.89,
+"e": 49.48,
+"en": "To look around and discover.",
+"zh": "探索。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-07.mp3"
+},
+{
+"s": 47.8,
+"e": 50.07,
+"en": "They are exploring the south pole.",
+"zh": "他们正在探索南极。"
+},
+{
+"s": 52.08,
+"e": 52.86,
+"en": "calm",
+"zh": "平静的"
+},
+{
+"s": 52.87,
+"e": 55.08,
+"en": "Not moving much.",
+"zh": "平静的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-08.mp3"
+},
+{
+"s": 53.85,
+"e": 55.63,
+"en": "A leaf is on the calm lake.",
+"zh": "一片叶子落在平静的湖面上。"
+},
+{
+"s": 57.75,
+"e": 58.52,
+"en": "wave",
+"zh": "海浪"
+},
+{
+"s": 58.53,
+"e": 61.79,
+"en": "A hill of water moving across the sea.",
+"zh": "海浪。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-09.mp3"
+},
+{
+"s": 59.58,
+"e": 62.3,
+"en": "I can't swim because of the big waves.",
+"zh": "浪太大了，我没法游泳。"
+},
+{
+"s": 64.34,
+"e": 64.95,
+"en": "ship",
+"zh": "大船"
+},
+{
+"s": 64.96,
+"e": 67.26,
+"en": "A very big boat.",
+"zh": "大船。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-10.mp3"
+},
+{
+"s": 65.94,
+"e": 67.55,
+"en": "I went home by ship.",
+"zh": "我坐船回家了。"
+},
+{
+"s": 69.56,
+"e": 70.45,
+"en": "enjoy",
+"zh": "享受"
+},
+{
+"s": 70.46,
+"e": 72.72,
+"en": "To find pleasure in.",
+"zh": "享受。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-11.mp3"
+},
+{
+"s": 71.42,
+"e": 73.88,
+"en": "Jennifer enjoyed her fun birthday.",
+"zh": "珍妮弗很享受她有趣的生日。"
+},
+{
+"s": 75.84,
+"e": 76.85,
+"en": "across",
+"zh": "穿过"
+},
+{
+"s": 76.86,
+"e": 79.81,
+"en": "From one side to the other side.",
+"zh": "穿过。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-12.mp3"
+},
+{
+"s": 77.79,
+"e": 80.44,
+"en": "The children are walking across the road.",
+"zh": "孩子们正穿过马路。"
+},
+{
+"s": 82.47,
+"e": 83.24,
+"en": "ride",
+"zh": "骑行；乘坐"
+},
+{
+"s": 83.25,
+"e": 87.95,
+"en": "A trip in vehicle such as a car, bicycle, or train.",
+"zh": "骑行；乘坐。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-13.mp3"
+},
+{
+"s": 84.23,
+"e": 86.63,
+"en": "We went for a ride on our bikes.",
+"zh": "我们骑自行车去兜风了。"
+},
+{
+"s": 88.61,
+"e": 89.56,
+"en": "relaxing",
+"zh": "令人放松的"
+},
+{
+"s": 89.57,
+"e": 91.92,
+"en": "Helping you to rest.",
+"zh": "令人放松的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-14.mp3"
+},
+{
+"s": 90.51,
+"e": 93.0,
+"en": "I want to have a relaxing vacation.",
+"zh": "我想度个放松的假期。"
+},
+{
+"s": 95.03,
+"e": 95.74,
+"en": "bottom",
+"zh": "底部"
+},
+{
+"s": 95.75,
+"e": 98.34,
+"en": "The lowest part of something.",
+"zh": "底部。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-15.mp3"
+},
+{
+"s": 96.8,
+"e": 99.41,
+"en": "I found something at the bottom of the ocean.",
+"zh": "我在海底找到了点东西。"
+},
+{
+"s": 101.36,
+"e": 102.42,
+"en": "scientist",
+"zh": "科学家"
+},
+{
+"s": 102.43,
+"e": 105.43,
+"en": "A person who studies a science.",
+"zh": "科学家。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-02-16.mp3"
+},
+{
+"s": 103.37,
+"e": 105.78,
+"en": "The scientist is solving the problem.",
+"zh": "这位科学家正在解决这个问题。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 02 Reading: The Pacific Ocean",
+"book": "Reading for Vocabulary B",
+"lesson": 2,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-04.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-04.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_02.jpg",
+"sentences": [
+{
+"s": 7.48,
+"e": 13.83,
+"en": "The Pacific Ocean.",
+"zh": "太平洋。"
+},
+{
+"s": 15.81,
+"e": 17.74,
+"en": "Imagine yourself on a ship.",
+"zh": "想象你在一艘船上。"
+},
+{
+"s": 18.12,
+"e": 20.73,
+"en": "You are sailing the biggest ocean in the world.",
+"zh": "你正航行在世界上最大的海洋上。"
+},
+{
+"s": 21.3,
+"e": 23.43,
+"en": "Clear blue water surrounds you.",
+"zh": "清澈的蓝色海水环绕着你。"
+},
+{
+"s": 23.97,
+"e": 25.28,
+"en": "The waves are calm.",
+"zh": "海浪很平静。"
+},
+{
+"s": 25.75,
+"e": 27.27,
+"en": "Do you know where you are?",
+"zh": "你知道自己在哪儿吗？"
+},
+{
+"s": 27.53,
+"e": 29.29,
+"en": "You're in the Pacific Ocean.",
+"zh": "你在太平洋上。"
+},
+{
+"s": 30.06,
+"e": 33.17,
+"en": "The Pacific Ocean is the largest ocean in the world.",
+"zh": "太平洋是世界上最大的海洋。"
+},
+{
+"s": 33.7,
+"e": 36.34,
+"en": "It's where half of all the water on earth is.",
+"zh": "地球上所有水的一半都在这里。"
+},
+{
+"s": 36.99,
+"e": 41.85,
+"en": "The Pacific is so big that it takes a whole day for a plane to fly across it.",
+"zh": "太平洋太大了，飞机要飞一整天才能穿过它。"
+},
+{
+"s": 42.62,
+"e": 45.9,
+"en": "A boat ride from one side to the other can take a few weeks.",
+"zh": "坐船从一边到另一边可能要花上几个星期。"
+},
+{
+"s": 46.64,
+"e": 48.86,
+"en": "Some people prefer taking a boat though.",
+"zh": "不过有些人更喜欢坐船。"
+},
+{
+"s": 49.24,
+"e": 50.88,
+"en": "It can be very relaxing.",
+"zh": "坐船可以非常放松。"
+},
+{
+"s": 51.48,
+"e": 54.69,
+"en": "You can go fishing and enjoy the fresh ocean air.",
+"zh": "你可以钓鱼，享受新鲜的海洋空气。"
+},
+{
+"s": 55.43,
+"e": 59.04,
+"en": "Ferdinand Magellan was the first to sail across the Pacific.",
+"zh": "斐迪南·麦哲伦是第一个横渡太平洋的人。"
+},
+{
+"s": 59.73,
+"e": 61.73,
+"en": "He also gave the ocean its name.",
+"zh": "他还给这片海洋取了名字。"
+},
+{
+"s": 62.3,
+"e": 64.78,
+"en": "At first he didn't know what to call it.",
+"zh": "一开始他不知道该叫它什么。"
+},
+{
+"s": 65.44,
+"e": 68.05,
+"en": "Should an ocean have the same name as a person?",
+"zh": "海洋能和人用同一个名字吗？"
+},
+{
+"s": 68.74,
+"e": 70.3,
+"en": "Magellan looked at the water.",
+"zh": "麦哲伦看着海水。"
+},
+{
+"s": 71.14,
+"e": 73.41,
+"en": "He watched the small calm waves.",
+"zh": "他望着平静的小浪。"
+},
+{
+"s": 74.07,
+"e": 75.73,
+"en": "Then he got a great idea.",
+"zh": "然后他有了一个好主意。"
+},
+{
+"s": 76.25,
+"e": 82.85,
+"en": "He named the ocean Mar Pacifico. In English, this means peaceful sea.",
+"zh": "他把这片海洋命名为“Mar Pacifico”。在英语里，它的意思是“平静的海”。"
+},
+{
+"s": 83.67,
+"e": 86.19,
+"en": "The Pacific Ocean is also a mystery.",
+"zh": "太平洋也是一个谜。"
+},
+{
+"s": 86.76,
+"e": 90.3,
+"en": "It's too big and deep for us to explore every part.",
+"zh": "它又大又深，我们无法探索它的每一处。"
+},
+{
+"s": 90.82,
+"e": 94.7,
+"en": "Scientists think it has fish we haven't even seen yet.",
+"zh": "科学家认为里面还有我们从未见过的鱼。"
+},
+{
+"s": 95.35,
+"e": 97.81,
+"en": "Who knows what we might find at the bottom?",
+"zh": "谁知道我们会在海底发现什么呢？"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 03 Key Vocabulary: Pollution",
+"book": "Reading for Vocabulary B",
+"lesson": 3,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-05.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-05.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_03.jpg",
+"sentences": [
+{
+"s": 10.56,
+"e": 11.49,
+"en": "pollution",
+"zh": "污染"
+},
+{
+"s": 11.5,
+"e": 14.48,
+"en": "The bad things in our air and water.",
+"zh": "污染。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-01.mp3"
+},
+{
+"s": 12.45,
+"e": 15.01,
+"en": "The factory is making air pollution.",
+"zh": "这家工厂正在制造空气污染。"
+},
+{
+"s": 16.99,
+"e": 17.98,
+"en": "harmful",
+"zh": "有害的"
+},
+{
+"s": 17.99,
+"e": 19.98,
+"en": "Causing harm.",
+"zh": "有害的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-02.mp3"
+},
+{
+"s": 18.97,
+"e": 21.68,
+"en": "The apple on the right side looks harmful.",
+"zh": "右边那个苹果看起来有害。"
+},
+{
+"s": 23.63,
+"e": 24.46,
+"en": "prevent",
+"zh": "防止"
+},
+{
+"s": 24.47,
+"e": 26.77,
+"en": "To stop from happening.",
+"zh": "防止。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-03.mp3"
+},
+{
+"s": 25.42,
+"e": 27.78,
+"en": "Hand washing can prevent disease.",
+"zh": "洗手能预防疾病。"
+},
+{
+"s": 29.79,
+"e": 30.72,
+"en": "factory",
+"zh": "工厂"
+},
+{
+"s": 30.73,
+"e": 33.68,
+"en": "Where things are made by machines.",
+"zh": "工厂。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-04.mp3"
+},
+{
+"s": 31.65,
+"e": 34.09,
+"en": "The factory makes sugar every day.",
+"zh": "这家工厂每天做糖。"
+},
+{
+"s": 36.11,
+"e": 37.05,
+"en": "dirty",
+"zh": "脏的"
+},
+{
+"s": 37.06,
+"e": 38.96,
+"en": "Not clean.",
+"zh": "脏的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-05.mp3"
+},
+{
+"s": 38.03,
+"e": 39.85,
+"en": "The boy's hands are dirty.",
+"zh": "男孩的手很脏。"
+},
+{
+"s": 41.81,
+"e": 42.38,
+"en": "earth",
+"zh": "地球"
+},
+{
+"s": 42.39,
+"e": 44.77,
+"en": "The planet we live on.",
+"zh": "地球。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-06.mp3"
+},
+{
+"s": 43.34,
+"e": 46.16,
+"en": "Everybody knows that the earth is round.",
+"zh": "大家都知道地球是圆的。"
+},
+{
+"s": 48.21,
+"e": 49.02,
+"en": "water",
+"zh": "水"
+},
+{
+"s": 49.03,
+"e": 52.03,
+"en": "A clear liquid with no taste.",
+"zh": "水。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-07.mp3"
+},
+{
+"s": 50.04,
+"e": 52.62,
+"en": "We drink a lot of water in summer.",
+"zh": "夏天我们喝很多水。"
+},
+{
+"s": 54.65,
+"e": 55.43,
+"en": "breathe",
+"zh": "呼吸"
+},
+{
+"s": 55.44,
+"e": 58.08,
+"en": "To take in and give out air.",
+"zh": "呼吸。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-08.mp3"
+},
+{
+"s": 56.44,
+"e": 58.72,
+"en": "The sick girl can't breathe well.",
+"zh": "那个生病的女孩呼吸不畅。"
+},
+{
+"s": 60.74,
+"e": 61.5,
+"en": "mix",
+"zh": "混合"
+},
+{
+"s": 61.51,
+"e": 64.29,
+"en": "To put different things together.",
+"zh": "混合。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-09.mp3"
+},
+{
+"s": 62.45,
+"e": 64.62,
+"en": "He mixed the medicine with water.",
+"zh": "他把药和水混在一起。"
+},
+{
+"s": 66.61,
+"e": 67.32,
+"en": "smoke",
+"zh": "烟"
+},
+{
+"s": 67.33,
+"e": 70.43,
+"en": "Dirty air made when something is burning.",
+"zh": "烟。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-10.mp3"
+},
+{
+"s": 68.32,
+"e": 70.73,
+"en": "Smoke is coming from the helicopter.",
+"zh": "烟正从直升机那里冒出来。"
+},
+{
+"s": 72.69,
+"e": 73.44,
+"en": "dust",
+"zh": "灰尘"
+},
+{
+"s": 73.45,
+"e": 76.35,
+"en": "Tiny pieces of dirt in the air.",
+"zh": "灰尘。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-11.mp3"
+},
+{
+"s": 74.42,
+"e": 77.0,
+"en": "He clapped his hands and dust appeared.",
+"zh": "他拍了拍手，灰尘出现了。"
+},
+{
+"s": 78.94,
+"e": 80.96,
+"en": "sick",
+"zh": "生病的"
+},
+{
+"s": 80.97,
+"e": 83.2,
+"en": "Having an illness.",
+"zh": "生病的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-12.mp3"
+},
+{
+"s": 81.02,
+"e": 83.32,
+"en": "Sick boy wanted to go home early.",
+"zh": "生病的男孩想早点回家。"
+},
+{
+"s": 85.27,
+"e": 86.04,
+"en": "pick up",
+"zh": "捡起"
+},
+{
+"s": 86.05,
+"e": 88.43,
+"en": "To collect by hand.",
+"zh": "捡起。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-13.mp3"
+},
+{
+"s": 87.12,
+"e": 89.42,
+"en": "My mom is picking up some food.",
+"zh": "我妈妈正在捡起一些食物。"
+},
+{
+"s": 91.39,
+"e": 92.31,
+"en": "driving",
+"zh": "驾驶"
+},
+{
+"s": 92.32,
+"e": 95.18,
+"en": "The act of controlling a car.",
+"zh": "驾驶。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-14.mp3"
+},
+{
+"s": 93.32,
+"e": 95.48,
+"en": "My dad's hobby is driving.",
+"zh": "我爸爸的爱好是开车。"
+},
+{
+"s": 97.4,
+"e": 98.26,
+"en": "trash",
+"zh": "垃圾"
+},
+{
+"s": 98.27,
+"e": 100.45,
+"en": "What you throw away.",
+"zh": "垃圾。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-15.mp3"
+},
+{
+"s": 99.22,
+"e": 101.7,
+"en": "Let's pick up the trash on the ground.",
+"zh": "我们把地上的垃圾捡起来吧。"
+},
+{
+"s": 103.68,
+"e": 104.37,
+"en": "kill",
+"zh": "杀死"
+},
+{
+"s": 104.38,
+"e": 106.52,
+"en": "To cause to die.",
+"zh": "杀死。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-03-16.mp3"
+},
+{
+"s": 105.37,
+"e": 107.85,
+"en": "The cheetahs just killed a deer.",
+"zh": "猎豹刚刚杀死了一头鹿。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 03 Reading: Pollution",
+"book": "Reading for Vocabulary B",
+"lesson": 3,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-06.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-06.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_03.jpg",
+"sentences": [
+{
+"s": 7.64,
+"e": 13.83,
+"en": "Pollution.",
+"zh": "污染。"
+},
+{
+"s": 15.79,
+"e": 17.79,
+"en": "Do you know what pollution is?",
+"zh": "你知道什么是污染吗？"
+},
+{
+"s": 18.15,
+"e": 20.37,
+"en": "Pollution makes the earth dirty.",
+"zh": "污染让地球变脏。"
+},
+{
+"s": 20.88,
+"e": 24.03,
+"en": "It puts bad things into our air and water.",
+"zh": "它把有害的东西放进我们的空气和水里。"
+},
+{
+"s": 24.61,
+"e": 28.08,
+"en": "Many things that we do make the earth dirty.",
+"zh": "我们做的很多事情都会让地球变脏。"
+},
+{
+"s": 28.37,
+"e": 32.18,
+"en": "Let's talk about what they are and how to prevent pollution.",
+"zh": "我们来谈谈它们是什么，以及怎样防止污染。"
+},
+{
+"s": 32.91,
+"e": 36.29,
+"en": "Air pollution is when harmful things mix with the air.",
+"zh": "空气污染就是有害的东西混进了空气。"
+},
+{
+"s": 36.89,
+"e": 40.14,
+"en": "Dust and smoke from cars and factories are pollution.",
+"zh": "汽车和工厂排出的灰尘和烟就是污染。"
+},
+{
+"s": 40.7,
+"e": 43.09,
+"en": "They make the air harmful to breathe.",
+"zh": "它们让空气变得有害，难以呼吸。"
+},
+{
+"s": 43.66,
+"e": 46.24,
+"en": "Too much pollution makes living things sick.",
+"zh": "太多的污染会让生物生病。"
+},
+{
+"s": 46.83,
+"e": 49.21,
+"en": "Clean air is good for plants too.",
+"zh": "干净的空气对植物也有好处。"
+},
+{
+"s": 49.53,
+"e": 51.86,
+"en": "It helps them grow and stay green.",
+"zh": "它能帮助植物生长，保持绿色。"
+},
+{
+"s": 52.5,
+"e": 54.53,
+"en": "How can we stop air pollution?",
+"zh": "我们怎样才能阻止空气污染呢？"
+},
+{
+"s": 55.22,
+"e": 57.9,
+"en": "We can walk and ride bicycles more.",
+"zh": "我们可以多走路、多骑自行车。"
+},
+{
+"s": 58.53,
+"e": 61.14,
+"en": "Less driving means less pollution.",
+"zh": "少开车就少污染。"
+},
+{
+"s": 61.87,
+"e": 64.47,
+"en": "Water is something we use every day.",
+"zh": "水是我们每天都用的东西。"
+},
+{
+"s": 64.74,
+"e": 67.47,
+"en": "We need it to cook, clean and live.",
+"zh": "我们需要它来做饭、清洁和生活。"
+},
+{
+"s": 67.86,
+"e": 70.86,
+"en": "But sometimes harmful things mix with our water.",
+"zh": "但有时候有害的东西会混进我们的水里。"
+},
+{
+"s": 71.53,
+"e": 74.78,
+"en": "Water pollution is when the water is not clean.",
+"zh": "水污染就是水不干净了。"
+},
+{
+"s": 75.35,
+"e": 78.72,
+"en": "People put trash and other bad things in the ocean.",
+"zh": "人们把垃圾和其他脏东西倒进海里。"
+},
+{
+"s": 79.5,
+"e": 81.59,
+"en": "Dirty water can kill plants.",
+"zh": "脏水会害死植物。"
+},
+{
+"s": 82.14,
+"e": 85.47,
+"en": "It makes animals sick if they drink it or swim in it.",
+"zh": "动物喝了这种水或在水里游泳就会生病。"
+},
+{
+"s": 86.19,
+"e": 88.96,
+"en": "But we can help stop water pollution.",
+"zh": "但我们可以帮忙阻止水污染。"
+},
+{
+"s": 89.48,
+"e": 92.84,
+"en": "Let's pick up the trash and keep our water clean.",
+"zh": "我们把垃圾捡起来，让水保持干净。"
+},
+{
+"s": 93.55,
+"e": 95.36,
+"en": "Pollution is bad for the earth.",
+"zh": "污染对地球有害。"
+},
+{
+"s": 95.82,
+"e": 98.91,
+"en": "Let's make sure our air and water are clean.",
+"zh": "让我们确保空气和水是干净的。"
+},
+{
+"s": 99.45,
+"e": 102.83,
+"en": "If we do the earth will be beautiful forever.",
+"zh": "如果我们这样做，地球会永远美丽。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 04 Key Vocabulary: We've Struck Gold",
+"book": "Reading for Vocabulary B",
+"lesson": 4,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-07.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-07.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_04.jpg",
+"sentences": [
+{
+"s": 10.57,
+"e": 11.27,
+"en": "diamond",
+"zh": "钻石"
+},
+{
+"s": 11.28,
+"e": 14.71,
+"en": "A clear, hard and expensive stone.",
+"zh": "钻石。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-01.mp3"
+},
+{
+"s": 12.27,
+"e": 14.67,
+"en": "The big diamond is very beautiful.",
+"zh": "这颗大钻石非常漂亮。"
+},
+{
+"s": 16.64,
+"e": 17.45,
+"en": "jewelry",
+"zh": "珠宝"
+},
+{
+"s": 17.46,
+"e": 21.11,
+"en": "Something pretty you wear on your neck or fingers.",
+"zh": "珠宝。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-02.mp3"
+},
+{
+"s": 18.46,
+"e": 23.23,
+"en": "My grandmother likes to collect jewelry.",
+"zh": "我奶奶喜欢收集珠宝。"
+},
+{
+"s": 23.29,
+"e": 23.68,
+"en": "search",
+"zh": "寻找"
+},
+{
+"s": 23.69,
+"e": 26.19,
+"en": "To try to find something.",
+"zh": "寻找。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-03.mp3"
+},
+{
+"s": 24.65,
+"e": 26.99,
+"en": "The girl searched for the lost key.",
+"zh": "那个女孩寻找丢失的钥匙。"
+},
+{
+"s": 29.01,
+"e": 29.73,
+"en": "mining",
+"zh": "采矿"
+},
+{
+"s": 29.74,
+"e": 32.09,
+"en": "Digging under the ground.",
+"zh": "采矿。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-04.mp3"
+},
+{
+"s": 30.68,
+"e": 33.45,
+"en": "People in this town work in the mining industry.",
+"zh": "这个镇上的人做采矿业。"
+},
+{
+"s": 35.41,
+"e": 36.06,
+"en": "pay",
+"zh": "支付"
+},
+{
+"s": 36.07,
+"e": 38.85,
+"en": "To give money to buy things.",
+"zh": "支付。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-05.mp3"
+},
+{
+"s": 37.03,
+"e": 39.7,
+"en": "My father will pay the school expenses.",
+"zh": "我爸爸会付学校的费用。"
+},
+{
+"s": 41.7,
+"e": 42.5,
+"en": "shiny",
+"zh": "闪亮的"
+},
+{
+"s": 42.51,
+"e": 44.98,
+"en": "Bright and full of light.",
+"zh": "闪亮的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-06.mp3"
+},
+{
+"s": 43.5,
+"e": 45.27,
+"en": "Metal ball is shiny.",
+"zh": "金属球闪闪发亮。"
+},
+{
+"s": 47.34,
+"e": 48.12,
+"en": "rare",
+"zh": "稀有的"
+},
+{
+"s": 48.13,
+"e": 50.17,
+"en": "Hard to find.",
+"zh": "稀有的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-07.mp3"
+},
+{
+"s": 49.1,
+"e": 51.74,
+"en": "I found some rare books in the bookstore.",
+"zh": "我在书店找到了一些珍本。"
+},
+{
+"s": 53.81,
+"e": 54.65,
+"en": "soft",
+"zh": "柔软的"
+},
+{
+"s": 54.66,
+"e": 56.53,
+"en": "Not hard.",
+"zh": "柔软的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-08.mp3"
+},
+{
+"s": 55.62,
+"e": 57.98,
+"en": "My cat has very soft fur.",
+"zh": "我的猫毛非常柔软。"
+},
+{
+"s": 59.98,
+"e": 60.66,
+"en": "buy",
+"zh": "买"
+},
+{
+"s": 60.67,
+"e": 63.86,
+"en": "To get something by paying money for it.",
+"zh": "买。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-09.mp3"
+},
+{
+"s": 61.62,
+"e": 64.13,
+"en": "She went to the mall to buy some clothes.",
+"zh": "她去商场买了一些衣服。"
+},
+{
+"s": 66.16,
+"e": 66.94,
+"en": "crazy",
+"zh": "疯狂的"
+},
+{
+"s": 66.95,
+"e": 69.09,
+"en": "Very foolish.",
+"zh": "疯狂的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-10.mp3"
+},
+{
+"s": 67.92,
+"e": 70.9,
+"en": "Playing with electricity is a crazy idea.",
+"zh": "玩电是个疯狂的想法。"
+},
+{
+"s": 72.94,
+"e": 73.93,
+"en": "inside",
+"zh": "在里面"
+},
+{
+"s": 73.94,
+"e": 75.98,
+"en": "Not outside.",
+"zh": "在里面。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-11.mp3"
+},
+{
+"s": 74.94,
+"e": 77.9,
+"en": "The children played inside because it was raining.",
+"zh": "因为下雨，孩子们在里面玩。"
+},
+{
+"s": 79.91,
+"e": 80.72,
+"en": "guess",
+"zh": "猜测"
+},
+{
+"s": 80.73,
+"e": 83.35,
+"en": "To imagine what will happen.",
+"zh": "猜测。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-12.mp3"
+},
+{
+"s": 81.71,
+"e": 83.98,
+"en": "Can you guess what you will eat tomorrow?",
+"zh": "你能猜到你明天会吃什么吗？"
+},
+{
+"s": 85.94,
+"e": 86.63,
+"en": "dig",
+"zh": "挖"
+},
+{
+"s": 86.64,
+"e": 89.26,
+"en": "To make a hole in the ground.",
+"zh": "挖。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-13.mp3"
+},
+{
+"s": 87.69,
+"e": 89.34,
+"en": "Let's dig in the garden.",
+"zh": "我们在花园里挖吧。"
+},
+{
+"s": 91.33,
+"e": 92.07,
+"en": "deep",
+"zh": "深的"
+},
+{
+"s": 92.08,
+"e": 94.31,
+"en": "Going far down.",
+"zh": "深的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-14.mp3"
+},
+{
+"s": 92.99,
+"e": 95.25,
+"en": "The fish live in the deep ocean.",
+"zh": "这些鱼生活在深海里。"
+},
+{
+"s": 97.24,
+"e": 97.91,
+"en": "river",
+"zh": "河流"
+},
+{
+"s": 97.92,
+"e": 100.46,
+"en": "A natural flow of water.",
+"zh": "河流。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-15.mp3"
+},
+{
+"s": 98.92,
+"e": 100.93,
+"en": "There is a bridge over the river.",
+"zh": "河上有一座桥。"
+},
+{
+"s": 102.91,
+"e": 103.56,
+"en": "lake",
+"zh": "湖"
+},
+{
+"s": 103.57,
+"e": 106.33,
+"en": "Water surrounded by land.",
+"zh": "湖。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-04-16.mp3"
+},
+{
+"s": 104.51,
+"e": 106.62,
+"en": "I want to go swimming in the lake.",
+"zh": "我想去湖里游泳。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 04 Reading: We've Struck Gold",
+"book": "Reading for Vocabulary B",
+"lesson": 4,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-08.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-08.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_04.jpg",
+"sentences": [
+{
+"s": 7.52,
+"e": 13.83,
+"en": "We've Struck Gold.",
+"zh": "我们挖到金子了。"
+},
+{
+"s": 15.82,
+"e": 17.72,
+"en": "Do you want to buy my rock?",
+"zh": "你想买我的石头吗？"
+},
+{
+"s": 18.11,
+"e": 20.51,
+"en": "This may sound crazy but it's not.",
+"zh": "这听起来可能很疯狂，但并不是。"
+},
+{
+"s": 20.93,
+"e": 23.64,
+"en": "People will pay a lot of money for the right rock.",
+"zh": "人们会为了一块合适的石头付很多钱。"
+},
+{
+"s": 24.19,
+"e": 26.4,
+"en": "What makes these rocks so special.",
+"zh": "是什么让这些石头这么特别？"
+},
+{
+"s": 27.13,
+"e": 28.59,
+"en": "Rocks are everywhere.",
+"zh": "石头到处都是。"
+},
+{
+"s": 29.23,
+"e": 30.79,
+"en": "Why pay for a rock?",
+"zh": "为什么要花钱买一块石头？"
+},
+{
+"s": 31.76,
+"e": 33.86,
+"en": "Well mine has something inside.",
+"zh": "因为我这块里面有东西。"
+},
+{
+"s": 34.44,
+"e": 35.92,
+"en": "Can you guess what it is?",
+"zh": "你猜得到是什么吗？"
+},
+{
+"s": 36.51,
+"e": 38.43,
+"en": "It's shiny and very pretty.",
+"zh": "它闪闪发亮，非常漂亮。"
+},
+{
+"s": 39.06,
+"e": 40.71,
+"en": "You might see it on a ring.",
+"zh": "你可能在戒指上见过它。"
+},
+{
+"s": 41.35,
+"e": 43.04,
+"en": "People make jewelry with it.",
+"zh": "人们用它做首饰。"
+},
+{
+"s": 43.52,
+"e": 44.57,
+"en": "It's a diamond.",
+"zh": "它是一颗钻石。"
+},
+{
+"s": 45.21,
+"e": 47.14,
+"en": "Diamonds are found in rocks.",
+"zh": "钻石是在岩石里找到的。"
+},
+{
+"s": 47.56,
+"e": 49.88,
+"en": "Most rocks don't have diamonds in them.",
+"zh": "大多数岩石里没有钻石。"
+},
+{
+"s": 50.54,
+"e": 52.8,
+"en": "Finding one with a diamond is rare.",
+"zh": "找到一块含钻石的岩石很稀有。"
+},
+{
+"s": 53.48,
+"e": 55.97,
+"en": "These rocks are deep under the ground.",
+"zh": "这些岩石在地底深处。"
+},
+{
+"s": 56.26,
+"e": 58.41,
+"en": "We have to dig and search for them.",
+"zh": "我们得去挖、去寻找它们。"
+},
+{
+"s": 59.07,
+"e": 60.56,
+"en": "This is called mining.",
+"zh": "这就叫采矿。"
+},
+{
+"s": 61.15,
+"e": 63.38,
+"en": "Mining can take a long time.",
+"zh": "采矿可能要花很长时间。"
+},
+{
+"s": 64.19,
+"e": 66.73,
+"en": "Have you ever seen a black and yellow rock?",
+"zh": "你见过黑黄相间的石头吗？"
+},
+{
+"s": 67.52,
+"e": 69.82,
+"en": "If you do, pick it up and keep it.",
+"zh": "如果见过，就把它捡起来留着。"
+},
+{
+"s": 70.29,
+"e": 72.04,
+"en": "You may have found some gold.",
+"zh": "你可能找到了金子。"
+},
+{
+"s": 72.96,
+"e": 74.65,
+"en": "Gold comes from rocks too.",
+"zh": "金子也是从岩石里来的。"
+},
+{
+"s": 75.19,
+"e": 77.43,
+"en": "You can see the gold on the outside.",
+"zh": "你能在外面看到金子。"
+},
+{
+"s": 78.09,
+"e": 80.54,
+"en": "Gold is not as hard as most rocks.",
+"zh": "金子不像大多数岩石那么硬。"
+},
+{
+"s": 81.01,
+"e": 82.29,
+"en": "It's much softer.",
+"zh": "它软得多。"
+},
+{
+"s": 82.81,
+"e": 85.03,
+"en": "Mining is one way to find gold.",
+"zh": "采矿是找金子的一种办法。"
+},
+{
+"s": 85.56,
+"e": 88.42,
+"en": "Sometimes you can find gold in rivers and lakes.",
+"zh": "有时候你能在河流和湖泊里找到金子。"
+},
+{
+"s": 88.89,
+"e": 90.33,
+"en": "Wait until the summer though.",
+"zh": "不过要等到夏天。"
+},
+{
+"s": 91.08,
+"e": 94.79,
+"en": "There is less water. Then it will be easier to find gold.",
+"zh": "那时水比较少，找金子会更容易。"
+},
+{
+"s": 95.64,
+"e": 98.25,
+"en": "Remember all this next time you see a rock.",
+"zh": "下次看到石头时，记住这些。"
+},
+{
+"s": 98.75,
+"e": 101.15,
+"en": "You could be rich and not even know it.",
+"zh": "你可能已经很富有，只是自己还不知道。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 05 Key Vocabulary: Let's Use a Rock",
+"book": "Reading for Vocabulary B",
+"lesson": 5,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-09.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-09.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_05.jpg",
+"sentences": [
+{
+"s": 10.6,
+"e": 11.56,
+"en": "arrowhead",
+"zh": "箭头"
+},
+{
+"s": 11.57,
+"e": 14.02,
+"en": "The sharp end of an arrow.",
+"zh": "箭头。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-01.mp3"
+},
+{
+"s": 12.56,
+"e": 15.24,
+"en": "The arrow has a sharp arrowhead.",
+"zh": "这支箭有一个锋利的箭头。"
+},
+{
+"s": 17.29,
+"e": 18.1,
+"en": "hammer",
+"zh": "锤子"
+},
+{
+"s": 18.11,
+"e": 21.61,
+"en": "A tool used for hitting nails into walls.",
+"zh": "锤子。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-02.mp3"
+},
+{
+"s": 19.01,
+"e": 21.2,
+"en": "Hit the nail with the hammer.",
+"zh": "用锤子把钉子敲进去。"
+},
+{
+"s": 23.16,
+"e": 24.1,
+"en": "useful",
+"zh": "有用的"
+},
+{
+"s": 24.11,
+"e": 26.82,
+"en": "Can help you to do what you want.",
+"zh": "有用的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-03.mp3"
+},
+{
+"s": 25.03,
+"e": 27.4,
+"en": "Cow's milk is useful for us.",
+"zh": "牛奶对我们很有用。"
+},
+{
+"s": 29.44,
+"e": 30.26,
+"en": "famous",
+"zh": "著名的"
+},
+{
+"s": 30.27,
+"e": 32.72,
+"en": "Known by many people.",
+"zh": "著名的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-04.mp3"
+},
+{
+"s": 31.26,
+"e": 33.12,
+"en": "He is a famous golfer.",
+"zh": "他是个有名的球手。"
+},
+{
+"s": 35.2,
+"e": 35.97,
+"en": "tool",
+"zh": "工具"
+},
+{
+"s": 35.98,
+"e": 39.51,
+"en": "Something that we use to build or fix things.",
+"zh": "工具。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-05.mp3"
+},
+{
+"s": 36.96,
+"e": 39.65,
+"en": "You need many tools to build a house.",
+"zh": "你需要很多工具来盖房子。"
+},
+{
+"s": 41.61,
+"e": 42.47,
+"en": "sharp",
+"zh": "锋利的"
+},
+{
+"s": 42.48,
+"e": 44.9,
+"en": "Able to cut easily.",
+"zh": "锋利的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-06.mp3"
+},
+{
+"s": 43.38,
+"e": 45.56,
+"en": "The pencil has a sharp point.",
+"zh": "这支铅笔有一个尖尖的笔尖。"
+},
+{
+"s": 47.5,
+"e": 48.34,
+"en": "chisel",
+"zh": "凿子"
+},
+{
+"s": 48.35,
+"e": 51.45,
+"en": "A tool used to shape wood or stone.",
+"zh": "凿子。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-07.mp3"
+},
+{
+"s": 49.4,
+"e": 52.21,
+"en": "I used a chisel to make that statue.",
+"zh": "我用凿子做了那尊雕像。"
+},
+{
+"s": 54.24,
+"e": 55.27,
+"en": "statue",
+"zh": "雕像"
+},
+{
+"s": 55.28,
+"e": 58.3,
+"en": "A rock made to look like a person.",
+"zh": "雕像。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-08.mp3"
+},
+{
+"s": 56.24,
+"e": 59.04,
+"en": "People are looking at the statue of a woman.",
+"zh": "人们正在看一尊女人雕像。"
+},
+{
+"s": 61.06,
+"e": 61.82,
+"en": "find",
+"zh": "找到"
+},
+{
+"s": 61.83,
+"e": 63.75,
+"en": "To discover.",
+"zh": "找到。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-09.mp3"
+},
+{
+"s": 62.79,
+"e": 65.56,
+"en": "Michael is trying to find a rare animal.",
+"zh": "迈克尔正想找到一只稀有动物。"
+},
+{
+"s": 67.54,
+"e": 68.31,
+"en": "throw",
+"zh": "扔"
+},
+{
+"s": 68.32,
+"e": 71.01,
+"en": "To send something through the air.",
+"zh": "扔。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-10.mp3"
+},
+{
+"s": 69.17,
+"e": 72.53,
+"en": "The boy is throwing the ball into the basket.",
+"zh": "男孩把球扔进篮子里。"
+},
+{
+"s": 74.5,
+"e": 75.31,
+"en": "pond",
+"zh": "池塘"
+},
+{
+"s": 75.32,
+"e": 77.38,
+"en": "A small lake.",
+"zh": "池塘。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-11.mp3"
+},
+{
+"s": 76.31,
+"e": 79.23,
+"en": "The small pond has so many big fish.",
+"zh": "这个小池塘里有很多大鱼。"
+},
+{
+"s": 81.25,
+"e": 82.18,
+"en": "stone",
+"zh": "石头"
+},
+{
+"s": 82.19,
+"e": 84.66,
+"en": "A small piece of rock.",
+"zh": "石头。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-12.mp3"
+},
+{
+"s": 83.24,
+"e": 85.72,
+"en": "I collected some stones at the river.",
+"zh": "我在河边捡了一些石头。"
+},
+{
+"s": 87.7,
+"e": 88.51,
+"en": "bowl",
+"zh": "碗"
+},
+{
+"s": 88.52,
+"e": 90.82,
+"en": "A deep round dish.",
+"zh": "碗。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-13.mp3"
+},
+{
+"s": 89.51,
+"e": 92.06,
+"en": "I ate all the rice in the bowl.",
+"zh": "我把碗里的米饭都吃完了。"
+},
+{
+"s": 94.05,
+"e": 94.77,
+"en": "knife",
+"zh": "刀"
+},
+{
+"s": 94.78,
+"e": 97.56,
+"en": "A tool used to cut things.",
+"zh": "刀。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-14.mp3"
+},
+{
+"s": 95.77,
+"e": 97.57,
+"en": "Cut the onion with a knife.",
+"zh": "用刀切开洋葱。"
+},
+{
+"s": 99.55,
+"e": 100.4,
+"en": "bow",
+"zh": "弓"
+},
+{
+"s": 100.41,
+"e": 103.17,
+"en": "A weapon for shooting arrows.",
+"zh": "弓。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-15.mp3"
+},
+{
+"s": 101.32,
+"e": 103.81,
+"en": "Use the bow to shoot that animal.",
+"zh": "用弓去射那只动物。"
+},
+{
+"s": 105.78,
+"e": 106.56,
+"en": "flat",
+"zh": "平的"
+},
+{
+"s": 106.57,
+"e": 108.66,
+"en": "Smooth and even.",
+"zh": "平的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-05-16.mp3"
+},
+{
+"s": 107.52,
+"e": 110.44,
+"en": "My new television has a flat screen.",
+"zh": "我的新电视屏幕是平的。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 05 Reading: Let's Use a Rock",
+"book": "Reading for Vocabulary B",
+"lesson": 5,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-10.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-10.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_05.jpg",
+"sentences": [
+{
+"s": 7.6,
+"e": 16.11,
+"en": "Let's Use a Rock.",
+"zh": "来用石头吧。"
+},
+{
+"s": 16.17,
+"e": 18.42,
+"en": "What do you do with the rocks you find?",
+"zh": "你捡到的石头会怎么处理？"
+},
+{
+"s": 19.14,
+"e": 23.05,
+"en": "You probably throw them into a pond or leave them on the ground.",
+"zh": "你大概会把它们扔进池塘，或者丢在地上。"
+},
+{
+"s": 23.51,
+"e": 26.22,
+"en": "Today rocks are not very useful to us.",
+"zh": "今天石头对我们不太有用了。"
+},
+{
+"s": 26.59,
+"e": 29.6,
+"en": "A long time ago they were very important.",
+"zh": "很久以前，它们非常重要。"
+},
+{
+"s": 30.37,
+"e": 32.97,
+"en": "People long ago made tools with rocks.",
+"zh": "很久以前的人用石头做工具。"
+},
+{
+"s": 33.45,
+"e": 36.36,
+"en": "We called tools made of rock stone tools.",
+"zh": "我们把石头做的工具叫石器。"
+},
+{
+"s": 37.08,
+"e": 39.72,
+"en": "Lots of tools can be made using rocks.",
+"zh": "很多工具都可以用石头做。"
+},
+{
+"s": 40.27,
+"e": 42.9,
+"en": "Hammers, bowls, and even knives.",
+"zh": "锤子、碗，甚至刀。"
+},
+{
+"s": 43.59,
+"e": 46.61,
+"en": "People made knives by hitting two rocks together.",
+"zh": "人们把两块石头互相敲打来做刀。"
+},
+{
+"s": 46.78,
+"e": 48.79,
+"en": "Until one was flat and sharp.",
+"zh": "直到其中一块变得又平又锋利。"
+},
+{
+"s": 49.65,
+"e": 51.5,
+"en": "Hunters used rocks too.",
+"zh": "猎人也用石头。"
+},
+{
+"s": 52.06,
+"e": 55.25,
+"en": "Long ago people hunted with bows and arrows.",
+"zh": "很久以前，人们用弓箭打猎。"
+},
+{
+"s": 55.65,
+"e": 58.2,
+"en": "These arrows had a sharp rock at the tip.",
+"zh": "这些箭的尖端有一块锋利的石头。"
+},
+{
+"s": 58.62,
+"e": 60.77,
+"en": "Rocks were used as arrowheads.",
+"zh": "石头被用来做箭头。"
+},
+{
+"s": 61.21,
+"e": 65.53,
+"en": "Without rocks, it would have been much harder for people to hunt animals.",
+"zh": "没有石头，人们打猎会困难得多。"
+},
+{
+"s": 66.26,
+"e": 68.69,
+"en": "Rocks are also used to create art.",
+"zh": "石头也被用来创作艺术。"
+},
+{
+"s": 69.25,
+"e": 71.9,
+"en": "Have you ever seen a stone statue before?",
+"zh": "你以前见过石雕吗？"
+},
+{
+"s": 72.62,
+"e": 76.52,
+"en": "Stone statues of famous people are all over the world.",
+"zh": "名人的石像遍布世界各地。"
+},
+{
+"s": 77.15,
+"e": 81.67,
+"en": "Using a hammer and chisel, you can make a rock look like a person.",
+"zh": "用锤子和凿子，你可以把石头做得像一个人。"
+},
+{
+"s": 82.79,
+"e": 84.96,
+"en": "What else can we make with rocks?",
+"zh": "我们还能用石头做什么呢？"
+},
+{
+"s": 85.41,
+"e": 89.47,
+"en": "We can make stone walls, houses and lots of other things.",
+"zh": "我们可以做石墙、房子和很多别的东西。"
+},
+{
+"s": 89.86,
+"e": 92.24,
+"en": "Try to think of some more on your own.",
+"zh": "试着自己再想一些。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 06 Key Vocabulary: Mount Rushmore",
+"book": "Reading for Vocabulary B",
+"lesson": 6,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-11.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-11.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_06.jpg",
+"sentences": [
+{
+"s": 10.55,
+"e": 11.43,
+"en": "expensive",
+"zh": "昂贵的"
+},
+{
+"s": 11.44,
+"e": 13.84,
+"en": "Having a high price.",
+"zh": "昂贵的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-01.mp3"
+},
+{
+"s": 12.39,
+"e": 14.37,
+"en": "The car looks very expensive.",
+"zh": "这辆车看起来很贵。"
+},
+{
+"s": 16.39,
+"e": 17.31,
+"en": "dynamite",
+"zh": "炸药"
+},
+{
+"s": 17.32,
+"e": 19.5,
+"en": "A powerful bomb.",
+"zh": "炸药。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-02.mp3"
+},
+{
+"s": 18.44,
+"e": 20.47,
+"en": "Dynamite is used in war.",
+"zh": "炸药被用在战争里。"
+},
+{
+"s": 22.38,
+"e": 23.39,
+"en": "dangerous",
+"zh": "危险的"
+},
+{
+"s": 23.4,
+"e": 25.7,
+"en": "Able to cause harm.",
+"zh": "危险的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-03.mp3"
+},
+{
+"s": 24.39,
+"e": 26.35,
+"en": "He is in a dangerous position.",
+"zh": "他处在危险的位置。"
+},
+{
+"s": 28.36,
+"e": 29.15,
+"en": "finish",
+"zh": "完成"
+},
+{
+"s": 29.16,
+"e": 31.75,
+"en": "To come to the end of something.",
+"zh": "完成。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-04.mp3"
+},
+{
+"s": 30.12,
+"e": 32.15,
+"en": "She almost finished the race.",
+"zh": "她差点跑完了比赛。"
+},
+{
+"s": 34.1,
+"e": 34.92,
+"en": "artist",
+"zh": "艺术家"
+},
+{
+"s": 34.93,
+"e": 37.64,
+"en": "A person who creates art.",
+"zh": "艺术家。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-05.mp3"
+},
+{
+"s": 35.89,
+"e": 37.87,
+"en": "He is a sandcastle artist.",
+"zh": "他是个沙堡艺术家。"
+},
+{
+"s": 40.0,
+"e": 40.81,
+"en": "face",
+"zh": "脸"
+},
+{
+"s": 40.82,
+"e": 44.3,
+"en": "Where your eyes, nose and mouth are.",
+"zh": "脸。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-06.mp3"
+},
+{
+"s": 41.84,
+"e": 43.78,
+"en": "She made a funny face.",
+"zh": "她做了个鬼脸。"
+},
+{
+"s": 45.78,
+"e": 46.6,
+"en": "mountain",
+"zh": "山"
+},
+{
+"s": 46.61,
+"e": 48.89,
+"en": "A very high hill.",
+"zh": "山。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-07.mp3"
+},
+{
+"s": 47.56,
+"e": 50.06,
+"en": "The mountain is surrounded by forests.",
+"zh": "这座山被森林环绕。"
+},
+{
+"s": 52.11,
+"e": 52.87,
+"en": "crack",
+"zh": "裂缝"
+},
+{
+"s": 52.88,
+"e": 55.59,
+"en": "A small opening in something.",
+"zh": "裂缝。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-08.mp3"
+},
+{
+"s": 53.83,
+"e": 55.76,
+"en": "We found a crack on the rock.",
+"zh": "我们在岩石上发现了一条裂缝。"
+},
+{
+"s": 57.9,
+"e": 58.6,
+"en": "shape",
+"zh": "形状"
+},
+{
+"s": 58.61,
+"e": 61.01,
+"en": "The outline of something.",
+"zh": "形状。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-09.mp3"
+},
+{
+"s": 59.57,
+"e": 62.11,
+"en": "My sister's toys have various shapes.",
+"zh": "我妹妹的玩具有各种形状。"
+},
+{
+"s": 64.12,
+"e": 65.01,
+"en": "large",
+"zh": "大的"
+},
+{
+"s": 65.02,
+"e": 66.53,
+"en": "Big.",
+"zh": "大的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-10.mp3"
+},
+{
+"s": 65.97,
+"e": 68.41,
+"en": "The clothes are too large for the boy.",
+"zh": "这些衣服对这个男孩来说太大了。"
+},
+{
+"s": 70.46,
+"e": 71.25,
+"en": "million",
+"zh": "百万"
+},
+{
+"s": 71.26,
+"e": 73.2,
+"en": "1,000,000.",
+"zh": "百万。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-11.mp3"
+},
+{
+"s": 72.26,
+"e": 74.91,
+"en": "He won one million dollars in his dream.",
+"zh": "他在梦里赢了一百万美元。"
+},
+{
+"s": 76.96,
+"e": 77.66,
+"en": "high",
+"zh": "高的"
+},
+{
+"s": 77.67,
+"e": 80.02,
+"en": "Far above the ground.",
+"zh": "高的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-12.mp3"
+},
+{
+"s": 78.63,
+"e": 81.23,
+"en": "The balloons are flying high up in the sky.",
+"zh": "气球高高地飞在天上。"
+},
+{
+"s": 83.21,
+"e": 83.95,
+"en": "easy",
+"zh": "容易的"
+},
+{
+"s": 83.96,
+"e": 85.83,
+"en": "Not hard.",
+"zh": "容易的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-13.mp3"
+},
+{
+"s": 84.91,
+"e": 87.07,
+"en": "The test was easy for the boy.",
+"zh": "这个测试对男孩来说很简单。"
+},
+{
+"s": 89.1,
+"e": 89.84,
+"en": "long",
+"zh": "长的"
+},
+{
+"s": 89.85,
+"e": 92.54,
+"en": "Great in distance or time.",
+"zh": "长的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-14.mp3"
+},
+{
+"s": 90.76,
+"e": 93.51,
+"en": "Mr. Jenkins has a very long car.",
+"zh": "詹金斯先生有一辆很长的车。"
+},
+{
+"s": 95.52,
+"e": 96.12,
+"en": "hurt",
+"zh": "疼；伤害"
+},
+{
+"s": 96.13,
+"e": 98.34,
+"en": "To feel painful.",
+"zh": "疼；伤害。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-15.mp3"
+},
+{
+"s": 97.07,
+"e": 98.61,
+"en": "My left knee hurts.",
+"zh": "我的左膝很疼。"
+},
+{
+"s": 100.61,
+"e": 101.34,
+"en": "die",
+"zh": "死亡"
+},
+{
+"s": 101.35,
+"e": 103.41,
+"en": "To stop living.",
+"zh": "死亡。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-06-16.mp3"
+},
+{
+"s": 102.3,
+"e": 104.37,
+"en": "My father died in the war.",
+"zh": "我爸爸在战争中去世了。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 06 Reading: Mount Rushmore",
+"book": "Reading for Vocabulary B",
+"lesson": 6,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-12.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-12.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_06.jpg",
+"sentences": [
+{
+"s": 7.8,
+"e": 13.83,
+"en": "Mount Rushmore.",
+"zh": "拉什莫尔山。"
+},
+{
+"s": 15.81,
+"e": 18.11,
+"en": "Some artists don't use paint.",
+"zh": "有些艺术家不用颜料。"
+},
+{
+"s": 18.29,
+"e": 20.09,
+"en": "They use rocks to make art.",
+"zh": "他们用岩石来做艺术。"
+},
+{
+"s": 20.56,
+"e": 22.58,
+"en": "They shape them into different things.",
+"zh": "他们把岩石做成各种不同的东西。"
+},
+{
+"s": 23.06,
+"e": 24.45,
+"en": "Some look like people.",
+"zh": "有些看起来像人。"
+},
+{
+"s": 24.75,
+"e": 26.38,
+"en": "Some look like animals.",
+"zh": "有些看起来像动物。"
+},
+{
+"s": 26.65,
+"e": 28.8,
+"en": "Some are big and some are small.",
+"zh": "有大有小。"
+},
+{
+"s": 29.24,
+"e": 32.94,
+"en": "In 1927 an artist shaped a very big rock.",
+"zh": "1927 年，一位艺术家雕刻了一块非常大的岩石。"
+},
+{
+"s": 33.56,
+"e": 34.91,
+"en": "How big was the rock?",
+"zh": "那块岩石有多大？"
+},
+{
+"s": 35.25,
+"e": 37.1,
+"en": "It was the size of a mountain.",
+"zh": "它有一座山那么大。"
+},
+{
+"s": 37.88,
+"e": 40.66,
+"en": "In America there is a large stone mountain.",
+"zh": "在美国有一座巨大的石头山。"
+},
+{
+"s": 41.2,
+"e": 43.17,
+"en": "At the top are four faces.",
+"zh": "山顶上有四张脸。"
+},
+{
+"s": 43.75,
+"e": 46.15,
+"en": "They are the faces of famous Americans.",
+"zh": "它们是著名美国人的脸。"
+},
+{
+"s": 46.52,
+"e": 48.6,
+"en": "We call this place Mount Rushmore.",
+"zh": "我们把这个地方叫做拉什莫尔山。"
+},
+{
+"s": 49.32,
+"e": 51.58,
+"en": "Two million people go there every year.",
+"zh": "每年有两百万人去那里。"
+},
+{
+"s": 52.19,
+"e": 54.43,
+"en": "The faces are eighteen meters high.",
+"zh": "这些脸有十八米高。"
+},
+{
+"s": 54.78,
+"e": 56.71,
+"en": "You can see them from far away.",
+"zh": "你远远就能看见它们。"
+},
+{
+"s": 57.46,
+"e": 60.72,
+"en": "Gutzon Borglum is the artist that made Mount Rushmore.",
+"zh": "古兹顿·博格勒姆就是创作拉什莫尔山的艺术家。"
+},
+{
+"s": 61.27,
+"e": 62.27,
+"en": "It wasn't easy.",
+"zh": "这并不容易。"
+},
+{
+"s": 62.94,
+"e": 65.14,
+"en": "It took him 14 years to finish.",
+"zh": "他花了 14 年才完成。"
+},
+{
+"s": 65.76,
+"e": 68.49,
+"en": "He needed 400 workers to make the faces.",
+"zh": "他需要 400 名工人来雕刻这些脸。"
+},
+{
+"s": 69.19,
+"e": 71.15,
+"en": "He also wanted to make bodies.",
+"zh": "他还想做身体。"
+},
+{
+"s": 71.7,
+"e": 73.47,
+"en": "But it was too expensive.",
+"zh": "但那样太贵了。"
+},
+{
+"s": 74.28,
+"e": 76.74,
+"en": "How did Borglum shape a rock this big?",
+"zh": "博格勒姆是怎么雕出这么大的岩石的？"
+},
+{
+"s": 77.35,
+"e": 78.55,
+"en": "Did he use a chisel?",
+"zh": "他用凿子吗？"
+},
+{
+"s": 78.87,
+"e": 80.4,
+"en": "That would take too long.",
+"zh": "那样会花太长时间。"
+},
+{
+"s": 80.93,
+"e": 82.16,
+"en": "He used dynamite.",
+"zh": "他用炸药。"
+},
+{
+"s": 82.63,
+"e": 84.3,
+"en": "This was very dangerous.",
+"zh": "这非常危险。"
+},
+{
+"s": 84.92,
+"e": 86.11,
+"en": "Some people were hurt.",
+"zh": "有些人受了伤。"
+},
+{
+"s": 86.78,
+"e": 88.6,
+"en": "Luckily no one died.",
+"zh": "幸好没有人死。"
+},
+{
+"s": 89.75,
+"e": 92.92,
+"en": "If you want to see Mount Rushmore you should go soon.",
+"zh": "如果你想看拉什莫尔山，应该早点去。"
+},
+{
+"s": 93.44,
+"e": 96.54,
+"en": "There are cracks in the faces because of time and weather.",
+"zh": "因为时间和天气，这些脸上有裂缝。"
+},
+{
+"s": 97.21,
+"e": 99.76,
+"en": "Soon their noses might fall off.",
+"zh": "很快它们的鼻子可能会掉下来。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 07 Key Vocabulary: Let's Ride into Space",
+"book": "Reading for Vocabulary B",
+"lesson": 7,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-13.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-13.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_07.jpg",
+"sentences": [
+{
+"s": 10.52,
+"e": 11.57,
+"en": "astronaut",
+"zh": "宇航员"
+},
+{
+"s": 11.58,
+"e": 14.46,
+"en": "Someone who flies through space.",
+"zh": "宇航员。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-01.mp3"
+},
+{
+"s": 12.57,
+"e": 15.08,
+"en": "The man is an American astronaut.",
+"zh": "这个人是美国宇航员。"
+},
+{
+"s": 17.07,
+"e": 17.94,
+"en": "training",
+"zh": "训练"
+},
+{
+"s": 17.95,
+"e": 20.35,
+"en": "Practicing and learning.",
+"zh": "训练。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-02.mp3"
+},
+{
+"s": 18.92,
+"e": 21.28,
+"en": "The dogs are getting special training.",
+"zh": "这些狗正在接受特别训练。"
+},
+{
+"s": 23.25,
+"e": 24.28,
+"en": "satellite",
+"zh": "卫星"
+},
+{
+"s": 24.29,
+"e": 27.29,
+"en": "A machine that goes around the earth.",
+"zh": "卫星。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-03.mp3"
+},
+{
+"s": 25.31,
+"e": 27.89,
+"en": "The satellite tells us tomorrow's weather.",
+"zh": "这颗卫星告诉我们明天的天气。"
+},
+{
+"s": 29.78,
+"e": 30.9,
+"en": "newspaper",
+"zh": "报纸"
+},
+{
+"s": 30.91,
+"e": 34.01,
+"en": "Something you read to find out news.",
+"zh": "报纸。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-04.mp3"
+},
+{
+"s": 31.89,
+"e": 34.37,
+"en": "Do you read the newspaper every day?",
+"zh": "你每天看报纸吗？"
+},
+{
+"s": 36.29,
+"e": 37.15,
+"en": "study",
+"zh": "学习"
+},
+{
+"s": 37.16,
+"e": 39.27,
+"en": "To read and learn.",
+"zh": "学习。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-05.mp3"
+},
+{
+"s": 38.14,
+"e": 39.73,
+"en": "The boy studied hard.",
+"zh": "这个男孩学习很努力。"
+},
+{
+"s": 41.8,
+"e": 42.93,
+"en": "space shuttle",
+"zh": "航天飞机"
+},
+{
+"s": 42.94,
+"e": 45.51,
+"en": "A spaceship with wings.",
+"zh": "航天飞机。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-06.mp3"
+},
+{
+"s": 43.89,
+"e": 46.42,
+"en": "The space shuttle is exploring space.",
+"zh": "航天飞机正在探索太空。"
+},
+{
+"s": 48.39,
+"e": 49.2,
+"en": "planet",
+"zh": "行星"
+},
+{
+"s": 49.21,
+"e": 52.74,
+"en": "A round body that travels around the sun.",
+"zh": "行星。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-07.mp3"
+},
+{
+"s": 50.17,
+"e": 52.73,
+"en": "The earth is the planet we live on.",
+"zh": "地球就是我们生活的行星。"
+},
+{
+"s": 54.76,
+"e": 55.46,
+"en": "flight",
+"zh": "飞行"
+},
+{
+"s": 55.47,
+"e": 57.82,
+"en": "Traveling through the air.",
+"zh": "飞行。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-08.mp3"
+},
+{
+"s": 56.43,
+"e": 58.09,
+"en": "The plane is in flight.",
+"zh": "飞机正在飞行中。"
+},
+{
+"s": 60.06,
+"e": 61.06,
+"en": "wonderful",
+"zh": "极好的"
+},
+{
+"s": 61.07,
+"e": 62.97,
+"en": "Very good.",
+"zh": "极好的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-09.mp3"
+},
+{
+"s": 62.05,
+"e": 63.93,
+"en": "I had a wonderful time.",
+"zh": "我度过了一段美好的时光。"
+},
+{
+"s": 65.9,
+"e": 66.77,
+"en": "space",
+"zh": "太空"
+},
+{
+"s": 66.78,
+"e": 69.49,
+"en": "The area outside the earth.",
+"zh": "太空。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-10.mp3"
+},
+{
+"s": 67.77,
+"e": 70.49,
+"en": "Space travel is not just a dream.",
+"zh": "太空旅行不只是一个梦。"
+},
+{
+"s": 72.48,
+"e": 73.42,
+"en": "science",
+"zh": "科学"
+},
+{
+"s": 73.43,
+"e": 77.05,
+"en": "Studying and learning about how everything works.",
+"zh": "科学。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-11.mp3"
+},
+{
+"s": 74.39,
+"e": 77.01,
+"en": "I think science class is interesting.",
+"zh": "我觉得科学课很有趣。"
+},
+{
+"s": 79.0,
+"e": 79.71,
+"en": "need",
+"zh": "需要"
+},
+{
+"s": 79.72,
+"e": 82.19,
+"en": "To be in want of something.",
+"zh": "需要。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-12.mp3"
+},
+{
+"s": 80.65,
+"e": 82.6,
+"en": "Dog needs something to eat.",
+"zh": "狗需要吃点东西。"
+},
+{
+"s": 84.57,
+"e": 85.2,
+"en": "pick",
+"zh": "挑选"
+},
+{
+"s": 85.21,
+"e": 87.08,
+"en": "To choose.",
+"zh": "挑选。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-13.mp3"
+},
+{
+"s": 86.15,
+"e": 88.07,
+"en": "You can pick the one you like.",
+"zh": "你可以挑你喜欢的那一个。"
+},
+{
+"s": 90.04,
+"e": 90.84,
+"en": "learn",
+"zh": "学到"
+},
+{
+"s": 90.85,
+"e": 93.25,
+"en": "To get new ideas.",
+"zh": "学到。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-14.mp3"
+},
+{
+"s": 91.8,
+"e": 94.14,
+"en": "The children learn about science.",
+"zh": "孩子们学习科学。"
+},
+{
+"s": 96.11,
+"e": 97.02,
+"en": "around",
+"zh": "在……周围"
+},
+{
+"s": 97.03,
+"e": 99.33,
+"en": "Surrounding something.",
+"zh": "在……周围。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-15.mp3"
+},
+{
+"s": 98.0,
+"e": 102.54,
+"en": "They are standing around the earth.",
+"zh": "他们正围着地球站着。"
+},
+{
+"s": 102.6,
+"e": 103.25,
+"en": "picture",
+"zh": "照片；图片"
+},
+{
+"s": 103.26,
+"e": 105.32,
+"en": "A photograph.",
+"zh": "照片；图片。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-07-16.mp3"
+},
+{
+"s": 104.2,
+"e": 106.82,
+"en": "I like to take pictures of nature.",
+"zh": "我喜欢拍大自然的照片。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 07 Reading: Let's Ride into Space",
+"book": "Reading for Vocabulary B",
+"lesson": 7,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-14.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-14.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_07.jpg",
+"sentences": [
+{
+"s": 7.48,
+"e": 13.83,
+"en": "Let's Ride into Space.",
+"zh": "飞上太空吧。"
+},
+{
+"s": 15.73,
+"e": 19.54,
+"en": "As a child Sally Ride wanted to be an astronaut.",
+"zh": "萨莉·莱德小时候就想当宇航员。"
+},
+{
+"s": 19.9,
+"e": 22.46,
+"en": "It was her dream to fly through space.",
+"zh": "飞上太空是她的梦想。"
+},
+{
+"s": 22.94,
+"e": 24.83,
+"en": "There was just one problem.",
+"zh": "只有一个问题。"
+},
+{
+"s": 25.31,
+"e": 29.35,
+"en": "At that time all the astronauts in America were men.",
+"zh": "那时美国所有的宇航员都是男人。"
+},
+{
+"s": 30.05,
+"e": 32.91,
+"en": "When Sally grew up she studied science.",
+"zh": "萨莉长大后学习科学。"
+},
+{
+"s": 33.32,
+"e": 36.3,
+"en": "She wanted to learn all about outer space.",
+"zh": "她想了解外太空的一切。"
+},
+{
+"s": 36.84,
+"e": 39.07,
+"en": "She studied the planets like earth.",
+"zh": "她研究像地球这样的行星。"
+},
+{
+"s": 39.66,
+"e": 42.06,
+"en": "Sally also learned about the stars.",
+"zh": "萨莉还学习了关于星星的知识。"
+},
+{
+"s": 42.71,
+"e": 44.77,
+"en": "Then something wonderful happened.",
+"zh": "然后一件奇妙的事发生了。"
+},
+{
+"s": 45.41,
+"e": 49.43,
+"en": "Sally read in the newspaper that new astronauts were needed.",
+"zh": "萨莉在报纸上看到需要新的宇航员。"
+},
+{
+"s": 49.86,
+"e": 51.95,
+"en": "She wrote a letter and was picked.",
+"zh": "她写了一封信，被选中了。"
+},
+{
+"s": 52.72,
+"e": 54.99,
+"en": "It's not easy to be an astronaut.",
+"zh": "当宇航员并不容易。"
+},
+{
+"s": 55.44,
+"e": 57.72,
+"en": "Sally knew it would be hard work.",
+"zh": "萨莉知道这会是辛苦的工作。"
+},
+{
+"s": 58.43,
+"e": 60.45,
+"en": "She had many weeks of training.",
+"zh": "她接受了好几周的训练。"
+},
+{
+"s": 61.18,
+"e": 64.58,
+"en": "During training Sally learned about the space shuttle.",
+"zh": "训练期间，萨莉了解了航天飞机。"
+},
+{
+"s": 65.17,
+"e": 69.08,
+"en": "She also learned what to do during the flight into space.",
+"zh": "她还学会了在飞向太空时该怎么做。"
+},
+{
+"s": 69.57,
+"e": 73.13,
+"en": "At last Sally finished her training and was ready.",
+"zh": "最后萨莉完成了训练，准备好了。"
+},
+{
+"s": 73.6,
+"e": 76.12,
+"en": "She flew on the space shuttle Challenger.",
+"zh": "她乘坐“挑战者号”航天飞机飞行。"
+},
+{
+"s": 76.75,
+"e": 80.0,
+"en": "While in space she helped put out satellites.",
+"zh": "在太空里，她帮忙放出卫星。"
+},
+{
+"s": 80.43,
+"e": 83.59,
+"en": "These machines go around the earth and take pictures.",
+"zh": "这些机器绕着地球转，拍照片。"
+},
+{
+"s": 84.19,
+"e": 88.02,
+"en": "Sally became the first American woman to go into space.",
+"zh": "萨莉成为第一位进入太空的美国女性。"
+},
+{
+"s": 88.62,
+"e": 91.46,
+"en": "Many people think she is special because of this.",
+"zh": "很多人因此觉得她很特别。"
+},
+{
+"s": 92.02,
+"e": 96.05,
+"en": "But all Sally cares about is that her dream came true.",
+"zh": "但萨莉在意的只是她的梦想实现了。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 08 Key Vocabulary: Eclipse",
+"book": "Reading for Vocabulary B",
+"lesson": 8,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-15.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-15.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_08.jpg",
+"sentences": [
+{
+"s": 10.56,
+"e": 11.53,
+"en": "disappear",
+"zh": "消失"
+},
+{
+"s": 11.54,
+"e": 13.8,
+"en": "To go from sight.",
+"zh": "消失。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-01.mp3"
+},
+{
+"s": 12.51,
+"e": 14.29,
+"en": "One egg disappeared.",
+"zh": "一个蛋不见了。"
+},
+{
+"s": 16.31,
+"e": 17.14,
+"en": "demon",
+"zh": "恶魔"
+},
+{
+"s": 17.15,
+"e": 19.91,
+"en": "A devil or bad spirit.",
+"zh": "恶魔。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-02.mp3"
+},
+{
+"s": 18.04,
+"e": 20.14,
+"en": "The demon toy is scary.",
+"zh": "那个恶魔玩具很吓人。"
+},
+{
+"s": 22.1,
+"e": 22.96,
+"en": "forever",
+"zh": "永远"
+},
+{
+"s": 22.97,
+"e": 24.91,
+"en": "With no end.",
+"zh": "永远。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-03.mp3"
+},
+{
+"s": 23.98,
+"e": 26.1,
+"en": "They will love each other forever.",
+"zh": "他们会永远爱着彼此。"
+},
+{
+"s": 28.1,
+"e": 29.16,
+"en": "explain",
+"zh": "解释"
+},
+{
+"s": 29.17,
+"e": 31.62,
+"en": "To make the meaning clear.",
+"zh": "解释。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-04.mp3"
+},
+{
+"s": 30.18,
+"e": 32.44,
+"en": "She explained how to do the homework.",
+"zh": "她解释了怎么做作业。"
+},
+{
+"s": 34.57,
+"e": 35.21,
+"en": "block",
+"zh": "阻挡"
+},
+{
+"s": 35.22,
+"e": 37.74,
+"en": "To get in the way or stop.",
+"zh": "阻挡。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-05.mp3"
+},
+{
+"s": 36.2,
+"e": 39.14,
+"en": "The goalkeeper blocked the ball with his hands.",
+"zh": "守门员用手挡住了球。"
+},
+{
+"s": 41.09,
+"e": 41.81,
+"en": "evil",
+"zh": "邪恶的"
+},
+{
+"s": 41.82,
+"e": 44.0,
+"en": "Bad or harmful.",
+"zh": "邪恶的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-06.mp3"
+},
+{
+"s": 42.77,
+"e": 45.3,
+"en": "The evil witch is flying on a broomstick.",
+"zh": "那个邪恶的女巫正骑着扫帚飞。"
+},
+{
+"s": 47.38,
+"e": 48.11,
+"en": "gather",
+"zh": "聚集"
+},
+{
+"s": 48.12,
+"e": 50.26,
+"en": "To come together.",
+"zh": "聚集。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-07.mp3"
+},
+{
+"s": 49.1,
+"e": 51.71,
+"en": "The children gathered to pick up garbage.",
+"zh": "孩子们聚在一起捡垃圾。"
+},
+{
+"s": 53.69,
+"e": 54.42,
+"en": "drum",
+"zh": "鼓"
+},
+{
+"s": 54.43,
+"e": 57.6,
+"en": "Musical instruments played by hitting.",
+"zh": "鼓。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-08.mp3"
+},
+{
+"s": 55.42,
+"e": 57.32,
+"en": "Girl is playing a drum.",
+"zh": "女孩正在敲鼓。"
+},
+{
+"s": 59.33,
+"e": 60.26,
+"en": "eclipse",
+"zh": "日食"
+},
+{
+"s": 60.27,
+"e": 63.68,
+"en": "When the moon is between the sun and the earth.",
+"zh": "日食。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-09.mp3"
+},
+{
+"s": 61.12,
+"e": 63.52,
+"en": "It gets dark when there is an eclipse.",
+"zh": "有日食的时候天会变黑。"
+},
+{
+"s": 65.57,
+"e": 66.48,
+"en": "afraid",
+"zh": "害怕的"
+},
+{
+"s": 66.49,
+"e": 68.17,
+"en": "Scared.",
+"zh": "害怕的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-10.mp3"
+},
+{
+"s": 67.43,
+"e": 69.35,
+"en": "The boy is afraid of thunder.",
+"zh": "那个男孩怕打雷。"
+},
+{
+"s": 71.33,
+"e": 72.02,
+"en": "silly",
+"zh": "傻的"
+},
+{
+"s": 72.03,
+"e": 73.78,
+"en": "Foolish.",
+"zh": "傻的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-11.mp3"
+},
+{
+"s": 73.0,
+"e": 74.79,
+"en": "His idea was silly.",
+"zh": "他的想法很傻。"
+},
+{
+"s": 76.84,
+"e": 77.56,
+"en": "hungry",
+"zh": "饥饿的"
+},
+{
+"s": 77.57,
+"e": 79.99,
+"en": "To want something to eat.",
+"zh": "饥饿的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-12.mp3"
+},
+{
+"s": 78.46,
+"e": 80.63,
+"en": "A hungry man could eat anything.",
+"zh": "一个饿极了的人什么都吃得下。"
+},
+{
+"s": 82.54,
+"e": 83.16,
+"en": "clap",
+"zh": "拍手"
+},
+{
+"s": 83.17,
+"e": 86.58,
+"en": "To hit the hands together to make noise.",
+"zh": "拍手。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-13.mp3"
+},
+{
+"s": 84.28,
+"e": 86.33,
+"en": "The man is clapping for the runner.",
+"zh": "那个男人在为跑步的人鼓掌。"
+},
+{
+"s": 88.31,
+"e": 89.15,
+"en": "most",
+"zh": "大多数"
+},
+{
+"s": 89.16,
+"e": 91.63,
+"en": "Almost all of something.",
+"zh": "大多数。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-14.mp3"
+},
+{
+"s": 90.1,
+"e": 92.21,
+"en": "Most of the apples are green.",
+"zh": "大多数苹果是绿色的。"
+},
+{
+"s": 94.19,
+"e": 94.98,
+"en": "town",
+"zh": "城镇"
+},
+{
+"s": 94.99,
+"e": 98.69,
+"en": "Place larger than a village and smaller than a city.",
+"zh": "城镇。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-15.mp3"
+},
+{
+"s": 95.98,
+"e": 98.26,
+"en": "We visited a beautiful town.",
+"zh": "我们参观了一个美丽的小镇。"
+},
+{
+"s": 100.24,
+"e": 100.98,
+"en": "shout",
+"zh": "喊叫"
+},
+{
+"s": 100.99,
+"e": 103.94,
+"en": "To say something in a loud voice.",
+"zh": "喊叫。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-08-16.mp3"
+},
+{
+"s": 101.92,
+"e": 104.36,
+"en": "They are shouting because they won the game.",
+"zh": "他们因为赢了比赛而大喊。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 08 Reading: Eclipse",
+"book": "Reading for Vocabulary B",
+"lesson": 8,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-16.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-16.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_08.jpg",
+"sentences": [
+{
+"s": 7.76,
+"e": 13.83,
+"en": "Eclipse.",
+"zh": "日食。"
+},
+{
+"s": 15.82,
+"e": 17.51,
+"en": "Do you know what an eclipse is?",
+"zh": "你知道日食是什么吗？"
+},
+{
+"s": 18.02,
+"e": 20.04,
+"en": "It's when the moon blocks the sun.",
+"zh": "就是月亮挡住了太阳。"
+},
+{
+"s": 20.65,
+"e": 22.33,
+"en": "Maybe you've seen one before.",
+"zh": "也许你以前见过。"
+},
+{
+"s": 22.79,
+"e": 26.03,
+"en": "The sky, the earth, everything becomes dark.",
+"zh": "天空、大地，一切都变黑了。"
+},
+{
+"s": 27.15,
+"e": 29.6,
+"en": "Today we know a lot about eclipses.",
+"zh": "今天我们对日食了解很多。"
+},
+{
+"s": 30.16,
+"e": 32.46,
+"en": "Most of them last for just a few minutes.",
+"zh": "大多数日食只持续几分钟。"
+},
+{
+"s": 32.93,
+"e": 34.87,
+"en": "We even know when they will happen.",
+"zh": "我们甚至知道它们什么时候会发生。"
+},
+{
+"s": 35.44,
+"e": 37.44,
+"en": "But long ago people did not know.",
+"zh": "但很久以前，人们并不知道。"
+},
+{
+"s": 37.82,
+"e": 39.49,
+"en": "They were afraid of eclipses.",
+"zh": "他们害怕日食。"
+},
+{
+"s": 40.4,
+"e": 42.21,
+"en": "Many people thought they were evil.",
+"zh": "很多人认为日食是邪恶的。"
+},
+{
+"s": 42.73,
+"e": 45.18,
+"en": "Without the sun there would be no food.",
+"zh": "没有太阳就没有食物。"
+},
+{
+"s": 45.68,
+"e": 48.44,
+"en": "The sun gives us light and makes plants grow.",
+"zh": "太阳给我们光，让植物生长。"
+},
+{
+"s": 48.88,
+"e": 52.21,
+"en": "So when the sun disappeared people got scared.",
+"zh": "所以太阳消失时，人们就害怕起来。"
+},
+{
+"s": 52.87,
+"e": 56.37,
+"en": "Stories were told to explain why the sun was disappearing.",
+"zh": "人们讲故事来解释太阳为什么会消失。"
+},
+{
+"s": 57.07,
+"e": 60.63,
+"en": "Some said a hungry demon in the sky was eating the sun.",
+"zh": "有人说天上有个饥饿的恶魔在吃太阳。"
+},
+{
+"s": 61.07,
+"e": 62.82,
+"en": "Imagine if that was true.",
+"zh": "想象一下如果那是真的。"
+},
+{
+"s": 63.75,
+"e": 65.77,
+"en": "Every town had a different story.",
+"zh": "每个镇都有不同的说法。"
+},
+{
+"s": 66.23,
+"e": 69.17,
+"en": "Some towns thought an animal was blocking the sun.",
+"zh": "有些镇认为是一只动物挡住了太阳。"
+},
+{
+"s": 69.83,
+"e": 72.09,
+"en": "They would even try to scare it into leaving.",
+"zh": "他们甚至会想办法把它吓走。"
+},
+{
+"s": 72.87,
+"e": 76.67,
+"en": "The townspeople would all gather to sing and shout at the eclipse.",
+"zh": "镇上的人会聚在一起，对着日食又唱又喊。"
+},
+{
+"s": 77.3,
+"e": 80.24,
+"en": "They banged drums and clapped their hands too.",
+"zh": "他们还敲鼓、拍手。"
+},
+{
+"s": 80.87,
+"e": 84.05,
+"en": "They thought loud noises would make the animal go away.",
+"zh": "他们以为大声响能把那只动物赶走。"
+},
+{
+"s": 85.06,
+"e": 87.69,
+"en": "Shouting at the sun may seem silly to us now.",
+"zh": "现在对我们来说，对着太阳大喊好像很傻。"
+},
+{
+"s": 88.18,
+"e": 92.36,
+"en": "But long ago, people thought it was the only way to get the sun back.",
+"zh": "但很久以前，人们认为这是把太阳找回来的唯一办法。"
+},
+{
+"s": 92.97,
+"e": 95.38,
+"en": "They were afraid it might be dark forever.",
+"zh": "他们害怕天会永远黑下去。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 09 Key Vocabulary: How Much Do You Weigh?",
+"book": "Reading for Vocabulary B",
+"lesson": 9,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-17.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-17.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_09.jpg",
+"sentences": [
+{
+"s": 10.54,
+"e": 11.53,
+"en": "impossible",
+"zh": "不可能的"
+},
+{
+"s": 11.54,
+"e": 13.82,
+"en": "Not able to happen.",
+"zh": "不可能的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-01.mp3"
+},
+{
+"s": 12.5,
+"e": 15.26,
+"en": "It is impossible for pigs to fly.",
+"zh": "猪会飞是不可能的。"
+},
+{
+"s": 17.25,
+"e": 18.22,
+"en": "gravity",
+"zh": "重力"
+},
+{
+"s": 18.23,
+"e": 21.9,
+"en": "The force that pulls everything down to the ground.",
+"zh": "重力。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-02.mp3"
+},
+{
+"s": 19.18,
+"e": 22.23,
+"en": "You can move freely in zero gravity.",
+"zh": "在零重力下你可以自由移动。"
+},
+{
+"s": 24.13,
+"e": 24.85,
+"en": "light",
+"zh": "轻的"
+},
+{
+"s": 24.86,
+"e": 27.0,
+"en": "Easy to lift.",
+"zh": "轻的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-03.mp3"
+},
+{
+"s": 25.83,
+"e": 27.66,
+"en": "A bird's feathers are light.",
+"zh": "鸟的羽毛很轻。"
+},
+{
+"s": 29.67,
+"e": 30.41,
+"en": "heavy",
+"zh": "重的"
+},
+{
+"s": 30.42,
+"e": 32.44,
+"en": "Hard to lift.",
+"zh": "重的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-04.mp3"
+},
+{
+"s": 31.44,
+"e": 33.69,
+"en": "Many people today are heavy.",
+"zh": "现在很多人很重。"
+},
+{
+"s": 35.66,
+"e": 36.48,
+"en": "weigh",
+"zh": "重（多少）"
+},
+{
+"s": 36.49,
+"e": 38.55,
+"en": "To have a weight.",
+"zh": "重（多少）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-05.mp3"
+},
+{
+"s": 37.46,
+"e": 39.61,
+"en": "He weighs 100 kilograms.",
+"zh": "他重 100 公斤。"
+},
+{
+"s": 41.58,
+"e": 42.49,
+"en": "Jupiter",
+"zh": "木星"
+},
+{
+"s": 42.5,
+"e": 45.93,
+"en": "The largest planet in the solar system.",
+"zh": "木星。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-06.mp3"
+},
+{
+"s": 43.48,
+"e": 46.67,
+"en": "Jupiter is the fifth planet from the sun.",
+"zh": "木星是离太阳第五近的行星。"
+},
+{
+"s": 48.71,
+"e": 49.53,
+"en": "double",
+"zh": "双倍的"
+},
+{
+"s": 49.54,
+"e": 51.68,
+"en": "Twice the amount.",
+"zh": "双倍的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-07.mp3"
+},
+{
+"s": 51.48,
+"e": 53.13,
+"en": "Two hamburgers make a double hamburger.",
+"zh": "两个汉堡就是一个双份汉堡。"
+},
+{
+"s": 55.12,
+"e": 55.92,
+"en": "diet",
+"zh": "节食；饮食"
+},
+{
+"s": 55.93,
+"e": 58.69,
+"en": "A plan to eat healthy food.",
+"zh": "节食；饮食。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-08.mp3"
+},
+{
+"s": 56.94,
+"e": 59.84,
+"en": "I will go on a diet to look beautiful.",
+"zh": "为了变漂亮，我要节食。"
+},
+{
+"s": 61.86,
+"e": 62.71,
+"en": "lose",
+"zh": "丢失；减轻"
+},
+{
+"s": 62.72,
+"e": 65.62,
+"en": "To not be able to find something.",
+"zh": "丢失；减轻。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-09.mp3"
+},
+{
+"s": 63.65,
+"e": 65.72,
+"en": "Where did you lose your keys?",
+"zh": "你在哪儿把钥匙弄丢了？"
+},
+{
+"s": 67.62,
+"e": 68.44,
+"en": "jump",
+"zh": "跳"
+},
+{
+"s": 68.45,
+"e": 71.62,
+"en": "To use your legs to go into the air.",
+"zh": "跳。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-10.mp3"
+},
+{
+"s": 69.36,
+"e": 71.24,
+"en": "Jumped off the ground.",
+"zh": "从地面跳了起来。"
+},
+{
+"s": 73.24,
+"e": 73.97,
+"en": "pull",
+"zh": "拉"
+},
+{
+"s": 73.98,
+"e": 77.36,
+"en": "To hold something and move it toward yourself.",
+"zh": "拉。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-11.mp3"
+},
+{
+"s": 74.94,
+"e": 77.27,
+"en": "People are pulling the rope together.",
+"zh": "人们正在一起拉绳子。"
+},
+{
+"s": 79.23,
+"e": 80.14,
+"en": "down",
+"zh": "向下"
+},
+{
+"s": 80.15,
+"e": 83.44,
+"en": "From a higher place to a lower place.",
+"zh": "向下。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-12.mp3"
+},
+{
+"s": 81.11,
+"e": 84.04,
+"en": "The roller coaster is going down.",
+"zh": "过山车正快速向下冲。"
+},
+{
+"s": 86.07,
+"e": 86.85,
+"en": "hard",
+"zh": "困难的"
+},
+{
+"s": 86.86,
+"e": 88.76,
+"en": "Not easy.",
+"zh": "困难的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-13.mp3"
+},
+{
+"s": 87.78,
+"e": 90.21,
+"en": "Their work is hard and dangerous.",
+"zh": "他们的工作又难又危险。"
+},
+{
+"s": 92.21,
+"e": 93.14,
+"en": "different",
+"zh": "不同的"
+},
+{
+"s": 93.15,
+"e": 95.62,
+"en": "Not the same as something.",
+"zh": "不同的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-14.mp3"
+},
+{
+"s": 94.11,
+"e": 96.19,
+"en": "The ball has a different face.",
+"zh": "这个球有一张不一样的脸。"
+},
+{
+"s": 98.04,
+"e": 98.87,
+"en": "carry",
+"zh": "搬运"
+},
+{
+"s": 98.88,
+"e": 102.24,
+"en": "To take something from one place to another.",
+"zh": "搬运。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-15.mp3"
+},
+{
+"s": 99.86,
+"e": 102.75,
+"en": "The man is carrying too many boxes.",
+"zh": "那个男人搬了太多箱子。"
+},
+{
+"s": 104.73,
+"e": 105.47,
+"en": "friend",
+"zh": "朋友"
+},
+{
+"s": 105.48,
+"e": 108.19,
+"en": "Someone you like very much.",
+"zh": "朋友。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-09-16.mp3"
+},
+{
+"s": 106.47,
+"e": 108.68,
+"en": "The two boys are close friends.",
+"zh": "这两个男孩是好朋友。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 09 Reading: How Much Do You Weigh?",
+"book": "Reading for Vocabulary B",
+"lesson": 9,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-18.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-18.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_09.jpg",
+"sentences": [
+{
+"s": 7.56,
+"e": 13.83,
+"en": "How Much Do You Weigh?",
+"zh": "你有多重？"
+},
+{
+"s": 15.83,
+"e": 18.41,
+"en": "Do you know someone trying to lose weight?",
+"zh": "你认识正在减肥的人吗？"
+},
+{
+"s": 18.79,
+"e": 20.59,
+"en": "Maybe they are on a diet.",
+"zh": "也许他们正在节食。"
+},
+{
+"s": 21.08,
+"e": 23.53,
+"en": "Do they eat only fruits and vegetables?",
+"zh": "他们只吃水果和蔬菜吗？"
+},
+{
+"s": 24.19,
+"e": 27.38,
+"en": "Well there is an easier way to be lighter.",
+"zh": "其实有个更简单的办法变轻。"
+},
+{
+"s": 27.94,
+"e": 31.02,
+"en": "All you have to do is to go to the moon.",
+"zh": "你只要去月球就行。"
+},
+{
+"s": 31.73,
+"e": 34.64,
+"en": "Astronauts on the moon can jump very high.",
+"zh": "月球上的宇航员能跳得很高。"
+},
+{
+"s": 34.99,
+"e": 36.08,
+"en": "Do you know why?",
+"zh": "你知道为什么吗？"
+},
+{
+"s": 36.61,
+"e": 38.93,
+"en": "There is less gravity on the moon.",
+"zh": "月球上的重力更小。"
+},
+{
+"s": 39.38,
+"e": 41.36,
+"en": "Gravity pulls us down.",
+"zh": "重力把我们往下拉。"
+},
+{
+"s": 41.49,
+"e": 42.74,
+"en": "It makes us heavy.",
+"zh": "它让我们变重。"
+},
+{
+"s": 43.36,
+"e": 45.74,
+"en": "There is little gravity on the moon.",
+"zh": "月球上几乎没有重力。"
+},
+{
+"s": 46.24,
+"e": 50.27,
+"en": "On the moon we all weigh 1/6 of what we do on earth.",
+"zh": "在月球上，我们的体重大约是地球上的六分之一。"
+},
+{
+"s": 50.89,
+"e": 56.79,
+"en": "If you weigh 60 kilograms on earth, then you weigh only 10 kilograms on the moon.",
+"zh": "如果你在地球上重 60 公斤，那你在月球上只重 10 公斤。"
+},
+{
+"s": 57.6,
+"e": 60.63,
+"en": "How much we weigh is different on each planet.",
+"zh": "我们在每个行星上的体重都不一样。"
+},
+{
+"s": 61.14,
+"e": 63.2,
+"en": "On some planets we weigh more.",
+"zh": "在有些行星上我们更重。"
+},
+{
+"s": 63.71,
+"e": 65.87,
+"en": "Jupiter is the biggest planet.",
+"zh": "木星是最大的行星。"
+},
+{
+"s": 66.47,
+"e": 69.01,
+"en": "On Jupiter we weigh more than double.",
+"zh": "在木星上，我们的体重是一倍多。"
+},
+{
+"s": 69.77,
+"e": 75.64,
+"en": "If you weigh 60 kilograms here, then you weigh 142 kilograms on Jupiter.",
+"zh": "如果你在这里重 60 公斤，那你在木星上重 142 公斤。"
+},
+{
+"s": 76.09,
+"e": 78.13,
+"en": "We can't jump very high there.",
+"zh": "在那儿我们跳不高。"
+},
+{
+"s": 78.59,
+"e": 81.02,
+"en": "Just walking around will be hard to do.",
+"zh": "光是走路都会很吃力。"
+},
+{
+"s": 81.72,
+"e": 83.44,
+"en": "Think you weigh a lot on Jupiter?",
+"zh": "觉得你在木星上很重吗？"
+},
+{
+"s": 83.74,
+"e": 86.36,
+"en": "Well you're even heavier on the sun.",
+"zh": "在太阳上你会更重。"
+},
+{
+"s": 86.82,
+"e": 93.5,
+"en": "A 60 kilogram person weighs one thousand six hundred and twenty four kilograms on the sun.",
+"zh": "一个 60 公斤的人在太阳上重 1624 公斤。"
+},
+{
+"s": 94.07,
+"e": 96.39,
+"en": "That's 27 times as much.",
+"zh": "那是 27 倍。"
+},
+{
+"s": 96.91,
+"e": 100.19,
+"en": "Imagine carrying 27 of your friends.",
+"zh": "想象一下背着 27 个朋友。"
+},
+{
+"s": 100.67,
+"e": 101.9,
+"en": "It's impossible.",
+"zh": "那是不可能的。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 10 Key Vocabulary: Bones",
+"book": "Reading for Vocabulary B",
+"lesson": 10,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-19.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-19.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_10.jpg",
+"sentences": [
+{
+"s": 10.55,
+"e": 11.17,
+"en": "straight",
+"zh": "直的"
+},
+{
+"s": 11.18,
+"e": 13.1,
+"en": "Not curved.",
+"zh": "直的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-01.mp3"
+},
+{
+"s": 12.13,
+"e": 13.56,
+"en": "The road is straight.",
+"zh": "这条路是直的。"
+},
+{
+"s": 15.51,
+"e": 16.29,
+"en": "stomach",
+"zh": "胃"
+},
+{
+"s": 16.3,
+"e": 19.01,
+"en": "Where the food we eat goes.",
+"zh": "胃。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-02.mp3"
+},
+{
+"s": 17.28,
+"e": 19.75,
+"en": "When you eat food it goes to your stomach.",
+"zh": "你吃下食物，它会到你的胃里。"
+},
+{
+"s": 21.84,
+"e": 22.54,
+"en": "protect",
+"zh": "保护"
+},
+{
+"s": 22.55,
+"e": 24.66,
+"en": "To keep safe.",
+"zh": "保护。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-03.mp3"
+},
+{
+"s": 23.69,
+"e": 25.95,
+"en": "Wear a helmet to protect your head.",
+"zh": "戴头盔保护你的头。"
+},
+{
+"s": 27.93,
+"e": 29.04,
+"en": "exercise",
+"zh": "锻炼"
+},
+{
+"s": 29.05,
+"e": 31.91,
+"en": "An activity to train your body.",
+"zh": "锻炼。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-04.mp3"
+},
+{
+"s": 30.01,
+"e": 32.1,
+"en": "Exercise is good for your health.",
+"zh": "锻炼对你的健康有好处。"
+},
+{
+"s": 34.14,
+"e": 34.96,
+"en": "grab",
+"zh": "抓住"
+},
+{
+"s": 34.97,
+"e": 37.59,
+"en": "To take and hold in your hand.",
+"zh": "抓住。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-05.mp3"
+},
+{
+"s": 35.93,
+"e": 37.75,
+"en": "He grabbed the money tightly.",
+"zh": "他紧紧抓住了钱。"
+},
+{
+"s": 39.85,
+"e": 40.7,
+"en": "skin",
+"zh": "皮肤"
+},
+{
+"s": 40.71,
+"e": 43.09,
+"en": "What covers your body.",
+"zh": "皮肤。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-06.mp3"
+},
+{
+"s": 41.68,
+"e": 46.33,
+"en": "She is putting some cream on her skin.",
+"zh": "她正在往皮肤上抹一些霜。"
+},
+{
+"s": 46.39,
+"e": 46.81,
+"en": "reach",
+"zh": "伸手够到"
+},
+{
+"s": 46.82,
+"e": 49.96,
+"en": "To stretch out and try to touch something.",
+"zh": "伸手够到。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-07.mp3"
+},
+{
+"s": 47.78,
+"e": 50.51,
+"en": "The boy reached out his hand to get the flower.",
+"zh": "男孩伸出手去够那朵花。"
+},
+{
+"s": 52.51,
+"e": 53.31,
+"en": "curved",
+"zh": "弯曲的"
+},
+{
+"s": 53.32,
+"e": 55.65,
+"en": "Having a round shape.",
+"zh": "弯曲的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-08.mp3"
+},
+{
+"s": 54.32,
+"e": 57.08,
+"en": "Be careful when you drive on a curved road.",
+"zh": "在弯路上开车要小心。"
+},
+{
+"s": 59.13,
+"e": 59.92,
+"en": "move",
+"zh": "移动"
+},
+{
+"s": 59.93,
+"e": 62.83,
+"en": "To go from one place to another.",
+"zh": "移动。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-09.mp3"
+},
+{
+"s": 60.99,
+"e": 65.61,
+"en": "She can move with that heavy box.",
+"zh": "她能搬动那个重箱子。"
+},
+{
+"s": 65.67,
+"e": 66.09,
+"en": "touch",
+"zh": "触摸"
+},
+{
+"s": 66.1,
+"e": 68.74,
+"en": "To put your hand on something.",
+"zh": "触摸。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-10.mp3"
+},
+{
+"s": 67.09,
+"e": 69.84,
+"en": "Mom is touching her baby's soft skin.",
+"zh": "妈妈正在摸宝宝柔软的皮肤。"
+},
+{
+"s": 71.84,
+"e": 72.66,
+"en": "bone",
+"zh": "骨头"
+},
+{
+"s": 72.67,
+"e": 75.48,
+"en": "A hard white thing in your body.",
+"zh": "骨头。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-11.mp3"
+},
+{
+"s": 73.62,
+"e": 76.46,
+"en": "The human hand has 27 bones.",
+"zh": "人的手有 27 块骨头。"
+},
+{
+"s": 78.55,
+"e": 79.27,
+"en": "arm",
+"zh": "手臂"
+},
+{
+"s": 79.28,
+"e": 82.98,
+"en": "The part of the body between the shoulder and the hand.",
+"zh": "手臂。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-12.mp3"
+},
+{
+"s": 80.27,
+"e": 81.94,
+"en": "Her arm looks soft.",
+"zh": "她的手臂看起来很柔软。"
+},
+{
+"s": 83.91,
+"e": 84.65,
+"en": "rib",
+"zh": "肋骨"
+},
+{
+"s": 84.66,
+"e": 87.54,
+"en": "The bone that surround the chest.",
+"zh": "肋骨。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-13.mp3"
+},
+{
+"s": 85.69,
+"e": 88.36,
+"en": "Ribs protect the lungs and the heart.",
+"zh": "肋骨保护肺和心脏。"
+},
+{
+"s": 90.36,
+"e": 91.16,
+"en": "close",
+"zh": "近的"
+},
+{
+"s": 91.17,
+"e": 92.75,
+"en": "Near.",
+"zh": "近的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-14.mp3"
+},
+{
+"s": 92.11,
+"e": 94.18,
+"en": "The ball is close to the hole.",
+"zh": "球离洞口很近。"
+},
+{
+"s": 96.16,
+"e": 96.98,
+"en": "cage",
+"zh": "笼子"
+},
+{
+"s": 96.99,
+"e": 99.7,
+"en": "Something to keep an animal in.",
+"zh": "笼子。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-15.mp3"
+},
+{
+"s": 98.02,
+"e": 100.01,
+"en": "There is a bird in the cage.",
+"zh": "笼子里有一只鸟。"
+},
+{
+"s": 102.0,
+"e": 102.78,
+"en": "leg",
+"zh": "腿"
+},
+{
+"s": 102.79,
+"e": 106.01,
+"en": "The part of the body we use for walking.",
+"zh": "腿。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-10-16.mp3"
+},
+{
+"s": 103.85,
+"e": 106.01,
+"en": "I broke my leg playing soccer.",
+"zh": "我踢足球时把腿摔断了。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 10 Reading: Bones",
+"book": "Reading for Vocabulary B",
+"lesson": 10,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-20.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-20.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_10.jpg",
+"sentences": [
+{
+"s": 7.52,
+"e": 13.83,
+"en": "Bones.",
+"zh": "骨头。"
+},
+{
+"s": 15.87,
+"e": 18.19,
+"en": "Our bones help us stand and move.",
+"zh": "我们的骨头帮助我们站立和移动。"
+},
+{
+"s": 18.67,
+"e": 21.52,
+"en": "We can't see our bones but we can feel them.",
+"zh": "我们看不见自己的骨头，但能摸到它们。"
+},
+{
+"s": 22.04,
+"e": 23.5,
+"en": "They are under our skin.",
+"zh": "它们在我们的皮肤下面。"
+},
+{
+"s": 24.11,
+"e": 26.02,
+"en": "Touch the outside of your hand.",
+"zh": "摸一摸你手的外侧。"
+},
+{
+"s": 26.38,
+"e": 27.98,
+"en": "Do you feel something hard?",
+"zh": "你摸到硬硬的东西了吗？"
+},
+{
+"s": 28.44,
+"e": 29.85,
+"en": "Those are your bones.",
+"zh": "那些就是你的骨头。"
+},
+{
+"s": 30.76,
+"e": 32.73,
+"en": "Bones come in all kinds of shapes.",
+"zh": "骨头有各种各样的形状。"
+},
+{
+"s": 33.19,
+"e": 35.4,
+"en": "This is because they have different jobs.",
+"zh": "这是因为它们有不同的工作。"
+},
+{
+"s": 35.98,
+"e": 37.71,
+"en": "Our arm bones are straight.",
+"zh": "我们手臂的骨头是直的。"
+},
+{
+"s": 37.93,
+"e": 40.0,
+"en": "So we can reach and grab things.",
+"zh": "这样我们才能伸手抓东西。"
+},
+{
+"s": 40.58,
+"e": 43.51,
+"en": "The bones near our stomach are called ribs.",
+"zh": "胃附近的骨头叫肋骨。"
+},
+{
+"s": 44.0,
+"e": 46.36,
+"en": "Rib bones are curved to protect us.",
+"zh": "肋骨是弯的，用来保护我们。"
+},
+{
+"s": 46.91,
+"e": 49.04,
+"en": "They form a cage around our stomachs.",
+"zh": "它们在我们胃的周围围成一个笼子。"
+},
+{
+"s": 49.79,
+"e": 51.3,
+"en": "Some bones are very big.",
+"zh": "有些骨头非常大。"
+},
+{
+"s": 51.62,
+"e": 54.44,
+"en": "The biggest and strongest bone is in your leg.",
+"zh": "最大最结实的骨头在你的腿上。"
+},
+{
+"s": 54.95,
+"e": 56.49,
+"en": "Some bones are tiny.",
+"zh": "有些骨头很小。"
+},
+{
+"s": 56.98,
+"e": 59.35,
+"en": "There are three bones inside of your ear.",
+"zh": "你的耳朵里有三块骨头。"
+},
+{
+"s": 59.88,
+"e": 62.37,
+"en": "The smallest bones in our bodies.",
+"zh": "它们是我们身体里最小的骨头。"
+},
+{
+"s": 63.09,
+"e": 65.38,
+"en": "All bones are hard on the outside.",
+"zh": "所有骨头外面都很硬。"
+},
+{
+"s": 65.44,
+"e": 66.95,
+"en": "And soft on the inside.",
+"zh": "里面是软的。"
+},
+{
+"s": 67.75,
+"e": 69.54,
+"en": "Guess how many bones we have.",
+"zh": "猜猜我们有多少块骨头。"
+},
+{
+"s": 70.18,
+"e": 73.33,
+"en": "In just our hand we have 27 bones.",
+"zh": "光是一只手就有 27 块骨头。"
+},
+{
+"s": 74.0,
+"e": 76.43,
+"en": "Our body has 206 bones.",
+"zh": "我们的身体有 206 块骨头。"
+},
+{
+"s": 77.01,
+"e": 79.39,
+"en": "Babies have close to 300 bones.",
+"zh": "婴儿有将近 300 块骨头。"
+},
+{
+"s": 79.82,
+"e": 80.99,
+"en": "That's a lot.",
+"zh": "那可真多。"
+},
+{
+"s": 81.61,
+"e": 84.58,
+"en": "How can we keep all of our bones healthy and strong?",
+"zh": "我们怎样才能让骨头保持健康结实呢？"
+},
+{
+"s": 85.15,
+"e": 86.63,
+"en": "It's easier than you think.",
+"zh": "这比你想的容易。"
+},
+{
+"s": 87.18,
+"e": 88.68,
+"en": "Just drink plenty of milk.",
+"zh": "只要多喝牛奶。"
+},
+{
+"s": 88.8,
+"e": 90.59,
+"en": "And eat food that's good for you.",
+"zh": "吃对你有好处的食物。"
+},
+{
+"s": 91.2,
+"e": 94.56,
+"en": "Exercise helps keep our bones strong and healthy too.",
+"zh": "锻炼也能帮助骨头保持结实健康。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 11 Key Vocabulary: Wow, That's Tall",
+"book": "Reading for Vocabulary B",
+"lesson": 11,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-21.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-21.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_11.jpg",
+"sentences": [
+{
+"s": 10.53,
+"e": 11.54,
+"en": "boy scout",
+"zh": "男童子军"
+},
+{
+"s": 11.55,
+"e": 14.09,
+"en": "A boy who helps people.",
+"zh": "男童子军。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-01.mp3"
+},
+{
+"s": 12.6,
+"e": 15.6,
+"en": "I am going to a boy scout camp tomorrow.",
+"zh": "我明天要去参加男童子军露营。"
+},
+{
+"s": 17.58,
+"e": 18.44,
+"en": "history",
+"zh": "历史"
+},
+{
+"s": 18.45,
+"e": 20.9,
+"en": "What happened long ago.",
+"zh": "历史。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-02.mp3"
+},
+{
+"s": 19.43,
+"e": 23.09,
+"en": "I think Lincoln is the best president in history.",
+"zh": "我认为林肯是历史上最好的总统。"
+},
+{
+"s": 25.06,
+"e": 26.0,
+"en": "custom",
+"zh": "定制的"
+},
+{
+"s": 26.01,
+"e": 29.11,
+"en": "Made just for you and no one else.",
+"zh": "定制的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-03.mp3"
+},
+{
+"s": 26.98,
+"e": 29.7,
+"en": "My father wears custom clothes only.",
+"zh": "我爸爸只穿定制的衣服。"
+},
+{
+"s": 31.71,
+"e": 32.61,
+"en": "stamp",
+"zh": "邮票"
+},
+{
+"s": 32.62,
+"e": 35.21,
+"en": "What we use to send a letter.",
+"zh": "邮票。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-04.mp3"
+},
+{
+"s": 33.58,
+"e": 36.06,
+"en": "I forgot to put a stamp on the letter.",
+"zh": "我忘了在信上贴邮票。"
+},
+{
+"s": 38.07,
+"e": 38.92,
+"en": "giant",
+"zh": "巨人"
+},
+{
+"s": 38.93,
+"e": 41.33,
+"en": "A very big person.",
+"zh": "巨人。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-05.mp3"
+},
+{
+"s": 39.96,
+"e": 42.41,
+"en": "The hands of the giant are so big.",
+"zh": "巨人的手好大。"
+},
+{
+"s": 44.44,
+"e": 45.34,
+"en": "normal",
+"zh": "普通的"
+},
+{
+"s": 45.35,
+"e": 47.39,
+"en": "Not special.",
+"zh": "普通的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-06.mp3"
+},
+{
+"s": 46.35,
+"e": 49.03,
+"en": "Amy was born into a normal family.",
+"zh": "艾米出生在一个普通的家庭。"
+},
+{
+"s": 51.01,
+"e": 51.87,
+"en": "ceiling",
+"zh": "天花板"
+},
+{
+"s": 51.88,
+"e": 54.69,
+"en": "The part of a room above your head.",
+"zh": "天花板。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-07.mp3"
+},
+{
+"s": 52.87,
+"e": 55.77,
+"en": "A man is fixing a light on the ceiling.",
+"zh": "一个男人正在天花板上装灯。"
+},
+{
+"s": 57.77,
+"e": 58.55,
+"en": "collect",
+"zh": "收集"
+},
+{
+"s": 58.56,
+"e": 60.91,
+"en": "To gather and save.",
+"zh": "收集。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-08.mp3"
+},
+{
+"s": 59.49,
+"e": 62.02,
+"en": "Her hobby is collecting stamps.",
+"zh": "她的爱好是收集邮票。"
+},
+{
+"s": 64.06,
+"e": 64.81,
+"en": "tall",
+"zh": "高的"
+},
+{
+"s": 64.82,
+"e": 66.76,
+"en": "Not short.",
+"zh": "高的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-09.mp3"
+},
+{
+"s": 65.87,
+"e": 68.36,
+"en": "She is not as tall as her brother.",
+"zh": "她没有她哥哥那么高。"
+},
+{
+"s": 70.32,
+"e": 71.19,
+"en": "store",
+"zh": "商店"
+},
+{
+"s": 71.2,
+"e": 74.08,
+"en": "A place to go and buy things.",
+"zh": "商店。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-10.mp3"
+},
+{
+"s": 72.2,
+"e": 74.58,
+"en": "The store sells delicious breads.",
+"zh": "这家商店卖美味的面包。"
+},
+{
+"s": 76.63,
+"e": 77.35,
+"en": "help",
+"zh": "帮助"
+},
+{
+"s": 77.36,
+"e": 80.22,
+"en": "To do something for someone else.",
+"zh": "帮助。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-11.mp3"
+},
+{
+"s": 78.27,
+"e": 80.67,
+"en": "She helped Ron carry the boxes.",
+"zh": "她帮罗恩搬箱子。"
+},
+{
+"s": 82.66,
+"e": 83.64,
+"en": "clothes",
+"zh": "衣服"
+},
+{
+"s": 83.65,
+"e": 86.24,
+"en": "Soft cloth that we wear.",
+"zh": "衣服。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-12.mp3"
+},
+{
+"s": 84.7,
+"e": 86.43,
+"en": "He has many clothes.",
+"zh": "他有很多衣服。"
+},
+{
+"s": 88.44,
+"e": 89.07,
+"en": "fit",
+"zh": "合身"
+},
+{
+"s": 89.08,
+"e": 91.53,
+"en": "To be the right size.",
+"zh": "合身。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-13.mp3"
+},
+{
+"s": 90.05,
+"e": 91.95,
+"en": "Her new dress fits well.",
+"zh": "她的新裙子很合身。"
+},
+{
+"s": 93.97,
+"e": 94.67,
+"en": "seat",
+"zh": "座位"
+},
+{
+"s": 94.68,
+"e": 96.94,
+"en": "Something to sit on.",
+"zh": "座位。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-14.mp3"
+},
+{
+"s": 95.65,
+"e": 98.01,
+"en": "The car seat is very comfortable.",
+"zh": "这个车座非常舒服。"
+},
+{
+"s": 100.0,
+"e": 100.66,
+"en": "head",
+"zh": "头"
+},
+{
+"s": 100.67,
+"e": 104.34,
+"en": "Where your face, hair, and ears are.",
+"zh": "头。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-15.mp3"
+},
+{
+"s": 101.62,
+"e": 103.92,
+"en": "She brushed the hair on her head.",
+"zh": "她梳了梳头上的头发。"
+},
+{
+"s": 105.98,
+"e": 106.72,
+"en": "parent",
+"zh": "父母（一方）"
+},
+{
+"s": 106.73,
+"e": 109.13,
+"en": "A mother or a father.",
+"zh": "父母（一方）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-11-16.mp3"
+},
+{
+"s": 107.76,
+"e": 109.59,
+"en": "I live with my parents.",
+"zh": "我和父母住在一起。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 11 Reading: Wow, That's Tall",
+"book": "Reading for Vocabulary B",
+"lesson": 11,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-22.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-22.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_11.jpg",
+"sentences": [
+{
+"s": 7.88,
+"e": 13.82,
+"en": "Wow, That's Tall.",
+"zh": "哇，真高。"
+},
+{
+"s": 15.82,
+"e": 18.09,
+"en": "Think of the tallest person you know.",
+"zh": "想一想你认识的最高的那个人。"
+},
+{
+"s": 18.37,
+"e": 20.48,
+"en": "Does their head touch the ceiling?",
+"zh": "他的头碰到天花板了吗？"
+},
+{
+"s": 21.13,
+"e": 25.17,
+"en": "If not, then they are not as tall as Robert Wadlow was.",
+"zh": "如果没有，那他就没有罗伯特·瓦德洛那么高。"
+},
+{
+"s": 25.52,
+"e": 28.02,
+"en": "He is the tallest man in history.",
+"zh": "他是历史上最高的人。"
+},
+{
+"s": 28.81,
+"e": 31.69,
+"en": "Robert Wadlow was a normal sized baby.",
+"zh": "罗伯特·瓦德洛出生时是个正常大小的婴儿。"
+},
+{
+"s": 32.15,
+"e": 34.42,
+"en": "His parents could carry him around.",
+"zh": "他的父母能抱着他到处走。"
+},
+{
+"s": 34.93,
+"e": 36.71,
+"en": "But all that soon changed.",
+"zh": "但这一切很快就变了。"
+},
+{
+"s": 37.17,
+"e": 41.22,
+"en": "At the age of four he was 165 centimeters.",
+"zh": "四岁时他就有 165 厘米高。"
+},
+{
+"s": 41.94,
+"e": 44.06,
+"en": "He was as big as some adults.",
+"zh": "他和一些成年人一样大。"
+},
+{
+"s": 44.54,
+"e": 46.1,
+"en": "Robert kept growing.",
+"zh": "罗伯特一直在长高。"
+},
+{
+"s": 46.44,
+"e": 52.23,
+"en": "By age 10, he was 200 centimeters tall and weighed 100 kilograms.",
+"zh": "十岁时，他身高 200 厘米，体重 100 公斤。"
+},
+{
+"s": 52.71,
+"e": 56.21,
+"en": "He was much taller than his father.",
+"zh": "他比爸爸高得多。"
+},
+{
+"s": 56.27,
+"e": 60.0,
+"en": "Still Robert did the same things as most boys his age.",
+"zh": "罗伯特还是像同龄男孩一样做同样的事。"
+},
+{
+"s": 60.55,
+"e": 63.57,
+"en": "He collected stamps and liked taking pictures.",
+"zh": "他收集邮票，喜欢拍照。"
+},
+{
+"s": 64.11,
+"e": 66.9,
+"en": "He was also a boy scout for many years.",
+"zh": "他还当了很多年男童子军。"
+},
+{
+"s": 67.39,
+"e": 69.15,
+"en": "Robert liked helping people.",
+"zh": "罗伯特喜欢帮助别人。"
+},
+{
+"s": 69.88,
+"e": 72.79,
+"en": "The clothes at the store were too small for Robert.",
+"zh": "商店里的衣服对罗伯特来说太小了。"
+},
+{
+"s": 73.41,
+"e": 76.69,
+"en": "His feet were 47 centimeters long.",
+"zh": "他的脚有 47 厘米长。"
+},
+{
+"s": 77.11,
+"e": 79.74,
+"en": "Robert needed custom clothes and shoes.",
+"zh": "罗伯特需要定制的衣服和鞋子。"
+},
+{
+"s": 80.11,
+"e": 82.3,
+"en": "His clothes were made just for him.",
+"zh": "他的衣服是专门为他做的。"
+},
+{
+"s": 82.7,
+"e": 84.94,
+"en": "They were made to fit his big body.",
+"zh": "它们被做得合他的大身体。"
+},
+{
+"s": 85.7,
+"e": 88.28,
+"en": "Robert was also too big for cars.",
+"zh": "罗伯特坐车也太大了。"
+},
+{
+"s": 88.66,
+"e": 90.77,
+"en": "His father made their car bigger.",
+"zh": "他爸爸把他们的车改大了。"
+},
+{
+"s": 91.26,
+"e": 95.06,
+"en": "He moved the car seats to make room for Robert's legs.",
+"zh": "他移动车座，给罗伯特的腿腾出地方。"
+},
+{
+"s": 95.93,
+"e": 103.07,
+"en": "Robert grew to be 272 centimeters. By age 22, he was a giant.",
+"zh": "罗伯特长到了 272 厘米。22 岁时，他成了一个巨人。"
+},
+{
+"s": 103.45,
+"e": 105.35,
+"en": "His head touched the ceiling.",
+"zh": "他的头碰到了天花板。"
+},
+{
+"s": 106.23,
+"e": 109.63,
+"en": "Since Robert was so big he ate a lot of food.",
+"zh": "因为罗伯特这么大，他吃的食物很多。"
+},
+{
+"s": 110.03,
+"e": 113.36,
+"en": "He ate about four times as much as most people.",
+"zh": "他吃的差不多是大多数人的四倍。"
+},
+{
+"s": 113.88,
+"e": 117.46,
+"en": "Maybe that's why he was 220 kilograms.",
+"zh": "也许这就是他体重 220 公斤的原因。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 12 Key Vocabulary: Staying Healthy",
+"book": "Reading for Vocabulary B",
+"lesson": 12,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-23.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-23.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_12.jpg",
+"sentences": [
+{
+"s": 10.58,
+"e": 11.15,
+"en": "healthy",
+"zh": "健康的"
+},
+{
+"s": 11.16,
+"e": 13.34,
+"en": "Good for your body.",
+"zh": "健康的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-01.mp3"
+},
+{
+"s": 12.09,
+"e": 14.86,
+"en": "It is a healthy idea to exercise.",
+"zh": "锻炼是个健康的想法。"
+},
+{
+"s": 16.89,
+"e": 17.64,
+"en": "bad",
+"zh": "坏的"
+},
+{
+"s": 17.65,
+"e": 19.45,
+"en": "Not good.",
+"zh": "坏的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-02.mp3"
+},
+{
+"s": 18.68,
+"e": 20.76,
+"en": "My brother is a bad boy.",
+"zh": "我哥哥是个坏孩子。"
+},
+{
+"s": 22.81,
+"e": 23.65,
+"en": "junk food",
+"zh": "垃圾食品"
+},
+{
+"s": 23.66,
+"e": 24.98,
+"en": "Food that is bad for you.",
+"zh": "垃圾食品。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-03.mp3"
+},
+{
+"s": 24.7,
+"e": 27.51,
+"en": "You will get fat if you eat too much junk food.",
+"zh": "如果你吃太多垃圾食品，你会变胖。"
+},
+{
+"s": 29.48,
+"e": 30.17,
+"en": "muscle",
+"zh": "肌肉"
+},
+{
+"s": 30.18,
+"e": 33.4,
+"en": "The part of the body that helps us move.",
+"zh": "肌肉。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-04.mp3"
+},
+{
+"s": 31.21,
+"e": 33.64,
+"en": "He trained hard to get strong muscles.",
+"zh": "他刻苦训练，练出了强壮的肌肉。"
+},
+{
+"s": 35.6,
+"e": 36.34,
+"en": "energy",
+"zh": "能量"
+},
+{
+"s": 36.35,
+"e": 39.37,
+"en": "Power that we get from food and sleep.",
+"zh": "能量。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-05.mp3"
+},
+{
+"s": 37.35,
+"e": 40.29,
+"en": "She slept well so she has plenty of energy.",
+"zh": "她睡得好，所以精力充沛。"
+},
+{
+"s": 42.34,
+"e": 43.07,
+"en": "build",
+"zh": "建造"
+},
+{
+"s": 43.08,
+"e": 44.78,
+"en": "To make.",
+"zh": "建造。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-06.mp3"
+},
+{
+"s": 43.99,
+"e": 45.57,
+"en": "They are building a house.",
+"zh": "他们正在盖一座房子。"
+},
+{
+"s": 47.61,
+"e": 48.4,
+"en": "rest",
+"zh": "休息"
+},
+{
+"s": 48.41,
+"e": 50.52,
+"en": "To take a break.",
+"zh": "休息。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-07.mp3"
+},
+{
+"s": 49.47,
+"e": 51.01,
+"en": "She rested from the work.",
+"zh": "她从工作中休息了一下。"
+},
+{
+"s": 53.15,
+"e": 53.97,
+"en": "tired",
+"zh": "疲劳的"
+},
+{
+"s": 53.98,
+"e": 56.4,
+"en": "When you have no energy.",
+"zh": "疲劳的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-08.mp3"
+},
+{
+"s": 55.02,
+"e": 56.79,
+"en": "He is tired from overwork.",
+"zh": "他因为过度工作而疲劳。"
+},
+{
+"s": 58.99,
+"e": 59.68,
+"en": "run",
+"zh": "跑"
+},
+{
+"s": 59.69,
+"e": 62.69,
+"en": "To move quickly using your legs.",
+"zh": "跑。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-09.mp3"
+},
+{
+"s": 60.62,
+"e": 62.4,
+"en": "The boy is running fast.",
+"zh": "那个男孩跑得很快。"
+},
+{
+"s": 64.5,
+"e": 65.15,
+"en": "heart",
+"zh": "心脏"
+},
+{
+"s": 65.16,
+"e": 68.35,
+"en": "The part of your body that moves your blood.",
+"zh": "心脏。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-10.mp3"
+},
+{
+"s": 66.11,
+"e": 68.44,
+"en": "My heart works hard when I run.",
+"zh": "我跑步时心脏很努力地工作。"
+},
+{
+"s": 70.42,
+"e": 71.21,
+"en": "children",
+"zh": "孩子们"
+},
+{
+"s": 71.22,
+"e": 73.4,
+"en": "Boys and girls.",
+"zh": "孩子们。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-11.mp3"
+},
+{
+"s": 72.19,
+"e": 74.21,
+"en": "The children are having fun now.",
+"zh": "孩子们现在玩得很开心。"
+},
+{
+"s": 76.25,
+"e": 76.9,
+"en": "think",
+"zh": "思考"
+},
+{
+"s": 76.91,
+"e": 79.05,
+"en": "To use your mind.",
+"zh": "思考。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-12.mp3"
+},
+{
+"s": 77.89,
+"e": 80.06,
+"en": "He is thinking about the answer.",
+"zh": "他正在思考答案。"
+},
+{
+"s": 82.08,
+"e": 82.85,
+"en": "live",
+"zh": "生活；居住"
+},
+{
+"s": 82.86,
+"e": 85.52,
+"en": "To continue to be alive.",
+"zh": "生活；居住。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-13.mp3"
+},
+{
+"s": 83.89,
+"e": 85.92,
+"en": "Bears live in caves.",
+"zh": "熊住在山洞里。"
+},
+{
+"s": 87.93,
+"e": 88.58,
+"en": "cake",
+"zh": "蛋糕"
+},
+{
+"s": 88.59,
+"e": 90.89,
+"en": "A sweet baked food.",
+"zh": "蛋糕。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-14.mp3"
+},
+{
+"s": 89.64,
+"e": 91.91,
+"en": "I made a birthday cake for him.",
+"zh": "我给他做了一个生日蛋糕。"
+},
+{
+"s": 93.92,
+"e": 94.66,
+"en": "candy",
+"zh": "糖果"
+},
+{
+"s": 94.67,
+"e": 97.29,
+"en": "Sweet food made of sugar.",
+"zh": "糖果。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-15.mp3"
+},
+{
+"s": 95.6,
+"e": 97.47,
+"en": "Do not eat too much candy?",
+"zh": "不要吃太多糖！"
+},
+{
+"s": 99.39,
+"e": 100.03,
+"en": "keep",
+"zh": "保持"
+},
+{
+"s": 100.04,
+"e": 102.44,
+"en": "To stop from changing.",
+"zh": "保持。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-12-16.mp3"
+},
+{
+"s": 101.01,
+"e": 103.32,
+"en": "He kept his dog in good health.",
+"zh": "他把他的狗养得很健康。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 12 Reading: Staying Healthy",
+"book": "Reading for Vocabulary B",
+"lesson": 12,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-24.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-24.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_12.jpg",
+"sentences": [
+{
+"s": 7.84,
+"e": 13.83,
+"en": "Staying Healthy.",
+"zh": "保持健康。"
+},
+{
+"s": 15.81,
+"e": 17.85,
+"en": "How can we keep our bodies strong?",
+"zh": "我们怎样才能让身体强壮？"
+},
+{
+"s": 18.24,
+"e": 19.67,
+"en": "It's easier than you think.",
+"zh": "这比你想的容易。"
+},
+{
+"s": 20.26,
+"e": 24.12,
+"en": "Good food, exercise, and sleep are all we need.",
+"zh": "好的食物、锻炼和睡眠就是我们需要的全部。"
+},
+{
+"s": 24.89,
+"e": 27.08,
+"en": "We need to eat to stay strong.",
+"zh": "我们需要吃东西来保持强壮。"
+},
+{
+"s": 27.62,
+"e": 29.04,
+"en": "Food gives us energy.",
+"zh": "食物给我们能量。"
+},
+{
+"s": 29.56,
+"e": 32.07,
+"en": "We use this energy to live and grow.",
+"zh": "我们用这些能量来生活和成长。"
+},
+{
+"s": 32.68,
+"e": 35.93,
+"en": "Fruits, vegetables, and milk are healthy foods.",
+"zh": "水果、蔬菜和牛奶是健康的食物。"
+},
+{
+"s": 36.47,
+"e": 38.21,
+"en": "They are good for our bodies.",
+"zh": "它们对我们的身体有好处。"
+},
+{
+"s": 38.79,
+"e": 41.07,
+"en": "But not all food is good for us.",
+"zh": "但并不是所有食物都对我们有好处。"
+},
+{
+"s": 41.86,
+"e": 45.41,
+"en": "Cookies, cake, and candy are bad for us.",
+"zh": "饼干、蛋糕和糖果对我们有害。"
+},
+{
+"s": 46.05,
+"e": 48.2,
+"en": "That's why we call them junk food.",
+"zh": "所以我们把它们叫做垃圾食品。"
+},
+{
+"s": 48.79,
+"e": 50.25,
+"en": "Junk food is not healthy.",
+"zh": "垃圾食品不健康。"
+},
+{
+"s": 50.67,
+"e": 52.95,
+"en": "We should eat only a little junk food.",
+"zh": "我们应该只吃一点点垃圾食品。"
+},
+{
+"s": 53.84,
+"e": 56.19,
+"en": "Exercise is when we move and play.",
+"zh": "锻炼就是我们活动和玩耍的时候。"
+},
+{
+"s": 56.74,
+"e": 58.59,
+"en": "This keeps our bodies strong.",
+"zh": "这能让我们的身体强壮。"
+},
+{
+"s": 59.21,
+"e": 62.06,
+"en": "Running and jumping makes our bones strong.",
+"zh": "跑步和跳跃让我们的骨头结实。"
+},
+{
+"s": 62.75,
+"e": 64.63,
+"en": "Exercising builds muscles.",
+"zh": "锻炼能长肌肉。"
+},
+{
+"s": 64.91,
+"e": 66.72,
+"en": "Our muscles help us move.",
+"zh": "肌肉帮助我们活动。"
+},
+{
+"s": 67.37,
+"e": 69.27,
+"en": "They are all over our bodies.",
+"zh": "它们遍布我们全身。"
+},
+{
+"s": 69.91,
+"e": 72.61,
+"en": "Exercise is also good for your heart.",
+"zh": "锻炼对你的心脏也有好处。"
+},
+{
+"s": 73.24,
+"e": 75.73,
+"en": "Best of all, exercise is fun.",
+"zh": "最好的一点是，锻炼很有趣。"
+},
+{
+"s": 76.38,
+"e": 78.98,
+"en": "Playing with your friends is exercise.",
+"zh": "和朋友一起玩就是锻炼。"
+},
+{
+"s": 79.76,
+"e": 80.99,
+"en": "We all need sleep.",
+"zh": "我们都需要睡眠。"
+},
+{
+"s": 81.51,
+"e": 83.18,
+"en": "Our bodies need to rest.",
+"zh": "我们的身体需要休息。"
+},
+{
+"s": 83.77,
+"e": 86.55,
+"en": "A good night's sleep gives us lots of energy.",
+"zh": "一夜好眠给我们很多能量。"
+},
+{
+"s": 87.16,
+"e": 89.5,
+"en": "We need energy to have a strong body.",
+"zh": "我们需要能量来拥有强壮的身体。"
+},
+{
+"s": 90.02,
+"e": 91.71,
+"en": "It's not good to be tired.",
+"zh": "疲劳可不好。"
+},
+{
+"s": 92.47,
+"e": 94.8,
+"en": "Children need more sleep than adults.",
+"zh": "孩子比大人需要更多睡眠。"
+},
+{
+"s": 95.4,
+"e": 97.81,
+"en": "They sleep for about 10 hours each night.",
+"zh": "他们每晚大约睡 10 个小时。"
+},
+{
+"s": 98.49,
+"e": 100.69,
+"en": "Being strong is simple and fun.",
+"zh": "变强壮很简单，也很有趣。"
+},
+{
+"s": 101.07,
+"e": 104.68,
+"en": "Just eat right, exercise, and get plenty of sleep.",
+"zh": "只要吃对、锻炼、睡够。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 13 Key Vocabulary: Edison the Wizard",
+"book": "Reading for Vocabulary B",
+"lesson": 13,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-25.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-25.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_13.jpg",
+"sentences": [
+{
+"s": 10.5,
+"e": 11.25,
+"en": "candle",
+"zh": "蜡烛"
+},
+{
+"s": 11.26,
+"e": 14.36,
+"en": "A stick that burns to give us light.",
+"zh": "蜡烛。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-01.mp3"
+},
+{
+"s": 12.22,
+"e": 14.6,
+"en": "Candles help us see when it's dark.",
+"zh": "天黑时蜡烛帮我们看清东西。"
+},
+{
+"s": 16.7,
+"e": 17.73,
+"en": "inventor",
+"zh": "发明家"
+},
+{
+"s": 17.74,
+"e": 20.52,
+"en": "Someone who makes new things.",
+"zh": "发明家。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-02.mp3"
+},
+{
+"s": 18.68,
+"e": 22.88,
+"en": "Thomas Edison is the inventor of many useful things.",
+"zh": "托马斯·爱迪生是许多有用东西的发明者。"
+},
+{
+"s": 24.93,
+"e": 25.84,
+"en": "improve",
+"zh": "改进"
+},
+{
+"s": 25.85,
+"e": 28.2,
+"en": "To make something better.",
+"zh": "改进。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-03.mp3"
+},
+{
+"s": 26.87,
+"e": 30.14,
+"en": "Her new idea improved business performance.",
+"zh": "她的新想法改善了业绩。"
+},
+{
+"s": 32.15,
+"e": 33.03,
+"en": "burn",
+"zh": "燃烧"
+},
+{
+"s": 33.04,
+"e": 35.22,
+"en": "To be on fire.",
+"zh": "燃烧。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-04.mp3"
+},
+{
+"s": 34.08,
+"e": 35.91,
+"en": "We burn wood for warmth.",
+"zh": "我们烧木头取暖。"
+},
+{
+"s": 37.92,
+"e": 38.75,
+"en": "wizard",
+"zh": "巫师"
+},
+{
+"s": 38.76,
+"e": 41.42,
+"en": "Someone who can do magic.",
+"zh": "巫师。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-05.mp3"
+},
+{
+"s": 39.79,
+"e": 42.38,
+"en": "A wizard's hat has magical powers.",
+"zh": "巫师的帽子有魔力。"
+},
+{
+"s": 44.36,
+"e": 45.09,
+"en": "lamp",
+"zh": "灯"
+},
+{
+"s": 45.1,
+"e": 47.64,
+"en": "Something that gives light.",
+"zh": "灯。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-06.mp3"
+},
+{
+"s": 46.18,
+"e": 48.78,
+"en": "I use a lamp to read books at night.",
+"zh": "我晚上用灯看书。"
+},
+{
+"s": 50.78,
+"e": 51.65,
+"en": "carbon",
+"zh": "碳"
+},
+{
+"s": 51.66,
+"e": 55.0,
+"en": "An element found in all living things.",
+"zh": "碳。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-07.mp3"
+},
+{
+"s": 52.64,
+"e": 54.9,
+"en": "Carbon is used in many ways.",
+"zh": "碳有很多用途。"
+},
+{
+"s": 56.88,
+"e": 57.81,
+"en": "simple",
+"zh": "简单的"
+},
+{
+"s": 57.82,
+"e": 59.84,
+"en": "Easy to do.",
+"zh": "简单的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-08.mp3"
+},
+{
+"s": 58.83,
+"e": 60.8,
+"en": "The test was very simple.",
+"zh": "这个测试非常简单。"
+},
+{
+"s": 62.78,
+"e": 63.63,
+"en": "cost",
+"zh": "花费"
+},
+{
+"s": 63.64,
+"e": 65.94,
+"en": "To need money to buy.",
+"zh": "花费。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-09.mp3"
+},
+{
+"s": 64.66,
+"e": 66.79,
+"en": "Fruit does not cost much.",
+"zh": "水果不贵。"
+},
+{
+"s": 68.78,
+"e": 69.83,
+"en": "turn on",
+"zh": "打开（电器）"
+},
+{
+"s": 69.84,
+"e": 72.55,
+"en": "To make something start working.",
+"zh": "打开（电器）。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-10.mp3"
+},
+{
+"s": 70.98,
+"e": 72.65,
+"en": "He turned on the lamp.",
+"zh": "他打开了灯。"
+},
+{
+"s": 74.66,
+"e": 75.54,
+"en": "magic",
+"zh": "魔法"
+},
+{
+"s": 75.55,
+"e": 79.2,
+"en": "Special powers that make strange things happen.",
+"zh": "魔法。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-11.mp3"
+},
+{
+"s": 76.66,
+"e": 79.53,
+"en": "He used magic to make the rabbit appear.",
+"zh": "他用魔法让兔子出现。"
+},
+{
+"s": 81.55,
+"e": 82.65,
+"en": "light bulb",
+"zh": "灯泡"
+},
+{
+"s": 82.66,
+"e": 85.18,
+"en": "The glass part of a lamp.",
+"zh": "灯泡。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-12.mp3"
+},
+{
+"s": 83.63,
+"e": 86.18,
+"en": "It is easy to change a light bulb.",
+"zh": "换个灯泡很容易。"
+},
+{
+"s": 88.15,
+"e": 88.99,
+"en": "try",
+"zh": "尝试"
+},
+{
+"s": 89.0,
+"e": 91.81,
+"en": "To make an effort to do something.",
+"zh": "尝试。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-13.mp3"
+},
+{
+"s": 89.94,
+"e": 92.16,
+"en": "The boy tried to throw the ball.",
+"zh": "男孩试着扔球。"
+},
+{
+"s": 94.16,
+"e": 94.99,
+"en": "money",
+"zh": "钱"
+},
+{
+"s": 95.0,
+"e": 97.66,
+"en": "What you use to buy something.",
+"zh": "钱。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-14.mp3"
+},
+{
+"s": 96.06,
+"e": 98.05,
+"en": "He worked hard to earn money.",
+"zh": "他努力工作挣钱。"
+},
+{
+"s": 100.12,
+"e": 101.04,
+"en": "quickly",
+"zh": "快速地"
+},
+{
+"s": 101.05,
+"e": 103.28,
+"en": "To happen fast.",
+"zh": "快速地。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-15.mp3"
+},
+{
+"s": 102.07,
+"e": 104.42,
+"en": "The box was sent to him quickly.",
+"zh": "盒子很快就寄给他了。"
+},
+{
+"s": 106.46,
+"e": 107.55,
+"en": "slowly",
+"zh": "缓慢地"
+},
+{
+"s": 107.56,
+"e": 109.72,
+"en": "At a slow speed.",
+"zh": "缓慢地。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-13-16.mp3"
+},
+{
+"s": 108.55,
+"e": 111.03,
+"en": "The snail is going slowly.",
+"zh": "蜗牛慢慢地爬。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 13 Reading: Edison the Wizard",
+"book": "Reading for Vocabulary B",
+"lesson": 13,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-26.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-26.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_13.jpg",
+"sentences": [
+{
+"s": 7.68,
+"e": 13.83,
+"en": "Edison the Wizard.",
+"zh": "巫师爱迪生。"
+},
+{
+"s": 15.8,
+"e": 18.74,
+"en": "Today we turn on the light if it's dark.",
+"zh": "今天我们天黑就开灯。"
+},
+{
+"s": 19.06,
+"e": 21.7,
+"en": "But long ago it wasn't that simple.",
+"zh": "但很久以前并不是这么简单。"
+},
+{
+"s": 22.25,
+"e": 24.8,
+"en": "People used candles to see at night.",
+"zh": "人们用蜡烛在晚上照明。"
+},
+{
+"s": 25.42,
+"e": 27.88,
+"en": "What would they say if they saw a lamp?",
+"zh": "如果他们看到一盏灯，会说什么呢？"
+},
+{
+"s": 28.31,
+"e": 30.2,
+"en": "They might call it a magic light.",
+"zh": "他们可能会叫它“魔法灯”。"
+},
+{
+"s": 30.74,
+"e": 33.81,
+"en": "That's what they called Thomas Edison's light bulb.",
+"zh": "他们就是这样称呼托马斯·爱迪生的灯泡的。"
+},
+{
+"s": 34.57,
+"e": 36.85,
+"en": "Thomas Edison was an inventor.",
+"zh": "托马斯·爱迪生是个发明家。"
+},
+{
+"s": 37.09,
+"e": 40.04,
+"en": "He made many of the things we use every day.",
+"zh": "他发明了很多我们每天在用的东西。"
+},
+{
+"s": 40.58,
+"e": 44.05,
+"en": "He is most famous for how he improved the light bulb.",
+"zh": "他最出名的是改进了灯泡。"
+},
+{
+"s": 44.8,
+"e": 48.66,
+"en": "Before Edison, light bulbs did not work very well.",
+"zh": "在爱迪生之前，灯泡用起来不太好。"
+},
+{
+"s": 48.98,
+"e": 51.54,
+"en": "They gave off light for just a short time.",
+"zh": "它们只能亮很短的时间。"
+},
+{
+"s": 52.26,
+"e": 56.16,
+"en": "These light bulbs also cost a lot of money to make.",
+"zh": "这些灯泡做起来也很费钱。"
+},
+{
+"s": 56.73,
+"e": 60.25,
+"en": "Edison wanted to make a light bulb people could use at home.",
+"zh": "爱迪生想做出一种人们能在家里用的灯泡。"
+},
+{
+"s": 60.74,
+"e": 63.47,
+"en": "Light bulbs back then burned out too quickly.",
+"zh": "那时的灯泡烧坏得太快。"
+},
+{
+"s": 63.91,
+"e": 67.06,
+"en": "He needed something that burned much more slowly.",
+"zh": "他需要一种烧得慢得多的东西。"
+},
+{
+"s": 67.76,
+"e": 70.46,
+"en": "Edison tried using many different things.",
+"zh": "爱迪生试了很多不同的东西。"
+},
+{
+"s": 70.88,
+"e": 73.39,
+"en": "Finally he found something that worked.",
+"zh": "最后他找到了管用的东西。"
+},
+{
+"s": 73.84,
+"e": 74.94,
+"en": "It was carbon.",
+"zh": "是碳。"
+},
+{
+"s": 75.63,
+"e": 79.39,
+"en": "Edison's carbon light bulb gave off light for 40 hours.",
+"zh": "爱迪生的碳丝灯泡能亮 40 个小时。"
+},
+{
+"s": 80.22,
+"e": 82.27,
+"en": "Everyone was very surprised.",
+"zh": "大家都很惊讶。"
+},
+{
+"s": 82.66,
+"e": 85.8,
+"en": "Now people's homes were bright even at night.",
+"zh": "现在人们的家晚上也亮堂堂的。"
+},
+{
+"s": 86.45,
+"e": 88.25,
+"en": "Edison was called a wizard.",
+"zh": "爱迪生被称为巫师。"
+},
+{
+"s": 88.76,
+"e": 91.96,
+"en": "They said his light bulb was made with magic.",
+"zh": "他们说他的灯泡是用魔法做的。"
+},
+{
+"s": 92.21,
+"e": 94.71,
+"en": "It wasn't magic. It was carbon.",
+"zh": "那不是魔法，是碳。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 14 Key Vocabulary: A Dream Come True",
+"book": "Reading for Vocabulary B",
+"lesson": 14,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-27.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-27.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_14.jpg",
+"sentences": [
+{
+"s": 10.63,
+"e": 11.23,
+"en": "dream",
+"zh": "梦想"
+},
+{
+"s": 11.24,
+"e": 12.99,
+"en": "A wish.",
+"zh": "梦想。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-01.mp3"
+},
+{
+"s": 12.24,
+"e": 14.65,
+"en": "His dream is to be a soccer player.",
+"zh": "他的梦想是当一名足球运动员。"
+},
+{
+"s": 16.73,
+"e": 17.62,
+"en": "remember",
+"zh": "记得"
+},
+{
+"s": 17.63,
+"e": 20.65,
+"en": "To think of something from the past.",
+"zh": "记得。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-02.mp3"
+},
+{
+"s": 18.67,
+"e": 21.42,
+"en": "My grandmother can't remember my name.",
+"zh": "我奶奶记不住我的名字。"
+},
+{
+"s": 23.48,
+"e": 24.3,
+"en": "join",
+"zh": "加入"
+},
+{
+"s": 24.31,
+"e": 26.66,
+"en": "To come together with.",
+"zh": "加入。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-03.mp3"
+},
+{
+"s": 25.33,
+"e": 27.93,
+"en": "Many people joined us at the meeting.",
+"zh": "很多人加入了我们的会议。"
+},
+{
+"s": 29.97,
+"e": 30.75,
+"en": "brave",
+"zh": "勇敢的"
+},
+{
+"s": 30.76,
+"e": 32.7,
+"en": "Not scared.",
+"zh": "勇敢的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-04.mp3"
+},
+{
+"s": 31.85,
+"e": 34.21,
+"en": "He was brave enough to bungee jump.",
+"zh": "他勇敢到敢去蹦极。"
+},
+{
+"s": 36.15,
+"e": 36.99,
+"en": "apart",
+"zh": "分开"
+},
+{
+"s": 37.0,
+"e": 39.04,
+"en": "Not together.",
+"zh": "分开。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-05.mp3"
+},
+{
+"s": 37.99,
+"e": 39.9,
+"en": "They decided to live apart.",
+"zh": "他们决定分开住。"
+},
+{
+"s": 41.93,
+"e": 42.77,
+"en": "upset",
+"zh": "使难过"
+},
+{
+"s": 42.78,
+"e": 45.61,
+"en": "To make somebody feel unhappy.",
+"zh": "使难过。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-06.mp3"
+},
+{
+"s": 43.77,
+"e": 45.81,
+"en": "He was upset by the news.",
+"zh": "他因为这个消息很难过。"
+},
+{
+"s": 47.83,
+"e": 48.56,
+"en": "law",
+"zh": "法律"
+},
+{
+"s": 48.57,
+"e": 51.38,
+"en": "A rule made by a government.",
+"zh": "法律。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-07.mp3"
+},
+{
+"s": 49.58,
+"e": 52.16,
+"en": "Everyone should be equal before the law.",
+"zh": "在法律面前人人平等。"
+},
+{
+"s": 54.15,
+"e": 54.86,
+"en": "equal",
+"zh": "相等的"
+},
+{
+"s": 54.87,
+"e": 56.65,
+"en": "The same.",
+"zh": "相等的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-08.mp3"
+},
+{
+"s": 55.88,
+"e": 59.2,
+"en": "Ten small candies are equal to one large candy.",
+"zh": "十颗小糖等于一颗大糖。"
+},
+{
+"s": 61.27,
+"e": 62.03,
+"en": "happen",
+"zh": "发生"
+},
+{
+"s": 62.04,
+"e": 64.2,
+"en": "To take place.",
+"zh": "发生。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-09.mp3"
+},
+{
+"s": 62.98,
+"e": 64.65,
+"en": "The car accident happened.",
+"zh": "车祸发生了。"
+},
+{
+"s": 66.67,
+"e": 67.36,
+"en": "both",
+"zh": "两者都"
+},
+{
+"s": 67.37,
+"e": 69.51,
+"en": "One and the other.",
+"zh": "两者都。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-10.mp3"
+},
+{
+"s": 68.35,
+"e": 70.6,
+"en": "Both of them are four feet tall.",
+"zh": "他们两个都是四英尺高。"
+},
+{
+"s": 72.6,
+"e": 73.23,
+"en": "sit",
+"zh": "坐"
+},
+{
+"s": 73.24,
+"e": 75.62,
+"en": "To rest on your bottom.",
+"zh": "坐。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-11.mp3"
+},
+{
+"s": 74.28,
+"e": 76.48,
+"en": "My sister is sitting on a bench.",
+"zh": "我妹妹正坐在长椅上。"
+},
+{
+"s": 78.45,
+"e": 79.12,
+"en": "front",
+"zh": "前面的"
+},
+{
+"s": 79.13,
+"e": 81.84,
+"en": "The part that faces forward.",
+"zh": "前面的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-12.mp3"
+},
+{
+"s": 80.17,
+"e": 82.94,
+"en": "We are taking a picture in front of our house.",
+"zh": "我们正在房子前面拍照。"
+},
+{
+"s": 85.03,
+"e": 85.79,
+"en": "same",
+"zh": "相同的"
+},
+{
+"s": 85.8,
+"e": 87.84,
+"en": "Not different.",
+"zh": "相同的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-13.mp3"
+},
+{
+"s": 86.82,
+"e": 88.96,
+"en": "They are wearing the same hats.",
+"zh": "他们戴着同样的帽子。"
+},
+{
+"s": 91.05,
+"e": 91.87,
+"en": "world",
+"zh": "世界"
+},
+{
+"s": 91.88,
+"e": 93.8,
+"en": "Planet Earth.",
+"zh": "世界。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-14.mp3"
+},
+{
+"s": 92.98,
+"e": 95.59,
+"en": "He is planning to travel around the world.",
+"zh": "他打算环游世界。"
+},
+{
+"s": 97.7,
+"e": 98.37,
+"en": "true",
+"zh": "真的"
+},
+{
+"s": 98.38,
+"e": 100.37,
+"en": "Not false.",
+"zh": "真的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-15.mp3"
+},
+{
+"s": 99.42,
+"e": 101.6,
+"en": "We think his story is true.",
+"zh": "我们认为他的故事是真的。"
+},
+{
+"s": 103.65,
+"e": 104.33,
+"en": "come",
+"zh": "来"
+},
+{
+"s": 104.34,
+"e": 107.17,
+"en": "To move to where the speaker is.",
+"zh": "来。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-14-16.mp3"
+},
+{
+"s": 105.29,
+"e": 107.5,
+"en": "The girl is coming to her home.",
+"zh": "那个女孩正朝她家走来。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 14 Reading: A Dream Come True",
+"book": "Reading for Vocabulary B",
+"lesson": 14,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-28.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-28.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_14.jpg",
+"sentences": [
+{
+"s": 7.72,
+"e": 13.83,
+"en": "A Dream Come True.",
+"zh": "梦想成真。"
+},
+{
+"s": 15.87,
+"e": 19.34,
+"en": "All his life Martin Luther King Jr. had a dream.",
+"zh": "马丁·路德·金一生都有一个梦想。"
+},
+{
+"s": 19.84,
+"e": 23.41,
+"en": "His dream was that someday all people would be equal.",
+"zh": "他的梦想是有一天所有人都平等。"
+},
+{
+"s": 24.08,
+"e": 26.83,
+"en": "His dream came true but it wasn't easy.",
+"zh": "他的梦想实现了，但并不容易。"
+},
+{
+"s": 27.41,
+"e": 29.65,
+"en": "Many changes had to happen first.",
+"zh": "必须先发生很多改变。"
+},
+{
+"s": 30.47,
+"e": 35.93,
+"en": "Martin Luther King Jr. grew up in Atlanta, Georgia in the 1930s.",
+"zh": "马丁·路德·金 20 世纪 30 年代在佐治亚州亚特兰大长大。"
+},
+{
+"s": 36.55,
+"e": 41.69,
+"en": "At that time, African Americans and whites were not treated the same.",
+"zh": "那时，非洲裔美国人和白人没有得到同样的对待。"
+},
+{
+"s": 42.51,
+"e": 47.05,
+"en": "African American children could not go to the same schools as white children.",
+"zh": "非洲裔美国人的孩子不能和白人孩子上同样的学校。"
+},
+{
+"s": 47.72,
+"e": 49.51,
+"en": "They couldn't even play together.",
+"zh": "他们甚至不能一起玩。"
+},
+{
+"s": 50.16,
+"e": 54.44,
+"en": "On the bus, African Americans had to go all the way to the back.",
+"zh": "在公交车上，非洲裔美国人必须一直走到最后一排。"
+},
+{
+"s": 55.15,
+"e": 57.65,
+"en": "Only whites could sit in the front of the bus.",
+"zh": "只有白人能坐在车前面。"
+},
+{
+"s": 58.45,
+"e": 61.54,
+"en": "African Americans and whites had to live apart.",
+"zh": "非洲裔美国人和白人必须分开住。"
+},
+{
+"s": 62.12,
+"e": 65.51,
+"en": "Martin Luther King Jr. was very upset because of this.",
+"zh": "马丁·路德·金为此非常难过。"
+},
+{
+"s": 66.25,
+"e": 69.08,
+"en": "He wanted everyone to be treated the same way.",
+"zh": "他希望每个人都得到同样的对待。"
+},
+{
+"s": 70.05,
+"e": 72.06,
+"en": "He worked hard to change the laws.",
+"zh": "他努力改变法律。"
+},
+{
+"s": 72.96,
+"e": 76.76,
+"en": "Many people joined him, both African Americans and whites.",
+"zh": "很多人加入了他，既有非洲裔美国人也有白人。"
+},
+{
+"s": 77.59,
+"e": 80.47,
+"en": "Thanks to his hard work the laws changed.",
+"zh": "因为他的努力，法律改变了。"
+},
+{
+"s": 81.11,
+"e": 84.4,
+"en": "Children today can now all go to the same schools.",
+"zh": "今天的孩子都能上同样的学校。"
+},
+{
+"s": 85.43,
+"e": 88.76,
+"en": "People can also sit where they want to on the bus.",
+"zh": "人们在公交车上也可以想坐哪儿就坐哪儿。"
+},
+{
+"s": 89.78,
+"e": 98.54,
+"en": "The third Monday of January is Martin Luther King Jr. Day. On this day we remember all he has done for African Americans.",
+"zh": "一月的第三个星期一是马丁·路德·金纪念日。在这一天，我们纪念他为非洲裔美国人所做的一切。"
+},
+{
+"s": 99.28,
+"e": 104.37,
+"en": "Martin Luther King Jr. was a brave man who made the world a better place.",
+"zh": "马丁·路德·金是一个勇敢的人，他让世界变得更好。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 15 Key Vocabulary: Great Player, Great Heart",
+"book": "Reading for Vocabulary B",
+"lesson": 15,
+"part": "Key Vocabulary",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-29.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-29.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/voc_15.jpg",
+"sentences": [
+{
+"s": 10.63,
+"e": 11.46,
+"en": "medicine",
+"zh": "药"
+},
+{
+"s": 11.47,
+"e": 14.83,
+"en": "This helps us feel better when we are sick.",
+"zh": "药。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-01.mp3"
+},
+{
+"s": 12.43,
+"e": 15.09,
+"en": "Take this medicine three times a day.",
+"zh": "这个药一天吃三次。"
+},
+{
+"s": 17.08,
+"e": 18.08,
+"en": "hospital",
+"zh": "医院"
+},
+{
+"s": 18.09,
+"e": 20.97,
+"en": "Where sick people go to get better.",
+"zh": "医院。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-02.mp3"
+},
+{
+"s": 19.14,
+"e": 21.97,
+"en": "This there are no patients in the hospital.",
+"zh": "医院里没有病人。"
+},
+{
+"s": 24.01,
+"e": 24.99,
+"en": "earthquake",
+"zh": "地震"
+},
+{
+"s": 25.0,
+"e": 27.9,
+"en": "When the ground moves and shakes.",
+"zh": "地震。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-03.mp3"
+},
+{
+"s": 26.01,
+"e": 29.34,
+"en": "We couldn't use the road after the earthquake.",
+"zh": "地震后我们不能走那条路。"
+},
+{
+"s": 31.43,
+"e": 32.64,
+"en": "understand",
+"zh": "理解"
+},
+{
+"s": 32.65,
+"e": 34.98,
+"en": "To know something well.",
+"zh": "理解。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-04.mp3"
+},
+{
+"s": 33.68,
+"e": 36.13,
+"en": "He wants to understand the picture.",
+"zh": "他想看懂那幅画。"
+},
+{
+"s": 38.05,
+"e": 38.7,
+"en": "quit",
+"zh": "放弃；戒掉"
+},
+{
+"s": 38.71,
+"e": 41.16,
+"en": "To stop doing something.",
+"zh": "放弃；戒掉。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-05.mp3"
+},
+{
+"s": 39.65,
+"e": 41.64,
+"en": "My uncle quit smoking.",
+"zh": "我叔叔戒烟了。"
+},
+{
+"s": 43.6,
+"e": 44.38,
+"en": "truth",
+"zh": "真相"
+},
+{
+"s": 44.39,
+"e": 46.79,
+"en": "The state of being real.",
+"zh": "真相。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-06.mp3"
+},
+{
+"s": 45.34,
+"e": 47.37,
+"en": "I will tell only the truth.",
+"zh": "我只会说真话。"
+},
+{
+"s": 49.55,
+"e": 50.42,
+"en": "crash",
+"zh": "坠毁；撞毁"
+},
+{
+"s": 50.43,
+"e": 52.64,
+"en": "To drop suddenly.",
+"zh": "坠毁；撞毁。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-07.mp3"
+},
+{
+"s": 51.37,
+"e": 54.17,
+"en": "The plane crashed because of bad weather.",
+"zh": "飞机因为天气不好坠毁了。"
+},
+{
+"s": 56.21,
+"e": 56.95,
+"en": "visit",
+"zh": "拜访"
+},
+{
+"s": 56.96,
+"e": 59.31,
+"en": "To go and see someone.",
+"zh": "拜访。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-08.mp3"
+},
+{
+"s": 57.98,
+"e": 60.05,
+"en": "She visited my home today.",
+"zh": "她今天来我家看我。"
+},
+{
+"s": 61.97,
+"e": 62.76,
+"en": "great",
+"zh": "极好的"
+},
+{
+"s": 62.77,
+"e": 65.72,
+"en": "Good, large, famous.",
+"zh": "极好的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-09.mp3"
+},
+{
+"s": 63.73,
+"e": 65.94,
+"en": "Those fireworks are great.",
+"zh": "那些烟花太棒了。"
+},
+{
+"s": 67.94,
+"e": 68.6,
+"en": "kid",
+"zh": "小孩"
+},
+{
+"s": 68.61,
+"e": 70.24,
+"en": "Child.",
+"zh": "小孩。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-10.mp3"
+},
+{
+"s": 69.64,
+"e": 71.55,
+"en": "The kid is on a swing.",
+"zh": "那个小孩在秋千上。"
+},
+{
+"s": 73.56,
+"e": 74.42,
+"en": "player",
+"zh": "运动员；选手"
+},
+{
+"s": 74.43,
+"e": 77.48,
+"en": "Someone who takes part in a sport.",
+"zh": "运动员；选手。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-11.mp3"
+},
+{
+"s": 75.5,
+"e": 79.08,
+"en": "She is the best sports player in the school.",
+"zh": "她是学校里最棒的运动员。"
+},
+{
+"s": 81.19,
+"e": 82.02,
+"en": "speak",
+"zh": "说"
+},
+{
+"s": 82.03,
+"e": 84.14,
+"en": "To say words.",
+"zh": "说。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-12.mp3"
+},
+{
+"s": 83.09,
+"e": 85.62,
+"en": "The girl is speaking to her brother.",
+"zh": "那个女孩正在跟她哥哥说话。"
+},
+{
+"s": 87.67,
+"e": 88.74,
+"en": "always",
+"zh": "总是"
+},
+{
+"s": 88.75,
+"e": 90.72,
+"en": "All the time.",
+"zh": "总是。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-13.mp3"
+},
+{
+"s": 89.79,
+"e": 92.14,
+"en": "Always brush your teeth carefully.",
+"zh": "总是要认真刷牙。"
+},
+{
+"s": 94.16,
+"e": 94.98,
+"en": "kind",
+"zh": "友善的"
+},
+{
+"s": 94.99,
+"e": 97.37,
+"en": "Friendly and nice.",
+"zh": "友善的。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-14.mp3"
+},
+{
+"s": 96.02,
+"e": 99.33,
+"en": "Doctor was very kind to the sick woman.",
+"zh": "医生对那位生病的女士非常友善。"
+},
+{
+"s": 101.43,
+"e": 102.3,
+"en": "plane",
+"zh": "飞机"
+},
+{
+"s": 102.31,
+"e": 105.19,
+"en": "A machine that flies in the air.",
+"zh": "飞机。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-15.mp3"
+},
+{
+"s": 103.35,
+"e": 105.66,
+"en": "I go to japan by plane.",
+"zh": "我坐飞机去日本。"
+},
+{
+"s": 107.7,
+"e": 108.67,
+"en": "soon",
+"zh": "很快"
+},
+{
+"s": 108.68,
+"e": 110.84,
+"en": "In a short time.",
+"zh": "很快。",
+"u": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/def/atr-rv-b-def-15-16.mp3"
+},
+{
+"s": 109.61,
+"e": 111.8,
+"en": "The meeting will start soon.",
+"zh": "会议很快就要开始了。"
+}
+]
+},
+{
+"title": "Reading for Vocabulary B · Lesson 15 Reading: Great Player, Great Heart",
+"book": "Reading for Vocabulary B",
+"lesson": 15,
+"part": "Reading",
+"audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-30.mp3",
+"audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/audio/atr-rv-b-30.mp3",
+"img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@52/atr/rv-b/v1/img/read_15.jpg",
+"sentences": [
+{
+"s": 8.0,
+"e": 13.83,
+"en": "Great Player, Great Heart.",
+"zh": "伟大的球员，伟大的心。"
+},
+{
+"s": 15.8,
+"e": 18.96,
+"en": "Roberto Clement loved to play baseball.",
+"zh": "罗伯托·克莱门特热爱打棒球。"
+},
+{
+"s": 19.33,
+"e": 22.66,
+"en": "As a kid he played baseball in Puerto Rico.",
+"zh": "小时候他在波多黎各打棒球。"
+},
+{
+"s": 23.08,
+"e": 28.54,
+"en": "When Roberto was 19, he left Puerto Rico to play in the United States.",
+"zh": "罗伯托 19 岁时离开波多黎各，去美国打球。"
+},
+{
+"s": 29.19,
+"e": 31.1,
+"en": "Roberto was a great player.",
+"zh": "罗伯托是个了不起的球员。"
+},
+{
+"s": 31.42,
+"e": 34.84,
+"en": "He was also a great man with a big heart.",
+"zh": "他也是个心胸宽广的了不起的人。"
+},
+{
+"s": 35.61,
+"e": 39.38,
+"en": "At first living in the United States was very hard.",
+"zh": "起初在美国的生活非常艰难。"
+},
+{
+"s": 39.8,
+"e": 41.78,
+"en": "Roberto couldn't speak English.",
+"zh": "罗伯托不会说英语。"
+},
+{
+"s": 42.46,
+"e": 46.36,
+"en": "People could not understand him because he spoke Spanish.",
+"zh": "人们听不懂他说话，因为他说西班牙语。"
+},
+{
+"s": 47.17,
+"e": 51.14,
+"en": "Some people treated him differently because he was from Puerto Rico.",
+"zh": "有些人因为他是波多黎各人而对他另眼相看。"
+},
+{
+"s": 51.85,
+"e": 55.15,
+"en": "But Roberto loved baseball so he didn't quit.",
+"zh": "但罗伯托热爱棒球，所以他没有放弃。"
+},
+{
+"s": 55.69,
+"e": 57.82,
+"en": "He worked hard and played well.",
+"zh": "他努力训练，打得很好。"
+},
+{
+"s": 58.51,
+"e": 62.6,
+"en": "People liked him for this and because he always told the truth.",
+"zh": "人们因此喜欢他，也因为他总是说真话。"
+},
+{
+"s": 63.59,
+"e": 65.86,
+"en": "Roberto was also very kind.",
+"zh": "罗伯托也非常善良。"
+},
+{
+"s": 66.18,
+"e": 67.69,
+"en": "He liked helping others.",
+"zh": "他喜欢帮助别人。"
+},
+{
+"s": 68.21,
+"e": 71.06,
+"en": "He often visited sick children in hospitals.",
+"zh": "他常常去医院看望生病的孩子。"
+},
+{
+"s": 71.96,
+"e": 75.28,
+"en": "In 1972 there was a big earthquake.",
+"zh": "1972 年发生了一场大地震。"
+},
+{
+"s": 75.81,
+"e": 77.42,
+"en": "Many people needed help.",
+"zh": "很多人需要帮助。"
+},
+{
+"s": 78.16,
+"e": 81.67,
+"en": "Their homes were gone and they had no place to live.",
+"zh": "他们的家没了，无处可住。"
+},
+{
+"s": 82.56,
+"e": 86.71,
+"en": "Roberto collected food, money and medicine for these people.",
+"zh": "罗伯托为这些人募集食物、钱和药。"
+},
+{
+"s": 87.45,
+"e": 90.65,
+"en": "He also used some of his own money to help them.",
+"zh": "他还用自己的钱帮助他们。"
+},
+{
+"s": 91.58,
+"e": 95.1,
+"en": "On December 31st Roberto got on a plane.",
+"zh": "12 月 31 日，罗伯托上了一架飞机。"
+},
+{
+"s": 95.4,
+"e": 99.32,
+"en": "He was going to visit the people he had helped in the earthquake.",
+"zh": "他要去探望地震中他帮助过的人。"
+},
+{
+"s": 99.97,
+"e": 102.16,
+"en": "But there was a problem with the plane.",
+"zh": "但飞机出了问题。"
+},
+{
+"s": 102.69,
+"e": 105.16,
+"en": "It crashed soon after taking off.",
+"zh": "起飞后不久就坠毁了。"
+},
+{
+"s": 105.95,
+"e": 107.96,
+"en": "Roberto Clement died that day.",
+"zh": "罗伯托·克莱门特在那天去世了。"
+},
+{
+"s": 108.43,
+"e": 112.48,
+"en": "Both a great baseball player and a great man were lost.",
+"zh": "一位伟大的棒球运动员和一位伟大的人就这样离开了。"
+}
+]
+}
+]
+}
