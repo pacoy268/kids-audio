@@ -1,26 +1,26 @@
 {
  "book": "2000 Core English Words 1",
  "version": "20261215w1",
- "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/img/cover.jpg",
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/img/cover.jpg",
  "courses": [
   {
    "title": "2000 Core English Words 1 · Unit 01 Reading Practice: Ease Your Pain at Home",
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/img/read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/img/read.jpg",
    "sentences": [
     {
      "s": 1.25,
-     "e": 2.73,
+     "e": 2.71,
      "en": "Ease Your Pain at Home",
      "zh": "在家缓解疼痛"
     },
     {
      "s": 5.71,
-     "e": 7.02,
+     "e": 7.01,
      "en": "Are you in pain?",
      "zh": "你疼吗？"
     },
@@ -31,21 +31,21 @@
      "zh": "你不一定总要去看医生或吃药。"
     },
     {
-     "s": 11.57,
+     "s": 11.63,
      "e": 14.4,
      "en": "Here are some ways to feel better at home.",
      "zh": "这里有一些在家让自己舒服一点的办法。"
     },
     {
-     "s": 15.04,
-     "e": 15.88,
+     "s": 15.12,
+     "e": 15.94,
      "en": "HEADACHES",
      "zh": "头痛",
      "hd": 1
     },
     {
      "s": 16.91,
-     "e": 22.14,
+     "e": 22.13,
      "en": "In many countries in Asia, some people ease headaches with a towel and some water.",
      "zh": "在亚洲的许多国家，有些人用毛巾和水来缓解头痛。"
     },
@@ -57,112 +57,112 @@
     },
     {
      "s": 26.8,
-     "e": 29.95,
+     "e": 29.94,
      "en": "Or you can put the hot towel on the back of your neck.",
      "zh": "或者你也可以把热毛巾放在脖子后面。"
     },
     {
-     "s": 30.91,
-     "e": 32.06,
+     "s": 30.98,
+     "e": 32.11,
      "en": "STOMACHACHES",
      "zh": "胃痛",
      "hd": 1
     },
     {
      "s": 33.1,
-     "e": 34.46,
+     "e": 34.45,
      "en": "Does your stomach hurt?",
      "zh": "你的胃疼吗？"
     },
     {
-     "s": 35.05,
-     "e": 36.46,
+     "s": 35.04,
+     "e": 36.44,
      "en": "Try a special tea.",
      "zh": "试试一种特别的茶。"
     },
     {
      "s": 37.17,
-     "e": 40.09,
+     "e": 40.07,
      "en": "Chamomile is a flower from Europe and Asia.",
      "zh": "洋甘菊是一种来自欧洲和亚洲的花。"
     },
     {
      "s": 40.73,
-     "e": 43.27,
+     "e": 43.63,
      "en": "Germans drink chamomile tea for stomachaches.",
      "zh": "德国人喝洋甘菊茶来治胃痛。"
     },
     {
-     "s": 43.32,
-     "e": 45.16,
+     "s": 44.56,
+     "e": 45.21,
      "en": "TOOTHACHE",
      "zh": "牙痛",
      "hd": 1
     },
     {
-     "s": 46.08,
-     "e": 48.68,
+     "s": 46.16,
+     "e": 48.67,
      "en": "Some people use garlic for a toothache.",
      "zh": "有些人用大蒜来治牙痛。"
     },
     {
      "s": 49.36,
-     "e": 53.95,
+     "e": 53.93,
      "en": "You can chew the garlic or you can mix it with salt and put it on your tooth.",
      "zh": "你可以嚼大蒜，也可以把它和盐混在一起敷在牙齿上。"
     },
     {
-     "s": 54.51,
-     "e": 55.6,
+     "s": 54.5,
+     "e": 55.58,
      "en": "No more pain.",
      "zh": "不再疼了。"
     },
     {
      "s": 56.21,
-     "e": 58.63,
+     "e": 58.62,
      "en": "If it still hurts, go to the dentist!",
      "zh": "如果还疼，就去看牙医！"
     },
     {
      "s": 59.7,
-     "e": 60.49,
+     "e": 60.54,
      "en": "BURNS",
      "zh": "烫伤",
      "hd": 1
     },
     {
-     "s": 61.42,
-     "e": 63.51,
+     "s": 61.41,
+     "e": 63.49,
      "en": "Ouch, the stove was too hot!",
      "zh": "哎哟，炉子太烫了！"
     },
     {
      "s": 64.03,
-     "e": 65.97,
+     "e": 65.95,
      "en": "Now you have a burn on your finger.",
      "zh": "现在你手指上烫伤了。"
     },
     {
-     "s": 66.46,
-     "e": 70.27,
+     "s": 66.45,
+     "e": 70.26,
      "en": "This may sound funny, but some people use mustard for that.",
      "zh": "这听起来也许好笑，但有些人用芥末来治。"
     },
     {
-     "s": 70.9,
-     "e": 73.64,
+     "s": 70.98,
+     "e": 73.62,
      "en": "First, put your hand in cold water.",
      "zh": "首先，把手放进冷水里。"
     },
     {
-     "s": 73.98,
-     "e": 76.35,
+     "s": 74.06,
+     "e": 76.33,
      "en": "Then, put mustard on your skin.",
      "zh": "然后，把芥末涂在皮肤上。"
     },
     {
      "s": 76.8,
-     "e": 77.96,
+     "e": 77.94,
      "en": "No more pain!",
      "zh": "不再疼了！"
     }
@@ -173,9 +173,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/img/kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/img/kv2.jpg",
    "sentences": [
     {
      "s": 1.15,
@@ -238,7 +238,7 @@
      "def": 1
     },
     {
-     "s": 29.0,
+     "s": 29.08,
      "e": 30.92,
      "en": "She is touching her neck.",
      "zh": "她摸着她的脖子。"
@@ -260,13 +260,13 @@
      "def": 1
     },
     {
-     "s": 37.69,
+     "s": 37.77,
      "e": 40.25,
      "en": "He has a pain in his arm.",
      "zh": "他的手臂有点疼。"
     },
     {
-     "s": 41.07,
+     "s": 41.15,
      "e": 42.3,
      "en": "sick",
      "zh": "生病的",
@@ -297,7 +297,7 @@
      "pos": "n."
     },
     {
-     "s": 53.44,
+     "s": 53.52,
      "e": 56.96,
      "en": "Skin is the outer part of a person's whole body.",
      "zh": "皮肤是一个人整个身体的外层。",
@@ -326,7 +326,7 @@
      "def": 1
     },
     {
-     "s": 67.81,
+     "s": 67.89,
      "e": 69.94,
      "en": "Her hands are on her stomach.",
      "zh": "她的手放在肚子上。"
@@ -348,7 +348,7 @@
      "def": 1
     },
     {
-     "s": 77.31,
+     "s": 77.39,
      "e": 80.98,
      "en": "She has a stomachache because she ate too much.",
      "zh": "她肚子疼，因为她吃太多了。"
@@ -404,9 +404,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@86/atr/w2000-1/v1/img/kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@87/atr/w2000-1/v1/img/kv1.jpg",
    "sentences": [
     {
      "s": 9.14,
@@ -557,7 +557,7 @@
      "def": 1
     },
     {
-     "s": 74.9,
+     "s": 74.98,
      "e": 77.28,
      "en": "She is holding up one finger.",
      "zh": "她竖起一根手指。"
@@ -579,7 +579,7 @@
      "def": 1
     },
     {
-     "s": 84.56,
+     "s": 84.64,
      "e": 86.01,
      "en": "Homework gives him a headache.",
      "zh": "作业让他头痛。"
@@ -594,7 +594,7 @@
      "pos": "adj."
     },
     {
-     "s": 88.72,
+     "s": 88.8,
      "e": 92.04,
      "en": "Someone who is healthy is strong and well.",
      "zh": "健康的人身体强壮、状态良好。",
@@ -623,7 +623,7 @@
      "def": 1
     },
     {
-     "s": 101.97,
+     "s": 102.05,
      "e": 105.82,
      "en": "His back hurts because he worked hard all day.",
      "zh": "他的背疼，因为他辛苦工作了一整天。"
