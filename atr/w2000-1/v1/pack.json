@@ -1,16 +1,16 @@
 {
  "book": "2000 Core English Words 1",
  "version": "20261215w1",
- "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/cover.jpg",
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/cover.jpg",
  "courses": [
   {
    "title": "2000 Core English Words 1 · Unit 16 Reading Practice: The Survivor",
    "book": "2000 Core English Words 1",
    "lesson": 16,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-81.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-81.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u16_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-81.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-81.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u16_read.jpg",
    "sentences": [
     {
      "s": 0.92,
@@ -79,9 +79,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 16,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-80.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-80.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u16_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-80.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-80.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u16_kv2.jpg",
    "sentences": [
     {
      "s": 1.03,
@@ -172,7 +172,7 @@
      "zh": "雪覆盖了地面和树木。"
     },
     {
-     "s": 42.75,
+     "s": 42.72,
      "e": 43.9,
      "en": "steam",
      "zh": "蒸汽",
@@ -310,9 +310,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 16,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-78.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-78.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u16_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-78.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-78.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u16_kv1.jpg",
    "sentences": [
     {
      "s": 9.57,
@@ -541,9 +541,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 15,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-76.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-76.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u15_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-76.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-76.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u15_read.jpg",
    "sentences": [
     {
      "s": 1.02,
@@ -600,9 +600,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 15,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-75.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-75.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u15_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-75.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-75.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u15_kv2.jpg",
    "sentences": [
     {
      "s": 1.03,
@@ -831,9 +831,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 15,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-73.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-73.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u15_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-73.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-73.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u15_kv1.jpg",
    "sentences": [
     {
      "s": 9.43,
@@ -1062,9 +1062,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 14,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-71.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-71.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u14_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-71.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-71.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u14_read.jpg",
    "sentences": [
     {
      "s": 1.0,
@@ -1181,9 +1181,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 14,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-70.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-70.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u14_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-70.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-70.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u14_kv2.jpg",
    "sentences": [
     {
      "s": 0.99,
@@ -1412,9 +1412,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 14,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-68.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-68.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u14_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-68.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-68.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u14_kv1.jpg",
    "sentences": [
     {
      "s": 9.36,
@@ -1643,9 +1643,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 13,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-66.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-66.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u13_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-66.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-66.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u13_read.jpg",
    "sentences": [
     {
      "s": 1.04,
@@ -1768,9 +1768,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 13,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-65.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-65.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u13_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-65.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-65.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u13_kv2.jpg",
    "sentences": [
     {
      "s": 1.17,
@@ -1839,7 +1839,7 @@
      "zh": "夏天他穿凉鞋。"
     },
     {
-     "s": 31.11,
+     "s": 31.08,
      "e": 32.26,
      "en": "scarf",
      "zh": "围巾",
@@ -1883,7 +1883,7 @@
      "zh": "他们穿短裤踢足球。"
     },
     {
-     "s": 51.97,
+     "s": 51.94,
      "e": 53.1,
      "en": "skirt",
      "zh": "裙子",
@@ -1999,9 +1999,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 13,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-63.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-63.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u13_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-63.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-63.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u13_kv1.jpg",
    "sentences": [
     {
      "s": 9.67,
@@ -2230,9 +2230,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 12,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-61.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-61.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u12_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-61.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-61.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u12_read.jpg",
    "sentences": [
     {
      "s": 0.98,
@@ -2271,7 +2271,7 @@
      "zh": "布拉德利：能。应该可以。"
     },
     {
-     "s": 35.58,
+     "s": 35.51,
      "e": 39.82,
      "en": "Mom: By the way, dear… Did you pick out the clothes you want to donate?",
      "zh": "妈妈：顺便问一下，亲爱的……你挑好要捐的衣服了吗？"
@@ -2337,9 +2337,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 12,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-60.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-60.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u12_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-60.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-60.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u12_kv2.jpg",
    "sentences": [
     {
      "s": 0.99,
@@ -2430,7 +2430,7 @@
      "zh": "她有一件新的粉色毛衣。"
     },
     {
-     "s": 41.83,
+     "s": 41.78,
      "e": 43.08,
      "en": "sweatshirt",
      "zh": "卫衣",
@@ -2568,9 +2568,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 12,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-58.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-58.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u12_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-58.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-58.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u12_kv1.jpg",
    "sentences": [
     {
      "s": 0.96,
@@ -2799,9 +2799,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 11,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-56.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-56.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u11_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-56.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-56.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u11_read.jpg",
    "sentences": [
     {
      "s": 1.03,
@@ -2888,9 +2888,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 11,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-55.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-55.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u11_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-55.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-55.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u11_kv2.jpg",
    "sentences": [
     {
      "s": 0.91,
@@ -3069,7 +3069,7 @@
      "zh": "她得把这件衬衫退掉，因为不合身。"
     },
     {
-     "s": 87.09,
+     "s": 87.07,
      "e": 88.26,
      "en": "style",
      "zh": "风格；款式",
@@ -3119,9 +3119,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 11,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-53.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-53.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u11_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-53.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-53.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u11_kv1.jpg",
    "sentences": [
     {
      "s": 8.71,
@@ -3350,9 +3350,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 10,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-51.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-51.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u10_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-51.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-51.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u10_read.jpg",
    "sentences": [
     {
      "s": 0.96,
@@ -3421,9 +3421,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 10,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-50.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-50.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u10_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-50.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-50.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u10_kv2.jpg",
    "sentences": [
     {
      "s": 0.87,
@@ -3558,7 +3558,7 @@
      "zh": "他在一家自行车店工作。"
     },
     {
-     "s": 54.31,
+     "s": 54.28,
      "e": 55.48,
      "en": "shopper",
      "zh": "购物者",
@@ -3580,7 +3580,7 @@
      "zh": "店里挤满了购物的人。"
     },
     {
-     "s": 63.43,
+     "s": 63.4,
      "e": 64.72,
      "en": "supermarket",
      "zh": "超市",
@@ -3652,9 +3652,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 10,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-48.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-48.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u10_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-48.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-48.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u10_kv1.jpg",
    "sentences": [
     {
      "s": 8.53,
@@ -3883,9 +3883,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 9,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-46.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-46.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u09_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-46.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-46.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u09_read.jpg",
    "sentences": [
     {
      "s": 0.98,
@@ -4053,9 +4053,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 9,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-45.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-45.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u09_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-45.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-45.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u09_kv2.jpg",
    "sentences": [
     {
      "s": 1.0,
@@ -4284,9 +4284,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 9,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-43.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-43.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u09_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-43.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-43.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u09_kv1.jpg",
    "sentences": [
     {
      "s": 8.23,
@@ -4515,9 +4515,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 8,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-41.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-41.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u08_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-41.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-41.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u08_read.jpg",
    "sentences": [
     {
      "s": 1.03,
@@ -4650,9 +4650,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 8,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-40.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-40.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u08_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-40.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-40.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u08_kv2.jpg",
    "sentences": [
     {
      "s": 0.91,
@@ -4787,7 +4787,7 @@
      "zh": "蔬菜汤看起来不错。"
     },
     {
-     "s": 64.4,
+     "s": 64.32,
      "e": 65.54,
      "en": "stove",
      "zh": "炉子；灶",
@@ -4881,9 +4881,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 8,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-38.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-38.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u08_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-38.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-38.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u08_kv1.jpg",
    "sentences": [
     {
      "s": 8.51,
@@ -5112,9 +5112,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 7,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-36.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-36.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u07_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-36.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-36.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u07_read.jpg",
    "sentences": [
     {
      "s": 0.99,
@@ -5123,7 +5123,7 @@
      "zh": "纽约走起：团体大巴游"
     },
     {
-     "s": 7.26,
+     "s": 7.17,
      "e": 11.92,
      "en": "Phone: (212) 678-4532",
      "zh": "电话：(212) 678-4532"
@@ -5322,9 +5322,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 7,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-35.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-35.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u07_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-35.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-35.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u07_kv2.jpg",
    "sentences": [
     {
      "s": 1.07,
@@ -5553,9 +5553,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 7,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-33.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-33.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u07_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-33.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-33.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u07_kv1.jpg",
    "sentences": [
     {
      "s": 6.43,
@@ -5784,9 +5784,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 6,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-31.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-31.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u06_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-31.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-31.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u06_read.jpg",
    "sentences": [
     {
      "s": 1.02,
@@ -5897,9 +5897,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 6,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-30.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-30.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u06_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-30.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-30.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u06_kv2.jpg",
    "sentences": [
     {
      "s": 0.95,
@@ -6128,9 +6128,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 6,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-28.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-28.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u06_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-28.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-28.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u06_kv1.jpg",
    "sentences": [
     {
      "s": 8.43,
@@ -6359,9 +6359,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 5,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-26.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-26.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u05_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-26.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-26.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u05_read.jpg",
    "sentences": [
     {
      "s": 1.13,
@@ -6472,9 +6472,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 5,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-25.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-25.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u05_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-25.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-25.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u05_kv2.jpg",
    "sentences": [
     {
      "s": 0.99,
@@ -6703,9 +6703,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 5,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-23.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-23.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u05_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-23.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-23.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u05_kv1.jpg",
    "sentences": [
     {
      "s": 8.31,
@@ -6934,9 +6934,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 4,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-21.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-21.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u04_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-21.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-21.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u04_read.jpg",
    "sentences": [
     {
      "s": 1.0,
@@ -7133,9 +7133,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 4,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-20.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-20.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u04_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-20.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-20.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u04_kv2.jpg",
    "sentences": [
     {
      "s": 0.91,
@@ -7248,7 +7248,7 @@
      "zh": "帆船是享受海洋的好方式。"
     },
     {
-     "s": 55.27,
+     "s": 55.19,
      "e": 56.48,
      "en": "skateboard",
      "zh": "滑板",
@@ -7364,9 +7364,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 4,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-18.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-18.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u04_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-18.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-18.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u04_kv1.jpg",
    "sentences": [
     {
      "s": 9.14,
@@ -7595,9 +7595,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 3,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-16.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-16.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u03_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-16.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-16.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u03_read.jpg",
    "sentences": [
     {
      "s": 1.0,
@@ -7736,9 +7736,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 3,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-15.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-15.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u03_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-15.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-15.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u03_kv2.jpg",
    "sentences": [
     {
      "s": 1.1,
@@ -7779,7 +7779,7 @@
      "def": 1
     },
     {
-     "s": 18.06,
+     "s": 17.76,
      "e": 20.3,
      "en": "Their mom is pulling them on a sled.",
      "zh": "他们的妈妈正用雪橇拉着他们。"
@@ -7967,9 +7967,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 3,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-13.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-13.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u03_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-13.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-13.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u03_kv1.jpg",
    "sentences": [
     {
      "s": 8.91,
@@ -8198,9 +8198,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 2,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-11.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-11.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u02_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-11.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-11.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u02_read.jpg",
    "sentences": [
     {
      "s": 0.96,
@@ -8227,7 +8227,7 @@
      "zh": "哦！哦！他出事故了吗？"
     },
     {
-     "s": 15.4,
+     "s": 15.36,
      "e": 16.87,
      "en": "Did he break a bone?",
      "zh": "他骨折了吗？"
@@ -8323,9 +8323,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 2,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-10.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-10.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u02_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-10.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-10.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u02_kv2.jpg",
    "sentences": [
     {
      "s": 1.07,
@@ -8438,7 +8438,7 @@
      "zh": "护士们今天很忙。"
     },
     {
-     "s": 50.51,
+     "s": 50.46,
      "e": 51.62,
      "en": "safety",
      "zh": "安全",
@@ -8554,9 +8554,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 2,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-08.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-08.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u02_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-08.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-08.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u02_kv1.jpg",
    "sentences": [
     {
      "s": 9.1,
@@ -8785,9 +8785,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u01_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u01_read.jpg",
    "sentences": [
     {
      "s": 1.25,
@@ -8950,9 +8950,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u01_kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u01_kv2.jpg",
    "sentences": [
     {
      "s": 1.15,
@@ -9181,9 +9181,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@89/atr/w2000-1/v1/img/u01_kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@90/atr/w2000-1/v1/img/u01_kv1.jpg",
    "sentences": [
     {
      "s": 9.14,
@@ -9356,7 +9356,7 @@
      "def": 1
     },
     {
-     "s": 84.19,
+     "s": 84.16,
      "e": 86.01,
      "en": "Homework gives him a headache.",
      "zh": "作业让他头痛。"
