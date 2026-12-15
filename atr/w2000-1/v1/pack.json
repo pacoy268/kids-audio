@@ -1,0 +1,606 @@
+{
+ "book": "2000 Core English Words 1",
+ "version": "20261215w1",
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/img/cover.jpg",
+ "courses": [
+  {
+   "title": "2000 Core English Words 1 · Unit 01 Key Vocabulary 1: Body & Health",
+   "book": "2000 Core English Words 1",
+   "lesson": 1,
+   "part": "Key Vocabulary 1",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/img/kv1.jpg",
+   "sentences": [
+    {
+     "s": 9.14,
+     "e": 10.34,
+     "en": "blood",
+     "zh": "血；血液",
+     "v": 1,
+     "ipa": "/blʌd/",
+     "pos": "n."
+    },
+    {
+     "s": 10.81,
+     "e": 13.6,
+     "en": "Blood is the red liquid in your body.",
+     "zh": "血液是身体里的红色液体。",
+     "def": 1
+    },
+    {
+     "s": 15.04,
+     "e": 17.25,
+     "en": "The doctor checks the blood.",
+     "zh": "医生检查血液。"
+    },
+    {
+     "s": 17.99,
+     "e": 19.24,
+     "en": "body",
+     "zh": "身体",
+     "v": 1,
+     "ipa": "/ˈbɒdi/",
+     "pos": "n."
+    },
+    {
+     "s": 19.85,
+     "e": 22.5,
+     "en": "The body is the whole physical person.",
+     "zh": "身体就是人的整个躯体。",
+     "def": 1
+    },
+    {
+     "s": 23.5,
+     "e": 26.15,
+     "en": "Exercise is good for the body.",
+     "zh": "锻炼对身体有好处。"
+    },
+    {
+     "s": 27.03,
+     "e": 28.14,
+     "en": "chin",
+     "zh": "下巴",
+     "v": 1,
+     "ipa": "/tʃɪn/",
+     "pos": "n."
+    },
+    {
+     "s": 28.72,
+     "e": 32.43,
+     "en": "The chin is the bottom part of your face below your mouth.",
+     "zh": "下巴是嘴下方脸部最下面的部分。",
+     "def": 1
+    },
+    {
+     "s": 33.46,
+     "e": 35.88,
+     "en": "There is some food on your chin.",
+     "zh": "你的下巴上沾了点食物。"
+    },
+    {
+     "s": 36.83,
+     "e": 38.2,
+     "en": "dentist",
+     "zh": "牙医",
+     "v": 1,
+     "ipa": "/ˈdentɪst/",
+     "pos": "n."
+    },
+    {
+     "s": 38.77,
+     "e": 41.87,
+     "en": "A dentist is a doctor who takes care of teeth.",
+     "zh": "牙医是照料牙齿的医生。",
+     "def": 1
+    },
+    {
+     "s": 42.97,
+     "e": 46.03,
+     "en": "People should see a dentist twice a year.",
+     "zh": "人们应该一年看两次牙医。"
+    },
+    {
+     "s": 46.87,
+     "e": 48.4,
+     "en": "doctor",
+     "zh": "医生",
+     "v": 1,
+     "ipa": "/ˈdɒktər/",
+     "pos": "n."
+    },
+    {
+     "s": 48.81,
+     "e": 51.63,
+     "en": "A doctor is someone who helps sick people.",
+     "zh": "医生是帮助病人的人。",
+     "def": 1
+    },
+    {
+     "s": 52.58,
+     "e": 55.26,
+     "en": "The doctor smiles at the baby.",
+     "zh": "医生对婴儿微笑。"
+    },
+    {
+     "s": 56.23,
+     "e": 57.34,
+     "en": "ease",
+     "zh": "减轻；缓解",
+     "v": 1,
+     "ipa": "/iːz/",
+     "pos": "v."
+    },
+    {
+     "s": 57.91,
+     "e": 62.12,
+     "en": "To ease something is to make it hurt less or bother you less.",
+     "zh": "减轻某物就是让它不那么疼、不那么困扰你。",
+     "def": 1
+    },
+    {
+     "s": 63.12,
+     "e": 67.15,
+     "en": "If a part of your body hurts, ice can ease the pain.",
+     "zh": "如果身体某个部位疼，冰可以减轻疼痛。"
+    },
+    {
+     "s": 68.03,
+     "e": 69.4,
+     "en": "finger",
+     "zh": "手指",
+     "v": 1,
+     "ipa": "/ˈfɪŋɡər/",
+     "pos": "n."
+    },
+    {
+     "s": 69.97,
+     "e": 74.0,
+     "en": "A finger is one of the five long thin parts on your hand.",
+     "zh": "手指是手上五根细长的部分之一。",
+     "def": 1
+    },
+    {
+     "s": 74.9,
+     "e": 77.28,
+     "en": "She is holding up one finger.",
+     "zh": "她竖起一根手指。"
+    },
+    {
+     "s": 78.37,
+     "e": 78.85,
+     "en": "headache",
+     "zh": "头痛",
+     "v": 1,
+     "ipa": "/ˈhedeɪk/",
+     "pos": "n."
+    },
+    {
+     "s": 79.97,
+     "e": 83.09,
+     "en": "A headache is a pain one feels in their head.",
+     "zh": "头痛是头部感到的疼痛。",
+     "def": 1
+    },
+    {
+     "s": 84.56,
+     "e": 86.01,
+     "en": "Homework gives him a headache.",
+     "zh": "作业让他头痛。"
+    },
+    {
+     "s": 86.95,
+     "e": 88.2,
+     "en": "healthy",
+     "zh": "健康的",
+     "v": 1,
+     "ipa": "/ˈhelθi/",
+     "pos": "adj."
+    },
+    {
+     "s": 88.72,
+     "e": 92.04,
+     "en": "Someone who is healthy is strong and well.",
+     "zh": "健康的人身体强壮、状态良好。",
+     "def": 1
+    },
+    {
+     "s": 93.04,
+     "e": 95.93,
+     "en": "I run and eat well to stay healthy.",
+     "zh": "我跑步、吃得好，以保持健康。"
+    },
+    {
+     "s": 96.91,
+     "e": 98.04,
+     "en": "hurt",
+     "zh": "受伤；疼",
+     "v": 1,
+     "ipa": "/hɜːrt/",
+     "pos": "v."
+    },
+    {
+     "s": 98.62,
+     "e": 101.15,
+     "en": "To be hurt is to be in pain.",
+     "zh": "受伤就是感到疼痛。",
+     "def": 1
+    },
+    {
+     "s": 101.97,
+     "e": 105.82,
+     "en": "His back hurts because he worked hard all day.",
+     "zh": "他的背疼，因为他辛苦工作了一整天。"
+    }
+   ]
+  },
+  {
+   "title": "2000 Core English Words 1 · Unit 01 Key Vocabulary 2: Body & Health",
+   "book": "2000 Core English Words 1",
+   "lesson": 1,
+   "part": "Key Vocabulary 2",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/img/kv2.jpg",
+   "sentences": [
+    {
+     "s": 1.15,
+     "e": 2.32,
+     "en": "lips",
+     "zh": "嘴唇",
+     "v": 1,
+     "ipa": "/lɪps/",
+     "pos": "n."
+    },
+    {
+     "s": 2.94,
+     "e": 6.44,
+     "en": "The lips are the two soft parts around one's mouth.",
+     "zh": "嘴唇是嘴周围两片柔软的部分。",
+     "def": 1
+    },
+    {
+     "s": 7.53,
+     "e": 10.9,
+     "en": "My lips are dry because of the cold weather.",
+     "zh": "因为天气冷，我的嘴唇很干。"
+    },
+    {
+     "s": 11.89,
+     "e": 13.16,
+     "en": "medicine",
+     "zh": "药",
+     "v": 1,
+     "ipa": "/ˈmedəsən/",
+     "pos": "n."
+    },
+    {
+     "s": 13.84,
+     "e": 17.71,
+     "en": "Medicine is a substance that you take to treat an illness.",
+     "zh": "药是你服用用来治病的物质。",
+     "def": 1
+    },
+    {
+     "s": 18.69,
+     "e": 21.62,
+     "en": "Take this medicine three times a day.",
+     "zh": "这种药一天吃三次。"
+    },
+    {
+     "s": 22.51,
+     "e": 23.64,
+     "en": "neck",
+     "zh": "脖子",
+     "v": 1,
+     "ipa": "/nek/",
+     "pos": "n."
+    },
+    {
+     "s": 24.21,
+     "e": 28.16,
+     "en": "The neck is the body part between one's head and shoulders.",
+     "zh": "脖子是头和肩膀之间的身体部位。",
+     "def": 1
+    },
+    {
+     "s": 29.0,
+     "e": 30.92,
+     "en": "She is touching her neck.",
+     "zh": "她摸着她的脖子。"
+    },
+    {
+     "s": 31.79,
+     "e": 33.0,
+     "en": "pain",
+     "zh": "疼痛",
+     "v": 1,
+     "ipa": "/peɪn/",
+     "pos": "n."
+    },
+    {
+     "s": 33.7,
+     "e": 36.84,
+     "en": "Pain is the feeling caused by something that hurts.",
+     "zh": "疼痛是由让人受伤的东西引起的感觉。",
+     "def": 1
+    },
+    {
+     "s": 37.69,
+     "e": 40.25,
+     "en": "He has a pain in his arm.",
+     "zh": "他的手臂有点疼。"
+    },
+    {
+     "s": 41.08,
+     "e": 42.3,
+     "en": "sick",
+     "zh": "生病的",
+     "v": 1,
+     "ipa": "/sɪk/",
+     "pos": "adj."
+    },
+    {
+     "s": 43.01,
+     "e": 46.79,
+     "en": "If someone is sick, they do not feel well or healthy.",
+     "zh": "如果一个人生病了，他就会感觉不舒服、不健康。",
+     "def": 1
+    },
+    {
+     "s": 47.71,
+     "e": 50.87,
+     "en": "A lot of people get sick during the winter.",
+     "zh": "冬天很多人会生病。"
+    },
+    {
+     "s": 51.79,
+     "e": 52.92,
+     "en": "skin",
+     "zh": "皮肤",
+     "v": 1,
+     "ipa": "/skɪn/",
+     "pos": "n."
+    },
+    {
+     "s": 53.45,
+     "e": 56.96,
+     "en": "Skin is the outer part of a person's whole body.",
+     "zh": "皮肤是一个人整个身体的外层。",
+     "def": 1
+    },
+    {
+     "s": 58.15,
+     "e": 60.14,
+     "en": "They take care of their skin.",
+     "zh": "他们护理自己的皮肤。"
+    },
+    {
+     "s": 61.07,
+     "e": 62.32,
+     "en": "stomach",
+     "zh": "胃；肚子",
+     "v": 1,
+     "ipa": "/ˈstʌmək/",
+     "pos": "n."
+    },
+    {
+     "s": 62.89,
+     "e": 66.85,
+     "en": "The stomach is located in the middle, front part of the body.",
+     "zh": "胃位于身体中部的前面。",
+     "def": 1
+    },
+    {
+     "s": 67.81,
+     "e": 69.94,
+     "en": "Her hands are on her stomach.",
+     "zh": "她的手放在肚子上。"
+    },
+    {
+     "s": 70.99,
+     "e": 72.44,
+     "en": "stomachache",
+     "zh": "胃痛；肚子疼",
+     "v": 1,
+     "ipa": "/ˈstʌməkeɪk/",
+     "pos": "n."
+    },
+    {
+     "s": 73.01,
+     "e": 76.4,
+     "en": "A stomachache is a pain one feels in their stomach.",
+     "zh": "肚子疼是胃部感到的疼痛。",
+     "def": 1
+    },
+    {
+     "s": 77.31,
+     "e": 80.98,
+     "en": "She has a stomachache because she ate too much.",
+     "zh": "她肚子疼，因为她吃太多了。"
+    },
+    {
+     "s": 81.99,
+     "e": 83.1,
+     "en": "tooth",
+     "zh": "牙齿",
+     "v": 1,
+     "ipa": "/tuːθ/",
+     "pos": "n."
+    },
+    {
+     "s": 83.55,
+     "e": 87.34,
+     "en": "A tooth is one of the small hard things inside the mouth.",
+     "zh": "牙齿是嘴里又小又硬的东西之一。",
+     "def": 1
+    },
+    {
+     "s": 88.68,
+     "e": 91.53,
+     "en": "My little sister lost a tooth today.",
+     "zh": "我妹妹今天掉了一颗牙。"
+    },
+    {
+     "s": 92.59,
+     "e": 93.72,
+     "en": "toothache",
+     "zh": "牙痛",
+     "v": 1,
+     "ipa": "/ˈtuːθeɪk/",
+     "pos": "n."
+    },
+    {
+     "s": 94.42,
+     "e": 98.26,
+     "en": "A toothache is a pain one feels in their tooth or teeth.",
+     "zh": "牙痛是牙齿感到的疼痛。",
+     "def": 1
+    },
+    {
+     "s": 99.36,
+     "e": 102.3,
+     "en": "It's hard to eat when you have a bad toothache.",
+     "zh": "牙疼得厉害的时候吃东西很难受。"
+    }
+   ]
+  },
+  {
+   "title": "2000 Core English Words 1 · Unit 01 Reading Practice: Ease Your Pain at Home",
+   "book": "2000 Core English Words 1",
+   "lesson": 1,
+   "part": "Reading Practice",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@82/atr/w2000-1/v1/img/read.jpg",
+   "sentences": [
+    {
+     "s": 1.25,
+     "e": 2.75,
+     "en": "Ease Your Pain at Home",
+     "zh": "在家缓解疼痛"
+    },
+    {
+     "s": 5.71,
+     "e": 7.04,
+     "en": "Are you in pain?",
+     "zh": "你疼吗？"
+    },
+    {
+     "s": 7.1,
+     "e": 11.14,
+     "en": "You don't always need to go to a doctor or take medicine.",
+     "zh": "你不一定总要去看医生或吃药。"
+    },
+    {
+     "s": 11.2,
+     "e": 14.42,
+     "en": "Here are some ways to feel better at home.",
+     "zh": "这里有一些在家让自己舒服一点的办法。"
+    },
+    {
+     "s": 16.91,
+     "e": 22.17,
+     "en": "In many countries in Asia, some people ease headaches with a towel and some water.",
+     "zh": "在亚洲的许多国家，有些人用毛巾和水来缓解头痛。"
+    },
+    {
+     "s": 22.23,
+     "e": 26.21,
+     "en": "Put the towel in hot water and hold it to your head.",
+     "zh": "把毛巾放进热水里，然后敷在头上。"
+    },
+    {
+     "s": 26.27,
+     "e": 29.97,
+     "en": "Or you can put the hot towel on the back of your neck.",
+     "zh": "或者你也可以把热毛巾放在脖子后面。"
+    },
+    {
+     "s": 33.1,
+     "e": 34.48,
+     "en": "Does your stomach hurt?",
+     "zh": "你的胃疼吗？"
+    },
+    {
+     "s": 34.54,
+     "e": 36.48,
+     "en": "Try a special tea.",
+     "zh": "试试一种特别的茶。"
+    },
+    {
+     "s": 36.54,
+     "e": 40.11,
+     "en": "Chamomile is a flower from Europe and Asia.",
+     "zh": "洋甘菊是一种来自欧洲和亚洲的花。"
+    },
+    {
+     "s": 40.17,
+     "e": 43.29,
+     "en": "Germans drink chamomile tea for stomachaches.",
+     "zh": "德国人喝洋甘菊茶来治胃痛。"
+    },
+    {
+     "s": 46.08,
+     "e": 48.77,
+     "en": "Some people use garlic for a toothache.",
+     "zh": "有些人用大蒜来治牙痛。"
+    },
+    {
+     "s": 48.83,
+     "e": 54.03,
+     "en": "You can chew the garlic or you can mix it with salt and put it on your tooth.",
+     "zh": "你可以嚼大蒜，也可以把它和盐混在一起敷在牙齿上。"
+    },
+    {
+     "s": 54.09,
+     "e": 55.62,
+     "en": "No more pain.",
+     "zh": "不再疼了。"
+    },
+    {
+     "s": 56.21,
+     "e": 58.65,
+     "en": "If it still hurts, go to the dentist!",
+     "zh": "如果还疼，就去看牙医！"
+    },
+    {
+     "s": 61.41,
+     "e": 63.6,
+     "en": "Ouch, the stove was too hot!",
+     "zh": "哎哟，炉子太烫了！"
+    },
+    {
+     "s": 63.66,
+     "e": 65.98,
+     "en": "Now you have a burn on your finger.",
+     "zh": "现在你手指上烫伤了。"
+    },
+    {
+     "s": 66.04,
+     "e": 70.25,
+     "en": "This may sound funny, but some people use mustard for that.",
+     "zh": "这听起来也许好笑，但有些人用芥末来治。"
+    },
+    {
+     "s": 70.31,
+     "e": 73.65,
+     "en": "First, put your hand in cold water.",
+     "zh": "首先，把手放进冷水里。"
+    },
+    {
+     "s": 73.71,
+     "e": 76.49,
+     "en": "Then, put mustard on your skin.",
+     "zh": "然后，把芥末涂在皮肤上。"
+    },
+    {
+     "s": 76.55,
+     "e": 77.98,
+     "en": "No more pain!",
+     "zh": "不再疼了！"
+    }
+   ]
+  }
+ ]
+}
