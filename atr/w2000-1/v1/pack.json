@@ -1,16 +1,16 @@
 {
  "book": "2000 Core English Words 1",
  "version": "20261215w1",
- "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/img/cover.jpg",
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/img/cover.jpg",
  "courses": [
   {
    "title": "2000 Core English Words 1 · Unit 01 Reading Practice: Ease Your Pain at Home",
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/img/read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/audio/atr-w2000-1-06.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/img/read.jpg",
    "sentences": [
     {
      "s": 1.25,
@@ -20,78 +20,99 @@
     },
     {
      "s": 5.71,
-     "e": 7.04,
+     "e": 7.06,
      "en": "Are you in pain?",
      "zh": "你疼吗？"
     },
     {
-     "s": 7.1,
-     "e": 11.14,
+     "s": 7.12,
+     "e": 11.16,
      "en": "You don't always need to go to a doctor or take medicine.",
      "zh": "你不一定总要去看医生或吃药。"
     },
     {
-     "s": 11.2,
+     "s": 11.22,
      "e": 14.42,
      "en": "Here are some ways to feel better at home.",
      "zh": "这里有一些在家让自己舒服一点的办法。"
     },
     {
+     "s": 15.19,
+     "e": 15.62,
+     "en": "HEADACHES",
+     "zh": "头痛",
+     "hd": 1
+    },
+    {
      "s": 16.91,
-     "e": 22.17,
+     "e": 22.2,
      "en": "In many countries in Asia, some people ease headaches with a towel and some water.",
      "zh": "在亚洲的许多国家，有些人用毛巾和水来缓解头痛。"
     },
     {
-     "s": 22.23,
-     "e": 26.21,
+     "s": 22.26,
+     "e": 26.24,
      "en": "Put the towel in hot water and hold it to your head.",
      "zh": "把毛巾放进热水里，然后敷在头上。"
     },
     {
-     "s": 26.27,
+     "s": 26.3,
      "e": 29.97,
      "en": "Or you can put the hot towel on the back of your neck.",
      "zh": "或者你也可以把热毛巾放在脖子后面。"
     },
     {
+     "s": 31.21,
+     "e": 31.84,
+     "en": "STOMACHACHES",
+     "zh": "胃痛",
+     "hd": 1
+    },
+    {
      "s": 33.1,
-     "e": 34.48,
+     "e": 34.5,
      "en": "Does your stomach hurt?",
      "zh": "你的胃疼吗？"
     },
     {
-     "s": 34.54,
-     "e": 36.48,
+     "s": 34.56,
+     "e": 36.5,
      "en": "Try a special tea.",
      "zh": "试试一种特别的茶。"
     },
     {
-     "s": 36.54,
-     "e": 40.11,
+     "s": 36.56,
+     "e": 40.13,
      "en": "Chamomile is a flower from Europe and Asia.",
      "zh": "洋甘菊是一种来自欧洲和亚洲的花。"
     },
     {
-     "s": 40.17,
+     "s": 40.19,
      "e": 43.29,
      "en": "Germans drink chamomile tea for stomachaches.",
      "zh": "德国人喝洋甘菊茶来治胃痛。"
     },
     {
+     "s": 44.6,
+     "e": 45.14,
+     "en": "TOOTHACHE",
+     "zh": "牙痛",
+     "hd": 1
+    },
+    {
      "s": 46.08,
-     "e": 48.77,
+     "e": 48.79,
      "en": "Some people use garlic for a toothache.",
      "zh": "有些人用大蒜来治牙痛。"
     },
     {
-     "s": 48.83,
-     "e": 54.03,
+     "s": 48.85,
+     "e": 54.06,
      "en": "You can chew the garlic or you can mix it with salt and put it on your tooth.",
      "zh": "你可以嚼大蒜，也可以把它和盐混在一起敷在牙齿上。"
     },
     {
-     "s": 54.09,
+     "s": 54.12,
      "e": 55.62,
      "en": "No more pain.",
      "zh": "不再疼了。"
@@ -103,31 +124,38 @@
      "zh": "如果还疼，就去看牙医！"
     },
     {
+     "s": 59.76,
+     "e": 60.23,
+     "en": "BURNS",
+     "zh": "烫伤",
+     "hd": 1
+    },
+    {
      "s": 61.41,
-     "e": 63.6,
+     "e": 63.63,
      "en": "Ouch, the stove was too hot!",
      "zh": "哎哟，炉子太烫了！"
     },
     {
-     "s": 63.66,
-     "e": 65.98,
+     "s": 63.69,
+     "e": 66.01,
      "en": "Now you have a burn on your finger.",
      "zh": "现在你手指上烫伤了。"
     },
     {
-     "s": 66.04,
-     "e": 70.25,
+     "s": 66.07,
+     "e": 70.28,
      "en": "This may sound funny, but some people use mustard for that.",
      "zh": "这听起来也许好笑，但有些人用芥末来治。"
     },
     {
-     "s": 70.31,
-     "e": 73.65,
+     "s": 70.34,
+     "e": 73.68,
      "en": "First, put your hand in cold water.",
      "zh": "首先，把手放进冷水里。"
     },
     {
-     "s": 73.71,
+     "s": 73.74,
      "e": 76.49,
      "en": "Then, put mustard on your skin.",
      "zh": "然后，把芥末涂在皮肤上。"
@@ -145,9 +173,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary 2",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/img/kv2.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/audio/atr-w2000-1-05.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/img/kv2.jpg",
    "sentences": [
     {
      "s": 1.15,
@@ -238,7 +266,7 @@
      "zh": "他的手臂有点疼。"
     },
     {
-     "s": 41.08,
+     "s": 41.07,
      "e": 42.3,
      "en": "sick",
      "zh": "生病的",
@@ -269,7 +297,7 @@
      "pos": "n."
     },
     {
-     "s": 53.45,
+     "s": 53.44,
      "e": 56.96,
      "en": "Skin is the outer part of a person's whole body.",
      "zh": "皮肤是一个人整个身体的外层。",
@@ -376,9 +404,9 @@
    "book": "2000 Core English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary 1",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@84/atr/w2000-1/v1/img/kv1.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/audio/atr-w2000-1-03.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@85/atr/w2000-1/v1/img/kv1.jpg",
    "sentences": [
     {
      "s": 9.14,
