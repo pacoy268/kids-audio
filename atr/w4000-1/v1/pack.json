@@ -1,19 +1,19 @@
 {
  "book": "4000 Essential English Words 1",
  "version": "20261217w4000b1",
- "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/cover.jpg",
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/cover.jpg",
  "courses": [
   {
    "title": "4000 Essential English Words 1 · Unit 30 Reading Practice: Cats and Secrets",
    "book": "4000 Essential English Words 1",
    "lesson": 30,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-60.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-60.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u30_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-60.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-60.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u30_read.jpg",
    "sentences": [
     {
-     "s": 0.8,
+     "s": 3.04,
      "e": 4.95,
      "en": "Cats and Secrets",
      "zh": "猫和猫秘密"
@@ -50,9 +50,15 @@
     },
     {
      "s": 28.46,
+     "e": 30.91,
+     "en": "They had strong beliefs about honesty.",
+     "zh": "他们非常看重诚实。"
+    },
+    {
+     "s": 31.49,
      "e": 33.01,
-     "en": "They had strong beliefs about honesty They didn't like lying.",
-     "zh": "他们坚信诚实 他们不喜欢说谎"
+     "en": "They didn't like lying.",
+     "zh": "他们不喜欢撒谎。"
     },
     {
      "s": 33.91,
@@ -73,7 +79,7 @@
      "zh": "」他说,"
     },
     {
-     "s": 42.98,
+     "s": 44.17,
      "e": 46.2,
      "en": "He held the animal above his head.",
      "zh": "他把动物压在头上"
@@ -104,15 +110,27 @@
     },
     {
      "s": 61.28,
+     "e": 63.18,
+     "en": "That was a very small amount.",
+     "zh": "这笔钱少得可怜。"
+    },
+    {
+     "s": 63.85,
      "e": 65.43,
-     "en": "That was a very small amount Beth gave him the coin.",
-     "zh": "贝丝给了他一笔很小的钱"
+     "en": "Beth gave him the coin.",
+     "zh": "贝丝还是把金币给了他。"
     },
     {
      "s": 65.98,
+     "e": 67.39,
+     "en": "He put it in his pocket.",
+     "zh": "他把金币放进口袋。"
+    },
+    {
+     "s": 68.02,
      "e": 70.35,
-     "en": "He put it in his pocket He walked ahead of Beth to get the pig.",
-     "zh": "他把它放在口袋里 他走在贝丝前面 去拿猪"
+     "en": "He walked ahead of Beth to get the pig.",
+     "zh": "他走到贝丝前面去拿猪。"
     },
     {
      "s": 71.21,
@@ -194,9 +212,15 @@
     },
     {
      "s": 106.22,
+     "e": 111.28,
+     "en": "Someone said, \"We need an independent and fair person to decide that.\"",
+     "zh": "有人说,“我们需要一个独立和公正的人来决定这一点。"
+    },
+    {
+     "s": 112.14,
      "e": 113.48,
-     "en": "Someone said, \"We need an independent and fair person to decide that,\" They went to the judge.",
-     "zh": "有人说,“我们需要一个独立和公正的人来决定这一点。” 他们向法官求助。"
+     "en": "They went to the judge.",
+     "zh": "” 他们向法官求助。"
     },
     {
      "s": 114.0,
@@ -230,9 +254,15 @@
     },
     {
      "s": 129.84,
+     "e": 133.3,
+     "en": "They learned the man's secret, and he went to jail.",
+     "zh": "他们识破了那人的秘密，他也进了监狱。"
+    },
+    {
+     "s": 134.67,
      "e": 140.22,
-     "en": "They learned the man's secret, and he went to jail That's how the idiom \"let the cat out of the bag\" came to mean to tell a secret.",
-     "zh": "他们知道那人的秘密,他进了监狱 这就是那个\"把猫从袋子里拿出来\" 意思是说一个秘密"
+     "en": "That's how the idiom \"let the cat out of the bag\" came to mean to tell a secret.",
+     "zh": "这就是习语“let the cat out of the bag”（泄露秘密）的由来。"
     }
    ]
   },
@@ -241,9 +271,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 30,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-59.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-59.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u30_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-59.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-59.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u30_kv.jpg",
    "sentences": [
     {
      "s": 7.62,
@@ -692,12 +722,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 29,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-58.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-58.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u29_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-58.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-58.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u29_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 2.94,
      "e": 4.75,
      "en": "The Demon's Bridge",
      "zh": "恶魔之桥"
@@ -895,7 +925,7 @@
      "zh": "\"你骗我。"
     },
     {
-     "s": 168.44,
+     "s": 168.93,
      "e": 171.38,
      "en": "I have no use for your dog!\"",
      "zh": "我对你的狗没用!\""
@@ -919,9 +949,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 29,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-57.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-57.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u29_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-57.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-57.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u29_kv.jpg",
    "sentences": [
     {
      "s": 8.03,
@@ -1370,12 +1400,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 28,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-56.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-56.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u28_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-56.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-56.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u28_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 2.95,
      "e": 3.74,
      "en": "The Party",
      "zh": "缔约方"
@@ -1441,7 +1471,7 @@
      "zh": "地上下雪,很多雪!"
     },
     {
-     "s": 45.35,
+     "s": 46.18,
      "e": 46.82,
      "en": "He said.",
      "zh": "他说"
@@ -1472,9 +1502,21 @@
     },
     {
      "s": 65.64,
+     "e": 68.19,
+     "en": "They did not want to come in the storm.",
+     "zh": "他们不愿冒着暴风雪赶来。"
+    },
+    {
+     "s": 69.02,
+     "e": 72.56,
+     "en": "Dad said, \"Let's get someone to perform magic.\"",
+     "zh": "爸爸说：“那我们请人来表演魔术吧。”"
+    },
+    {
+     "s": 73.45,
      "e": 76.13,
-     "en": "They did not want to come in the storm Dad said, \"Let's get someone to perform magic: But no one would come because of the snow.",
-     "zh": "他们不想在风暴中来 爸爸说,“让我们找人来施展魔法,但是没有人会因为雪而来。"
+     "en": "But no one would come because of the snow.",
+     "zh": "可是因为下雪，没有人愿意来。"
     },
     {
      "s": 77.28,
@@ -1639,9 +1681,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 28,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-55.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-55.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u28_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-55.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-55.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u28_kv.jpg",
    "sentences": [
     {
      "s": 0.8,
@@ -2090,12 +2132,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 27,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-54.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-54.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u27_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-54.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-54.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u27_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.09,
      "e": 5.11,
      "en": "The Spider and the Bird",
      "zh": "蜘蛛和鸟"
@@ -2155,16 +2197,22 @@
      "zh": "蜘蛛无法想象吃鸟"
     },
     {
-     "s": 43.8,
+     "s": 44.07,
      "e": 45.12,
      "en": "It was so big!",
      "zh": "这么大的!"
     },
     {
      "s": 46.57,
+     "e": 49.32,
+     "en": "But his hunger was too great.",
+     "zh": "但他实在太饿了。"
+    },
+    {
+     "s": 49.89,
      "e": 56.23,
-     "en": "But his hunger was too great. He said to the bird, \"If you cannot give me a specific answer, I will eat you.\"",
-     "zh": "他所忍的饥肠过量,他对那只鸟说:如果你不能回答我一个具体答案,我必吃了你。"
+     "en": "He said to the bird, \"If you cannot give me a specific answer, I will eat you.\"",
+     "zh": "他对小鸟说：“如果你给不出一个具体的答案，我就吃了你。”"
     },
     {
      "s": 57.32,
@@ -2203,10 +2251,16 @@
      "zh": "\"我宁愿和你做个交易\""
     },
     {
-     "s": 81.7,
+     "s": 82.76,
+     "e": 83.91,
+     "en": "\"OK,\" the spider said.",
+     "zh": "“好吧，”蜘蛛说。"
+    },
+    {
+     "s": 84.49,
      "e": 87.7,
-     "en": "\"OK,\" the spider said. \"If your answer is right, I will let you go.",
-     "zh": "\"好吧,蜘蛛说,\"如果你的回答是对的,我就放你走"
+     "en": "\"If your answer is right, I will let you go.",
+     "zh": "“如果你的答案正确，我就放你走。"
     },
     {
      "s": 88.11,
@@ -2241,7 +2295,7 @@
     {
      "s": 104.85,
      "e": 111.19,
-     "en": "\"Where can you take a trip to the coast the desert, and the mountains at the same time?\"",
+     "en": "\"Where can you take a trip to the coast, the desert, and the mountains at the same time?\"",
      "zh": "\"你到哪里去旅行 海岸沙漠, 山 同时?\""
     },
     {
@@ -2289,7 +2343,7 @@
     {
      "s": 136.24,
      "e": 138.9,
-     "en": "Now you must find some bugs for me.\"",
+     "en": "\"Now you must find some bugs for me.\"",
      "zh": "现在你必须帮我找些虫子\""
     },
     {
@@ -2335,9 +2389,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 27,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-53.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-53.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u27_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-53.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-53.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u27_kv.jpg",
    "sentences": [
     {
      "s": 8.29,
@@ -2786,12 +2840,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 26,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-52.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-52.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u26_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-52.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-52.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u26_read.jpg",
    "sentences": [
     {
-     "s": 0.82,
+     "s": 3.14,
      "e": 4.7,
      "en": "Archie and His Donkey",
      "zh": "阿齐和他的驴子"
@@ -2917,8 +2971,8 @@
      "zh": "\"汤姆,我要你骑它。"
     },
     {
-     "s": 75.14,
-     "e": 76.0,
+     "s": 75.43,
+     "e": 76.13,
      "en": "You're lighter.\"",
      "zh": "\"你更轻\""
     },
@@ -2947,7 +3001,7 @@
      "zh": "阿奇说\"你说得对\""
     },
     {
-     "s": 87.92,
+     "s": 89.19,
      "e": 90.29,
      "en": "\"Come on, Tom!",
      "zh": "\"来吧,汤姆!"
@@ -3049,9 +3103,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 26,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-51.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-51.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u26_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-51.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-51.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u26_kv.jpg",
    "sentences": [
     {
      "s": 8.28,
@@ -3500,12 +3554,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 25,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-50.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-50.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u25_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-50.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-50.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u25_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.13,
      "e": 4.34,
      "en": "Joe's Pond",
      "zh": "乔的池塘"
@@ -3632,12 +3686,12 @@
     },
     {
      "s": 83.58,
-     "e": 88.5,
+     "e": 88.52,
      "en": "His grandfather said, \"You know, it's a tradition in our family to help people.",
      "zh": "他祖父说,“你知道,我们家族的传统就是帮助人们。"
     },
     {
-     "s": 88.55,
+     "s": 89.48,
      "e": 92.06,
      "en": "That's why we give food to poor people.",
      "zh": "所以我们才给穷人食物"
@@ -3745,9 +3799,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 25,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-49.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-49.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u25_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-49.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-49.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u25_kv.jpg",
    "sentences": [
     {
      "s": 8.26,
@@ -4196,12 +4250,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 24,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-48.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-48.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u24_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-48.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-48.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u24_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.07,
      "e": 4.47,
      "en": "A Strong Friendship",
      "zh": "强有力的友谊"
@@ -4465,9 +4519,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 24,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-47.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-47.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u24_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-47.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-47.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u24_kv.jpg",
    "sentences": [
     {
      "s": 7.86,
@@ -4916,12 +4970,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 23,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-46.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-46.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u23_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-46.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-46.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u23_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.0,
      "e": 3.95,
      "en": "The Camp",
      "zh": "难民营"
@@ -4975,7 +5029,7 @@
      "zh": "没有一个女孩能和她的个性相匹配"
     },
     {
-     "s": 44.72,
+     "s": 45.19,
      "e": 45.9,
      "en": "She hated it.",
      "zh": "她讨厌它。"
@@ -5155,9 +5209,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 23,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-45.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-45.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u23_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-45.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-45.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u23_kv.jpg",
    "sentences": [
     {
      "s": 8.17,
@@ -5606,12 +5660,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 22,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-44.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-44.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u22_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-44.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-44.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u22_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.04,
      "e": 4.26,
      "en": "A Better Reward",
      "zh": "更好的奖励"
@@ -5689,7 +5743,7 @@
      "zh": "他说\"是的\""
     },
     {
-     "s": 48.86,
+     "s": 50.15,
      "e": 52.91,
      "en": "\"But he steals more than one person can eat.",
      "zh": "但他偷东西的人不止一个能吃"
@@ -5767,7 +5821,7 @@
      "zh": "\"嘿\"她说"
     },
     {
-     "s": 85.8,
+     "s": 86.95,
      "e": 87.93,
      "en": "\"Get back here!\"",
      "zh": "\"回来!\""
@@ -5827,7 +5881,7 @@
      "zh": "她说,“她在喂小狗。"
     },
     {
-     "s": 114.95,
+     "s": 116.08,
      "e": 118.59,
      "en": "\"That's why she steals so much food!",
      "zh": "\"所以她偷那么多食物!"
@@ -5887,7 +5941,7 @@
      "zh": "她说,但抓小偷没有罪责。"
     },
     {
-     "s": 147.3,
+     "s": 148.42,
      "e": 151.05,
      "en": "\"My new dog is a better reward!\"",
      "zh": "\"我的新狗是更好的奖励!\""
@@ -5899,9 +5953,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 22,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-43.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-43.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u22_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-43.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-43.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u22_kv.jpg",
    "sentences": [
     {
      "s": 8.11,
@@ -6350,18 +6404,18 @@
    "book": "4000 Essential English Words 1",
    "lesson": 21,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-42.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-42.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u21_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-42.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-42.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u21_read.jpg",
    "sentences": [
     {
-     "s": 0.8,
-     "e": 3.57,
+     "s": 5.81,
+     "e": 6.09,
      "en": "Katy",
      "zh": "凯蒂"
     },
     {
-     "s": 5.83,
+     "s": 6.14,
      "e": 9.81,
      "en": "I first met 8-year-old Katy on a rainy afternoon.",
      "zh": "我第一次见到8岁的凯蒂 是在雨天的下午"
@@ -6433,7 +6487,7 @@
      "zh": "但她和汤米玩是因为那让他开心"
     },
     {
-     "s": 56.04,
+     "s": 57.11,
      "e": 61.11,
      "en": "Katy was always smiling and never appeared to be in pain.",
      "zh": "凯蒂总是笑着笑着 从未痛苦过"
@@ -6487,7 +6541,7 @@
      "zh": "医生告诉医院工作人员好消息。"
     },
     {
-     "s": 93.27,
+     "s": 93.77,
      "e": 94.76,
      "en": "Katy was fine.",
      "zh": "凯蒂没事"
@@ -6541,7 +6595,7 @@
      "zh": "她为老年病人读了很多书"
     },
     {
-     "s": 125.12,
+     "s": 125.47,
      "e": 129.34,
      "en": "Katy's kind heart helped her get better so quickly.",
      "zh": "凯蒂的善良心帮她迅速康复"
@@ -6559,9 +6613,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 21,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-41.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-41.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u21_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-41.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-41.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u21_kv.jpg",
    "sentences": [
     {
      "s": 8.06,
@@ -7010,12 +7064,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 20,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-40.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-40.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u20_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-40.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-40.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u20_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.01,
      "e": 4.84,
      "en": "The Seven Cities of Gold",
      "zh": "七金七城"
@@ -7099,7 +7153,7 @@
      "zh": "\"我们找到了七城黄金!\""
     },
     {
-     "s": 66.92,
+     "s": 68.53,
      "e": 70.67,
      "en": "His men said, but Coronado wasn't happy.",
      "zh": "他的人说,但科罗纳多不高兴"
@@ -7255,7 +7309,7 @@
      "zh": "\"不\",他告诉自己。"
     },
     {
-     "s": 149.32,
+     "s": 150.73,
      "e": 152.17,
      "en": "\"It's just the sun.\"",
      "zh": "\"只是太阳\""
@@ -7273,9 +7327,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 20,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-39.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-39.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u20_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-39.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-39.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u20_kv.jpg",
    "sentences": [
     {
      "s": 7.73,
@@ -7724,12 +7778,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 19,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-38.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-38.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u19_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-38.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-38.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u19_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 6.28,
      "e": 7.27,
      "en": "Shipwrecked",
      "zh": "船舶遇难"
@@ -7760,9 +7814,15 @@
     },
     {
      "s": 17.99,
+     "e": 20.93,
+     "en": "He didn't bother about social injustice.",
+     "zh": "他根本不在乎社会不公。"
+    },
+    {
+     "s": 21.53,
      "e": 25.9,
-     "en": "He didn't bother about social injustice made a lot of money, but many people didn't like him.",
-     "zh": "他没有为社会不公正 赚很多钱烦恼 但很多人不喜欢他"
+     "en": "He made a lot of money, but many people didn't like him.",
+     "zh": "他赚了很多钱，但很多人都不喜欢他。"
     },
     {
      "s": 26.42,
@@ -7802,9 +7862,15 @@
     },
     {
      "s": 51.39,
+     "e": 53.97,
+     "en": "Simon wanted to start a new life.",
+     "zh": "西蒙想开始新的生活。"
+    },
+    {
+     "s": 54.67,
      "e": 56.55,
-     "en": "Simon wanted to start a new life, He planned to leave the country.",
-     "zh": "西蒙想重新开始生活 他计划离开这个国家"
+     "en": "He planned to leave the country.",
+     "zh": "他打算离开这个国家。"
     },
     {
      "s": 57.87,
@@ -7820,9 +7886,15 @@
     },
     {
      "s": 64.45,
+     "e": 70.38,
+     "en": "The captain felt bad for Simon and said, \"I will take you to foreign countries.\"",
+     "zh": "船长为西蒙感到难过,说:“我会带你去外国。"
+    },
+    {
+     "s": 71.19,
      "e": 72.8,
-     "en": "The captain felt bad for Simon and said, \"I will take you to foreign countries,\" They left the next day.",
-     "zh": "船长为西蒙感到难过,说:“我会带你去外国。” 他们第二天就离开了。"
+     "en": "They left the next day.",
+     "zh": "” 他们第二天就离开了。"
     },
     {
      "s": 73.81,
@@ -7975,9 +8047,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 19,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-37.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-37.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u19_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-37.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-37.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u19_kv.jpg",
    "sentences": [
     {
      "s": 8.18,
@@ -8426,21 +8498,27 @@
    "book": "4000 Essential English Words 1",
    "lesson": 18,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-36.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-36.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u18_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-36.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-36.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u18_read.jpg",
    "sentences": [
     {
-     "s": 0.82,
+     "s": 3.0,
      "e": 3.94,
      "en": "Eat Healthy!",
      "zh": "吃健康点!"
     },
     {
      "s": 6.42,
+     "e": 8.7,
+     "en": "It is important to eat healthy food.",
+     "zh": "健康食品的饮食十分重要。"
+    },
+    {
+     "s": 9.46,
      "e": 12.15,
-     "en": "It is important to eat healthy food There are five main healthy food groups.",
-     "zh": "健康食品的饮食十分重要。 健康食品有五大组。"
+     "en": "There are five main healthy food groups.",
+     "zh": " 健康食品有五大组。"
     },
     {
      "s": 12.69,
@@ -8510,9 +8588,15 @@
     },
     {
      "s": 68.98,
+     "e": 71.46,
+     "en": "Protein is an important food group, too.",
+     "zh": "蛋白质也是一个重要的食物类别。"
+    },
+    {
+     "s": 72.13,
      "e": 77.1,
-     "en": "Protein is an important food group, too, Meats such as beef and chicken are well-known forms of protein.",
-     "zh": "蛋白质也是一个重要的食物群体,牛肉和鸡肉等肉类是众所周知的蛋白质形式。"
+     "en": "Meats such as beef and chicken are well-known forms of protein.",
+     "zh": "牛肉和鸡肉等肉类是常见的蛋白质来源。"
     },
     {
      "s": 77.84,
@@ -8540,9 +8624,15 @@
     },
     {
      "s": 105.32,
+     "e": 110.92,
+     "en": "Chocolate and cake are well-loved sweets commonly found at restaurants and grocery stores.",
+     "zh": "巧克力和蛋糕是餐馆和杂货店里常见又受人喜爱的甜食。"
+    },
+    {
+     "s": 111.48,
      "e": 116.55,
-     "en": "Chocolate and cake are well-loved sweets commonly found at restaurants and grocery stores, They are often served at special events such as birthday parties and weddings.",
-     "zh": "巧克力和蛋糕是餐馆和杂货店常见的美味甜点,通常在生日聚会和婚礼等特别活动上提供。"
+     "en": "They are often served at special events such as birthday parties and weddings.",
+     "zh": "它们常在生日聚会和婚礼等特殊场合上出现。"
     },
     {
      "s": 117.78,
@@ -8563,9 +8653,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 18,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-35.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-35.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u18_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-35.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-35.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u18_kv.jpg",
    "sentences": [
     {
      "s": 8.08,
@@ -9014,12 +9104,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 17,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-34.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-34.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u17_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-34.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-34.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u17_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 2.94,
      "e": 4.56,
      "en": "The Race for Water",
      "zh": "争夺水的竞赛"
@@ -9049,7 +9139,7 @@
      "zh": "天空因此生气"
     },
     {
-     "s": 16.9,
+     "s": 18.34,
      "e": 21.95,
      "en": "It said, \"If you waste water, I will take it away from you.\"",
      "zh": "我确已说:如果你是浪费水的,我一定把它从你那里夺去。"
@@ -9062,9 +9152,15 @@
     },
     {
      "s": 25.7,
+     "e": 31.0,
+     "en": "When the season changed from spring to summer, the clouds disappeared.",
+     "zh": "当季节由春转夏时，云消失了。"
+    },
+    {
+     "s": 31.56,
      "e": 35.33,
-     "en": "When the season changed from spring to summer, the clouds dis appeared The bright sun was hot and made the river dry.",
-     "zh": "当季节从春天到夏季变化时,云散了 明亮的太阳发热,河水干燥"
+     "en": "The bright sun was hot and made the river dry.",
+     "zh": "烈日炙烤，河水干涸。"
     },
     {
      "s": 36.28,
@@ -9122,18 +9218,18 @@
     },
     {
      "s": 73.1,
-     "e": 75.0,
+     "e": 75.02,
      "en": "\"Little boy, I am the Sky.",
      "zh": "\"小男孩,我是天空,我就是天空\""
     },
     {
-     "s": 75.05,
+     "s": 75.79,
      "e": 77.78,
      "en": "I am above everything else.",
      "zh": "我凌驾于一切之上"
     },
     {
-     "s": 78.12,
+     "s": 78.43,
      "e": 79.61,
      "en": "You cannot beat me.\"",
      "zh": "\"你打不过我\""
@@ -9146,9 +9242,15 @@
     },
     {
      "s": 83.45,
+     "e": 86.69,
+     "en": "When the race began, the boy ran forward.",
+     "zh": "比赛开始后，男孩向前跑去。"
+    },
+    {
+     "s": 87.23,
      "e": 89.58,
-     "en": "When the race began, the boy ran forward The Sky started raining on the hill.",
-     "zh": "比赛开始时,男孩向前跑 天空开始下雨在山上。"
+     "en": "The Sky started raining on the hill.",
+     "zh": "天空开始往山上降雨。"
     },
     {
      "s": 90.07,
@@ -9212,7 +9314,7 @@
     },
     {
      "s": 124.4,
-     "e": 126.0,
+     "e": 126.02,
      "en": "Now the boy laughed.",
      "zh": "现在男孩笑了"
     },
@@ -9271,9 +9373,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 17,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-33.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-33.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u17_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-33.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-33.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u17_kv.jpg",
    "sentences": [
     {
      "s": 8.03,
@@ -9722,12 +9824,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 16,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-32.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-32.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u16_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-32.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-32.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u16_read.jpg",
    "sentences": [
     {
-     "s": 0.8,
+     "s": 3.07,
      "e": 3.87,
      "en": "Kwanzaa",
      "zh": "宽扎"
@@ -9740,12 +9842,24 @@
     },
     {
      "s": 14.62,
-     "e": 30.99,
-     "en": "It is celebrated from December 26 to January 1 each year. The celebration is dedicated to honoring African culture and working together as a community. Kwanzaa was created in 1966 by Maulana Karenga.",
-     "zh": "庆祝活动每年12月26日至1月1日,庆祝活动旨在纪念非洲文化,作为一个社区共同努力。 关扎是毛拉纳·卡伦加于1966年创立的。"
+     "e": 19.48,
+     "en": "It is celebrated from December 26 to January 1 each year.",
+     "zh": "每年从12月26日庆祝到1月1日。"
     },
     {
-     "s": 31.21,
+     "s": 20.32,
+     "e": 26.6,
+     "en": "The celebration is dedicated to honoring African culture and working together as a community.",
+     "zh": "这一节日旨在弘扬非洲文化，倡导社区团结互助。"
+    },
+    {
+     "s": 28.1,
+     "e": 30.99,
+     "en": "Kwanzaa was created in 1966 by Maulana Karenga.",
+     "zh": "宽扎节由毛拉纳·卡伦加于1966年创立。"
+    },
+    {
+     "s": 33.55,
      "e": 37.75,
      "en": "Kareng was an African studies professor at California State University.",
      "zh": "Kareng是加州州立大学的一名非洲研究教授。"
@@ -9788,9 +9902,15 @@
     },
     {
      "s": 85.44,
+     "e": 87.24,
+     "en": "Then, they light a candle.",
+     "zh": "然后，他们会点亮一支蜡烛。"
+    },
+    {
+     "s": 87.86,
      "e": 91.66,
-     "en": "Then, they light a candle. The candles are put on a candleholder called a \"Kinara.\"",
-     "zh": "然后他们点了蜡烛 蜡烛放在一个叫\"Kinara\"的蜡烛架上"
+     "en": "The candles are put on a candleholder called a \"Kinara.\"",
+     "zh": "这些蜡烛放在一个叫“Kinara”的烛台上。"
     },
     {
      "s": 92.49,
@@ -9835,9 +9955,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 16,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-31.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-31.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u16_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-31.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-31.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u16_kv.jpg",
    "sentences": [
     {
      "s": 8.01,
@@ -10286,12 +10406,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 15,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-30.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-30.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u15_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-30.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-30.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u15_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 2.88,
      "e": 4.34,
      "en": "The Big Race",
      "zh": "比赛"
@@ -10531,9 +10651,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 15,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-29.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-29.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u15_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-29.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-29.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u15_kv.jpg",
    "sentences": [
     {
      "s": 8.02,
@@ -10982,12 +11102,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 14,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-28.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-28.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u14_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-28.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-28.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u14_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.11,
      "e": 4.35,
      "en": "A Magic Book",
      "zh": "魔法书"
@@ -11275,9 +11395,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 14,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-27.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-27.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u14_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-27.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-27.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u14_kv.jpg",
    "sentences": [
     {
      "s": 7.75,
@@ -11726,12 +11846,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 13,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-26.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-26.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u13_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-26.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-26.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u13_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 2.96,
      "e": 4.35,
      "en": "The Taxi Driver",
      "zh": "出租车司机"
@@ -11923,9 +12043,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 13,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-25.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-25.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u13_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-25.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-25.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u13_kv.jpg",
    "sentences": [
     {
      "s": 0.82,
@@ -12374,12 +12494,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 12,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-24.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-24.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u12_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-24.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-24.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u12_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.09,
      "e": 4.74,
      "en": "The Crazy Artist",
      "zh": "疯狂艺术家"
@@ -12393,7 +12513,7 @@
     {
      "s": 10.37,
      "e": 11.68,
-     "en": "Everyone ioved him.",
+     "en": "Everyone loved him.",
      "zh": "每个人都爱他"
     },
     {
@@ -12463,7 +12583,7 @@
      "zh": "他日夜工作,很少吃东西"
     },
     {
-     "s": 44.96,
+     "s": 46.55,
      "e": 49.29,
      "en": "Soon Frenhofer became very thin.",
      "zh": "很快弗伦霍弗变得非常瘦。"
@@ -12506,9 +12626,15 @@
     },
     {
      "s": 74.34,
+     "e": 78.74,
+     "en": "Everyone was very excited as they went up the stairs to his apartment.",
+     "zh": "大家兴致勃勃地走上楼梯来到他的公寓。"
+    },
+    {
+     "s": 79.56,
      "e": 85.03,
-     "en": "Everyone was very excited as they went up the stairs to his apartment, Frenhofer was excited to show his painting, and the artists were excited to see it.",
-     "zh": "所有人都非常兴奋, 上楼到他的公寓, 弗伦霍费尔兴奋地展示他的画, 艺术家们也兴奋地看到它。"
+     "en": "Frenhofer was excited to show his painting, and the artists were excited to see it.",
+     "zh": "弗伦霍费尔迫不及待地想展示自己的画，艺术家们也迫不及待地想看。"
     },
     {
      "s": 85.76,
@@ -12578,9 +12704,15 @@
     },
     {
      "s": 121.75,
+     "e": 123.89,
+     "en": "They didn't understand its beauty.",
+     "zh": "他们欣赏不了这幅画的美。"
+    },
+    {
+     "s": 125.38,
      "e": 130.05,
-     "en": "They didn't understand its beauty But after some time, many people began to like his painting.",
-     "zh": "他们不明白它的美貌 但过了一段时间 很多人开始喜欢他的画"
+     "en": "But after some time, many people began to like his painting.",
+     "zh": "但过了一段时间，许多人开始喜欢他的作品。"
     },
     {
      "s": 130.83,
@@ -12625,9 +12757,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 12,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-23.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-23.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u12_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-23.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-23.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u12_kv.jpg",
    "sentences": [
     {
      "s": 7.88,
@@ -13076,12 +13208,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 11,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-22.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-22.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u11_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-22.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-22.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u11_read.jpg",
    "sentences": [
     {
-     "s": 0.8,
+     "s": 2.81,
      "e": 4.57,
      "en": "Keeping Our Earth Clean",
      "zh": "保持地球清洁"
@@ -13106,9 +13238,15 @@
     },
     {
      "s": 25.62,
+     "e": 35.0,
+     "en": "These places have developed their recycling programs to stop our Earth from being covered with trash and black, dirty air.",
+     "zh": "这些地方制定了回收利用方案,阻止地球被垃圾和黑、黑、脏空气覆盖。"
+    },
+    {
+     "s": 36.27,
      "e": 43.92,
-     "en": "These places have developed their recycling programs to stop our Earth from being covered with trash and black, dirty air, According to the Environmental Protection Agency in the United States, recycling also helps save energy.",
-     "zh": "这些地方制定了回收利用方案,阻止地球被垃圾和黑、黑、脏空气覆盖。 据美国环境保护署称,回收利用也有助于节能。"
+     "en": "According to the Environmental Protection Agency in the United States, recycling also helps save energy.",
+     "zh": " 据美国环境保护署称,回收利用也有助于节能。"
     },
     {
      "s": 44.7,
@@ -13160,9 +13298,15 @@
     },
     {
      "s": 97.85,
+     "e": 101.48,
+     "en": "Many cities place recycling bins on their streets.",
+     "zh": "许多城市在街道上设置了回收箱。"
+    },
+    {
+     "s": 101.96,
      "e": 109.77,
-     "en": "Many cities place recycling bins on their streets There are recycling projects across some cities—and in these projects, companies advertise the need to recycle.",
-     "zh": "许多城市在街道上设置回收箱 有一些城市有回收项目 这些项目中,公司宣传回收的必要性"
+     "en": "There are recycling projects across some cities—and in these projects, companies advertise the need to recycle.",
+     "zh": "一些城市还开展了回收项目，企业在这些项目中宣传回收的必要性。"
     },
     {
      "s": 110.37,
@@ -13213,9 +13357,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 11,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-21.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-21.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u11_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-21.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-21.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u11_kv.jpg",
    "sentences": [
     {
      "s": 7.78,
@@ -13664,12 +13808,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 10,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-20.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-20.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u10_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-20.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-20.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u10_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.03,
      "e": 4.42,
      "en": "The First Peacock",
      "zh": "第一孔雀"
@@ -13820,7 +13964,7 @@
     },
     {
      "s": 97.54,
-     "e": 99.9,
+     "e": 99.92,
      "en": "The song had an immediate effect.",
      "zh": "这首歌立即产生了效果"
     },
@@ -13909,9 +14053,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 10,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-19.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-19.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u10_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-19.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-19.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u10_kv.jpg",
    "sentences": [
     {
      "s": 7.76,
@@ -14360,12 +14504,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 9,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-18.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-18.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u09_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-18.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-18.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u09_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.01,
      "e": 4.44,
      "en": "Service Animals",
      "zh": "动物服务社"
@@ -14515,9 +14659,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 9,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-17.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-17.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u09_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-17.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-17.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u09_kv.jpg",
    "sentences": [
     {
      "s": 7.71,
@@ -14966,12 +15110,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 8,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-16.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-16.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u08_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-16.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-16.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u08_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.09,
      "e": 5.61,
      "en": "How the Sun and the Moon Were Made",
      "zh": "太阳和月月是怎样形成的"
@@ -14984,9 +15128,15 @@
     },
     {
      "s": 12.35,
+     "e": 15.13,
+     "en": "The Inuit people of Alaska have a theory.",
+     "zh": "阿拉斯加的因纽特人有一种说法。"
+    },
+    {
+     "s": 16.37,
      "e": 19.19,
-     "en": "The Inuit people of Alaska have a theory They tell a story about a beautiful girl.",
-     "zh": "阿拉斯加的因纽特人有一个理论 他们讲述了一个美丽的女孩的故事"
+     "en": "They tell a story about a beautiful girl.",
+     "zh": "他们讲了一个关于美丽女孩的故事。"
     },
     {
      "s": 19.83,
@@ -15002,9 +15152,21 @@
     },
     {
      "s": 26.74,
+     "e": 29.17,
+     "en": "One day he proposed something.",
+     "zh": "有一天，他提出了一个主意。"
+    },
+    {
+     "s": 30.03,
+     "e": 32.75,
+     "en": "\"We should go to a party,\" he said.",
+     "zh": "“我们应该去参加一个派对，”他说。"
+    },
+    {
+     "s": 33.46,
      "e": 34.56,
-     "en": "One day he proposed something, \"We should go to a party,\" he said The girl accepted.",
-     "zh": "有一天他提议了一件事, “我们应该去参加一个派对”, 他说女孩接受了。"
+     "en": "The girl accepted.",
+     "zh": "女孩答应了。"
     },
     {
      "s": 35.29,
@@ -15104,9 +15266,15 @@
     },
     {
      "s": 86.37,
+     "e": 89.82,
+     "en": "She wanted to encourage the person to grab it again.",
+     "zh": "她想引诱那个人再来抓一次头发。"
+    },
+    {
+     "s": 90.37,
      "e": 92.7,
-     "en": "She wanted to encourage the person to grab it again, She put black dirt in her hair.",
-     "zh": "她想鼓励那个人再抓一次, 她把黑泥放到头发上。"
+     "en": "She put black dirt in her hair.",
+     "zh": "于是她在头发里抹了些黑泥。"
     },
     {
      "s": 93.32,
@@ -15187,7 +15355,7 @@
      "zh": "他们跑跑,他们长大了"
     },
     {
-     "s": 135.97,
+     "s": 137.33,
      "e": 138.86,
      "en": "They became huge.",
      "zh": "他们变得巨大。"
@@ -15200,9 +15368,15 @@
     },
     {
      "s": 142.23,
+     "e": 145.9,
+     "en": "When the girl's fire went out, she hung in the sky.",
+     "zh": "当女孩的火熄灭时，她挂在了天空中。"
+    },
+    {
+     "s": 146.47,
      "e": 150.62,
-     "en": "When the girl's fire went out, she hung in the sky, She became the moon, and her brother became the sun.",
-     "zh": "当女孩的火熄灭,她挂在天空, 她变成了月亮, 她的兄弟成了太阳。"
+     "en": "She became the moon, and her brother became the sun.",
+     "zh": "她变成了月亮，而她的弟弟变成了太阳。"
     },
     {
      "s": 151.14,
@@ -15217,9 +15391,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 8,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-15.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-15.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u08_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-15.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-15.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u08_kv.jpg",
    "sentences": [
     {
      "s": 7.63,
@@ -15668,12 +15842,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 7,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-14.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-14.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u07_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-14.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-14.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u07_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.12,
      "e": 4.61,
      "en": "The Best Prince",
      "zh": "最优秀的王子"
@@ -15775,7 +15949,7 @@
      "zh": "他会让我成为国王的\" 特修斯说"
     },
     {
-     "s": 62.19,
+     "s": 63.6,
      "e": 65.11,
      "en": "\"He won't choose you!\"",
      "zh": "\"他不会选择你的\""
@@ -15823,7 +15997,7 @@
      "zh": "赢家获得王位!\""
     },
     {
-     "s": 91.15,
+     "s": 91.57,
      "e": 92.62,
      "en": "Pelias agreed.",
      "zh": "菲利亚斯同意了"
@@ -15967,9 +16141,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 7,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-13.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-13.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u07_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-13.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-13.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u07_kv.jpg",
    "sentences": [
     {
      "s": 7.66,
@@ -16418,12 +16592,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 6,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-12.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-12.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u06_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-12.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-12.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u06_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.07,
      "e": 4.03,
      "en": "The Twins",
      "zh": "双胞胎"
@@ -16460,9 +16634,15 @@
     },
     {
      "s": 24.11,
+     "e": 28.09,
+     "en": "But the twins' attributes were not all exactly the same.",
+     "zh": "但这对双胞胎的特质并不完全相同。"
+    },
+    {
+     "s": 28.81,
      "e": 33.05,
-     "en": "But the twins' attributes not exactly the Alice preferred sport, and was a star athlete in soccer.",
-     "zh": "但双胞胎的属性 并不像爱丽丝喜欢运动 而且是足球明星运动员"
+     "en": "Alice preferred sport, and was a star athlete in soccer.",
+     "zh": "爱丽丝偏爱运动，是学校里出色的足球运动员。"
     },
     {
      "s": 33.71,
@@ -16550,9 +16730,21 @@
     },
     {
      "s": 105.69,
+     "e": 109.02,
+     "en": "Over the weeks, the sisters spoke even less.",
+     "zh": "几周过去，姐妹俩的话更少了。"
+    },
+    {
+     "s": 109.64,
+     "e": 112.72,
+     "en": "Two months later, it was the twins' birthday.",
+     "zh": "两个月后，到了双胞胎的生日。"
+    },
+    {
+     "s": 113.51,
      "e": 116.03,
-     "en": "Over the weeks, the sisters spoke even Two months later, it was the twins' birthday, All their lives, they'd had a ritual.",
-     "zh": "几周后,姐妹们甚至两个月后也说话了, 那是双胞胎的生日, 他们一生,他们都有一个仪式。"
+     "en": "All their lives, they'd had a ritual.",
+     "zh": "她们从小到大都有一个习惯。"
     },
     {
      "s": 116.7,
@@ -16593,7 +16785,7 @@
     {
      "s": 142.23,
      "e": 146.52,
-     "en": "For a while, i thought they were more exciting than my friends at home.",
+     "en": "For a while, I thought they were more exciting than my friends at home.",
      "zh": "有一阵子,我觉得他们比 我的朋友在家里更令人兴奋。"
     },
     {
@@ -16617,14 +16809,20 @@
     {
      "s": 157.36,
      "e": 160.74,
-     "en": "Wanted our relationship to stay the same forever.",
+     "en": "I wanted our relationship to stay the same forever.",
      "zh": "希望我们的关系永远保持不变"
     },
     {
      "s": 161.4,
+     "e": 165.29,
+     "en": "But it's totally natural for twins to have different interests.",
+     "zh": "但双胞胎有不同的兴趣是完全自然的, 我们也可以成为最好的朋友, 而不总是在一起。"
+    },
+    {
+     "s": 165.68,
      "e": 170.04,
-     "en": "But it's totally natural for twins to have different interests, We can still be best friends without being together all the time.\"",
-     "zh": "但双胞胎有不同的兴趣是完全自然的, 我们也可以成为最好的朋友, 而不总是在一起。”"
+     "en": "We can still be best friends without being together all the time.\"",
+     "zh": "”"
     }
    ]
   },
@@ -16633,9 +16831,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 6,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-11.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-11.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u06_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-11.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-11.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u06_kv.jpg",
    "sentences": [
     {
      "s": 7.79,
@@ -17084,12 +17282,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 5,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-10.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-10.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u05_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-10.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-10.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u05_read.jpg",
    "sentences": [
     {
-     "s": 0.82,
+     "s": 3.15,
      "e": 4.41,
      "en": "Ironman Races",
      "zh": "铁赛"
@@ -17156,9 +17354,15 @@
     },
     {
      "s": 69.46,
+     "e": 72.9,
+     "en": "Training for the Ironman can take more than a year.",
+     "zh": "铁人赛的训练可能需要一年以上时间。"
+    },
+    {
+     "s": 73.36,
      "e": 84.47,
-     "en": "Training for the Ironman can take more than a year People who train often start practicing the events at shorter distances first and then increase the amount of length and time they swim, bike, and run.",
-     "zh": "训练铁人需要一年以上时间, 训练人员通常先在较近的距离内开始练习, 然后增加游泳、骑自行车和跑步的时间和长度。"
+     "en": "People who train often start practicing the events at shorter distances first and then increase the amount of length and time they swim, bike, and run.",
+     "zh": "训练者通常先从较短距离开始练习各项，再逐渐增加游泳、骑车和跑步的长度与时间。"
     },
     {
      "s": 85.14,
@@ -17215,9 +17419,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 5,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-09.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-09.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u05_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-09.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-09.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u05_kv.jpg",
    "sentences": [
     {
      "s": 7.54,
@@ -17666,12 +17870,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 4,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-08.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-08.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u04_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-08.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-08.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u04_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.08,
      "e": 4.32,
      "en": "The Dog's Bell",
      "zh": "狗铃铛"
@@ -17810,7 +18014,7 @@
     },
     {
      "s": 99.59,
-     "e": 102.09,
+     "e": 102.1,
      "en": "He liked the sound the bell made when he walked.",
      "zh": "他喜欢走路时铃铛发出的声音。"
     },
@@ -17887,9 +18091,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 4,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-07.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-07.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u04_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-07.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-07.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u04_kv.jpg",
    "sentences": [
     {
      "s": 7.71,
@@ -18338,12 +18542,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 3,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-06.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-06.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u03_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-06.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-06.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u03_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 2.87,
      "e": 4.01,
      "en": "The Report",
      "zh": "报告所载"
@@ -18427,7 +18631,7 @@
      "zh": "“我们会因为我而失败！”"
     },
     {
-     "s": 64.22,
+     "s": 65.82,
      "e": 75.76,
      "en": "He put his head down on the table and said, \"I wish I could see a planet and an alien, instead of having to read about it!\"",
      "zh": "他把头耷拉在桌子上，说道：“我真希望自己能亲眼看到一颗行星和一个外星人，而不是只能读到相关内容！”"
@@ -18499,9 +18703,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 3,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-05.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-05.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u03_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-05.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-05.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u03_kv.jpg",
    "sentences": [
     {
      "s": 7.86,
@@ -18950,12 +19154,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 2,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-04.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-04.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u02_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-04.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-04.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u02_read.jpg",
    "sentences": [
     {
-     "s": 0.84,
+     "s": 3.11,
      "e": 4.18,
      "en": "The Laboratory",
      "zh": "实验室"
@@ -19039,7 +19243,7 @@
      "zh": "“我们为什么不去看看里面有什么？”丽兹问道。"
     },
     {
-     "s": 60.62,
+     "s": 62.01,
      "e": 63.8,
      "en": "\"It will be a fun adventure!\"",
      "zh": "“这将是一次有趣的冒险！”"
@@ -19141,7 +19345,7 @@
      "zh": "“没有，”他说。"
     },
     {
-     "s": 119.3,
+     "s": 120.45,
      "e": 122.55,
      "en": "\"You must have learned my secret.\"",
      "zh": "“你一定已经知道了我的秘密。”"
@@ -19207,9 +19411,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 2,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-03.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-03.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u02_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-03.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-03.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u02_kv.jpg",
    "sentences": [
     {
      "s": 7.88,
@@ -19658,12 +19862,12 @@
    "book": "4000 Essential English Words 1",
    "lesson": 1,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-02.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-02.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u01_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-02.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-02.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u01_read.jpg",
    "sentences": [
     {
-     "s": 0.97,
+     "s": 3.08,
      "e": 4.6,
      "en": "The Amalfi Coast",
      "zh": "阿马尔菲海岸"
@@ -19795,9 +19999,9 @@
    "book": "4000 Essential English Words 1",
    "lesson": 1,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-01.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/audio/atr-w4000-1-01.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@95/atr/w4000-1/v1/img/u01_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-01.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/audio/atr-w4000-1-01.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@103/atr/w4000-1/v1/img/u01_kv.jpg",
    "sentences": [
     {
      "s": 33.11,
