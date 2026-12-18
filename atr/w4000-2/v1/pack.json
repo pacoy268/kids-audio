@@ -11953,8 +11953,8 @@
     {
      "s": 217.9,
      "e": 221.85,
-     "en": "passive person does not take action to solve problems.",
-     "zh": "受控人不采取行动解决问题。",
+     "en": "A passive person does not take action to solve problems.",
+     "zh": "被动的人不会采取行动来解决问题。",
      "def": 1
     },
     {
@@ -16557,8 +16557,8 @@
     {
      "s": 105.5,
      "e": 109.88,
-     "en": "\"Pretty things only supplement important things,\" he thought. • hooves - the feet of animals like deer and horses",
-     "zh": "脚足,像鹿和马一样的动物脚"
+     "en": "\"Pretty things only supplement important things,\" he thought.",
+     "zh": "“漂亮的东西只是补充重要的东西，”他想。"
     }
    ]
   },

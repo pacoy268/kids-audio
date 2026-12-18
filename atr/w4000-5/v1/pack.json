@@ -8093,8 +8093,8 @@
     {
      "s": 45.3,
      "e": 48.12,
-     "en": "O blank Iblæokl When something is blank, it does not have anything on it.",
-     "zh": "空白的Iblažokl 当某事是空白的, 它没有任何东西在上面。",
+     "en": "When something is blank, it does not have anything on it.",
+     "zh": "当某物是空白的时，它上面没有任何东西。",
      "def": 1
     },
     {
@@ -11495,8 +11495,8 @@
     {
      "s": 111.22,
      "e": 114.96,
-     "en": "D lagoægl To lag behind is to move slowly behind other moving objects.",
-     "zh": "落后的就是慢慢地 移到其他移动对象后面",
+     "en": "To lag behind is to move slowly behind other moving objects.",
+     "zh": "落后就是缓慢地移到其他移动物体的后面。",
      "def": 1
     },
     {
@@ -11649,7 +11649,7 @@
     {
      "s": 194.63,
      "e": 198.38,
-     "en": "D vancvæn] A van is a vehicle that is used for carrying things.",
+     "en": "A van is a vehicle that is used for carrying things.",
      "zh": "面包车是用来运载物品的车辆。",
      "def": 1
     },
