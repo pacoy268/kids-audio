@@ -1,16 +1,16 @@
 {
  "book": "4000 Essential English Words 6",
- "version": "20261217w4000b6",
- "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/cover.jpg",
+ "version": "20261218W4000B6TR1",
+ "cover": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@TAGPLACEHOLDER/atr/w4000-6/v1/img/cover.jpg",
  "courses": [
   {
    "title": "4000 Essential English Words 6 · Unit 30 Reading Practice: The Shortcut",
    "book": "4000 Essential English Words 6",
    "lesson": 30,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-60.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-60.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u30_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-60.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-60.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u30_read.jpg",
    "sentences": [
     {
      "s": 2.85,
@@ -187,9 +187,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 30,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-59.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-59.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u30_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-59.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-59.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u30_kv.jpg",
    "sentences": [
     {
      "s": 6.92,
@@ -638,9 +638,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 29,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-58.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-58.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u29_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-58.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-58.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u29_read.jpg",
    "sentences": [
     {
      "s": 2.99,
@@ -817,9 +817,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 29,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-57.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-57.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u29_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-57.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-57.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u29_kv.jpg",
    "sentences": [
     {
      "s": 7.37,
@@ -885,7 +885,7 @@
      "s": 41.85,
      "e": 46.52,
      "en": "The arch of the bridge was not high enough for the tall boat to pass underneath.",
-     "zh": "桥的拱门不够高 高高的船无法从下面通过"
+     "zh": "这座桥的拱门不够高，高桅船无法从下面通过。"
     },
     {
      "s": 48.6,
@@ -1230,7 +1230,7 @@
      "s": 241.64,
      "e": 245.51,
      "en": "A terrace is an open area that is connected to a house or an apartment.",
-     "zh": "露天露天露天露天区与房屋或公寓相连。",
+     "zh": "露台是与房屋或公寓相连的露天区域。",
      "def": 1
     },
     {
@@ -1268,9 +1268,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 28,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-56.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-56.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u28_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-56.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-56.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u28_read.jpg",
    "sentences": [
     {
      "s": 2.8,
@@ -1465,9 +1465,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 28,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-55.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-55.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u28_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-55.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-55.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u28_kv.jpg",
    "sentences": [
     {
      "s": 7.48,
@@ -1916,9 +1916,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 27,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-54.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-54.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u27_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-54.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-54.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u27_read.jpg",
    "sentences": [
     {
      "s": 2.98,
@@ -2065,9 +2065,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 27,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-53.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-53.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u27_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-53.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-53.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u27_kv.jpg",
    "sentences": [
     {
      "s": 7.5,
@@ -2516,9 +2516,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 26,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-52.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-52.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u26_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-52.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-52.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u26_read.jpg",
    "sentences": [
     {
      "s": 2.89,
@@ -2707,9 +2707,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 26,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-51.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-51.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u26_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-51.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-51.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u26_kv.jpg",
    "sentences": [
     {
      "s": 7.61,
@@ -3158,9 +3158,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 25,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-50.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-50.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u25_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-50.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-50.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u25_read.jpg",
    "sentences": [
     {
      "s": 2.93,
@@ -3355,9 +3355,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 25,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-49.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-49.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u25_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-49.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-49.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u25_kv.jpg",
    "sentences": [
     {
      "s": 7.82,
@@ -3806,9 +3806,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 24,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-48.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-48.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u24_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-48.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-48.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u24_read.jpg",
    "sentences": [
     {
      "s": 2.86,
@@ -3979,9 +3979,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 24,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-47.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-47.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u24_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-47.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-47.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u24_kv.jpg",
    "sentences": [
     {
      "s": 7.31,
@@ -4430,9 +4430,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 23,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-46.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-46.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u23_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-46.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-46.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u23_read.jpg",
    "sentences": [
     {
      "s": 2.99,
@@ -4615,9 +4615,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 23,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-45.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-45.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u23_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-45.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-45.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u23_kv.jpg",
    "sentences": [
     {
      "s": 7.52,
@@ -5066,9 +5066,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 22,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-44.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-44.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u22_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-44.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-44.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u22_read.jpg",
    "sentences": [
     {
      "s": 2.86,
@@ -5287,9 +5287,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 22,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-43.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-43.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u22_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-43.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-43.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u22_kv.jpg",
    "sentences": [
     {
      "s": 7.55,
@@ -5738,9 +5738,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 21,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-42.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-42.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u21_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-42.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-42.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u21_read.jpg",
    "sentences": [
     {
      "s": 2.91,
@@ -5953,9 +5953,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 21,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-41.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-41.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u21_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-41.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-41.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u21_kv.jpg",
    "sentences": [
     {
      "s": 0.32,
@@ -6404,9 +6404,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 20,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-40.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-40.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u20_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-40.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-40.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u20_read.jpg",
    "sentences": [
     {
      "s": 2.88,
@@ -6619,9 +6619,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 20,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-39.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-39.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u20_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-39.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-39.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u20_kv.jpg",
    "sentences": [
     {
      "s": 7.5,
@@ -7070,9 +7070,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 19,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-38.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-38.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u19_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-38.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-38.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u19_read.jpg",
    "sentences": [
     {
      "s": 2.87,
@@ -7261,9 +7261,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 19,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-37.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-37.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u19_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-37.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-37.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u19_kv.jpg",
    "sentences": [
     {
      "s": 7.54,
@@ -7712,9 +7712,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 18,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-36.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-36.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u18_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-36.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-36.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u18_read.jpg",
    "sentences": [
     {
      "s": 2.81,
@@ -7903,9 +7903,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 18,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-35.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-35.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u18_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-35.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-35.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u18_kv.jpg",
    "sentences": [
     {
      "s": 7.63,
@@ -8354,9 +8354,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 17,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-34.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-34.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u17_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-34.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-34.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u17_read.jpg",
    "sentences": [
     {
      "s": 3.1,
@@ -8563,9 +8563,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 17,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-33.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-33.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u17_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-33.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-33.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u17_kv.jpg",
    "sentences": [
     {
      "s": 0.32,
@@ -9014,9 +9014,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 16,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-32.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-32.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u16_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-32.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-32.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u16_read.jpg",
    "sentences": [
     {
      "s": 1.12,
@@ -9211,9 +9211,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 16,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-31.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-31.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u16_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-31.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-31.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u16_kv.jpg",
    "sentences": [
     {
      "s": 7.7,
@@ -9662,9 +9662,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 15,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-30.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-30.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u15_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-30.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-30.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u15_read.jpg",
    "sentences": [
     {
      "s": 2.78,
@@ -9859,9 +9859,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 15,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-29.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-29.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u15_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-29.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-29.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u15_kv.jpg",
    "sentences": [
     {
      "s": 7.56,
@@ -10310,9 +10310,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 14,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-28.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-28.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u14_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-28.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-28.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u14_read.jpg",
    "sentences": [
     {
      "s": 2.82,
@@ -10543,9 +10543,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 14,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-27.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-27.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u14_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-27.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-27.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u14_kv.jpg",
    "sentences": [
     {
      "s": 7.71,
@@ -10648,7 +10648,7 @@
      "s": 58.1,
      "e": 62.14,
      "en": "When something is horizontal, it is flat and level with the ground.",
-     "zh": "当东西是水平的, 它平平平平平平的与地面。",
+     "zh": "当某物是水平的时，它与地面平齐。",
      "def": 1
     },
     {
@@ -10994,9 +10994,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 13,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-26.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-26.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u13_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-26.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-26.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u13_read.jpg",
    "sentences": [
     {
      "s": 2.79,
@@ -11179,9 +11179,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 13,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-25.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-25.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u13_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-25.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-25.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u13_kv.jpg",
    "sentences": [
     {
      "s": 7.59,
@@ -11630,9 +11630,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 12,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-24.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-24.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u12_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-24.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-24.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u12_read.jpg",
    "sentences": [
     {
      "s": 2.87,
@@ -11803,9 +11803,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 12,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-23.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-23.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u12_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-23.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-23.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u12_kv.jpg",
    "sentences": [
     {
      "s": 7.41,
@@ -12254,9 +12254,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 11,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-22.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-22.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u11_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-22.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-22.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u11_read.jpg",
    "sentences": [
     {
      "s": 3.01,
@@ -12439,9 +12439,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 11,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-21.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-21.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u11_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-21.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-21.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u11_kv.jpg",
    "sentences": [
     {
      "s": 7.22,
@@ -12890,9 +12890,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 10,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-20.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-20.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u10_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-20.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-20.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u10_read.jpg",
    "sentences": [
     {
      "s": 2.56,
@@ -13105,9 +13105,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 10,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-19.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-19.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u10_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-19.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-19.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u10_kv.jpg",
    "sentences": [
     {
      "s": 7.21,
@@ -13430,7 +13430,7 @@
      "s": 191.48,
      "e": 194.99,
      "en": "A mast is a long pole on a ship that holds the sail.",
-     "zh": "船的船的船的船杆长杆是船杆,帆。",
+     "zh": "桅杆是船上用来挂帆的长杆。",
      "def": 1
     },
     {
@@ -13556,9 +13556,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 9,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-18.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-18.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u09_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-18.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-18.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u09_read.jpg",
    "sentences": [
     {
      "s": 2.91,
@@ -13753,9 +13753,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 9,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-17.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-17.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u09_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-17.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-17.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u09_kv.jpg",
    "sentences": [
     {
      "s": 0.32,
@@ -14204,9 +14204,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 8,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-16.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-16.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u08_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-16.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-16.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u08_read.jpg",
    "sentences": [
     {
      "s": 2.81,
@@ -14362,7 +14362,7 @@
      "s": 111.64,
      "e": 115.23,
      "en": "\"Make him tall, with good posture,\" John said.",
-     "zh": "约翰说\"让他高高高高高的姿势好\""
+     "zh": "约翰说：“让他长高些，姿势挺拔。”"
     },
     {
      "s": 115.78,
@@ -14419,9 +14419,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 8,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-15.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-15.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u08_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-15.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-15.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u08_kv.jpg",
    "sentences": [
     {
      "s": 6.98,
@@ -14870,9 +14870,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 7,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-14.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-14.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u07_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-14.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-14.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u07_read.jpg",
    "sentences": [
     {
      "s": 2.89,
@@ -15097,9 +15097,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 7,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-13.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-13.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u07_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-13.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-13.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u07_kv.jpg",
    "sentences": [
     {
      "s": 7.22,
@@ -15548,9 +15548,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 6,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-12.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-12.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u06_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-12.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-12.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u06_read.jpg",
    "sentences": [
     {
      "s": 2.94,
@@ -15757,9 +15757,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 6,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-11.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-11.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u06_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-11.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-11.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u06_kv.jpg",
    "sentences": [
     {
      "s": 7.24,
@@ -16208,9 +16208,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 5,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-10.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-10.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u05_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-10.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-10.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u05_read.jpg",
    "sentences": [
     {
      "s": 2.89,
@@ -16387,9 +16387,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 5,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-09.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-09.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u05_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-09.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-09.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u05_kv.jpg",
    "sentences": [
     {
      "s": 7.24,
@@ -16838,9 +16838,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 4,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-08.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-08.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u04_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-08.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-08.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u04_read.jpg",
    "sentences": [
     {
      "s": 2.98,
@@ -16852,187 +16852,193 @@
      "s": 6.35,
      "e": 9.75,
      "en": "It had not rained on the prairie for several months.",
-     "zh": "几个月来,它没有下雨在草原上"
+     "zh": "草原上已经好几个月没下雨了。"
     },
     {
      "s": 10.02,
+     "e": 13.68,
+     "en": "Because of the drought, the climate had become very arid.",
+     "zh": "由于干旱，气候变得非常干燥。"
+    },
+    {
+     "s": 14.09,
      "e": 16.38,
-     "en": "Because of the Rarnr-no ariA Thara nn left in the soil.",
-     "zh": "因为拉纳诺阿里亚塔拉恩 留在土壤里"
+     "en": "There was no moisture left in the soil.",
+     "zh": "土壤里已经没有一点水分。"
     },
     {
      "s": 16.76,
      "e": 19.49,
      "en": "No crops could grow in the dry ground.",
-     "zh": "旱地上没有作物种植。"
+     "zh": "干旱的土地上长不出任何庄稼。"
     },
     {
      "s": 19.83,
      "e": 23.43,
      "en": "By wintertime, the people had nothing to eat.",
-     "zh": "冬天的时候 人们就没什么吃的"
+     "zh": "到了冬天，人们就没有东西可吃了。"
     },
     {
      "s": 24.22,
      "e": 30.48,
      "en": "The hungry families heard about an abbey near the mountains where food and water was still abundant.",
-     "zh": "饥饿的家庭听说在山附近有一个修道院,那里的食物和水仍然充沛。"
+     "zh": "饥饿的家庭听说山附近有一座修道院，那里仍有充足的食物和水。"
     },
     {
      "s": 31.08,
      "e": 34.84,
      "en": "So they traveled inland, across the prairie, to the abbey.",
-     "zh": "于是他们来到内陆,穿过草原, 走到修道院。"
+     "zh": "于是他们向内陆进发，穿过草原，前往那座修道院。"
     },
     {
      "s": 36.17,
      "e": 41.0,
      "en": "At first, only a few families arrived, seeking food and shelter.",
-     "zh": "起初,只有几个家庭来寻求食物和住所。"
+     "zh": "起初只有几户人家到来，寻求食物和栖身之处。"
     },
     {
      "s": 41.7,
      "e": 43.4,
      "en": "Then there was ample food.",
-     "zh": "然后,有充足的食物。"
+     "zh": "当时食物还很充足。"
     },
     {
      "s": 43.98,
      "e": 48.05,
      "en": "The monks fed them and let them sleep in the small cathedral.",
-     "zh": "僧侣喂养他们,让他们睡在小教堂里。"
+     "zh": "修士们给他们吃的，并让他们睡在小教堂里。"
     },
     {
      "s": 48.85,
      "e": 52.75,
      "en": "Soon, however, more families were arriving every day.",
-     "zh": "然而,很快,每天都有更多的家庭抵达。"
+     "zh": "然而很快，每天都有更多家庭到来。"
     },
     {
      "s": 53.68,
      "e": 58.46,
      "en": "These people had to travel farther, so they were in worse condition.",
-     "zh": "这些人不得不走得更远,所以他们的情况更差。"
+     "zh": "这些人得走更远的路，因此状况更糟。"
     },
     {
      "s": 59.3,
      "e": 62.8,
      "en": "The rugged journey had brought them to the edge of a crisis.",
-     "zh": "艰难的旅程使他们陷入危机的边缘。"
+     "zh": "艰苦的旅程使他们濒临绝境。"
     },
     {
      "s": 63.23,
      "e": 65.05,
      "en": "They were cold and tired.",
-     "zh": "他们又冷又累"
+     "zh": "他们又冷又累。"
     },
     {
      "s": 65.68,
      "e": 68.3,
      "en": "The tiny cathedral was soon full.",
-     "zh": "小型大教堂很快就满了"
+     "zh": "小教堂很快就挤满了人。"
     },
     {
      "s": 69.69,
      "e": 71.39,
      "en": "Food became scarce.",
-     "zh": "粮食变得稀缺。"
+     "zh": "食物变得短缺。"
     },
     {
      "s": 71.76,
      "e": 73.99,
      "en": "The monks began to grumble.",
-     "zh": "僧侣开始抱怨。"
+     "zh": "修士们开始抱怨。"
     },
     {
      "s": 74.45,
      "e": 77.71,
      "en": "They began to speculate that there would be no food.",
-     "zh": "他们开始猜测 不会有食物。"
+     "zh": "他们开始担心会没有食物。"
     },
     {
      "s": 78.56,
      "e": 84.17,
      "en": "\"If more families come, we won't make it through the winter,\" said a young monk.",
-     "zh": "一位年轻的僧侣说,“如果有更多的家庭来,我们就无法渡过冬天”。"
+     "zh": "“如果再来更多家庭，我们撑不过这个冬天，”一个年轻修士说。"
     },
     {
      "s": 84.76,
      "e": 87.0,
      "en": "\"We must ask some of them to leave.\"",
-     "zh": "\"我们必须要求他们中的一些人离开\""
+     "zh": "“我们必须让一些人离开。”"
     },
     {
      "s": 88.34,
      "e": 89.88,
      "en": "The abbot heard this.",
-     "zh": "院长听说了"
+     "zh": "院长听到了这番话。"
     },
     {
      "s": 90.43,
      "e": 92.95,
      "en": "\"We cannot do that,\" he said.",
-     "zh": "他说\"我们不能这么做\""
+     "zh": "“我们不能那么做，”他说。"
     },
     {
      "s": 93.79,
      "e": 96.97,
      "en": "\"It would be wrong to deprive them of food and shelter.",
-     "zh": "剥夺他们的食物和住所是错误的"
+     "zh": "“剥夺他们的食物和住所是不对的。"
     },
     {
      "s": 97.44,
      "e": 100.67,
      "en": "We took an oath to help those that need help.",
-     "zh": "我们宣誓要帮助那些需要帮助的人"
+     "zh": "我们曾发誓要帮助需要帮助的人。"
     },
     {
      "s": 101.23,
      "e": 106.82,
      "en": "All here are in need, so all are eligible to receive our food and shelter.\"",
-     "zh": "所有人都有需要,所以都有资格获得食物和住所。"
+     "zh": "这里所有人都有需要，所以都有资格得到我们的食物和住处。”"
     },
     {
      "s": 108.01,
      "e": 111.04,
      "en": "\"But we won't have enough,\" the monk said.",
-     "zh": "和尚说,“但我们没有足够的钱”。"
+     "zh": "“可我们的食物会不够的，”修士说。"
     },
     {
      "s": 111.7,
      "e": 115.83,
      "en": "\"That might be true, but we must help them nonetheless.",
-     "zh": "可能没错 但我们还是得帮助他们"
+     "zh": "“也许没错，但我们仍然必须帮助他们。"
     },
     {
      "s": 116.35,
      "e": 119.15,
      "en": "We will fast,\" the abbot replied.",
-     "zh": "修道士回答说:我们快快快快。"
+     "zh": "“我们将禁食，”院长回答说。"
     },
     {
      "s": 120.47,
      "e": 129.58,
-     "en": "\"Also, we will give our rooms in the abbey to those sleeping outside, and we will sleep in the churchyard that -adjoins the cathedral.\"",
-     "zh": "\"我们把修道院的房间给睡在外面的人 睡在教堂的教堂院子里\""
+     "en": "\"Also, we will give our rooms in the abbey to those sleeping outside, and we will sleep in the churchyard that adjoins the cathedral.\"",
+     "zh": "“此外，我们会把修道院里的房间让给睡在外面的人，自己睡在紧邻教堂的墓地里。”"
     },
     {
      "s": 130.61,
      "e": 135.9,
      "en": "The monks were reluctant at first, but they did what the oldest monk said.",
-     "zh": "和尚一开始很不情愿,"
+     "zh": "修士们起初不情愿，但还是照最年长修士说的做了。"
     },
     {
      "s": 136.5,
      "e": 141.54,
-     "en": "By the end of the winter, there was still enough food and shelter For everyone.",
-     "zh": "到冬天结束时,仍然有足够的食物和住所供每个人居住。"
+     "en": "By the end of the winter, there was still enough food and shelter for everyone.",
+     "zh": "到冬天结束时，食物和住处仍然够所有人用。"
     },
     {
      "s": 142.4,
      "e": 149.1,
      "en": "They learned that sometimes helping others means you must give more help than you first expected.",
-     "zh": "他们知道有时帮助别人意味着你必须比最初的预期 给予更多的帮助"
+     "zh": "他们明白了，有时候帮助别人意味着必须比最初预想的付出更多。"
     }
    ]
   },
@@ -17041,9 +17047,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 4,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-07.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-07.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u04_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-07.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-07.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u04_kv.jpg",
    "sentences": [
     {
      "s": 7.25,
@@ -17492,9 +17498,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 3,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-06.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-06.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u03_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-06.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-06.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u03_read.jpg",
    "sentences": [
     {
      "s": 3.05,
@@ -17506,121 +17512,121 @@
      "s": 6.24,
      "e": 12.07,
      "en": "Today, it is not at all abnormal for the goods you purchase to come from around the world.",
-     "zh": "今天,你从世界各地购买的货物并非不正常。"
+     "zh": "如今，你买到的商品来自世界各地，一点也不稀奇。"
     },
     {
      "s": 13.36,
      "e": 18.69,
      "en": "Sometimes, a single item is comprised of parts constructed in many different countries.",
-     "zh": "有时,一个单一的物品是由许多不同国家建造的部件组成。"
+     "zh": "有时，一件物品由许多不同国家制造的零件组成。"
     },
     {
      "s": 19.53,
      "e": 22.86,
      "en": "This is applicable to almost anything you can buy today.",
-     "zh": "这几乎适用于你今天买到的任何东西。"
+     "zh": "这几乎适用于你今天能买到的任何东西。"
     },
     {
      "s": 23.71,
      "e": 33.84,
      "en": "Consider a sweater—the wool may be woven by a robot in China, dyed using artificial colors from India, and sold in the United States.",
-     "zh": "毛衣可能由中国的机器人织成, 染上印度人造颜色的染料, 在美国出售。"
+     "zh": "以一件毛衣为例：羊毛可能由中国的机器人织成，用来自印度的人造染料染色，然后在美国出售。"
     },
     {
      "s": 35.06,
      "e": 45.67,
      "en": "Long ago, the fiscal cost of importing or exporting items from foreign countries was high, and manufacturers considered the practice to be fiscally irresponsible.",
-     "zh": "很久以前,外国进出口物品的财政成本很高,制造商认为这种做法在财政上不负责任。"
+     "zh": "很久以前，从外国进口或向外国出口商品的财政成本很高，制造商认为这种做法在财务上不负责任。"
     },
     {
      "s": 46.39,
      "e": 52.72,
      "en": "By contrast, prices were low for goods that were made at home or in adjacent countries.",
-     "zh": "相反,在国内或邻国制造的货物价格较低。"
+     "zh": "相比之下，本国或邻国生产的商品价格较低。"
     },
     {
      "s": 53.62,
      "e": 60.81,
      "en": "Nowadays, however, the convenience of importing and exporting goods is in large part due to globalization.",
-     "zh": "然而,现在进出口货物的方便程度在很大程度上是由于全球化。"
+     "zh": "然而如今，进出口商品之所以便利，很大程度上要归功于全球化。"
     },
     {
      "s": 61.63,
      "e": 65.62,
      "en": "Globalization means more closely-connected countries.",
-     "zh": "全球化意味着联系更加密切的国家。"
+     "zh": "全球化意味着各国之间的联系更加紧密。"
     },
     {
      "s": 66.24,
      "e": 75.76,
      "en": "Merchants broker deals between entrepreneurs from across the globe to consolidate their costs and configure the lowest prices for their products.",
-     "zh": "全球各地企业家之间的商业中介交易,以合并成本,配置产品的最低价格。"
+     "zh": "商人促成世界各地企业家之间的交易，以整合成本，并为他们的产品配置出最低价格。"
     },
     {
      "s": 76.84,
      "e": 81.68,
      "en": "Imagine your company wants to start manufacturing bicycles and selling them.",
-     "zh": "想象一下你的公司想开始 制造自行车,并出售它们。"
+     "zh": "设想你的公司想要开始生产并销售自行车。"
     },
     {
      "s": 82.44,
      "e": 92.49,
      "en": "If a factory close to home did everything, it would be expensive—a bureaucracy would need to approve every decision, and its members would need to be paid.",
-     "zh": "如果离家近的工厂做了一切,那么费用高昂——官僚机构将需要批准每一项决定,其成员需要获得报酬。"
+     "zh": "如果由附近的一家工厂包揽全部工序，成本会很高——需要官僚机构批准每一个决定，还要给机构成员发工资。"
     },
     {
      "s": 93.27,
      "e": 102.53,
      "en": "Some workers would be hired to mine the aluminum and others to find the rubber; then others would build the bikes and market them to local stores.",
-     "zh": "将雇用一些工人开采铝矿,还雇用另一些工人寻找橡胶;然后,其他人将建造自行车,销售到当地商店。"
+     "zh": "得雇一些工人开采铝矿，另一些人去找橡胶；还要有人组装自行车，并把它们推销给当地商店。"
     },
     {
      "s": 103.4,
      "e": 112.51,
      "en": "However, dividing the tasks evenly between different countries in order to deduct or minimize certain costs makes a lot more sense.",
-     "zh": "然而,在不同国家之间平均分配任务,以扣除或尽量减少某些费用,则更有意义。"
+     "zh": "然而，把任务分摊到不同国家，以扣除或尽量减少某些成本，显然合理得多。"
     },
     {
      "s": 113.21,
      "e": 119.76,
      "en": "Paying for metal mined in Brazil and shaped in the Philippines can save manufacturing costs.",
-     "zh": "在巴西开采并在菲律宾形成金属的付款可以节省制造成本。"
+     "zh": "花在巴西开采、在菲律宾成型的金属上的费用，能节省制造成本。"
     },
     {
      "s": 120.26,
      "e": 130.25,
      "en": "Building the bikes in China, where prices are low, and selling them to Japan, where prices are high, can help a business owner make higher profits.",
-     "zh": "将自行车卖给日本, 高价可帮助企业业主赚取更高的利润。"
+     "zh": "在中国（成本低）制造自行车，再卖到（售价高的）日本，能帮助商家赚取更高的利润。"
     },
     {
      "s": 131.46,
      "e": 136.44,
      "en": "The consensus among many traders is that globalization has helped them become wealthy.",
-     "zh": "许多贸易商一致认为,全球化帮助他们发财。"
+     "zh": "许多商人一致认为，全球化帮助他们富了起来。"
     },
     {
      "s": 137.57,
      "e": 147.22,
      "en": "Globalization, however, has its negative side as well, as local workers sometimes lose out to absent laborers in distant lands.",
-     "zh": "然而,全球化也有其消极的一面,当地工人有时会失去在遥远土地上的工人。"
+     "zh": "然而，全球化也有消极的一面：当地工人有时会输给远在他乡的劳工，失去竞争优势。"
     },
     {
      "s": 147.95,
      "e": 161.13,
      "en": "For this reason, many commentators deem globalization as something negative; the ideological differences between supporters of globalization may clash with politicians who pass laws that try to limit it.",
-     "zh": "因此,许多评论家认为全球化是消极的;全球化支持者之间的意识形态差异可能与通过法律试图限制全球化的政治家发生冲突。"
+     "zh": "因此，许多评论员认为全球化是件坏事：支持全球化的人可能会因意识形态分歧，与试图通过法律限制全球化的政客发生冲突。"
     },
     {
      "s": 161.94,
      "e": 166.61,
      "en": "Yet despite critiques, globalization continues to grow stronger.",
-     "zh": "然而,尽管有人批评,全球化继续变得更为强大。"
+     "zh": "然而，尽管受到批评，全球化仍在不断增强。"
     },
     {
      "s": 167.21,
-     "e": 168.61,
-     "en": "United",
-     "zh": "联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联 联"
+     "e": 176.25,
+     "en": "United States' franchises like McDonalds, for example, can be found around the world, and almost all machines have parts that are made in China.",
+     "zh": "例如，麦当劳之类的美国连锁店遍布世界各地，而且几乎所有机器的零件都是中国制造的。"
     }
    ]
   },
@@ -17629,9 +17635,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 3,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-05.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-05.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u03_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-05.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-05.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u03_kv.jpg",
    "sentences": [
     {
      "s": 6.22,
@@ -18080,9 +18086,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 2,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-04.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-04.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u02_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-04.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-04.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u02_read.jpg",
    "sentences": [
     {
      "s": 3.0,
@@ -18205,9 +18211,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 2,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-03.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-03.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u02_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-03.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-03.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u02_kv.jpg",
    "sentences": [
     {
      "s": 5.99,
@@ -18559,7 +18565,7 @@
      "s": 216.9,
      "e": 222.88,
      "en": "The Pueblo people were an indigenous tribe in Arizona who lived in adobe homes.",
-     "zh": "人民人民人民组织是亚利桑那州的土著部落,居住在Adobe之家。"
+     "zh": "普韦布洛人是住在亚利桑那州土坯房里的原住民部落。"
     },
     {
      "s": 224.83,
@@ -18596,7 +18602,7 @@
      "s": 241.71,
      "e": 247.64,
      "en": "A parade is a series of things or people that come or are shown one after another.",
-     "zh": "游行是一系列东西或人 来来来去去去去,或被互相展示",
+     "zh": "游行就是一连串依次出现或展示的东西或人。",
      "def": 1
     },
     {
@@ -18656,9 +18662,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 1,
    "part": "Reading Practice",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-02.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-02.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u01_read.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-02.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-02.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u01_read.jpg",
    "sentences": [
     {
      "s": 2.89,
@@ -18811,9 +18817,9 @@
    "book": "4000 Essential English Words 6",
    "lesson": 1,
    "part": "Key Vocabulary",
-   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-01.mp3",
-   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/audio/atr-w4000-6-01.mp3",
-   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@108/atr/w4000-6/v1/img/u01_kv.jpg",
+   "audio": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-01.mp3",
+   "audio_alt": "https://testingcf.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/audio/atr-w4000-6-01.mp3",
+   "img": "https://gcore.jsdelivr.net/gh/pacoy268/kids-audio@114/atr/w4000-6/v1/img/u01_kv.jpg",
    "sentences": [
     {
      "s": 33.75,
