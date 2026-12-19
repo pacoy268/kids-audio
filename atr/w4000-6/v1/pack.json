@@ -401,7 +401,7 @@
     {
      "s": 127.16,
      "e": 131.89,
-     "en": "Ore is the raw form of rock or material from which a valuable metai is taken.",
+     "en": "Ore is the raw form of rock or material from which a valuable metal is taken.",
      "zh": "Ore是岩或材料的原始形式,从中取出宝贵的代谢。",
      "def": 1
     },
@@ -729,7 +729,7 @@
     {
      "s": 67.06,
      "e": 71.85,
-     "en": "\"The turf in the shadow has died, and our cattle now have less grass to eat!",
+     "en": "\"The turf in the shadow has died, and our cattle now have less grass to eat!\"",
      "zh": "影子中的地盘已经消亡 我们的牛群现在吃草少了"
     },
     {
@@ -1293,7 +1293,7 @@
     {
      "s": 16.49,
      "e": 22.69,
-     "en": "They would hide behind the door of the school janitors closet, then jump out to scare her.",
+     "en": "They would hide behind the door of the school janitor's closet, then jump out to scare her.",
      "zh": "他们躲在学校门后 校门工衣柜, 然后跳出来吓唬她。"
     },
     {
@@ -1730,7 +1730,7 @@
     {
      "s": 142.43,
      "e": 146.66,
-     "en": "He kidnapped the prince and demanded Sl million as a ransom.",
+     "en": "He kidnapped the prince and demanded $1 million as a ransom.",
      "zh": "他绑架了王子 要求以百万索要赎金"
     },
     {
@@ -2455,7 +2455,7 @@
     {
      "s": 226.02,
      "e": 230.97,
-     "en": "Solidarity is a union formed from common or interests.",
+     "en": "Solidarity is a union formed from common responsibilities or interests.",
      "zh": "团结是一个由共同利益或利益组成的联盟。",
      "def": 1
     },
@@ -2667,7 +2667,7 @@
     {
      "s": 123.75,
      "e": 128.57,
-     "en": "They voted to remove Mr. Jones and let Webb take over.",
+     "en": "They voted to remove Mr. Jones and let Mr. Webb take over.",
      "zh": "他们投票决定把琼斯先生赶走 让韦伯接手"
     },
     {
@@ -2943,8 +2943,8 @@
     {
      "s": 139.3,
      "e": 144.45,
-     "en": "n lame If one is lame, they cannot walk properly due to an injury to the leg or foot.",
-     "zh": "n 瘸子:如果一个瘸子因腿或脚受伤而不能正常行走。",
+     "en": "If one is lame, they cannot walk properly due to an injury to the leg or foot.",
+     "zh": "如果一个人跛了，他或她因腿或脚受伤而不能正常行走。",
      "def": 1
     },
     {
@@ -3745,7 +3745,7 @@
     {
      "s": 222.13,
      "e": 226.39,
-     "en": "A profile is an outline ofa face, usually as seen from the side.",
+     "en": "A profile is an outline of a face, usually as seen from the side.",
      "zh": "侧写是脸部的轮廓 通常从侧面看",
      "def": 1
     },
@@ -4090,7 +4090,7 @@
     {
      "s": 62.16,
      "e": 66.35,
-     "en": "She duplicated her friend's movements like she was in front ofa mirror.",
+     "en": "She duplicated her friend's movements like she was in front of a mirror.",
      "zh": "她重复她朋友的动作 就像在镜子前一样"
     },
     {
@@ -4105,7 +4105,7 @@
     {
      "s": 70.64,
      "e": 75.86,
-     "en": "if something is electromagnetic, it is related to electricity and magnetic fields.",
+     "en": "If something is electromagnetic, it is related to electricity and magnetic fields.",
      "zh": "如果某物是电磁, 它与电和磁场有关。",
      "def": 1
     },
@@ -4127,7 +4127,7 @@
     {
      "s": 85.59,
      "e": 90.03,
-     "en": "An electron is a particle in all atoms that has a negative electric charge,",
+     "en": "An electron is a particle in all atoms that has a negative electric charge.",
      "zh": "电子是所有原子中的粒子 具有负电荷",
      "def": 1
     },
@@ -5457,7 +5457,7 @@
     {
      "s": 94.65,
      "e": 98.63,
-     "en": "A guerilla is a person who fights as part of an unoffcial army.",
+     "en": "A guerilla is a person who fights as part of an unofficial army.",
      "zh": "游击队是作为非军团成员作战的人。",
      "def": 1
     },
@@ -5552,7 +5552,7 @@
     {
      "s": 155.15,
      "e": 158.55,
-     "en": "Kelly's new outfit made her look so glamourous.",
+     "en": "Kelly's new outfit made her look so glamorous.",
      "zh": "凯莉的新衣服让她看起来如此迷人"
     },
     {
@@ -6035,8 +6035,8 @@
     {
      "s": 47.23,
      "e": 52.03,
-     "en": "When you decorate a you make it more attractive by adding beautiful things to it.",
-     "zh": "当你装饰一个你通过添加美丽的东西 来使它更有吸引力",
+     "en": "When you decorate a room, you make it more attractive by adding beautiful things to it.",
+     "zh": "当你装饰房间时，你通过添加漂亮的东西使它更有吸引力。",
      "def": 1
     },
     {
@@ -6101,7 +6101,7 @@
     {
      "s": 83.46,
      "e": 87.51,
-     "en": "A farewell is an instance of saying goodbye or a way to say it,",
+     "en": "A farewell is an instance of saying goodbye or a way to say it.",
      "zh": "告别是告别或告别的方式",
      "def": 1
     },
@@ -6167,8 +6167,8 @@
     {
      "s": 118.65,
      "e": 123.47,
-     "en": "A naw is a mistake in something that causes it to be less effective or correct.",
-     "zh": "纳乌是一个错误, 导致它 无效或正确。",
+     "en": "A flaw is a mistake in something that causes it to be less effective or correct.",
+     "zh": "缺陷是指某物中使其效果或正确性降低的错误。",
      "def": 1
     },
     {
@@ -6365,8 +6365,8 @@
     {
      "s": 225.91,
      "e": 229.75,
-     "en": "Timber is wod that is used for building houses and making furniture.",
-     "zh": "木材是用于建造房屋和制造家具的瓦德。",
+     "en": "Timber is wood that is used for building houses and making furniture.",
+     "zh": "木材是用于建造房屋和制造家具的木头。",
      "def": 1
     },
     {
@@ -8146,8 +8146,8 @@
     {
      "s": 141.2,
      "e": 147.43,
-     "en": "Paper money has no intrinsic value. It is useful simply because society says it I",
-     "zh": "纸币没有内在价值,它只是因为社会说我,所以有用"
+     "en": "Paper money has no intrinsic value. It is useful simply because society says it is.",
+     "zh": "纸币没有内在价值。它之所以有用，仅仅是因为社会说它有价值。"
     },
     {
      "s": 149.46,
@@ -8161,7 +8161,7 @@
     {
      "s": 151.08,
      "e": 155.67,
-     "en": "A kettle is a large metal pot used for boiling liquids or cooking food",
+     "en": "A kettle is a large metal pot used for boiling liquids or cooking food.",
      "zh": "水壶是用于煮水或烹饪食品的大金属锅",
      "def": 1
     },
@@ -8487,7 +8487,7 @@
     {
      "s": 101.76,
      "e": 103.01,
-     "en": "Will you please help me?",
+     "en": "Will you please help me?\"",
      "zh": "请你帮我好吗?"
     },
     {
@@ -8541,7 +8541,7 @@
     {
      "s": 139.22,
      "e": 143.34,
-     "en": "Tm and Dean found out that they could work very well together.",
+     "en": "Tim and Dean found out that they could work very well together.",
      "zh": "Tm和Dean发现 他们可以合作得很好"
     },
     {
@@ -8931,8 +8931,8 @@
     {
      "s": 215.35,
      "e": 218.99,
-     "en": "When something is skeletal, it relates to in the body.",
-     "zh": "当某物是骨骼时, 它与身体有关。",
+     "en": "When something is skeletal, it relates to bones in the body.",
+     "zh": "当某事物是骨骼的时，它与体内的骨骼有关。",
      "def": 1
     },
     {
@@ -9249,8 +9249,8 @@
     {
      "s": 22.97,
      "e": 27.89,
-     "en": "An applicant is someone who writes a request to considered for a job or prize.",
-     "zh": "申请人是写请求考虑工作或奖金的人。",
+     "en": "An applicant is someone who writes a request to be considered for a job or prize.",
+     "zh": "申请人是写下申请以争取获得工作或奖品的人。",
      "def": 1
     },
     {
@@ -9601,14 +9601,14 @@
     {
      "s": 238.75,
      "e": 242.67,
-     "en": "A register is an offcial list or record of people or things.",
+     "en": "A register is an official list or record of people or things.",
      "zh": "登记簿是一份人身清单或人员或物品的记录。",
      "def": 1
     },
     {
      "s": 243.57,
      "e": 247.44,
-     "en": "At a wedding, there is register for all of the guests to sign.",
+     "en": "At a wedding, there is a register for all of the guests to sign.",
      "zh": "婚礼上,有登记簿供所有客人签名"
     },
     {
@@ -9948,7 +9948,7 @@
     {
      "s": 55.83,
      "e": 60.82,
-     "en": "In the US, a popular convention is to shake hands when you meet someon",
+     "en": "In the US, a popular convention is to shake hands when you meet someone.",
      "zh": "在美国,一个流行的大会是 和别人握手 当你遇到某人"
     },
     {
@@ -10581,8 +10581,8 @@
     {
      "s": 24.1,
      "e": 28.6,
-     "en": "To nap means to move quickly up and down or from side to side.",
-     "zh": "午睡意味着快速上下移动 或从侧到侧移动",
+     "en": "To flap means to move quickly up and down or from side to side.",
+     "zh": "扑动是指快速上下或左右移动。",
      "def": 1
     },
     {
@@ -10735,8 +10735,8 @@
     {
      "s": 107.33,
      "e": 111.55,
-     "en": "A loaf of bread is bread shacxi and baked in one piece.",
-     "zh": "面包面包是面包薄饼,一整块烤熟。",
+     "en": "A loaf of bread is bread shaped and baked in one piece.",
+     "zh": "一条面包是塑形成一整块后烤制而成的面包。",
      "def": 1
     },
     {
@@ -10764,8 +10764,8 @@
     {
      "s": 124.96,
      "e": 129.73,
-     "en": "The kinq went to the oracle to ask if going to war was a good idea.",
-     "zh": "亲戚去神器那里 问战争是否是个好主意"
+     "en": "The king went to the oracle to ask if going to war was a good idea.",
+     "zh": "国王去问神谕，发动战争是不是个好主意。"
     },
     {
      "s": 131.73,
@@ -10823,8 +10823,8 @@
     {
      "s": 156.52,
      "e": 161.16,
-     "en": "A preview is an opportunity to see something it is available to the public.",
-     "zh": "预览是看公众可以使用的东西的机会。",
+     "en": "A preview is an opportunity to see something before it is available to the public.",
+     "zh": "预览是在某物向公众开放之前看到它的机会。",
      "def": 1
     },
     {
@@ -10977,8 +10977,8 @@
     {
      "s": 246.74,
      "e": 252.31,
-     "en": "If something is it is not real or explainable by laws of nature.",
-     "zh": "如果它不是真实的或无法用自然法则解释的,那么它就不是事实。",
+     "en": "If something is supernatural, it is not real or explainable by laws of nature.",
+     "zh": "如果某事物是超自然的，它就不是真实的，也无法用自然规律解释。",
      "def": 1
     },
     {
@@ -11437,8 +11437,8 @@
     {
      "s": 148.3,
      "e": 153.04,
-     "en": "A primate is a of mammal that includes monkeys, apes, and humans.",
-     "zh": "灵长类是哺乳动物的动物 包括猴子、猿类和人类",
+     "en": "A primate is a type of mammal that includes monkeys, apes, and humans.",
+     "zh": "灵长类是一种哺乳动物，包括猴子、猿和人类。",
      "def": 1
     },
     {
@@ -12741,7 +12741,7 @@
     {
      "s": 158.77,
      "e": 161.46,
-     "en": "A shaft is a handle ofa tool or weapon.",
+     "en": "A shaft is a handle of a tool or weapon.",
      "zh": "轴是工具或武器柄",
      "def": 1
     },
@@ -13297,8 +13297,8 @@
     {
      "s": 114.54,
      "e": 119.92,
-     "en": "A grid is a pattern of squares with and letters to find places on a map.",
-     "zh": "网格是一种用方形和字母在地图上找到位置的图案。",
+     "en": "A grid is a pattern of squares with numbers and letters to find places on a map.",
+     "zh": "网格是带有数字和字母的方格图案，用来在地图上找地方。",
      "def": 1
     },
     {
@@ -13495,7 +13495,7 @@
     {
      "s": 228.6,
      "e": 233.46,
-     "en": "C) pouch A pouch is a small, flexible bag that is usually made of soft material.",
+     "en": "A pouch is a small, flexible bag that is usually made of soft material.",
      "zh": "(C) 邮袋A邮袋是一个小型、灵活、通常用软材料制成的袋。",
      "def": 1
     },
@@ -14194,7 +14194,7 @@
     {
      "s": 259.5,
      "e": 261.42,
-     "en": "Someone yelled out his name. 57",
+     "en": "Someone yelled out his name.",
      "zh": "有人喊出他的名字 57"
     }
    ]
@@ -14349,8 +14349,8 @@
     {
      "s": 101.24,
      "e": 107.68,
-     "en": "I'll give you feedback, and we'll make this a great monument: Mark got another cube of stone.",
-     "zh": "马克又得到了一块石头"
+     "en": "I'll give you feedback, and we'll make this a great monument.\" Mark got another cube of stone.",
+     "zh": "我会给你反馈，我们会把这座雕像做成一件伟大的纪念碑。”马克又得到了一块石头。"
     },
     {
      "s": 108.19,
@@ -14403,7 +14403,7 @@
     {
      "s": 138.29,
      "e": 144.99,
-     "en": "I guess we are compatible after all,\" Mark said John replied, \"I agree!",
+     "en": "I guess we are compatible after all,\" Mark said. John replied, \"I agree!",
      "zh": "Mark说,“我同意!"
     },
     {
@@ -15051,7 +15051,7 @@
     {
      "s": 108.45,
      "e": 112.97,
-     "en": "\"I need to irrigate my crops as a precaution in case it doesn't rain enough!",
+     "en": "\"I need to irrigate my crops as a precaution in case it doesn't rain enough!\"",
      "zh": "\"我需要灌溉我的庄稼,作为预防措施 以防雨量不够大!"
     },
     {
@@ -15333,7 +15333,7 @@
     {
      "s": 140.46,
      "e": 146.38,
-     "en": "To maximize something is to make it as great as possible in amount, size, or imprtance.",
+     "en": "To maximize something is to make it as great as possible in amount, size, or importance.",
      "zh": "尽可能扩大它的数量、大小或不雅度",
      "def": 1
     },
@@ -16711,7 +16711,7 @@
     {
      "s": 186.74,
      "e": 191.99,
-     "en": "When something is repetitive, it is repeated many times and boring.",
+     "en": "When something is repetitive, it is repeated many times and becomes boring.",
      "zh": "当事情重复时,它重复了很多次,而且无聊。",
      "def": 1
     },
@@ -17085,7 +17085,7 @@
     {
      "s": 23.12,
      "e": 27.37,
-     "en": "if something is abundant, then it is available in large quantities.",
+     "en": "If something is abundant, then it is available in large quantities.",
      "zh": "如果有丰富的,那么它就大量可得。",
      "def": 1
     },
@@ -17827,8 +17827,8 @@
     {
      "s": 115.55,
      "e": 121.9,
-     "en": "A bureaucracy is a group of who work together to help manage a large business or run a country.",
-     "zh": "官僚机构是一群共同努力帮助管理大型企业或管理一个国家的人。",
+     "en": "A bureaucracy is a group of people who work together to help manage a large business or run a country.",
+     "zh": "官僚机构是一群共同工作以帮助管理大型企业或管理国家的人。",
      "def": 1
     },
     {
@@ -18054,7 +18054,7 @@
     {
      "s": 262.69,
      "e": 267.58,
-     "en": "The citizens of England had ideological differenes about its government.",
+     "en": "The citizens of England had ideological differences about its government.",
      "zh": "英国公民对政府有意识形态上的分歧。"
     },
     {
@@ -19163,7 +19163,7 @@
     {
      "s": 228.08,
      "e": 232.43,
-     "en": "An object that is reusable can be utilized over and over again,",
+     "en": "An object that is reusable can be utilized over and over again.",
      "zh": "可重复使用的物体可以一次又一次地使用,",
      "def": 1
     },

@@ -789,7 +789,7 @@
     {
      "s": 73.35,
      "e": 76.43,
-     "en": "\"Where did you get that?\"the grandson asked.",
+     "en": "\"Where did you get that?\" the grandson asked.",
      "zh": "\"你从哪弄来的?\" 孙子问"
     },
     {
@@ -860,15 +860,9 @@
     },
     {
      "s": 114.52,
-     "e": 117.55,
-     "en": "\"That's my marriage license from the day.",
-     "zh": "\"这是我的结婚执照 从那天开始。"
-    },
-    {
-     "s": 117.6,
      "e": 119.97,
-     "en": "I married your grandmother,\" the grandfather said.",
-     "zh": "我娶了你奶奶,\" 爷爷说。"
+     "en": "\"That's my marriage license from the day I married your grandmother,\" the grandfather said.",
+     "zh": "“那是我的结婚证，是我和你奶奶结婚那天领的，”爷爷说。"
     },
     {
      "s": 121.01,
@@ -955,7 +949,7 @@
     {
      "s": 34.74,
      "e": 38.9,
-     "en": "A circumstance is an event that makes a situation what it is-",
+     "en": "A circumstance is an event that makes a situation what it is.",
      "zh": "情况是使情况变得如此...",
      "def": 1
     },
@@ -977,7 +971,7 @@
     {
      "s": 47.81,
      "e": 50.99,
-     "en": "A coffin is a box used to bury dead",
+     "en": "A coffin is a box used to bury dead people.",
      "zh": "棺材是用来埋尸的盒子",
      "def": 1
     },
@@ -1175,7 +1169,7 @@
     {
      "s": 156.72,
      "e": 161.43,
-     "en": "A license is an officiat document that gives one permission to do something.",
+     "en": "A license is an official document that gives one permission to do something.",
      "zh": "执照是一份授权 做某事的许可文件",
      "def": 1
     },
@@ -1657,7 +1651,7 @@
     {
      "s": 63.28,
      "e": 65.79,
-     "en": "Congress is a group of leaders in a government,",
+     "en": "Congress is a group of leaders in a government.",
      "zh": "国会是政府的领导者团体",
      "def": 1
     },
@@ -1679,7 +1673,7 @@
     {
      "s": 71.29,
      "e": 75.63,
-     "en": "dairy Dairy shows that something is made from milk.",
+     "en": "Dairy shows that something is made from milk.",
      "zh": "奶制品乳制品显示,某种东西是牛奶做的。",
      "def": 1
     },
@@ -2715,7 +2709,7 @@
     {
      "s": 61.71,
      "e": 64.5,
-     "en": "\"It's not a firework!\"I screamed.",
+     "en": "\"It's not a firework!\" I screamed.",
      "zh": "\"这不是烟火!\" 我尖叫着"
     },
     {
@@ -3315,8 +3309,8 @@
     {
      "s": 26.66,
      "e": 36.13,
-     "en": "Erik had many merits. there was an underlying problem: he got angry easily People were scared of him.",
-     "zh": "Erik有很多优点。有一个潜在的问题:他很容易发怒,人们害怕他。"
+     "en": "Erik had many merits. However, there was an underlying problem: he got angry easily. People were scared of him.",
+     "zh": "埃里克有很多优点。然而，有一个潜在的问题：他很容易发怒。人们都怕他。"
     },
     {
      "s": 36.91,
@@ -4139,7 +4133,7 @@
     {
      "s": 45.57,
      "e": 49.12,
-     "en": "A bargain is a very good price paid for a product,",
+     "en": "A bargain is a very good price paid for a product.",
      "zh": "交易是产品价格的很好",
      "def": 1
     },
@@ -4344,7 +4338,7 @@
     {
      "s": 152.96,
      "e": 154.98,
-     "en": "Her company owns a private Jet",
+     "en": "Her company owns a private jet.",
      "zh": "她的公司拥有私人喷气式飞机"
     },
     {
@@ -4425,15 +4419,15 @@
     {
      "s": 194.3,
      "e": 200.72,
-     "en": "To refer to something means to mention or call attention to it, Mr.",
-     "zh": "提及一些可以提及或提请注意的东西,",
+     "en": "To refer to something means to mention or call attention to it.",
+     "zh": "提及某物就是指提到它或引起人们对它的注意。",
      "def": 1
     },
     {
      "s": 200.77,
      "e": 203.99,
-     "en": "Cid referred to the time to show Bill that he was late for class.",
-     "zh": "希德提到让比尔知道他上课迟到的时间"
+     "en": "Mr. Cid referred to the time to show Bill that he was late for class.",
+     "zh": "西德先生提到了时间，让比尔知道他上课迟到了。"
     },
     {
      "s": 206.08,
@@ -4533,7 +4527,7 @@
     {
      "s": 11.6,
      "e": 14.51,
-     "en": "He didn't cook, and he mowed the lawn.",
+     "en": "He didn't cook, and he never mowed the lawn.",
      "zh": "他没有做饭,他修剪草坪"
     },
     {
@@ -4641,7 +4635,7 @@
     {
      "s": 77.37,
      "e": 81.4,
-     "en": "So he just threw the rod behind the cottage and sat by the riven.",
+     "en": "So he just threw the rod behind the cottage and sat by the river.",
      "zh": "于是他就把棍子扔到小屋后面 坐在旁"
     },
     {
@@ -5026,7 +5020,7 @@
     {
      "s": 161.07,
      "e": 164.78,
-     "en": "He wakes up every morning with the prospect of having a good day",
+     "en": "He wakes up every morning with the prospect of having a good day.",
      "zh": "他每天早上醒来 都希望有个美好的一天"
     },
     {
@@ -5889,7 +5883,7 @@
     {
      "s": 76.78,
      "e": 83.07,
-     "en": "Over time, the problem may become a disease and, sometimes, even cancerous.",
+     "en": "Over time, the problem may become a disease and, sometimes, even become cancerous.",
      "zh": "随着时间的推移,这个问题可能成为一种疾病,有时甚至成为癌症。"
     },
     {
@@ -6155,7 +6149,7 @@
     {
      "s": 115.29,
      "e": 119.16,
-     "en": "a DNA DNA is the short form of deoxyribonucleic acid.",
+     "en": "DNA is the short form of deoxyribonucleic acid.",
      "zh": "DNA是脱氧核糖核酸的短效形式",
      "def": 1
     },
@@ -6749,7 +6743,7 @@
     {
      "s": 76.26,
      "e": 79.84,
-     "en": "Hail is ice that fails from the sky when rain freezes.",
+     "en": "Hail is ice that falls from the sky when rain freezes.",
      "zh": "冰雹是冰雪,雨冻时天上会漏冰",
      "def": 1
     },
@@ -6881,7 +6875,7 @@
     {
      "s": 143.93,
      "e": 147.75,
-     "en": "A pile is a large group of things on top of one another",
+     "en": "A pile is a large group of things on top of one another.",
      "zh": "堆叠是一大堆东西 互相互相比重",
      "def": 1
     },
@@ -8148,7 +8142,7 @@
     {
      "s": 120.06,
      "e": 123.57,
-     "en": "The rebel was angry about the government's unfair polices.",
+     "en": "The rebel was angry about the government's unfair policies.",
      "zh": "叛军对政府不公平的政策很愤怒。"
     },
     {
@@ -9164,15 +9158,9 @@
     },
     {
      "s": 113.39,
-     "e": 117.13,
-     "en": "He said, \"I am full of sorrow for what I've done.\"",
-     "zh": "他说：“我对自己做过的事充满悔恨。”"
-    },
-    {
-     "s": 117.54,
      "e": 122.52,
-     "en": "Now I know that real friends won't ask you to do something illegal.\"",
-     "zh": "我知道真正的朋友不会要求你做违法的事\""
+     "en": "He said, \"I am full of sorrow for what I've done. Now I know that real friends won't ask you to do something illegal.\"",
+     "zh": "他说：“我对自己做过的事充满悔恨。现在我知道，真正的朋友不会让你做违法的事。”"
     },
     {
      "s": 123.56,
@@ -9259,7 +9247,7 @@
     {
      "s": 31.38,
      "e": 37.22,
-     "en": "compliment To compliment is to say a nice thing about someone or something.",
+     "en": "To compliment is to say a nice thing about someone or something.",
      "zh": "赞美就是说说 某人什么的好话",
      "def": 1
     },
@@ -9325,7 +9313,7 @@
     {
      "s": 70.66,
      "e": 75.6,
-     "en": "A jury is a group of people that listen to a trial and say if someone is guilty,",
+     "en": "A jury is a group of people that listen to a trial and say if someone is guilty.",
      "zh": "陪审团是一群人 听取审判 说如果有人有罪",
      "def": 1
     },
@@ -9837,7 +9825,7 @@
     {
      "s": 120.84,
      "e": 125.36,
-     "en": "Now you know that greed gets you nothing,\" explained the pharoah.",
+     "en": "Now you know that greed gets you nothing,\" explained the pharaoh.",
      "zh": "”你现在知道贪婪让你一无所获。"
     }
    ]
@@ -9951,7 +9939,7 @@
     {
      "s": 57.84,
      "e": 60.55,
-     "en": "A cheerful person is happy and pleasant,",
+     "en": "A cheerful person is happy and pleasant.",
      "zh": "快乐的人是快乐和愉快的",
      "def": 1
     },
@@ -12513,7 +12501,7 @@
     {
      "s": 54.65,
      "e": 59.8,
-     "en": "A carpet is a thick, heavy, woven fabric used to cover the floor,",
+     "en": "A carpet is a thick, heavy, woven fabric used to cover the floor.",
      "zh": "地毯是厚厚的 厚重的织布 用来盖地板",
      "def": 1
     },
@@ -13365,7 +13353,7 @@
     {
      "s": 156.83,
      "e": 161.33,
-     "en": "To reproduce is to make something exactly how someone else did it,",
+     "en": "To reproduce is to make something exactly how someone else did it.",
      "zh": "繁殖就是做出某种 确切的其他人是如何做的",
      "def": 1
     },
@@ -14119,7 +14107,7 @@
     {
      "s": 205.69,
      "e": 208.03,
-     "en": "To strain is to try very hard,",
+     "en": "To strain is to try very hard.",
      "zh": "紧张是尝试非常努力,",
      "def": 1
     },
@@ -15201,7 +15189,7 @@
     {
      "s": 91.06,
      "e": 94.04,
-     "en": "A deaf person or animal cannot hear",
+     "en": "A deaf person or animal cannot hear.",
      "zh": "聋人或动物听不到",
      "def": 1
     },
@@ -15573,8 +15561,8 @@
     {
      "s": 56.59,
      "e": 62.01,
-     "en": "It hasn't committed a crime: The senator could not endure the worm on his head.",
-     "zh": "参议员无法忍受头上的蠕虫"
+     "en": "It hasn't committed a crime.\" The senator could not endure the worm on his head.",
+     "zh": "“它没有犯罪。”参议员实在无法忍受头上的虫子。"
     },
     {
      "s": 62.5,
@@ -15615,8 +15603,8 @@
     {
      "s": 82.28,
      "e": 88.8,
-     "en": "He grasped the pipe tightly_ \"What are you waiting for?\" said the \"Kill it!\"",
-     "zh": "他紧紧抓住了管子 \"你还在等什么?\" 他说\"杀了它!\""
+     "en": "He grasped the pipe tightly. \"What are you waiting for?\" said the senator. \"Kill it!\"",
+     "zh": "他紧紧握住管子。“你们还在等什么？”参议员说，“打死它！”"
     },
     {
      "s": 89.46,
@@ -15651,8 +15639,8 @@
     {
      "s": 104.67,
      "e": 108.59,
-     "en": "\"Ow!\"cried the senator a bump rose upon his skull.",
-     "zh": "\"噢,\"参议员头骨上有个隆起的玫瑰"
+     "en": "\"Owww!\" cried the senator. A bump rose upon his skull.",
+     "zh": "“哎哟！”参议员大叫。他的头骨上隆起了一个包。"
     },
     {
      "s": 109.12,

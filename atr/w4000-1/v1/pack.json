@@ -771,7 +771,7 @@
     {
      "s": 39.66,
      "e": 47.38,
-     "en": "\"A fragile youngg lady like you shouldn't have to work so hard to get across a river,\" he said.",
+     "en": "\"A fragile young lady like you shouldn't have to work so hard to get across a river,\" he said.",
      "zh": "他说:“像你这样的脆弱年轻女士,不必这么努力工作才能渡过河流。”"
     },
     {
@@ -789,7 +789,7 @@
     {
      "s": 56.24,
      "e": 61.16,
-     "en": "The youngg woman's perception of him was that he was a sociable person.",
+     "en": "The young woman's perception of him was that he was a sociable person.",
      "zh": "年轻女子对他的看法是 他是个善待的人"
     },
     {
@@ -837,8 +837,8 @@
     {
      "s": 98.17,
      "e": 103.22,
-     "en": "Let's compromise lam sure that we can find a fair solution.",
-     "zh": "让我们妥协,我们确信我们能够找到一个公平的解决方案。"
+     "en": "Let's compromise. I'm sure that we can find a fair solution.",
+     "zh": "我们各退一步吧。我相信我们能找到公平的解决办法。"
     },
     {
      "s": 103.95,
@@ -1383,7 +1383,7 @@
     {
      "s": 272.94,
      "e": 276.4,
-     "en": "When something IS usual, it is what we expect.",
+     "en": "When something is usual, it is what we expect.",
      "zh": "当事情是平常的,这是我们所期望的。",
      "def": 1
     },
@@ -1829,7 +1829,7 @@
     {
      "s": 86.19,
      "e": 91.6,
-     "en": "An instrument is something designed to do a certain task hke play music.",
+     "en": "An instrument is something designed to do a certain task like play music.",
      "zh": "乐器是设计来做某件任务 玩音乐的",
      "def": 1
     },
@@ -2930,20 +2930,14 @@
     },
     {
      "s": 46.81,
-     "e": 54.77,
-     "en": "Further along the road, they met a farmer \"Hello,\" said Archie, \"We want to sell this donkey.",
-     "zh": "沿着这条路,他们遇到了一个农民, “你好,”Archie说,“我们要卖这头驴。"
-    },
-    {
-     "s": 55.28,
      "e": 56.73,
-     "en": "Do you want to buy it?\"",
-     "zh": "你想买吗?\""
+     "en": "Further along the road, they met a farmer. \"Hello,\" said Archie. \"We want to sell this donkey. Do you want to buy it?\"",
+     "zh": "沿着这条路，他们遇到了一个农民。“你好，”阿奇说，“我们要卖这头驴。你想买吗？”"
     },
     {
      "s": 58.11,
      "e": 61.07,
-     "en": "Don't need a donkey,\" said the farmer.",
+     "en": "\"I don't need a donkey,\" said the farmer.",
      "zh": "农民说, \"不需要驴子。\""
     },
     {
@@ -3033,7 +3027,7 @@
     {
      "s": 105.94,
      "e": 112.44,
-     "en": "But there, they attracted the attention of some teenage boys, They laughed at Tom and Archie.",
+     "en": "But there, they attracted the attention of some teenage boys. They laughed at Tom and Archie.",
      "zh": "但在那里,他们吸引了一些少年男孩的注意, 他们嘲笑汤姆和阿奇。"
     },
     {
@@ -3087,7 +3081,7 @@
     {
      "s": 137.7,
      "e": 146.11,
-     "en": "Don't take everyone's advice, but set your own standards, Prove to everyone that you can make decisions by yourself.",
+     "en": "Don't take everyone's advice, but set your own standards. Prove to everyone that you can make decisions by yourself.",
      "zh": "不要听从每个人的建议,但要制定自己的标准 向每个人证明你能自己做决定"
     },
     {
@@ -3753,8 +3747,8 @@
     {
      "s": 124.42,
      "e": 129.0,
-     "en": "This makes it easier: They worked for six weeks.",
-     "zh": "这使得工作更轻松:他们工作了六周。"
+     "en": "This makes it easier.\" They worked for six weeks.",
+     "zh": "这样会更容易。他们干了六周。"
     },
     {
      "s": 129.37,
@@ -5889,7 +5883,7 @@
     {
      "s": 116.08,
      "e": 118.59,
-     "en": "\"That's why she steals so much food!",
+     "en": "\"That's why she steals so much food!\"",
      "zh": "\"所以她偷那么多食物!"
     },
     {
@@ -6767,7 +6761,7 @@
     {
      "s": 81.94,
      "e": 84.67,
-     "en": "To enter a piace is to go into it.",
+     "en": "To enter a place is to go into it.",
      "zh": "进入一个小孔就是进入它。",
      "def": 1
     },
@@ -7089,7 +7083,7 @@
     {
      "s": 14.55,
      "e": 18.67,
-     "en": "\"The walis of these cities are made of gold,\" his friends told him.",
+     "en": "\"The walls of these cities are made of gold,\" his friends told him.",
      "zh": "他的朋友告诉他,“这些城市的谷是由黄金制成的”。"
     },
     {
@@ -7191,7 +7185,7 @@
     {
      "s": 82.67,
      "e": 85.07,
-     "en": "The cities weren't bright and goiden.",
+     "en": "The cities weren't bright and golden.",
      "zh": "城市不光彩,没有海扁"
     },
     {
@@ -7227,7 +7221,7 @@
     {
      "s": 102.66,
      "e": 105.8,
-     "en": "\"What happened to the cities of gold?\" He thought.",
+     "en": "\"What happened to the cities of gold?\" he thought.",
      "zh": "\"金子之城怎么了?\"他以为"
     },
     {
@@ -8857,7 +8851,7 @@
     {
      "s": 102.67,
      "e": 106.16,
-     "en": "To contain is to hoid or have something.",
+     "en": "To contain is to hold or have something.",
      "zh": "内装就是粘合或有东西",
      "def": 1
     },
@@ -10491,8 +10485,8 @@
     {
      "s": 40.17,
      "e": 46.39,
-     "en": "It would be many kilometers in length The rabbit and the turtle stood next to each other.",
-     "zh": "兔子和海龟相邻"
+     "en": "It would be many kilometers in length. The rabbit and the turtle stood next to each other.",
+     "zh": "全程有好几公里长。兔子和乌龟并排站着。"
     },
     {
      "s": 46.84,
@@ -10527,8 +10521,8 @@
     {
      "s": 65.99,
      "e": 71.36,
-     "en": "The rabbit ran extremely quickly The turtle walked slowly.",
-     "zh": "兔子跑得非常快 海龟慢慢走来"
+     "en": "The rabbit ran extremely quickly. The turtle walked slowly.",
+     "zh": "兔子跑得极快。乌龟慢慢地走着。"
     },
     {
      "s": 72.11,
@@ -11097,7 +11091,7 @@
     {
      "s": 243.14,
      "e": 247.58,
-     "en": "Yet IS used to say something has not happened up to now.",
+     "en": "Yet is used to say something has not happened up to now.",
      "zh": "然而,IS过去常说,迄今为止,事情还没有发生。",
      "def": 1
     },
@@ -11217,7 +11211,7 @@
     {
      "s": 55.8,
      "e": 57.95,
-     "en": "The outline of the story was simpie.",
+     "en": "The outline of the story was simple.",
      "zh": "故事的提纲是\"精细\""
     },
     {
@@ -11253,7 +11247,7 @@
     {
      "s": 76.1,
      "e": 77.9,
-     "en": "She read it ail the time.",
+     "en": "She read it all the time.",
      "zh": "她读了它, 不断的时间。"
     },
     {
@@ -11301,7 +11295,7 @@
     {
      "s": 102.36,
      "e": 108.49,
-     "en": "On the way, she went to the local store, She wanted to play more tricks on people.",
+     "en": "On the way, she went to the local store. She wanted to play more tricks on people.",
      "zh": "路上她去了当地商店 她想对人玩更多的把戏"
     },
     {
@@ -11797,7 +11791,7 @@
     {
      "s": 209.59,
      "e": 212.54,
-     "en": "A store IS a place where you can buy things.",
+     "en": "A store is a place where you can buy things.",
      "zh": "商店是买东西的地方",
      "def": 1
     },
@@ -12021,7 +12015,7 @@
     {
      "s": 93.06,
      "e": 96.24,
-     "en": "\"You're an honest person,\"the man said.",
+     "en": "\"You're an honest person,\" the man said.",
      "zh": "\"你是个诚实的人\",他说"
     },
     {
@@ -13049,7 +13043,7 @@
     {
      "s": 159.11,
      "e": 161.77,
-     "en": "A neighbor is a person who fives near you.",
+     "en": "A neighbor is a person who lives near you.",
      "zh": "邻居是接近你的人",
      "def": 1
     },
@@ -13923,7 +13917,7 @@
     {
      "s": 63.7,
      "e": 69.81,
-     "en": "It had to be kept separate from ail the other cows and far away from people.",
+     "en": "It had to be kept separate from all the other cows and far away from people.",
      "zh": "必须与其它牛分开,远离人。"
     },
     {
@@ -14535,7 +14529,7 @@
     {
      "s": 11.0,
      "e": 14.2,
-     "en": "This dog is most likely a service anirnal.",
+     "en": "This dog is most likely a service animal.",
      "zh": "这只狗很可能是服务性皮质"
     },
     {
@@ -16041,7 +16035,7 @@
     {
      "s": 109.05,
      "e": 113.6,
-     "en": "\"Your brothers fight too much,\"the king told him.",
+     "en": "\"Your brothers fight too much,\" the king told him.",
      "zh": "国王告诉他\"你们兄弟打架太多\""
     },
     {
@@ -16731,8 +16725,8 @@
     {
      "s": 92.56,
      "e": 101.15,
-     "en": "It made Alice tense and filled her with disgust because in the past, they'd always told each other everything.",
-     "zh": "这使爱丽丝紧张 让她充满厌恶 因为过去 他们总是互相告诉对方一切"
+     "en": "It made Alice feel tense and filled her with disgust because in the past, they'd always told each other everything.",
+     "zh": "这让爱丽丝感到紧张，心里充满厌恶，因为过去她们总是无话不谈。"
     },
     {
      "s": 101.9,
@@ -17277,7 +17271,7 @@
     {
      "s": 251.61,
      "e": 257.2,
-     "en": "If something is vague, it IS not clear and gives very few details.",
+     "en": "If something is vague, it is not clear and gives very few details.",
      "zh": "如果有些内容含糊不清,则不明确,而且只提供了很少的细节。",
      "def": 1
     },
@@ -17943,8 +17937,8 @@
     {
      "s": 38.65,
      "e": 44.88,
-     "en": "He tried to be patient and teach the dog to be calm That also didn't work.",
-     "zh": "他努力保持耐心，试图教狗保持冷静，但同样没有奏效。"
+     "en": "He tried to be patient and teach the dog to be calm. That also didn't work.",
+     "zh": "他试着耐心地教狗保持冷静。那也不管用。"
     },
     {
      "s": 45.85,
@@ -18361,15 +18355,15 @@
     {
      "s": 135.74,
      "e": 141.24,
-     "en": "Ntynl None means not any of something He spent all his money.",
-     "zh": "Ntynl None 表示“没有……的任何东西”他花光了所有的钱。",
+     "en": "None means not any of something.",
+     "zh": "None 表示“没有任何事物”。",
      "def": 1
     },
     {
      "s": 141.5,
      "e": 143.02,
-     "en": "There is none left.",
-     "zh": "没有人反对。"
+     "en": "He spent all his money. There is none left.",
+     "zh": "他花光了所有的钱。现在一个也不剩了。"
     },
     {
      "s": 145.07,
@@ -19090,7 +19084,7 @@
     {
      "s": 196.27,
      "e": 200.49,
-     "en": "I was surprised when my friends suddenly shouted, \"Happy birthday!",
+     "en": "I was surprised when my friends suddenly shouted, \"Happy birthday!\"",
      "zh": "当我的朋友们突然喊道：“生日快乐！”时，我感到很惊讶。"
     },
     {

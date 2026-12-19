@@ -475,7 +475,7 @@
     {
      "s": 151.38,
      "e": 155.12,
-     "en": "A sergeant is a soldier or police offcer of middle rank.",
+     "en": "A sergeant is a soldier or police officer of middle rank.",
      "zh": "中士是中士或警察的下级",
      "def": 1
     },
@@ -914,7 +914,7 @@
     {
      "s": 36.2,
      "e": 39.08,
-     "en": "The information from the meeting is confidential,",
+     "en": "The information from the meeting is confidential.",
      "zh": "会议提供的资料是机密的,"
     },
     {
@@ -1769,7 +1769,7 @@
     {
      "s": 151.0,
      "e": 154.62,
-     "en": "C random If something is random, it happens without any pattern or reason.",
+     "en": "If something is random, it happens without any pattern or reason.",
      "zh": "如果某事是随机的, 发生时没有任何规律或原因。",
      "def": 1
     },
@@ -2301,8 +2301,8 @@
     {
      "s": 96.9,
      "e": 100.74,
-     "en": "Cumulative describes an increase by adding one after",
-     "zh": "累计数表示增加额,在后加一。",
+     "en": "Cumulative describes an increase by adding one after another.",
+     "zh": "累积是指通过一个接一个地相加来增加。",
      "def": 1
     },
     {
@@ -2823,8 +2823,8 @@
     {
      "s": 22.27,
      "e": 26.83,
-     "en": "An anchor is a heavy object dropped from a to make it stay in one place.",
-     "zh": "锚是重物体从一个物体上掉下来 让它留在一个地方",
+     "en": "An anchor is a heavy object dropped from a boat to make it stay in one place.",
+     "zh": "锚是从船上抛下，使船停留在原处的重物。",
      "def": 1
     },
     {
@@ -6729,7 +6729,7 @@
     {
      "s": 58.16,
      "e": 62.36,
-     "en": "C) calendar A calendar is a chart that shows the days, weeks, and months of a year.",
+     "en": "A calendar is a chart that shows the days, weeks, and months of a year.",
      "zh": "(C) 日历是显示一年的天数、周数和月数的图表。",
      "def": 1
     },
@@ -7451,7 +7451,7 @@
     {
      "s": 78.85,
      "e": 82.79,
-     "en": "CJ chapter A chapter is a part of a book that usually has a number or a title.",
+     "en": "A chapter is a part of a book that usually has a number or a title.",
      "zh": "CJ 第一章是一本书的一部分,通常有编号或标题。",
      "def": 1
     },
@@ -8541,7 +8541,7 @@
     {
      "s": 76.53,
      "e": 83.72,
-     "en": "Nothing could stop this terrible illness, and because so many died, they had to be buried together in giant graves.",
+     "en": "Nothing could stop this terrible illness, and because so many people died, they had to be buried together in giant graves.",
      "zh": "没有任何东西可以阻止这种可怕的疾病,而且由于有这么多人死亡,他们不得不被一起埋葬在巨大的坟墓中。"
     },
     {
@@ -8747,8 +8747,8 @@
     {
      "s": 81.35,
      "e": 84.21,
-     "en": "Demography is the study of people and",
-     "zh": "人口学是人的研究,",
+     "en": "Demography is the study of people and populations.",
+     "zh": "人口学是研究人口及其构成的学科。",
      "def": 1
     },
     {
@@ -8879,7 +8879,7 @@
     {
      "s": 159.07,
      "e": 164.06,
-     "en": "Someone's gut is their intestines, where food is processed after leaving the stomac",
+     "en": "Someone's gut is their intestines, where food is processed after leaving the stomach.",
      "zh": "某人的肠胃是肠胃 离开时食物被加工",
      "def": 1
     },
@@ -9379,7 +9379,7 @@
     {
      "s": 33.36,
      "e": 36.89,
-     "en": "A bruise is a dark mark caused by being hit by something-",
+     "en": "A bruise is a dark mark caused by being hit by something.",
      "zh": "瘀伤是被什么东西撞伤造成的黑痕",
      "def": 1
     },
@@ -11009,7 +11009,7 @@
     {
      "s": 227.84,
      "e": 233.54,
-     "en": "If is stale, then it is not fresh but dry, hard, and not good to eat.",
+     "en": "If food is stale, then it is not fresh but dry, hard, and not good to eat.",
      "zh": "如果腐烂,那么它不是新鲜的,而是干燥的,硬的,而且不好吃。",
      "def": 1
     },
@@ -11326,7 +11326,7 @@
     {
      "s": 25.53,
      "e": 28.27,
-     "en": "Everybody wanted the movie star's autograph",
+     "en": "Everybody wanted the movie star's autograph.",
      "zh": "每个人都想要电影明星的签名"
     },
     {
@@ -11385,7 +11385,7 @@
     {
      "s": 51.98,
      "e": 55.04,
-     "en": "O charmwa:rml To charm someone is to please them with your personality.",
+     "en": "To charm someone is to please them with your personality.",
      "zh": "吸引别人就是取悦他们 取悦你的个性",
      "def": 1
     },
@@ -11436,7 +11436,7 @@
     {
      "s": 80.49,
      "e": 84.06,
-     "en": "The factory produces a wide range of high-tech equipment",
+     "en": "The factory produces a wide range of high-tech equipment.",
      "zh": "该工厂生产各种高科技设备"
     },
     {
@@ -11473,7 +11473,7 @@
     {
      "s": 99.35,
      "e": 103.47,
-     "en": "When someone is irritable, they become annoyed or angry very easily",
+     "en": "When someone is irritable, they become annoyed or angry very easily.",
      "zh": "人若是暴躁,很容易惹怒或愤怒",
      "def": 1
     },
@@ -11539,8 +11539,8 @@
     {
      "s": 135.74,
      "e": 138.94,
-     "en": "When something is nutritious, it helps the stay healthy.",
-     "zh": "当有营养的东西, 它帮助保持健康。",
+     "en": "When something is nutritious, it helps the body stay healthy.",
+     "zh": "当某物有营养时，它有助于身体保持健康。",
      "def": 1
     },
     {
@@ -11627,8 +11627,8 @@
     {
      "s": 182.69,
      "e": 186.14,
-     "en": "C) subconscious When something is subconscious, it is done without thinking about it.",
-     "zh": "C)潜意识 当某物潜意识时 事事是无意识的 事就是事",
+     "en": "When something is subconscious, it is done without thinking about it.",
+     "zh": "当某事物是下意识的时，它是在没有思考的情况下完成的。",
      "def": 1
     },
     {
@@ -16927,8 +16927,8 @@
     {
      "s": 212.44,
      "e": 214.6,
-     "en": "A semester is a of a school year.",
-     "zh": "学期是学年",
+     "en": "A semester is a portion of a school year.",
+     "zh": "一学期是一学年的一部分。",
      "def": 1
     },
     {
@@ -17285,7 +17285,7 @@
     {
      "s": 82.32,
      "e": 88.64,
-     "en": "D commentator A commentator is a person who gives opinions or describes something, often on TV or the radio.",
+     "en": "A commentator is a person who gives opinions or describes something, often on TV or the radio.",
      "zh": "评论员指发表看法或描述某事的人,",
      "def": 1
     },
@@ -18885,7 +18885,7 @@
     {
      "s": 230.44,
      "e": 233.05,
-     "en": "O wreck trek) To wreck something means to destroy or ruin it.",
+     "en": "To wreck something means to destroy or ruin it.",
      "zh": "破坏东西意味着摧毁或破坏它",
      "def": 1
     },
@@ -19497,7 +19497,7 @@
     {
      "s": 255.94,
      "e": 259.72,
-     "en": "To vary means to different from another thing in size or amount.",
+     "en": "To vary means to be different from another thing in size or amount.",
      "zh": "与大小或数量不同的不同",
      "def": 1
     },

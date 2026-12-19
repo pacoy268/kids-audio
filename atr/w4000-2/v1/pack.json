@@ -225,7 +225,7 @@
     {
      "s": 126.16,
      "e": 133.49,
-     "en": "Cory was safe, and Katie was left outside because she didn't listen to the wishes of others,",
+     "en": "Cory was safe, and Katie was left outside because she didn't listen to the wishes of others.",
      "zh": "科里很安全 凯蒂被留在外面 因为她不听别人的"
     }
    ]
@@ -930,7 +930,7 @@
     {
      "s": 49.97,
      "e": 53.64,
-     "en": "His shitt is made of a very soft type of cloth.",
+     "en": "His shirt is made of a very soft type of cloth.",
      "zh": "他的屎是用非常软的布做的"
     },
     {
@@ -1165,7 +1165,7 @@
     {
      "s": 181.73,
      "e": 185.1,
-     "en": "adb Religious means related to or about religion.",
+     "en": "Religious means related to or about religion.",
      "zh": "与宗教有关或有关宗教手段。",
      "def": 1
     },
@@ -1674,7 +1674,7 @@
     {
      "s": 112.55,
      "e": 117.41,
-     "en": "It is used to catch animals. The boy caught butterflies in his net",
+     "en": "It is used to catch animals. The boy caught butterflies in his net.",
      "zh": "男孩在网里抓了蝴蝶"
     },
     {
@@ -2037,8 +2037,8 @@
     {
      "s": 76.56,
      "e": 85.07,
-     "en": "Then, the minister went to the jail and did something bold \"Let this woman said.",
-     "zh": "然后部长去监狱 做了一些大胆的 \"让这个女人说\""
+     "en": "Then, the minister went to the jail and did something bold. \"Let this woman go,\" he said.",
+     "zh": "然后，大臣去监狱做了一件大胆的事。“放了这个女人吧，”他说。"
     },
     {
      "s": 86.19,
@@ -2055,14 +2055,14 @@
     {
      "s": 90.77,
      "e": 96.89,
-     "en": "The minister said to the woman, \"I owe you an apology\" \"Thank you.",
-     "zh": "部长对那个女人说, \"我欠你一个道歉\" \"谢谢你。"
+     "en": "The minister said to the woman, \"I owe you an apology.\"",
+     "zh": "大臣对那个女人说：“我欠你一个道歉。”"
     },
     {
      "s": 97.42,
      "e": 101.89,
-     "en": "I thought my stay in jail would be permanent,\" the woman answered.",
-     "zh": "」该名女性回答说,"
+     "en": "\"Thank you. I thought my stay in jail would be permanent,\" the woman answered.",
+     "zh": "“谢谢你。我还以为我会永远待在监狱里，”女人回答。"
     },
     {
      "s": 103.03,
@@ -2715,14 +2715,14 @@
     {
      "s": 21.35,
      "e": 24.73,
-     "en": "adjust something means to change it so it is better.",
+     "en": "To adjust something means to change it so it is better.",
      "zh": "调整某物意味着改变它,这样更好。",
      "def": 1
     },
     {
      "s": 25.7,
      "e": 29.29,
-     "en": "adjusted the old guitar to make it sound better.",
+     "en": "He adjusted the old guitar to make it sound better.",
      "zh": "调整了旧吉他 使它听起来更好听。"
     },
     {
@@ -2759,7 +2759,7 @@
     {
      "s": 46.08,
      "e": 50.4,
-     "en": "Coral is the hard, colorful material formed by the shells of animals-",
+     "en": "Coral is the hard, colorful material formed by the shells of animals.",
      "zh": "珊瑚是动物壳形成的 硬质的、多彩的材料",
      "def": 1
     },
@@ -2869,7 +2869,7 @@
     {
      "s": 106.81,
      "e": 109.84,
-     "en": "A firm thing is solid but not too hard,",
+     "en": "A firm thing is solid but not too hard.",
      "zh": "坚固的东西是坚固的,但并不难,",
      "def": 1
     },
@@ -3158,9 +3158,15 @@
     },
     {
      "s": 21.56,
-     "e": 29.18,
-     "en": "It felt like an as small as an atom On its journeys, it encountered many amazing objects.",
-     "zh": "它在旅途中 遇到许多惊人的物体"
+     "e": 24.65,
+     "en": "It felt as small as an atom.",
+     "zh": "它觉得自己小得像一粒原子。"
+    },
+    {
+     "en": "On its journeys, it encountered many amazing objects.",
+     "zh": "在旅途中，它遇到了许多奇妙的东西。",
+     "s": 25.15,
+     "e": 29.18
     },
     {
      "s": 29.61,
@@ -3170,15 +3176,9 @@
     },
     {
      "s": 34.59,
-     "e": 35.71,
-     "en": "\"Why can't.",
-     "zh": "\"为什么不能。"
-    },
-    {
-     "s": 35.76,
      "e": 38.3,
-     "en": "I be as beautiful as them?\"it thought.",
-     "zh": "我和他们一样美丽?\"它想"
+     "en": "\"Why can't I be as beautiful as them?\" it thought.",
+     "zh": "“为什么我不能像它们一样美丽？”它想。"
     },
     {
      "s": 38.98,
@@ -3194,21 +3194,9 @@
     },
     {
      "s": 47.53,
-     "e": 49.24,
-     "en": "\"Why can't.",
-     "zh": "\"为什么不能。"
-    },
-    {
-     "s": 49.29,
-     "e": 50.06,
-     "en": "I be as large as that?\"",
-     "zh": "我像那个一样大?\""
-    },
-    {
-     "s": 50.78,
      "e": 51.48,
-     "en": "It wondered.",
-     "zh": "它想知道。 。 。"
+     "en": "\"Why can't I be as large as that?\" it wondered.",
+     "zh": "“为什么我不能像它那么大？”它感到疑惑。"
     },
     {
      "s": 52.37,
@@ -3236,15 +3224,9 @@
     },
     {
      "s": 72.32,
-     "e": 73.88,
-     "en": "\"Oh, I wish.",
-     "zh": "\"哦,我希望是这样。"
-    },
-    {
-     "s": 73.93,
      "e": 76.27,
-     "en": "I had a higher status in the galaxy.",
-     "zh": "我在银河系里的地位更高"
+     "en": "\"Oh, I wish I had a higher status in the galaxy.",
+     "zh": "“哦，我真希望自己在银河系里有更高的地位。"
     },
     {
      "s": 76.66,
@@ -3291,7 +3273,7 @@
     {
      "s": 101.27,
      "e": 104.96,
-     "en": "\"Come a little closer,\"the star said to the rock.",
+     "en": "\"Come a little closer,\" the star said to the rock.",
      "zh": "\"靠近一点\" 星星对岩石说"
     },
     {
@@ -3365,7 +3347,7 @@
     {
      "s": 9.87,
      "e": 12.92,
-     "en": "n atom is the smallest unit of a substance.",
+     "en": "An atom is the smallest unit of a substance.",
      "zh": "原子是物质中最小的单位。",
      "def": 1
     },
@@ -3651,7 +3633,7 @@
     {
      "s": 160.35,
      "e": 164.23,
-     "en": "To roam means to move around without a plan or purpose,",
+     "en": "To roam means to move around without a plan or purpose.",
      "zh": "漫游意味着无计划无目的地四处流动",
      "def": 1
     },
@@ -3819,8 +3801,8 @@
     {
      "s": 10.47,
      "e": 14.77,
-     "en": "His surgery helped many disabled people their problems.",
-     "zh": "他的手术帮助了许多残疾人解决了他们的问题。"
+     "en": "His surgery helped many disabled people overcome their problems.",
+     "zh": "他的手术帮助许多残疾人克服了他们的毛病。"
     },
     {
      "s": 15.48,
@@ -4317,7 +4299,7 @@
     {
      "s": 166.07,
      "e": 169.4,
-     "en": "To regret something is to wish that it hadn't happened,",
+     "en": "To regret something is to wish that it hadn't happened.",
      "zh": "后悔的是希望它没有发生",
      "def": 1
     },
@@ -4346,7 +4328,7 @@
     {
      "s": 180.43,
      "e": 184.97,
-     "en": "Some people believe that the soui lives after the body dies.",
+     "en": "Some people believe that the soul lives after the body dies.",
      "zh": "有些人相信苏伊人死后会活下来"
     },
     {
@@ -4709,7 +4691,7 @@
     {
      "s": 44.96,
      "e": 48.69,
-     "en": "day is a period of twenty-four hours, beginning at midnight.",
+     "en": "A day is a period of twenty-four hours, beginning at midnight.",
      "zh": "白天为二十四小时,从午夜开始",
      "def": 1
     },
@@ -5518,7 +5500,7 @@
     {
      "s": 124.77,
      "e": 127.77,
-     "en": "All the girl wanted for her birthday was a pup",
+     "en": "All the girl wanted for her birthday was a pup.",
      "zh": "女孩生日时想要的都是小狗"
     },
     {
@@ -5540,8 +5522,8 @@
     {
      "s": 136.89,
      "e": 141.27,
-     "en": "e qualified to go to the final match by beating the opponent.",
-     "zh": "e 有资格通过打对手而参加决赛"
+     "en": "She qualified to go to the final match by beating the opponent.",
+     "zh": "她通过击败对手获得了决赛资格。"
     },
     {
      "s": 143.22,
@@ -5763,7 +5745,7 @@
     {
      "s": 22.46,
      "e": 28.61,
-     "en": "With his telescope, he looked at the stars, He was amazed by the scale of space.",
+     "en": "With his telescope, he looked at the stars. He was amazed by the scale of space.",
      "zh": "他用望远镜看着星星 他对太空的大小感到惊讶"
     },
     {
@@ -5909,8 +5891,8 @@
     {
      "s": 9.77,
      "e": 13.27,
-     "en": "An accident is unexpected. and may cause some trouble",
-     "zh": "意外是意外事故,可能引起麻烦",
+     "en": "An accident is unexpected and may cause some trouble.",
+     "zh": "意外是意料之外的事，可能会造成一些麻烦。",
      "def": 1
     },
     {
@@ -5931,7 +5913,7 @@
     {
      "s": 20.61,
      "e": 23.93,
-     "en": "An astronaut is a person who goes into cuter space.",
+     "en": "An astronaut is a person who goes into outer space.",
      "zh": "宇航员是进入可爱空间的人",
      "def": 1
     },
@@ -6107,7 +6089,7 @@
     {
      "s": 108.16,
      "e": 111.22,
-     "en": "m A mineral is a type of substance found in the Earth.",
+     "en": "A mineral is a type of substance found in the Earth.",
      "zh": "m 矿物是地球上发现的一种物质。",
      "def": 1
     },
@@ -6173,7 +6155,7 @@
     {
      "s": 140.32,
      "e": 143.67,
-     "en": "To pour a liquid means to make it come out of a container",
+     "en": "To pour a liquid means to make it come out of a container.",
      "zh": "倒液体,使其从容器中流出",
      "def": 1
     },
@@ -6795,7 +6777,7 @@
     {
      "s": 159.76,
      "e": 163.11,
-     "en": "pretend means to make believe something is real.",
+     "en": "To pretend means to make believe something is real.",
      "zh": "假装是想让自己相信 某些事是真的",
      "def": 1
     },
@@ -7149,14 +7131,14 @@
     {
      "s": 22.18,
      "e": 26.08,
-     "en": "The bottom is the lowest part. potnt. or level of something.",
-     "zh": "底部是最低的部位 精液或某种程度的",
+     "en": "The bottom is the lowest part, point, or level of something.",
+     "zh": "底部是某物的最低部分、点或水平。",
      "def": 1
     },
     {
      "s": 27.12,
      "e": 31.99,
-     "en": "Sarah is so tail that her feet can touch the bottom of the swimming pool.",
+     "en": "Sarah is so tall that her feet can touch the bottom of the swimming pool.",
      "zh": "Sarah的尾巴如此尾巴 以至于她的脚可以触摸游泳池底部"
     },
     {
@@ -7171,7 +7153,7 @@
     {
      "s": 35.61,
      "e": 41.11,
-     "en": "A company is a business or organization that makes or seiis goods or services",
+     "en": "A company is a business or organization that makes or sells goods or services.",
      "zh": "公司是生产或销售货物或服务的企业或组织",
      "def": 1
     },
@@ -7193,7 +7175,7 @@
     {
      "s": 48.74,
      "e": 52.01,
-     "en": "To drink IS to take liquid into the body through the mouth",
+     "en": "To drink is to take liquid into the body through the mouth.",
      "zh": "喝水是用液液 进入身体 通过口腔",
      "def": 1
     },
@@ -7215,7 +7197,7 @@
     {
      "s": 60.47,
      "e": 62.98,
-     "en": "A few things is a small number of them",
+     "en": "A few things is a small number of them.",
      "zh": "几件是其中的一小部分",
      "def": 1
     },
@@ -7281,8 +7263,8 @@
     {
      "s": 93.18,
      "e": 97.64,
-     "en": "A product something grown or made In a factory in order to be sold",
-     "zh": "工厂中种植或制造的产品,以出售",
+     "en": "A product is something grown or made in a factory in order to be sold.",
+     "zh": "产品是在工厂里种植或制造出来以便出售的东西。",
      "def": 1
     },
     {
@@ -7325,7 +7307,7 @@
     {
      "s": 119.41,
      "e": 123.24,
-     "en": "To sell IS to gwe something to someone tn exchange for money.",
+     "en": "To sell is to give something to someone in exchange for money.",
      "zh": "卖IS 给某人买东西换钱",
      "def": 1
     },
@@ -7369,8 +7351,8 @@
     {
      "s": 142.21,
      "e": 146.28,
-     "en": "To stand IS to use the legs and feet to hoid the body upngh:",
-     "zh": "站在IS上,用腿脚把尸体吊起来:",
+     "en": "To stand is to use the legs and feet to hold the body upright.",
+     "zh": "站立就是用双腿和双脚支撑身体直立。",
      "def": 1
     },
     {
@@ -7391,7 +7373,7 @@
     {
      "s": 154.51,
      "e": 157.65,
-     "en": "A strange thing is unusual or surpnsng.",
+     "en": "A strange thing is unusual or surprising.",
      "zh": "奇怪的事情是不寻常的或怀疑的",
      "def": 1
     },
@@ -7413,7 +7395,7 @@
     {
      "s": 164.59,
      "e": 168.89,
-     "en": "Tea is a drink made by pouring boiling water onto dried leaves",
+     "en": "Tea is a drink made by pouring boiling water onto dried leaves.",
      "zh": "茶是用沸水浇在干叶上的饮料,",
      "def": 1
     },
@@ -7457,8 +7439,8 @@
     {
      "s": 191.24,
      "e": 197.26,
-     "en": "A tongue is the movable muscle inside the mouth that is used to speak. eat, anc drink.",
-     "zh": "舌头是嘴里用来说话的可移动肌肉 吃 喝 蚂蚁",
+     "en": "A tongue is the movable muscle inside the mouth that is used to speak, eat, and drink.",
+     "zh": "舌头是嘴里可活动的肌肉，用于说话、进食和喝水。",
      "def": 1
     },
     {
@@ -8656,7 +8638,7 @@
     {
      "s": 165.77,
      "e": 170.24,
-     "en": "When she started at the company, she was only a junior manager",
+     "en": "When she started at the company, she was only a junior manager.",
      "zh": "她刚从公司开始的时候 她只是个初级经理"
     },
     {
@@ -9879,7 +9861,7 @@
     {
      "s": 90.2,
      "e": 92.69,
-     "en": "dig is to make a hole in the ground.",
+     "en": "To dig is to make a hole in the ground.",
      "zh": "挖洞是让地上有个洞。",
      "def": 1
     },
@@ -10298,21 +10280,15 @@
     },
     {
      "s": 98.74,
-     "e": 99.97,
-     "en": "I guess.",
-     "zh": "我猜是的 说吧"
-    },
-    {
-     "s": 100.02,
      "e": 102.03,
-     "en": "I shouldn't ignore them,\" Sue said.",
-     "zh": "苏说,\"我不应该忽视他们\""
+     "en": "I guess I shouldn't ignore them,\" Sue said.",
+     "zh": "我猜我不该忽视他们，”苏说。"
     },
     {
      "s": 103.06,
      "e": 108.22,
-     "en": "\"You have to remind yourself that it is 0K to nurse said.",
-     "zh": "\"你必须提醒自己,护士说,这是万无一失的。"
+     "en": "\"You have to remind yourself that it is OK to rest,\" the nurse said.",
+     "zh": "“你必须提醒自己，休息一下是可以的，”护士说。"
     },
     {
      "s": 108.98,
@@ -10576,8 +10552,8 @@
     {
      "s": 136.07,
      "e": 140.17,
-     "en": "It was obvious that he was He kept falling asleep.",
-     "zh": "显然他是他,他一直睡着了"
+     "en": "It was obvious that he was tired. He kept falling asleep.",
+     "zh": "很明显他累了。他不停地打瞌睡。"
     },
     {
      "s": 142.44,
@@ -10598,8 +10574,8 @@
     {
      "s": 149.97,
      "e": 154.85,
-     "en": "In physics class, we Newton's Cradle to learn about energy.",
-     "zh": "在物理课上,我们牛顿的摇篮 学习能源。"
+     "en": "In physics class, we used Newton's Cradle to learn about energy.",
+     "zh": "在物理课上，我们用牛顿摆来学习能量。"
     },
     {
      "s": 156.93,
@@ -10664,8 +10640,8 @@
     {
      "s": 184.87,
      "e": 188.26,
-     "en": "asked her secretary to type a report.",
-     "zh": "让她秘书打报告"
+     "en": "Rebecca asked her secretary to type a report.",
+     "zh": "丽贝卡让她的秘书打一份报告。"
     },
     {
      "s": 190.29,
@@ -10723,8 +10699,8 @@
     {
      "s": 215.75,
      "e": 218.56,
-     "en": "A thesis is an idea that needs to",
-     "zh": "论文是一个需要",
+     "en": "A thesis is an idea that needs to be proved.",
+     "zh": "论点是一个需要证明的想法。",
      "def": 1
     },
     {
@@ -10745,8 +10721,8 @@
     {
      "s": 226.48,
      "e": 230.59,
-     "en": "A uniform is a piece of clothing worn by of the same group.",
-     "zh": "制服是同一组人穿的一件服装。",
+     "en": "A uniform is a piece of clothing worn by people of the same group.",
+     "zh": "制服是同一群体的人所穿的一种服装。",
      "def": 1
     },
     {
@@ -10827,7 +10803,7 @@
     {
      "s": 25.27,
      "e": 33.05,
-     "en": "For instance, I can carve a tiny hole in a tree and then climb in,\"the fox said.",
+     "en": "For instance, I can carve a tiny hole in a tree and then climb in,\" the fox said.",
      "zh": "例如,我可以在树上挖一个小洞,然后爬进去,“狐狸说。"
     },
     {
@@ -10881,7 +10857,7 @@
     {
      "s": 66.57,
      "e": 75.36,
-     "en": "I can help you develop many new plans.\"The cat said, \"I guarantee that my plan works every time.",
+     "en": "I can help you develop many new plans.\" The cat said, \"I guarantee that my plan works every time.",
      "zh": "我可以帮你制定很多新计划\" 猫说,\"我保证我的计划每次都有效"
     },
     {
@@ -11499,7 +11475,7 @@
     {
      "s": 60.92,
      "e": 66.45,
-     "en": "Everyone opposed the chef At first, they thought about suing him.",
+     "en": "Everyone opposed the chef. At first, they thought about suing him.",
      "zh": "每个人反对厨师 一开始,他们考虑起诉他"
     },
     {
@@ -11623,7 +11599,7 @@
     {
      "s": 35.58,
      "e": 38.21,
-     "en": "bake means to cook food in an oven.",
+     "en": "To bake means to cook food in an oven.",
      "zh": "烤面包意味着在烤箱里做饭。",
      "def": 1
     },
@@ -11821,7 +11797,7 @@
     {
      "s": 145.35,
      "e": 148.6,
-     "en": "An ingredient is something that is part of a food dish,",
+     "en": "An ingredient is something that is part of a food dish.",
      "zh": "成分是食物盘的一部分",
      "def": 1
     },
@@ -12461,8 +12437,8 @@
     {
      "s": 155.01,
      "e": 159.55,
-     "en": "To interfere is to cause problems and keep something from",
-     "zh": "干涉就是制造问题 和隐瞒某事",
+     "en": "To interfere is to cause problems and keep something from happening.",
+     "zh": "干涉就是制造问题，阻止某事发生。",
      "def": 1
     },
     {
@@ -12534,7 +12510,7 @@
     {
      "s": 195.36,
      "e": 199.71,
-     "en": "James put all of his toy soldiers into neat rows",
+     "en": "James put all of his toy soldiers into neat rows.",
      "zh": "詹姆斯把他所有的玩具兵 都排成一排整齐的排排"
     },
     {
@@ -12593,7 +12569,7 @@
     {
      "s": 226.94,
      "e": 228.61,
-     "en": "Super means realty good.",
+     "en": "Super means really good.",
      "zh": "超级房地产意味着好。",
      "def": 1
     },
@@ -12914,7 +12890,7 @@
     {
      "s": 69.19,
      "e": 71.99,
-     "en": "I did not want to drive in the thick fog",
+     "en": "I did not want to drive in the thick fog.",
      "zh": "我不想在雾中开车"
     },
     {
@@ -13793,7 +13769,7 @@
     {
      "s": 175.69,
      "e": 177.48,
-     "en": "step is to walk.",
+     "en": "To step is to walk.",
      "zh": "一步是走路。",
      "def": 1
     },
@@ -14839,7 +14815,7 @@
     {
      "s": 66.87,
      "e": 70.95,
-     "en": "debate is to seriously discuss something with someone.",
+     "en": "To debate is to seriously discuss something with someone.",
      "zh": "辩论是严肃讨论某事 与某人。",
      "def": 1
     },
@@ -14861,7 +14837,7 @@
     {
      "s": 79.32,
      "e": 84.0,
-     "en": "depart is to leave some place so you can go to another place.",
+     "en": "To depart is to leave some place so you can go to another place.",
      "zh": "出发是为了离开某个地方 以便你能够去另一个地方",
      "def": 1
     },
@@ -14905,7 +14881,7 @@
     {
      "s": 104.3,
      "e": 108.65,
-     "en": "A tactual report or message includes true details.",
+     "en": "A factual report or message includes true details.",
      "zh": "事实报告或信息包括真实细节。",
      "def": 1
     },
@@ -15015,7 +14991,7 @@
     {
      "s": 168.16,
      "e": 173.62,
-     "en": "Overseas shows an action happens in another country, across an ocean,",
+     "en": "Overseas shows an action happens in another country, across an ocean.",
      "zh": "海外显示在另一个国家发生行动 横跨海洋",
      "def": 1
     },
@@ -15037,7 +15013,7 @@
     {
      "s": 181.79,
      "e": 186.13,
-     "en": "persuade someone is to make that person agree to do something.",
+     "en": "To persuade someone is to make that person agree to do something.",
      "zh": "说服某人让那个人同意做点什么",
      "def": 1
     },
@@ -15855,7 +15831,7 @@
     {
      "s": 58.86,
      "e": 62.56,
-     "en": "I'll put them in a frame and hang them on the wail of my house.",
+     "en": "I'll put them in a frame and hang them on the wall of my house.",
      "zh": "我会把它们放在一个框里 挂在我家的哀号上"
     },
     {
@@ -15939,7 +15915,7 @@
     {
      "s": 113.23,
      "e": 117.25,
-     "en": "I wanted to enjoy the incredible sight even longer",
+     "en": "I wanted to enjoy the incredible sight even longer.",
      "zh": "我想更久地享受这美妙的景色"
     }
    ]
@@ -16214,7 +16190,7 @@
     {
      "s": 150.57,
      "e": 155.31,
-     "en": "The rose was pure. It had no ditt or imperfections.",
+     "en": "The rose was pure. It had no dirt or imperfections.",
      "zh": "玫瑰纯洁,没有细微的或不完善的"
     },
     {
@@ -16229,7 +16205,7 @@
     {
      "s": 159.42,
      "e": 161.71,
-     "en": "A relative is a family member",
+     "en": "A relative is a family member.",
      "zh": "亲戚是家庭成员",
      "def": 1
     },
@@ -16339,7 +16315,7 @@
     {
      "s": 222.39,
      "e": 226.97,
-     "en": "To surround something is to close in on it from ail sides.",
+     "en": "To surround something is to close in on it from all sides.",
      "zh": "环绕着东西是从侧面包围它。",
      "def": 1
     },
@@ -17619,15 +17595,15 @@
     {
      "s": 253.0,
      "e": 256.23,
-     "en": "weapon is an object used to hurt people.",
-     "zh": "武器是用来伤害他人的物品。",
+     "en": "A weapon is an object used to hurt people.",
+     "zh": "武器是用来伤害人的物品。",
      "def": 1
     },
     {
      "s": 257.29,
      "e": 261.25,
-     "en": "Swords have used as weapons for thousands of years.",
-     "zh": "几千年来,剑一直被用作武器。"
+     "en": "Swords have been used as weapons for thousands of years.",
+     "zh": "几千年来，剑一直被用作武器。"
     }
    ]
   },
@@ -17793,7 +17769,7 @@
     {
      "s": 103.93,
      "e": 109.86,
-     "en": "They became lost and never found their way home, so Anna lived happily by herself",
+     "en": "They became lost and never found their way home, so Anna lived happily by herself.",
      "zh": "迷路了,从没有找到回家的路 所以安娜一个人幸福地生活"
     }
    ]
